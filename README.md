@@ -1,0 +1,267 @@
+# sta.rs
+
+*Pronounced “stars” — written `sta.rs` (the `.rs` is Rust), like lobste.rs.*
+
+A scientific, true-scale Solar System in the browser, built around one
+uncompromising idea: **1 scene unit = 1 AU** (149,597,870.7 km, the exact
+IAU definition), so planet radii and orbital distances share a single
+identical scale. At that scale Earth really is 4.26×10⁻⁵ AU wide and the
+Sun really is 0.00465 AU in radius against Neptune's 30 AU orbit — the
+planets are sub-pixel dots from system distance, and that is the point.
+Search (top right) or click a label to fly to a body, where true
+proportions, moons, rings, and axial tilts take over.
+
+Positions are computed by a **Rust ephemeris engine** (JPL Keplerian
+elements, Newton–Raphson Kepler solver) compiled to WebAssembly and
+running in the page, and served natively by the same Rust engine behind
+a zero-dependency HTTP server. Rendering is Three.js with real or
+deterministic-procedural surfaces, a spring-driven UI in the Mirage
+typeface, unlimited inertial zoom, and a catalogue of 25 bodies (Sun,
+8 planets, 5 dwarf planets, 11 moons) with live physical data.
+
+No loading screen: the scene starts rendering immediately and bodies
+materialise progressively as they are built.
+
+---
+
+## Running it
+
+Prerequisite: a Rust toolchain (`https://rustup.rs`) for the build.
+The page itself needs only a modern browser with WebGL2 and ES modules.
+
+```bash
+scripts/build.sh            # builds Rust→WASM + Rust server, serves on :8080
+scripts/build.sh 3000       # …or any port
+# open http://127.0.0.1:8080/
+```
+
+Manual equivalent:
+
+```bash
+cargo build --release -p ephemeris --target wasm32-unknown-unknown
+cp target/wasm32-unknown-unknown/release/ephemeris.wasm web/ephemeris.wasm
+cargo run --release -p sta-server 8080
+```
+
+Any static file server also works as a fallback
+(`python3 -m http.server -d web 8000`): the app then uses an identical
+JavaScript mirror of the ephemeris maths (and the UI tells you so).
+The Rust WASM path is the primary one; the JS mirror exists so the page
+never hard-fails. Note: ES modules + WASM require `http://` origins —
+opening `index.html` via `file://` will not work.
+
+### Rust API
+
+The server (`crates/server`, standard library only) exposes:
+
+- `GET /` — the app, plus all static assets under `web/`
+- `GET /api/health` → `{"status":"ok","engine":"rust",…}`
+- `GET /api/ephemeris?jd=2460000.5` →
+  `{"jd":…,"frame":"heliocentric ecliptic J2000", "units":{…},
+    "bodies":[{"name":"Mercury","x":…,"y":…,"z":…,"vx":…,"vy":…,"vz":…}, …]}`
+  Positions in AU, velocities in AU/day, for Mercury–Pluto
+  (index 2, “Earth”, is the Earth–Moon barycentre, as in the JPL tables).
+
+## Controls
+
+| Input | Action |
+|---|---|
+| Drag | Orbit |
+| Scroll / trackpad pinch | Zoom (unlimited, inertial, toward cursor) |
+| Right-drag | Pan |
+| Click a planet | Select + follow |
+| Double-click | Fly to body |
+| Click a label | Fly to body |
+| Search (top right, or press `/`) | Find any of the 25 bodies; ↑↓ + Enter flies there |
+| `Space` | Pause / resume time |
+| `+` / `−` | Simulation speed up / down |
+| Time bar | Play/pause, reverse, speed steps, jump to any date (UTC), “Now” |
+| Radii slider | Planet-radius exaggeration (spring-animated; keyboard arrows work when focused) |
+
+Zoom is deliberately **unlimited** — no minimum or maximum distance. It
+is implemented as an inertial, magnitude-proportional dolly (wheel
+velocity eases in and decays), anchored at the cursor, integrated at
+120 Hz sub-steps so travel distance is frame-rate independent. It
+traverses from interplanetary range down to a planet's surface and
+beyond. Zooming *out* is equally unbounded: you can retreat until the
+whole system is a point of light, then keep going.
+
+## Scale presets
+
+In the **Scale & view** panel (top right):
+
+- **1:1 Real** (default) — radii ×1, distances linear. The truth. The
+  animated white pill indicates the active preset; moving the slider
+  by hand fades the pill out.
+- **Survey** — radii ×40 (labelled non-physical): planets become
+  findable dots at system distance. Distances stay true AU.
+- **Cinematic** — radii ×180 plus power-law distance compression
+  (1 AU is the fixed point): orientation aid only.
+
+Preset switches are fully animated: the pill slides, the slider thumb
+springs to its new position, planets scale smoothly, and distance
+compression cross-fades (orbit lines morph with it).
+
+Toggles: orbit lines, labels, asteroid belt, Kuiper belt, and true
+1/d² sunlight falloff (off by default; on = physically inverse-square,
+so Neptune receives 1/900 of Earth's flux and looks it). **Reset view**
+returns to the system overview following the Sun.
+
+## What's modelled
+
+- **Ephemeris** — heliocentric ecliptic J2000 positions/velocities from
+  JPL Standish (1992) Table 1 Keplerian elements (valid 1800–2050;
+  accuracy a few arc-minutes over that range — this is an approximate
+  ephemeris for visualisation/education, not DE440 integration; the
+  UI/engine notes say so). Earth is corrected from the Earth–Moon
+  barycentre to Earth's centre using the Moon's modelled offset.
+  Dwarf planets Ceres, Eris, Haumea, and Makemake use JPL Small-Body
+  Database osculating elements at epoch JD 2461200.5, propagated by
+  Kepler's third law. Rust tests cover the Kepler solver round-trip,
+  Earth's distance/speed at J2000, and Mercury's orbital bounds.
+- **Bodies (25)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris, Haumea,
+  Makemake; Moon, Phobos, Deimos, Io, Europa, Ganymede, Callisto,
+  Titan, Enceladus, Triton, Charon. Each carries mean radius, mass,
+  density, surface gravity, sidereal rotation, orbital period, axial
+  tilt, mean temperature, moon count, and a composition summary in the
+  catalogue data (the panel shows the essentials: live distance and
+  velocity, radius, mass, period).
+- **Rotation & tilt** — true sidereal periods and axial tilts,
+  including retrograde Venus (177.4°), Uranus (97.77°), Pluto, and
+  Triton's retrograde orbit. Spin phase is anchored at J2000.
+- **Moons** — true orbital radii and periods; simplified circular
+  orbits (labelled approximations). Moon phase is anchored to a known
+  epoch; Galilean/other phases are approximate.
+- **Rings** — Saturn's main rings at true radii (C: 74,658 km,
+  B: 92,000–117,580 km, Cassini Division, A: 122,170–136,775 km with
+  the Encke gap), Jupiter's faint sheet, Uranus' narrow ringlets
+  (vertical, per its tilt), Neptune's arcs, and Haumea's ring.
+- **Belts** — ~4,200 main-belt asteroids between 2.2–3.25 AU with the
+  Kirkwood gaps (3:1, 5:2, 7:3, 2:1 resonances) carved out, ~2,600
+  Kuiper-belt objects, all propagated by the same Kepler machinery in
+  JS. Individual rocks are km-scale and would be unresolvable at 1:1,
+  so they are rendered as markers with a size floor — the data
+  distribution is real, the marker size is not.
+- **Surfaces** — Earth and Moon use real NASA-derived maps
+  (`web/textures/`, from the three.js example texture set, themselves
+  derived from NASA Blue Marble data). All other bodies use
+  deterministic procedural equirectangular textures generated in JS
+  from seeded value noise: Jovian banding with the Great Red Spot,
+  Martian polar caps, Venusian sulphuric swirls, Europan lineae,
+  Enceladus' tiger stripes, Pluto's Sputnik Planitia, cratered
+  mercurian/lunar surfaces, and so on. The same seed always produces
+  the same planet.
+- **Atmospheres & clouds** — fresnel-glow atmosphere shells (Earth's
+  thickest-looking, Venus' haze, Titan's orange veil) and a rotating
+  cloud layer over Earth.
+- **Sky** — ~9,000 spectrally coloured stars plus a concentrated
+  Milky Way band, following the camera so the sky has no edge.
+
+## Interface
+
+- Mirage typeface (`web/assets/type/Mirage.woff2`, supplied with the
+  project; sans-serif fallback), floating-pill layout: brand pill and
+  **search pill** across the top, body card top-left, scale controls
+  top-right, pill time bar bottom-centre. Chrome text is kept to
+  labels that do work; the single accent colour (`#1144ff`) is reserved
+  for focus, selection, and status.
+- Selecting a body shows its live distance/velocity and key physical
+  data, with a soft content-switch animation. **Fly** flies the camera
+  to it; **Follow** toggles camera tracking as it orbits (on by default).
+- Everything interactive animates: sliding preset pill, spring slider
+  thumb (click-to-position glides instead of jumping), press scaling
+  on buttons, play/pause pop, dropdown entrance, panel entrances —
+  all suppressed under `prefers-reduced-motion`.
+
+## Project structure
+
+```
+Cargo.toml                  workspace (ephemeris + server)
+crates/
+  ephemeris/                Rust Kepler/ephemeris engine
+    src/lib.rs              JPL Table 1 elements, Kepler solver, WASM exports
+                            (compute_ephemeris, kepler_solve_wasm, …)
+  server/                   zero-dependency std HTTP server
+    src/main.rs             static files + /api/ephemeris + /api/health
+web/
+  index.html                page shell (import map → vendored three.js)
+  css/main.css              Mirage @font-face + pill UI + motion system
+  js/main.js                renderer, controls, custom zoom, custom slider,
+                            preset animation, search, picking, boot
+  js/ephemeris.js           WASM loader/reader + identical JS mirror +
+                            Julian-date/element propagation helpers
+  js/data.js                the 25-body catalogue (constants, elements,
+                            temperatures, aliases, descriptions)
+  js/textures.js            deterministic procedural surface/cloud/ring maps
+  vendor/                   three.js r160 + OrbitControls (vendored, offline-safe
+                            except native touch handling which OrbitControls owns)
+  textures/                 NASA-derived Earth/Moon photo textures
+  assets/type/              Mirage.woff2 (also supplied at repo-root assets/)
+assets/type/Mirage.woff2    the supplied font source
+scripts/build.sh            build WASM + server, then serve
+PLAN.md                     development plan (gitignored working document)
+```
+
+## Architecture notes
+
+- **Rust is the ephemeris authority.** `compute_ephemeris(jd)` fills a
+  static f64 buffer (9 bodies × position/velocity) in WASM linear
+  memory; JS reads it per frame. The same crate powers the HTTP API.
+  The JS mirror replicates the maths exactly and is used only if WASM
+  is unavailable (e.g. `file://`), plus for bodies outside the Rust
+  table. Bodies/Moons/belts beyond the nine use the same Kepler
+  propagation in JS.
+- **Scale handling.** Scene unit = 1 AU. Body groups are unit spheres
+  scaled by `radiusKm / AU_KM × exaggeration`; positions come from
+  f64 ephemeris values mapped ecliptic→XYZ. A logarithmic-depth
+  renderer with a dynamically adjusted near plane spans planet-surface
+  to interplanetary distances without z-fighting.
+- **Zoom** is custom (not OrbitControls'): capture-phase wheel
+  handling accumulates an inertial log-distance velocity from actual
+  wheel deltas, anchored at the cursor with a clamped offset, and
+  integrates it with 120 Hz sub-steps in the render loop. Touch pinch
+  still goes through OrbitControls. There are no distance limits.
+- **Boot** is progressive: the render loop starts first; bodies are
+  built in yielding chunks and appear at true scale immediately.
+  There is no loading screen.
+- **Textures** are generated on first load (a few hundred ms of
+  chunked work in the test environment, less on a real GPU machine);
+  Earth/Moon photo maps swap in asynchronously over the procedural
+  base.
+
+## Data sources and honesty box
+
+- JPL SSD, *Keplerian Elements for Approximate Positions of the Major
+  Planets* (Standish 1992, Table 1; valid 1800–2050).
+- JPL Small-Body Database (dwarf-planet elements, epoch JD 2461200.5).
+- NASA NSSDC planetary fact sheets / IAU nominal constants for radii,
+  masses, densities, gravities, periods, tilts, temperatures.
+- NASA Blue Marble-derived Earth/Moon textures via the three.js
+  example set (`web/textures/`).
+- Mirage typeface file as supplied with the project (`assets/type/`).
+
+Known limitations, by design or by physics: approximate Keplerian
+ephemeris (not DE440); simplified circular moon orbits with approximate
+phases; asteroid/Kuiper belts are statistical distributions, not
+individual numbered objects, rendered as markers (true sizes would be
+invisible); lighting is normalised by default (the 1/d² toggle shows
+the physical falloff); at ×1 a planet is a sub-pixel dot from system
+distance — search/labels/double-click exist precisely for that.
+
+## Roadmap
+
+The next-generation architecture (data-driven catalogue pipeline in
+Rust, observation/entity/model separation with full provenance,
+hierarchical spatial index, detail shells as rendering policy rather
+than loading boundaries, streaming residency with flux-conserving
+aggregates) is specified in `PLAN.md` in the working tree. Phase 1
+there is deliberately boring: canonical schema, migrate the existing
+25 bodies, validate, reproduce this exact view, and pass the Saturn
+gate (rings, tilt, Titan, ephemeris position) before any new scope.
+
+## License
+
+MIT — see `LICENSE` (Copyright © 2026 Lunars Computer Company).
+Vendored three.js (r160) retains its own MIT license in
+`web/vendor/`. The Mirage font file is included as supplied with the
+project.

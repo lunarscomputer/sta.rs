@@ -1,0 +1,9 @@
+[package]
+name = "sta-server"
+version = "1.0.0"
+edition = "2021"
+description = "Zero-dependency static + ephemeris HTTP server for sta.rs"
+license = "MIT"
+
+[dependencies]
+ephemeris = { path = "../ephemeris" }

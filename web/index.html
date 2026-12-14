@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>sta.rs — Solar System · 1:1 Scientific Ephemeris</title>
+<meta name="description" content="A scientifically accurate, true-scale (1:1) Solar System. Real radii, real distances in AU, JPL Keplerian elements computed in Rust (WASM), rendered at ultra-realistic fidelity." />
+<link rel="stylesheet" href="./css/main.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3C/svg%3E" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/addons/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="scene-container" aria-label="3D Solar System"></div>
+<div id="labels" aria-hidden="true"></div>
+<div id="vignette"></div>
+
+<!-- Top bar -->
+<header id="topbar">
+  <div class="brand">
+    <div class="brand-name">sta<span>.rs</span></div>
+  </div>
+
+  <!-- Search — top right -->
+  <div class="search-wrap" id="searchWrap">
+    <label class="search-icon" for="searchInput" aria-label="Search celestial bodies">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+    </label>
+    <input id="searchInput" type="text" autocomplete="off" spellcheck="false"
+           placeholder="Search" aria-label="Search planets, dwarf planets and moons" />
+    <button id="searchClear" class="search-clear" aria-label="Clear search" hidden>✕</button>
+    <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
+  </div>
+</header>
+
+<!-- Body info panel -->
+<aside id="infoPanel" aria-label="Selected body information">
+  <button id="infoClose" aria-label="Close information panel">✕</button>
+  <div class="info-type-row"><span id="infoType" class="chip">Star</span><span id="infoParent" class="info-parent"></span></div>
+  <h1 id="infoName">Sun</h1>
+  <dl id="infoLive" class="stats"></dl>
+  <dl id="infoStats" class="stats"></dl>
+  <div class="info-actions">
+    <button id="flyBtn" class="btn primary">Fly</button>
+    <button id="followBtn" class="btn" aria-pressed="true">Follow</button>
+  </div>
+</aside>
+
+<!-- View / scale controls -->
+<section id="viewPanel" aria-label="View and scale controls">
+  <div class="preset-row" role="group" aria-label="Scale presets">
+    <span class="preset-pill" aria-hidden="true"></span>
+    <button class="preset-btn active" data-preset="real">1:1 Real</button>
+    <button class="preset-btn" data-preset="survey">Survey</button>
+    <button class="preset-btn" data-preset="cinematic">Cinematic</button>
+  </div>
+  <div class="slider-label">
+    <span>Radii</span><span id="radiusValue" class="slider-value">×1</span>
+  </div>
+  <div id="radiusSlider" class="slider" role="slider" tabindex="0" aria-label="Planet radius exaggeration (logarithmic)" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+    <div class="slider-fill"></div>
+    <div class="slider-thumb"></div>
+  </div>
+  <div class="toggles">
+    <label><input type="checkbox" id="tglOrbits" checked /> Orbits</label>
+    <label><input type="checkbox" id="tglLabels" checked /> Labels</label>
+    <label><input type="checkbox" id="tglBelt" checked /> Asteroid belt</label>
+    <label><input type="checkbox" id="tglKuiper" checked /> Kuiper belt</label>
+    <label><input type="checkbox" id="tglFalloff" /> Sunlight falloff</label>
+  </div>
+  <button id="resetViewBtn" class="btn wide">Reset view</button>
+</section>
+
+<!-- Time controls -->
+<section id="timePanel" aria-label="Simulation time controls">
+  <button id="playBtn" class="time-btn play" aria-label="Pause simulation">❚❚</button>
+  <button id="reverseBtn" class="time-btn" aria-label="Reverse time direction" title="Reverse time">⇄</button>
+  <div class="time-readout">
+    <div id="dateDisplay">—</div>
+  </div>
+  <div class="speed-wrap">
+    <button id="speedMinus" class="time-btn small" aria-label="Slower">−</button>
+    <div id="speedLabel">1 day / sec</div>
+    <button id="speedPlus" class="time-btn small" aria-label="Faster">+</button>
+  </div>
+  <input id="dateInput" type="datetime-local" aria-label="Set simulation date (UTC)" />
+  <button id="nowBtn" class="btn">Now</button>
+</section>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

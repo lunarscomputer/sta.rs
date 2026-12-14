@@ -1,0 +1,10 @@
+[package]
+name = "ephemeris"
+version = "1.0.0"
+edition = "2021"
+description = "Keplerian ephemeris engine for the Solar System (JPL approximate elements, Table 1)"
+license = "MIT"
+
+[lib]
+name = "ephemeris"
+crate-type = ["cdylib", "rlib"]
