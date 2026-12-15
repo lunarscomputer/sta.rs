@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-janus",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S1",
+   "entityId": "janus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Janus' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "janus",
+  "name": "Janus",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S1"
+  ],
+  "color": "#c4c0b8",
+  "texture": "janus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Janus (S/1980 S1) is a moon of Saturn, associated with the Janus/Epimetheus ring. Semimajor axis 151452 km, period 0.695 d, eccentricity 0.0068, inclination 0.164°, mean diameter 178 km, mass 1.90e18 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      122,
+      119,
+      114
+     ]
+    ],
+    [
+     0.5,
+     [
+      196,
+      192,
+      184
+     ]
+    ],
+    [
+     1,
+     [
+      209,
+      206,
+      200
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "janus",
+   "quantity": "radius_km",
+   "value": 89.0,
+   "unit": "km",
+   "sourceId": "obs-janus"
+  },
+  {
+   "entityId": "janus",
+   "quantity": "mass_kg",
+   "value": 1.9e+18,
+   "unit": "kg",
+   "sourceId": "obs-janus"
+  },
+  {
+   "entityId": "janus",
+   "quantity": "density_g_cm3",
+   "value": 0.643,
+   "unit": "g/cm3",
+   "sourceId": "obs-janus"
+  },
+  {
+   "entityId": "janus",
+   "quantity": "gravity_m_s2",
+   "value": 0.016,
+   "unit": "m/s2",
+   "sourceId": "obs-janus"
+  },
+  {
+   "entityId": "janus",
+   "quantity": "orbital_period_days",
+   "value": 0.695,
+   "unit": "d",
+   "sourceId": "obs-janus"
+  },
+  {
+   "entityId": "janus",
+   "quantity": "rotation_hours",
+   "value": 16.68,
+   "unit": "h",
+   "sourceId": "obs-janus"
+  },
+  {
+   "entityId": "janus",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-janus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "janus",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 151452.0,
+    "periodDays": 0.695,
+    "inclinationDeg": 0.164,
+    "phaseDeg": 57.7,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-janus"
+   ]
+  }
+ ]
+}

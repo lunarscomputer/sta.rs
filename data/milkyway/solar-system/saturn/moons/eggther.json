@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-eggther",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2004 S27",
+   "entityId": "eggther",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Eggther' (2004). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "eggther",
+  "name": "Eggther",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2004 S27"
+  ],
+  "color": "#a8a29a",
+  "texture": "eggther",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Eggther (S/2004 S27) is a named moon of Saturn. The source CSV reports no orbital elements for this row (its size token is column-ambiguous and was not ingested as a measurement); catalogue-only entry pending sourced elements.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "eggther",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-eggther"
+   ]
+  }
+ ]
+}

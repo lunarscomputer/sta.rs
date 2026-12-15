@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-calypso",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S25",
+   "entityId": "calypso",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Calypso' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "calypso",
+  "name": "Calypso",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S25"
+  ],
+  "color": "#d2cdc5",
+  "texture": "calypso",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Calypso (S/1980 S25) is a moon of Saturn, associated with the Tethys co-orbital; trailing. Semimajor axis 294675 km, period 1.888 d, eccentricity 0.0005, inclination 1.5°, mean diameter 20 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      130,
+      127,
+      122
+     ]
+    ],
+    [
+     0.5,
+     [
+      210,
+      205,
+      197
+     ]
+    ],
+    [
+     1,
+     [
+      220,
+      216,
+      210
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "calypso",
+   "quantity": "radius_km",
+   "value": 10.0,
+   "unit": "km",
+   "sourceId": "obs-calypso"
+  },
+  {
+   "entityId": "calypso",
+   "quantity": "orbital_period_days",
+   "value": 1.888,
+   "unit": "d",
+   "sourceId": "obs-calypso"
+  },
+  {
+   "entityId": "calypso",
+   "quantity": "rotation_hours",
+   "value": 45.31,
+   "unit": "h",
+   "sourceId": "obs-calypso"
+  },
+  {
+   "entityId": "calypso",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-calypso"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "calypso",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 294675.0,
+    "periodDays": 1.888,
+    "inclinationDeg": 1.5,
+    "phaseDeg": 62.5,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-calypso"
+   ]
+  }
+ ]
+}

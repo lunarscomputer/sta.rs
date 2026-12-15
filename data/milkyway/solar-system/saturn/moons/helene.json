@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-helene",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S6",
+   "entityId": "helene",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Helene' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "helene",
+  "name": "Helene",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S6"
+  ],
+  "color": "#a8a49d",
+  "texture": "helene",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Helene (S/1980 S6) is a moon of Saturn, associated with the Dione co-orbital; leading. Semimajor axis 377400 km, period 2.737 d, eccentricity 0.007, inclination 0.21°, mean diameter 37 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      102,
+      97
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      164,
+      157
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      184,
+      179
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "helene",
+   "quantity": "radius_km",
+   "value": 18.5,
+   "unit": "km",
+   "sourceId": "obs-helene"
+  },
+  {
+   "entityId": "helene",
+   "quantity": "orbital_period_days",
+   "value": 2.737,
+   "unit": "d",
+   "sourceId": "obs-helene"
+  },
+  {
+   "entityId": "helene",
+   "quantity": "rotation_hours",
+   "value": 65.69,
+   "unit": "h",
+   "sourceId": "obs-helene"
+  },
+  {
+   "entityId": "helene",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-helene"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "helene",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 377400.0,
+    "periodDays": 2.737,
+    "inclinationDeg": 0.21,
+    "phaseDeg": 341.0,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-helene"
+   ]
+  }
+ ]
+}

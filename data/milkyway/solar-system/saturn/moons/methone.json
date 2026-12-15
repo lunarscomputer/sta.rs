@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-methone",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2004 S1",
+   "entityId": "methone",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Methone' (2004). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "methone",
+  "name": "Methone",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2004 S1"
+  ],
+  "color": "#a8a29a",
+  "texture": "methone",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Methone (S/2004 S1) is a moon of Saturn, associated with the Methone ring. Semimajor axis 194230 km, period 1.01 d, eccentricity 0.01, inclination 0.01°, mean diameter 2.8 km, mass 3.92e15 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "methone",
+   "quantity": "radius_km",
+   "value": 1.4,
+   "unit": "km",
+   "sourceId": "obs-methone"
+  },
+  {
+   "entityId": "methone",
+   "quantity": "mass_kg",
+   "value": 3920000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-methone"
+  },
+  {
+   "entityId": "methone",
+   "quantity": "density_g_cm3",
+   "value": 341.046,
+   "unit": "g/cm3",
+   "sourceId": "obs-methone"
+  },
+  {
+   "entityId": "methone",
+   "quantity": "gravity_m_s2",
+   "value": 0.1335,
+   "unit": "m/s2",
+   "sourceId": "obs-methone"
+  },
+  {
+   "entityId": "methone",
+   "quantity": "orbital_period_days",
+   "value": 1.01,
+   "unit": "d",
+   "sourceId": "obs-methone"
+  },
+  {
+   "entityId": "methone",
+   "quantity": "rotation_hours",
+   "value": 24.24,
+   "unit": "h",
+   "sourceId": "obs-methone"
+  },
+  {
+   "entityId": "methone",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-methone"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "methone",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 194230.0,
+    "periodDays": 1.01,
+    "inclinationDeg": 0.01,
+    "phaseDeg": 112.0,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-methone"
+   ]
+  }
+ ]
+}

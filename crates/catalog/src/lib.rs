@@ -249,7 +249,7 @@ pub fn merge_slices(mut slices: Vec<(Vec<String>, BodyFile)>) -> Result<SourceCa
 }
 
 const KINDS: &[&str] = &["star", "planet", "dwarf_planet", "moon", "minor_body"];
-const MODEL_KINDS: &[&str] = &["fixed", "jpl2000", "osculating", "circular_orbit"];
+const MODEL_KINDS: &[&str] = &["fixed", "jpl2000", "osculating", "circular_orbit", "unknown_orbit"];
 
 fn expected_unit(quantity: &str) -> Option<&'static str> {
     Some(match quantity {
@@ -376,12 +376,22 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
             }
         }
     }
-    // Required properties per entity.
+    // Required properties per entity. Catalogue-only bodies
+    // (unknown_orbit: no sourced elements yet) are exempt — absence of
+    // data is recorded honestly rather than fabricated. Mass is not
+    // required for moons/minor bodies (often simply unmeasured).
     for e in &cat.entities {
-        for req in ["radius_km", "mass_kg"] {
-            if !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == req) {
-                errs.push(format!("entity '{}': missing required property {}", e.id, req));
-            }
+        let model_kind = cat.models.iter().find(|m| m.entity_id == e.id).map(|m| m.kind.as_str());
+        if model_kind == Some("unknown_orbit") {
+            continue;
+        }
+        if !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "radius_km") {
+            errs.push(format!("entity '{}': missing required property radius_km", e.id));
+        }
+        if matches!(e.kind.as_str(), "star" | "planet" | "dwarf_planet")
+            && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "mass_kg")
+        {
+            errs.push(format!("entity '{}': missing required property mass_kg", e.id));
         }
     }
 
@@ -511,6 +521,8 @@ fn validate_model_params(m: &Model, errs: &mut Vec<String>) {
                 if p == 0.0 { bad("circular_orbit periodDays must be != 0"); }
             }
         }
+        // Catalogue-only: no sourced elements yet; params carry only a reason.
+        "unknown_orbit" => {}
         _ => {}
     }
 }
@@ -887,6 +899,29 @@ mod tests {
         assert!(validate(&cat).is_empty(), "{:?}", validate(&cat));
         let out = compile(&cat).expect("compiles");
         assert_eq!(out["bodies"][0]["effectiveTempK"], 5778.0);
+    }
+
+    #[test]
+    fn unknown_orbit_exempt_from_required_properties() {
+        // A catalogue-only moon (no radius/mass in source) with an
+        // unknown_orbit model validates; the same entity with a
+        // circular_orbit model but no radius does not.
+        let mut cat = minimal();
+        cat.entities.push(entity("testmoon", "moon", Some("sun")));
+        cat.observations.push(Observation {
+            id: "obs-testmoon".into(), source: "test".into(), source_id: "testmoon".into(),
+            entity_id: "testmoon".into(), epoch_jd: 2451545.0, epoch_label: "J2000.0".into(),
+            timescale: "TT".into(), frame: "planetocentric".into(), note: None,
+        });
+        cat.models.push(Model {
+            entity_id: "testmoon".into(), kind: "unknown_orbit".into(),
+            epoch_jd: 2451545.0, timescale: "TT".into(),
+            params: json!({"reason": "no elements in source"}),
+            fitted_from: vec!["obs-testmoon".into()],
+        });
+        assert!(validate(&cat).is_empty(), "{:?}", validate(&cat));
+        cat.models.last_mut().unwrap().kind = "circular_orbit".into();
+        assert!(validate(&cat).iter().any(|e| e.contains("missing required property radius_km")));
     }
 
     #[test]

@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-telesto",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S13",
+   "entityId": "telesto",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Telesto' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "telesto",
+  "name": "Telesto",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S13"
+  ],
+  "color": "#d2cdc5",
+  "texture": "telesto",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Telesto (S/1980 S13) is a moon of Saturn, associated with the Tethys co-orbital; leading. Semimajor axis 294675 km, period 1.888 d, eccentricity 0.0002, inclination 1.2°, mean diameter 25 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      130,
+      127,
+      122
+     ]
+    ],
+    [
+     0.5,
+     [
+      210,
+      205,
+      197
+     ]
+    ],
+    [
+     1,
+     [
+      220,
+      216,
+      210
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "telesto",
+   "quantity": "radius_km",
+   "value": 12.5,
+   "unit": "km",
+   "sourceId": "obs-telesto"
+  },
+  {
+   "entityId": "telesto",
+   "quantity": "orbital_period_days",
+   "value": 1.888,
+   "unit": "d",
+   "sourceId": "obs-telesto"
+  },
+  {
+   "entityId": "telesto",
+   "quantity": "rotation_hours",
+   "value": 45.31,
+   "unit": "h",
+   "sourceId": "obs-telesto"
+  },
+  {
+   "entityId": "telesto",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-telesto"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "telesto",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 294675.0,
+    "periodDays": 1.888,
+    "inclinationDeg": 1.2,
+    "phaseDeg": 197.2,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-telesto"
+   ]
+  }
+ ]
+}

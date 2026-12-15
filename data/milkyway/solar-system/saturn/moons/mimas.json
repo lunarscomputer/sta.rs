@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-mimas",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1789 S1",
+   "entityId": "mimas",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Mimas' (1789). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "mimas",
+  "name": "Mimas",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1789 S1"
+  ],
+  "color": "#a8a29a",
+  "texture": "mimas",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Mimas (S/1789 S1) is a moon of Saturn, associated with the B ring; Cassini Division; Huygens gap. Semimajor axis 185537 km, period 0.942 d, eccentricity 0.0196, inclination 1.565°, mean diameter 396 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "mimas",
+   "quantity": "radius_km",
+   "value": 198.0,
+   "unit": "km",
+   "sourceId": "obs-mimas"
+  },
+  {
+   "entityId": "mimas",
+   "quantity": "orbital_period_days",
+   "value": 0.942,
+   "unit": "d",
+   "sourceId": "obs-mimas"
+  },
+  {
+   "entityId": "mimas",
+   "quantity": "rotation_hours",
+   "value": 22.61,
+   "unit": "h",
+   "sourceId": "obs-mimas"
+  },
+  {
+   "entityId": "mimas",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-mimas"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "mimas",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 185537.0,
+    "periodDays": 0.942,
+    "inclinationDeg": 1.565,
+    "phaseDeg": 101.5,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-mimas"
+   ]
+  }
+ ]
+}

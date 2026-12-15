@@ -1,0 +1,288 @@
+name,provisional_designation,object_class,catalogue_status,discovery_or_designation_year,semimajor_axis_km,orbital_period_days,eccentricity,inclination_deg,mean_diameter_km,mass_kg,geometric_albedo,associated_ring_or_feature,notes,source
+Mimas,S/1789 S1,natural_satellite,named,1789,185537,0.942,0.0196,1.565,396,,,B ring; Cassini Division; Huygens gap,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Enceladus,S/1789 S2,natural_satellite,named,1789,238037,1.37,0.0047,0.009,504,1.08e20,1.0,E ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Tethys,S/1684 S1,natural_satellite,named,1684,294672,1.888,0.0001,1.091,1066,6.17e20,0.8,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Dione,S/1684 S2,natural_satellite,named,1684,377400,2.737,0.0022,0.028,1123,1.10e21,0.7,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Rhea,S/1672 S1,natural_satellite,named,1672,527070,4.518,0.001,0.36,1529,2.31e21,0.7,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Titan,S/1655 S1,natural_satellite,named,1655,1221865,15.95,0.0288,0.312,5151,1.35e23,0.22,Titan ringlet,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Hyperion,S/1848 S1,natural_satellite,named,1848,1500934,21.28,0.0232,0.615,266,5.58e18,0.3,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Iapetus,S/1671 S1,natural_satellite,named,1671,3560851,79.33,0.0293,8.313,1471,1.81e21,0.05 / 0.5,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Phoebe,S/1898 S1,natural_satellite,named,1898,12948000,548.02,0.1635,175.243,213,8.29e18,0.08,Phoebe ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Janus,S/1980 S1,natural_satellite,named,1980,151452,0.695,0.0068,0.164,178,1.90e18,0.9,Janus/Epimetheus ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Epimetheus,S/1980 S3,natural_satellite,named,1980,151452,0.695,0.0097,0.352,116.2,5.27e17,0.8,Janus/Epimetheus ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Helene,S/1980 S6,natural_satellite,named,1980,377400,2.737,0.007,0.21,37,,0.7,Dione co-orbital; leading,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Telesto,S/1980 S13,natural_satellite,named,1980,294675,1.888,0.0002,1.2,25,,1.0,Tethys co-orbital; leading,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Calypso,S/1980 S25,natural_satellite,named,1980,294675,1.888,0.0005,1.5,20,,1.0,Tethys co-orbital; trailing,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Atlas,S/1980 S28,natural_satellite,named,1980,137666,0.602,0.0012,0.003,30.2,6.60e15,0.8,A ring; Roche division,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Prometheus,S/1980 S27,natural_satellite,named,1980,139378,0.613,0.0022,0.007,84.2,1.59e17,0.5,F ring; Roche division,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Pandora,S/1980 S26,natural_satellite,named,1980,141713,0.629,0.0042,0.05,81.4,1.37e17,0.7,F ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Pan,S/1981 S13,natural_satellite,named,1990,133584,0.575,0.00001,0.0001,28,4.95e15,0.5,A ring; Encke gap,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Ymir,S/2000 S1,natural_satellite,named,2000,,,,,,9,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Paaliaq,S/2000 S2,natural_satellite,named,2000,,,,,,10,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Siarnaq,S/2000 S3,natural_satellite,named,2000,,,,,,16,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Tarvos,S/2000 S4,natural_satellite,named,2000,,,,,,7,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Kiviuq,S/2000 S5,natural_satellite,named,2000,,,,,,7,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Ijiraq,S/2000 S6,natural_satellite,named,2000,,,,,,5,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Thrymr,S/2000 S7,natural_satellite,named,2000,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Skathi,S/2000 S8,natural_satellite,named,2000,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Mundilfari,S/2000 S9,natural_satellite,named,2000,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Erriapus,S/2000 S10,natural_satellite,named,2000,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Albiorix,S/2000 S11,natural_satellite,named,2000,,,,,,13,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Suttungr,S/2000 S12,natural_satellite,named,2000,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Narvi,S/2003 S1,natural_satellite,named,2003,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Methone,S/2004 S1,natural_satellite,named,2004,194230,1.01,0.01,0.01,2.8,3.92e15,,Methone ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Pallene,S/2004 S2,natural_satellite,named,2004,212283,1.154,0.004,0.18,4.4,1.15e16,,Pallene ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Polydeuces,S/2004 S5,natural_satellite,named,2004,377400,2.737,0.019,0.17,1.5,,,Dione co-orbital; trailing,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Bebhionn,S/2004 S11,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Aegir,S/2004 S10,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Farbauti,S/2004 S9,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Hyrrokkin,S/2004 S19,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Bergelmir,S/2004 S15,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Bestla,S/2004 S18,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Fenrir,S/2004 S16,natural_satellite,named,2004,,,,,,2,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Fornjot,S/2004 S8,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Greip,S/2006 S4,natural_satellite,named,2006,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Hati,S/2004 S14,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Kari,S/2006 S2,natural_satellite,named,2006,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Loge,S/2006 S5,natural_satellite,named,2006,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Skoll,S/2006 S8,natural_satellite,named,2006,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Surtur,S/2006 S7,natural_satellite,named,2006,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Tarqeq,S/2007 S1,natural_satellite,named,2007,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Anthe,S/2007 S4,natural_satellite,named,2007,197669,1.037,0.0010,0.159,2,,,Anthe ring,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Jarnsaxa,S/2006 S6,natural_satellite,named,2006,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Gridr,S/2004 S20,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Angrboda,S/2004 S22,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Gerd,S/2004 S25,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Skrymir,S/2004 S23,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Gunnlod,S/2004 S32,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Eggther,S/2004 S27,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Beli,S/2004 S30,natural_satellite,named,2004,,,,,,3,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Alvaldi,S/2004 S35,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Geirrod,S/2004 S38,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Thiazzi,S/2004 S33,natural_satellite,named,2004,,,,,,4,,,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Aegaeon,S/2008 S1,natural_satellite,named,2008,167494,0.808,0.00024,0.001,0.5,,,G ring; embedded,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+Daphnis,S/2005 S1,natural_satellite,named,2005,136504,0.594,0.00003,0.0036,7.6e0,7.70e13,,A ring; Keeler gap,Named moon; blank fields are not reported here,NASA NSSDC / PDS Rings
+S/2004 S7,S/2004 S7,natural_satellite,provisional_designation,2004 S7,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S12,S/2004 S12,natural_satellite,provisional_designation,2004 S12,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S13,S/2004 S13,natural_satellite,provisional_designation,2004 S13,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S17,S/2004 S17,natural_satellite,provisional_designation,2004 S17,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S21,S/2004 S21,natural_satellite,provisional_designation,2004 S21,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S24,S/2004 S24,natural_satellite,provisional_designation,2004 S24,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S26,S/2004 S26,natural_satellite,provisional_designation,2004 S26,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S28,S/2004 S28,natural_satellite,provisional_designation,2004 S28,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S29,S/2004 S29,natural_satellite,provisional_designation,2004 S29,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S31,S/2004 S31,natural_satellite,provisional_designation,2004 S31,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S34,S/2004 S34,natural_satellite,provisional_designation,2004 S34,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S36,S/2004 S36,natural_satellite,provisional_designation,2004 S36,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S37,S/2004 S37,natural_satellite,provisional_designation,2004 S37,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S39,S/2004 S39,natural_satellite,provisional_designation,2004 S39,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S40,S/2004 S40,natural_satellite,provisional_designation,2004 S40,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S41,S/2004 S41,natural_satellite,provisional_designation,2004 S41,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S42,S/2004 S42,natural_satellite,provisional_designation,2004 S42,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S43,S/2004 S43,natural_satellite,provisional_designation,2004 S43,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S44,S/2004 S44,natural_satellite,provisional_designation,2004 S44,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S45,S/2004 S45,natural_satellite,provisional_designation,2004 S45,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S46,S/2004 S46,natural_satellite,provisional_designation,2004 S46,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S47,S/2004 S47,natural_satellite,provisional_designation,2004 S47,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S48,S/2004 S48,natural_satellite,provisional_designation,2004 S48,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S49,S/2004 S49,natural_satellite,provisional_designation,2004 S49,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S50,S/2004 S50,natural_satellite,provisional_designation,2004 S50,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S51,S/2004 S51,natural_satellite,provisional_designation,2004 S51,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S52,S/2004 S52,natural_satellite,provisional_designation,2004 S52,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2004 S53,S/2004 S53,natural_satellite,provisional_designation,2004 S53,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2005 S4,S/2005 S4,natural_satellite,provisional_designation,2005 S4,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2005 S5,S/2005 S5,natural_satellite,provisional_designation,2005 S5,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S1,S/2006 S1,natural_satellite,provisional_designation,2006 S1,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S3,S/2006 S3,natural_satellite,provisional_designation,2006 S3,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S9,S/2006 S9,natural_satellite,provisional_designation,2006 S9,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S10,S/2006 S10,natural_satellite,provisional_designation,2006 S10,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S11,S/2006 S11,natural_satellite,provisional_designation,2006 S11,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S12,S/2006 S12,natural_satellite,provisional_designation,2006 S12,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S13,S/2006 S13,natural_satellite,provisional_designation,2006 S13,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S14,S/2006 S14,natural_satellite,provisional_designation,2006 S14,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S15,S/2006 S15,natural_satellite,provisional_designation,2006 S15,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S16,S/2006 S16,natural_satellite,provisional_designation,2006 S16,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S17,S/2006 S17,natural_satellite,provisional_designation,2006 S17,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S18,S/2006 S18,natural_satellite,provisional_designation,2006 S18,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S19,S/2006 S19,natural_satellite,provisional_designation,2006 S19,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S20,S/2006 S20,natural_satellite,provisional_designation,2006 S20,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S21,S/2006 S21,natural_satellite,provisional_designation,2006 S21,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S22,S/2006 S22,natural_satellite,provisional_designation,2006 S22,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S23,S/2006 S23,natural_satellite,provisional_designation,2006 S23,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S24,S/2006 S24,natural_satellite,provisional_designation,2006 S24,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S25,S/2006 S25,natural_satellite,provisional_designation,2006 S25,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S26,S/2006 S26,natural_satellite,provisional_designation,2006 S26,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S27,S/2006 S27,natural_satellite,provisional_designation,2006 S27,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S28,S/2006 S28,natural_satellite,provisional_designation,2006 S28,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2006 S29,S/2006 S29,natural_satellite,provisional_designation,2006 S29,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S2,S/2007 S2,natural_satellite,provisional_designation,2007 S2,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S3,S/2007 S3,natural_satellite,provisional_designation,2007 S3,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S5,S/2007 S5,natural_satellite,provisional_designation,2007 S5,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S6,S/2007 S6,natural_satellite,provisional_designation,2007 S6,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S7,S/2007 S7,natural_satellite,provisional_designation,2007 S7,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S8,S/2007 S8,natural_satellite,provisional_designation,2007 S8,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S9,S/2007 S9,natural_satellite,provisional_designation,2007 S9,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S10,S/2007 S10,natural_satellite,provisional_designation,2007 S10,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2007 S11,S/2007 S11,natural_satellite,provisional_designation,2007 S11,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2009 S2,S/2009 S2,natural_satellite,provisional_designation,2009 S2,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S1,S/2019 S1,natural_satellite,provisional_designation,2019 S1,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S2,S/2019 S2,natural_satellite,provisional_designation,2019 S2,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S3,S/2019 S3,natural_satellite,provisional_designation,2019 S3,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S4,S/2019 S4,natural_satellite,provisional_designation,2019 S4,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S5,S/2019 S5,natural_satellite,provisional_designation,2019 S5,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S6,S/2019 S6,natural_satellite,provisional_designation,2019 S6,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S7,S/2019 S7,natural_satellite,provisional_designation,2019 S7,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S8,S/2019 S8,natural_satellite,provisional_designation,2019 S8,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S9,S/2019 S9,natural_satellite,provisional_designation,2019 S9,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S10,S/2019 S10,natural_satellite,provisional_designation,2019 S10,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S11,S/2019 S11,natural_satellite,provisional_designation,2019 S11,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S12,S/2019 S12,natural_satellite,provisional_designation,2019 S12,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S13,S/2019 S13,natural_satellite,provisional_designation,2019 S13,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S14,S/2019 S14,natural_satellite,provisional_designation,2019 S14,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S15,S/2019 S15,natural_satellite,provisional_designation,2019 S15,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S16,S/2019 S16,natural_satellite,provisional_designation,2019 S16,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S17,S/2019 S17,natural_satellite,provisional_designation,2019 S17,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S18,S/2019 S18,natural_satellite,provisional_designation,2019 S18,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S19,S/2019 S19,natural_satellite,provisional_designation,2019 S19,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S20,S/2019 S20,natural_satellite,provisional_designation,2019 S20,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S21,S/2019 S21,natural_satellite,provisional_designation,2019 S21,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S22,S/2019 S22,natural_satellite,provisional_designation,2019 S22,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S23,S/2019 S23,natural_satellite,provisional_designation,2019 S23,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S24,S/2019 S24,natural_satellite,provisional_designation,2019 S24,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S25,S/2019 S25,natural_satellite,provisional_designation,2019 S25,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S26,S/2019 S26,natural_satellite,provisional_designation,2019 S26,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S27,S/2019 S27,natural_satellite,provisional_designation,2019 S27,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S28,S/2019 S28,natural_satellite,provisional_designation,2019 S28,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S29,S/2019 S29,natural_satellite,provisional_designation,2019 S29,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S30,S/2019 S30,natural_satellite,provisional_designation,2019 S30,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S31,S/2019 S31,natural_satellite,provisional_designation,2019 S31,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S32,S/2019 S32,natural_satellite,provisional_designation,2019 S32,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S33,S/2019 S33,natural_satellite,provisional_designation,2019 S33,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S34,S/2019 S34,natural_satellite,provisional_designation,2019 S34,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S35,S/2019 S35,natural_satellite,provisional_designation,2019 S35,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S36,S/2019 S36,natural_satellite,provisional_designation,2019 S36,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S37,S/2019 S37,natural_satellite,provisional_designation,2019 S37,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S38,S/2019 S38,natural_satellite,provisional_designation,2019 S38,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S39,S/2019 S39,natural_satellite,provisional_designation,2019 S39,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S40,S/2019 S40,natural_satellite,provisional_designation,2019 S40,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S41,S/2019 S41,natural_satellite,provisional_designation,2019 S41,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S42,S/2019 S42,natural_satellite,provisional_designation,2019 S42,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S43,S/2019 S43,natural_satellite,provisional_designation,2019 S43,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2019 S44,S/2019 S44,natural_satellite,provisional_designation,2019 S44,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S1,S/2020 S1,natural_satellite,provisional_designation,2020 S1,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S2,S/2020 S2,natural_satellite,provisional_designation,2020 S2,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S3,S/2020 S3,natural_satellite,provisional_designation,2020 S3,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S4,S/2020 S4,natural_satellite,provisional_designation,2020 S4,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S5,S/2020 S5,natural_satellite,provisional_designation,2020 S5,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S6,S/2020 S6,natural_satellite,provisional_designation,2020 S6,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S7,S/2020 S7,natural_satellite,provisional_designation,2020 S7,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S8,S/2020 S8,natural_satellite,provisional_designation,2020 S8,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S9,S/2020 S9,natural_satellite,provisional_designation,2020 S9,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S10,S/2020 S10,natural_satellite,provisional_designation,2020 S10,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S11,S/2020 S11,natural_satellite,provisional_designation,2020 S11,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S12,S/2020 S12,natural_satellite,provisional_designation,2020 S12,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S13,S/2020 S13,natural_satellite,provisional_designation,2020 S13,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S14,S/2020 S14,natural_satellite,provisional_designation,2020 S14,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S15,S/2020 S15,natural_satellite,provisional_designation,2020 S15,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S16,S/2020 S16,natural_satellite,provisional_designation,2020 S16,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S17,S/2020 S17,natural_satellite,provisional_designation,2020 S17,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S18,S/2020 S18,natural_satellite,provisional_designation,2020 S18,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S19,S/2020 S19,natural_satellite,provisional_designation,2020 S19,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S20,S/2020 S20,natural_satellite,provisional_designation,2020 S20,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S21,S/2020 S21,natural_satellite,provisional_designation,2020 S21,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S22,S/2020 S22,natural_satellite,provisional_designation,2020 S22,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S23,S/2020 S23,natural_satellite,provisional_designation,2020 S23,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S24,S/2020 S24,natural_satellite,provisional_designation,2020 S24,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S25,S/2020 S25,natural_satellite,provisional_designation,2020 S25,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S26,S/2020 S26,natural_satellite,provisional_designation,2020 S26,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S27,S/2020 S27,natural_satellite,provisional_designation,2020 S27,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S28,S/2020 S28,natural_satellite,provisional_designation,2020 S28,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S29,S/2020 S29,natural_satellite,provisional_designation,2020 S29,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S30,S/2020 S30,natural_satellite,provisional_designation,2020 S30,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S31,S/2020 S31,natural_satellite,provisional_designation,2020 S31,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S32,S/2020 S32,natural_satellite,provisional_designation,2020 S32,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S33,S/2020 S33,natural_satellite,provisional_designation,2020 S33,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S34,S/2020 S34,natural_satellite,provisional_designation,2020 S34,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S35,S/2020 S35,natural_satellite,provisional_designation,2020 S35,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S36,S/2020 S36,natural_satellite,provisional_designation,2020 S36,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S37,S/2020 S37,natural_satellite,provisional_designation,2020 S37,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S38,S/2020 S38,natural_satellite,provisional_designation,2020 S38,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S39,S/2020 S39,natural_satellite,provisional_designation,2020 S39,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S40,S/2020 S40,natural_satellite,provisional_designation,2020 S40,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S41,S/2020 S41,natural_satellite,provisional_designation,2020 S41,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S42,S/2020 S42,natural_satellite,provisional_designation,2020 S42,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S43,S/2020 S43,natural_satellite,provisional_designation,2020 S43,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S44,S/2020 S44,natural_satellite,provisional_designation,2020 S44,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S45,S/2020 S45,natural_satellite,provisional_designation,2020 S45,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S46,S/2020 S46,natural_satellite,provisional_designation,2020 S46,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S47,S/2020 S47,natural_satellite,provisional_designation,2020 S47,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S48,S/2020 S48,natural_satellite,provisional_designation,2020 S48,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2020 S49,S/2020 S49,natural_satellite,provisional_designation,2020 S49,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S1,S/2023 S1,natural_satellite,provisional_designation,2023 S1,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S2,S/2023 S2,natural_satellite,provisional_designation,2023 S2,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S3,S/2023 S3,natural_satellite,provisional_designation,2023 S3,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S4,S/2023 S4,natural_satellite,provisional_designation,2023 S4,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S5,S/2023 S5,natural_satellite,provisional_designation,2023 S5,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S6,S/2023 S6,natural_satellite,provisional_designation,2023 S6,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S7,S/2023 S7,natural_satellite,provisional_designation,2023 S7,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S8,S/2023 S8,natural_satellite,provisional_designation,2023 S8,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S9,S/2023 S9,natural_satellite,provisional_designation,2023 S9,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S10,S/2023 S10,natural_satellite,provisional_designation,2023 S10,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S11,S/2023 S11,natural_satellite,provisional_designation,2023 S11,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S12,S/2023 S12,natural_satellite,provisional_designation,2023 S12,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S13,S/2023 S13,natural_satellite,provisional_designation,2023 S13,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S14,S/2023 S14,natural_satellite,provisional_designation,2023 S14,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S15,S/2023 S15,natural_satellite,provisional_designation,2023 S15,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S16,S/2023 S16,natural_satellite,provisional_designation,2023 S16,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S17,S/2023 S17,natural_satellite,provisional_designation,2023 S17,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S18,S/2023 S18,natural_satellite,provisional_designation,2023 S18,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S19,S/2023 S19,natural_satellite,provisional_designation,2023 S19,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S20,S/2023 S20,natural_satellite,provisional_designation,2023 S20,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S21,S/2023 S21,natural_satellite,provisional_designation,2023 S21,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S22,S/2023 S22,natural_satellite,provisional_designation,2023 S22,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S23,S/2023 S23,natural_satellite,provisional_designation,2023 S23,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S24,S/2023 S24,natural_satellite,provisional_designation,2023 S24,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S25,S/2023 S25,natural_satellite,provisional_designation,2023 S25,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S26,S/2023 S26,natural_satellite,provisional_designation,2023 S26,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S27,S/2023 S27,natural_satellite,provisional_designation,2023 S27,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S28,S/2023 S28,natural_satellite,provisional_designation,2023 S28,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S29,S/2023 S29,natural_satellite,provisional_designation,2023 S29,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S30,S/2023 S30,natural_satellite,provisional_designation,2023 S30,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S31,S/2023 S31,natural_satellite,provisional_designation,2023 S31,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S32,S/2023 S32,natural_satellite,provisional_designation,2023 S32,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S33,S/2023 S33,natural_satellite,provisional_designation,2023 S33,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S34,S/2023 S34,natural_satellite,provisional_designation,2023 S34,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S35,S/2023 S35,natural_satellite,provisional_designation,2023 S35,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S36,S/2023 S36,natural_satellite,provisional_designation,2023 S36,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S37,S/2023 S37,natural_satellite,provisional_designation,2023 S37,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S38,S/2023 S38,natural_satellite,provisional_designation,2023 S38,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S39,S/2023 S39,natural_satellite,provisional_designation,2023 S39,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S40,S/2023 S40,natural_satellite,provisional_designation,2023 S40,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S41,S/2023 S41,natural_satellite,provisional_designation,2023 S41,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S42,S/2023 S42,natural_satellite,provisional_designation,2023 S42,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S43,S/2023 S43,natural_satellite,provisional_designation,2023 S43,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S44,S/2023 S44,natural_satellite,provisional_designation,2023 S44,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S45,S/2023 S45,natural_satellite,provisional_designation,2023 S45,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S46,S/2023 S46,natural_satellite,provisional_designation,2023 S46,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S47,S/2023 S47,natural_satellite,provisional_designation,2023 S47,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S48,S/2023 S48,natural_satellite,provisional_designation,2023 S48,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S49,S/2023 S49,natural_satellite,provisional_designation,2023 S49,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S50,S/2023 S50,natural_satellite,provisional_designation,2023 S50,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S51,S/2023 S51,natural_satellite,provisional_designation,2023 S51,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S52,S/2023 S52,natural_satellite,provisional_designation,2023 S52,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S53,S/2023 S53,natural_satellite,provisional_designation,2023 S53,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S54,S/2023 S54,natural_satellite,provisional_designation,2023 S54,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S55,S/2023 S55,natural_satellite,provisional_designation,2023 S55,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S56,S/2023 S56,natural_satellite,provisional_designation,2023 S56,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S57,S/2023 S57,natural_satellite,provisional_designation,2023 S57,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S58,S/2023 S58,natural_satellite,provisional_designation,2023 S58,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S59,S/2023 S59,natural_satellite,provisional_designation,2023 S59,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S60,S/2023 S60,natural_satellite,provisional_designation,2023 S60,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S61,S/2023 S61,natural_satellite,provisional_designation,2023 S61,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S62,S/2023 S62,natural_satellite,provisional_designation,2023 S62,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2023 S63,S/2023 S63,natural_satellite,provisional_designation,2023 S63,,,,,,,,,Provisional designation; physical/orbital fields intentionally blank unless separately sourced,NASA Saturn Moons page
+S/2009 S1,S/2009 S1,ring_moonlet,imaged_ring_moonlet,2009,,,,,0.3,,,B ring,"Cassini-imaged embedded moonlet; radius/diameter convention in cited fact sheet is listed as 0.3 km under radius column, so size field intentionally left blank pending convention normalization",NASA NSSDC
+Keeler-gap moonlet candidate,,ring_feature_or_population,not_individually_catalogued,,,,,,,,,Keeler gap,Ring-embedded moonlet population; individual complete census not available,NASA / Cassini ring-moon literature
+Encke-gap ring material,,ring_feature_or_population,not_individually_catalogued,,,,,,,,,Encke gap,Pan is the known shepherd moon; ring material/structures are not separate catalogued moons,NASA / Cassini ring-moon literature
+F-ring clump/moonlet population,,ring_feature_or_population,not_individually_catalogued,,,,,,,,,F ring,Transient clumps and embedded objects; not a stable individually enumerated moon catalogue,NASA / Cassini ring-moon literature
+A-ring propeller moonlet population,,ring_feature_or_population,not_individually_catalogued,,,,,,,,,A ring,Numerous small embedded moonlets inferred from propeller features; individual identities/sizes incomplete,NASA / Cassini ring-moon literature

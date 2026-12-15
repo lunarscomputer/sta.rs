@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-anthe",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2007 S4",
+   "entityId": "anthe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Anthe' (2007). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "anthe",
+  "name": "Anthe",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2007 S4"
+  ],
+  "color": "#a8a29a",
+  "texture": "anthe",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Anthe (S/2007 S4) is a moon of Saturn, associated with the Anthe ring. Semimajor axis 197669 km, period 1.037 d, eccentricity 0.0010, inclination 0.159°, mean diameter 2 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "anthe",
+   "quantity": "radius_km",
+   "value": 1.0,
+   "unit": "km",
+   "sourceId": "obs-anthe"
+  },
+  {
+   "entityId": "anthe",
+   "quantity": "orbital_period_days",
+   "value": 1.037,
+   "unit": "d",
+   "sourceId": "obs-anthe"
+  },
+  {
+   "entityId": "anthe",
+   "quantity": "rotation_hours",
+   "value": 24.89,
+   "unit": "h",
+   "sourceId": "obs-anthe"
+  },
+  {
+   "entityId": "anthe",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-anthe"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "anthe",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 197669.0,
+    "periodDays": 1.037,
+    "inclinationDeg": 0.159,
+    "phaseDeg": 120.7,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-anthe"
+   ]
+  }
+ ]
+}

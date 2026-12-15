@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-tethys",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1684 S1",
+   "entityId": "tethys",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Tethys' (1684). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "tethys",
+  "name": "Tethys",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1684 S1"
+  ],
+  "color": "#b6b2ab",
+  "texture": "tethys",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Tethys (S/1684 S1) is a moon of Saturn. Semimajor axis 294672 km, period 1.888 d, eccentricity 0.0001, inclination 1.091°, mean diameter 1066 km, mass 6.17e20 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      113,
+      110,
+      106
+     ]
+    ],
+    [
+     0.5,
+     [
+      182,
+      178,
+      171
+     ]
+    ],
+    [
+     1,
+     [
+      198,
+      195,
+      189
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "tethys",
+   "quantity": "radius_km",
+   "value": 533.0,
+   "unit": "km",
+   "sourceId": "obs-tethys"
+  },
+  {
+   "entityId": "tethys",
+   "quantity": "mass_kg",
+   "value": 6.17e+20,
+   "unit": "kg",
+   "sourceId": "obs-tethys"
+  },
+  {
+   "entityId": "tethys",
+   "quantity": "density_g_cm3",
+   "value": 0.973,
+   "unit": "g/cm3",
+   "sourceId": "obs-tethys"
+  },
+  {
+   "entityId": "tethys",
+   "quantity": "gravity_m_s2",
+   "value": 0.145,
+   "unit": "m/s2",
+   "sourceId": "obs-tethys"
+  },
+  {
+   "entityId": "tethys",
+   "quantity": "orbital_period_days",
+   "value": 1.888,
+   "unit": "d",
+   "sourceId": "obs-tethys"
+  },
+  {
+   "entityId": "tethys",
+   "quantity": "rotation_hours",
+   "value": 45.31,
+   "unit": "h",
+   "sourceId": "obs-tethys"
+  },
+  {
+   "entityId": "tethys",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-tethys"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "tethys",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 294672.0,
+    "periodDays": 1.888,
+    "inclinationDeg": 1.091,
+    "phaseDeg": 30.2,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-tethys"
+   ]
+  }
+ ]
+}

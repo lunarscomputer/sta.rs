@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-pallene",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2004 S2",
+   "entityId": "pallene",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Pallene' (2004). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "pallene",
+  "name": "Pallene",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2004 S2"
+  ],
+  "color": "#a8a29a",
+  "texture": "pallene",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Pallene (S/2004 S2) is a moon of Saturn, associated with the Pallene ring. Semimajor axis 212283 km, period 1.154 d, eccentricity 0.004, inclination 0.18°, mean diameter 4.4 km, mass 1.15e16 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "pallene",
+   "quantity": "radius_km",
+   "value": 2.2,
+   "unit": "km",
+   "sourceId": "obs-pallene"
+  },
+  {
+   "entityId": "pallene",
+   "quantity": "mass_kg",
+   "value": 1.15e+16,
+   "unit": "kg",
+   "sourceId": "obs-pallene"
+  },
+  {
+   "entityId": "pallene",
+   "quantity": "density_g_cm3",
+   "value": 257.835,
+   "unit": "g/cm3",
+   "sourceId": "obs-pallene"
+  },
+  {
+   "entityId": "pallene",
+   "quantity": "gravity_m_s2",
+   "value": 0.1586,
+   "unit": "m/s2",
+   "sourceId": "obs-pallene"
+  },
+  {
+   "entityId": "pallene",
+   "quantity": "orbital_period_days",
+   "value": 1.154,
+   "unit": "d",
+   "sourceId": "obs-pallene"
+  },
+  {
+   "entityId": "pallene",
+   "quantity": "rotation_hours",
+   "value": 27.7,
+   "unit": "h",
+   "sourceId": "obs-pallene"
+  },
+  {
+   "entityId": "pallene",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-pallene"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pallene",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 212283.0,
+    "periodDays": 1.154,
+    "inclinationDeg": 0.18,
+    "phaseDeg": 91.1,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-pallene"
+   ]
+  }
+ ]
+}

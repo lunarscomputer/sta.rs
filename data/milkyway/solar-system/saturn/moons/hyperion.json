@@ -1,0 +1,134 @@
+{
+ "observations": [
+  {
+   "id": "obs-hyperion",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1848 S1",
+   "entityId": "hyperion",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Hyperion' (1848). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "hyperion",
+  "name": "Hyperion",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1848 S1"
+  ],
+  "color": "#706d69",
+  "texture": "hyperion",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Hyperion (S/1848 S1) is a moon of Saturn. Semimajor axis 1500934 km, period 21.28 d, eccentricity 0.0232, inclination 0.615°, mean diameter 266 km, mass 5.58e18 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      69,
+      68,
+      65
+     ]
+    ],
+    [
+     0.5,
+     [
+      112,
+      109,
+      105
+     ]
+    ],
+    [
+     1,
+     [
+      143,
+      141,
+      138
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "hyperion",
+   "quantity": "radius_km",
+   "value": 133.0,
+   "unit": "km",
+   "sourceId": "obs-hyperion"
+  },
+  {
+   "entityId": "hyperion",
+   "quantity": "mass_kg",
+   "value": 5.58e+18,
+   "unit": "kg",
+   "sourceId": "obs-hyperion"
+  },
+  {
+   "entityId": "hyperion",
+   "quantity": "density_g_cm3",
+   "value": 0.566,
+   "unit": "g/cm3",
+   "sourceId": "obs-hyperion"
+  },
+  {
+   "entityId": "hyperion",
+   "quantity": "gravity_m_s2",
+   "value": 0.0211,
+   "unit": "m/s2",
+   "sourceId": "obs-hyperion"
+  },
+  {
+   "entityId": "hyperion",
+   "quantity": "orbital_period_days",
+   "value": 21.28,
+   "unit": "d",
+   "sourceId": "obs-hyperion"
+  },
+  {
+   "entityId": "hyperion",
+   "quantity": "rotation_note",
+   "value": "Not synchronous (see description)",
+   "unit": "text",
+   "sourceId": "obs-hyperion"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "hyperion",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 1500934.0,
+    "periodDays": 21.28,
+    "inclinationDeg": 0.615,
+    "phaseDeg": 261.4,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-hyperion"
+   ]
+  }
+ ]
+}

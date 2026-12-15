@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-polydeuces",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2004 S5",
+   "entityId": "polydeuces",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Polydeuces' (2004). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "polydeuces",
+  "name": "Polydeuces",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2004 S5"
+  ],
+  "color": "#a8a29a",
+  "texture": "polydeuces",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Polydeuces (S/2004 S5) is a moon of Saturn, associated with the Dione co-orbital; trailing. Semimajor axis 377400 km, period 2.737 d, eccentricity 0.019, inclination 0.17°, mean diameter 1.5 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "polydeuces",
+   "quantity": "radius_km",
+   "value": 0.75,
+   "unit": "km",
+   "sourceId": "obs-polydeuces"
+  },
+  {
+   "entityId": "polydeuces",
+   "quantity": "orbital_period_days",
+   "value": 2.737,
+   "unit": "d",
+   "sourceId": "obs-polydeuces"
+  },
+  {
+   "entityId": "polydeuces",
+   "quantity": "rotation_hours",
+   "value": 65.69,
+   "unit": "h",
+   "sourceId": "obs-polydeuces"
+  },
+  {
+   "entityId": "polydeuces",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-polydeuces"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "polydeuces",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 377400.0,
+    "periodDays": 2.737,
+    "inclinationDeg": 0.17,
+    "phaseDeg": 227.9,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-polydeuces"
+   ]
+  }
+ ]
+}

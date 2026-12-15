@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2009-s1",
+   "source": "NASA NSSDC",
+   "sourceId": "S/2009 S1",
+   "entityId": "s-2009-s1",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'S/2009 S1' (2009). Cassini-imaged embedded moonlet; radius/diameter convention in cited fact sheet is listed as 0.3 km under radius column, so size field intentionally left blank pending convention normalization"
+  }
+ ],
+ "entity": {
+  "id": "s-2009-s1",
+  "name": "S/2009 S1",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2009 S1"
+  ],
+  "color": "#a8a29a",
+  "texture": "s-2009-s1",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2009 S1 is an imaged moonlet embedded in Saturn's B ring ring system. The source CSV reports a 0.3 km size with an ambiguous radius/diameter convention, so no size is ingested as a measurement; catalogue-only entry pending normalised sourced data.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "s-2009-s1",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-s-2009-s1"
+   ]
+  }
+ ]
+}

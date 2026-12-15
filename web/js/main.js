@@ -832,7 +832,7 @@ function populateInfo(body) {
 
   const elm = body.elements ? computeBodyState(body, state.jd)?.elements : null;
   $("infoStats").innerHTML = statRows([
-    ["Radius", `${fmtInt(body.radiusKm)} km`],
+    ["Radius", body.radiusKm ? `${fmtInt(body.radiusKm)} km` : "unknown"],
     ["Mass", `${fmtSci(body.massKg)} kg`],
     body.type === "Star" ? ["Surface", body.effectiveTempK ? `${fmtInt(body.effectiveTempK)} K` : "—"] : ["Period", orbitalPeriodText(body, elm)],
   ]);
@@ -841,7 +841,12 @@ function populateInfo(body) {
 }
 function updateLiveInfo(body, force = false) {
   const node = nodes.get(body.id);
-  if (!node || !node.initialized) return;
+  if (!node || !node.initialized) {
+    if (body.parentId && !body.moonOrbit && !body.elements) {
+      $("infoLive").innerHTML = statRows([["Orbit", "not in source CSV"]]);
+    }
+    return;
+  }
   const rows = [];
   if (body.type === "Star") {
     rows.push(["Rotation", `${fmtSig((body.rotationHours || 0) / 24, 4)} days`]);
@@ -880,7 +885,10 @@ $("infoClose").addEventListener("click", () => { $("infoPanel").style.display = 
 /* ---------------- fly-to ---------------- */
 let flyAnim = null;
 function flyToBody(id) {
-  const node = nodes.get(id);
+  let node = nodes.get(id);
+  if ((!node || !node.initialized) && BODY_BY_ID[id]?.parentId) {
+    node = nodes.get(BODY_BY_ID[id].parentId); // catalogue-only body: fly to its parent
+  }
   if (!node || !node.initialized) return;
   const targetPos = node.displayPos.clone();
   const r = Math.max(node.displayRadius || (node.body.radiusKm / AU_KM * state.radiusExagg), 1e-9);
@@ -896,7 +904,7 @@ function flyToBody(id) {
     dur: clamp(900 + 700 * Math.log10(1 + camera.position.distanceTo(targetPos) / Math.max(dist, 1e-6)), 1100, 2800),
     fromCam: camera.position.clone(),
     fromTarget: controls.target.clone(),
-    offset, id,
+    offset, id: node.body.id,
   };
   state.follow = true; syncFollowBtn();
 }
@@ -1402,6 +1410,7 @@ async function boot() {
 
   let done = 0, starSelected = false;
   for (const body of BODIES) {
+    if (body.parentId && !body.elements && !body.moonOrbit) continue; // catalogue-only: no sourced orbit yet
     buildBodyNode(body);
     applyRadiusScale(); // each body must enter at true size, not unit-sphere size
     done++;

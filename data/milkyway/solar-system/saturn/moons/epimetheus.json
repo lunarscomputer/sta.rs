@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-epimetheus",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S3",
+   "entityId": "epimetheus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Epimetheus' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "epimetheus",
+  "name": "Epimetheus",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S3"
+  ],
+  "color": "#b6b2ab",
+  "texture": "epimetheus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Epimetheus (S/1980 S3) is a moon of Saturn, associated with the Janus/Epimetheus ring. Semimajor axis 151452 km, period 0.695 d, eccentricity 0.0097, inclination 0.352°, mean diameter 116.2 km, mass 5.27e17 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      113,
+      110,
+      106
+     ]
+    ],
+    [
+     0.5,
+     [
+      182,
+      178,
+      171
+     ]
+    ],
+    [
+     1,
+     [
+      198,
+      195,
+      189
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "epimetheus",
+   "quantity": "radius_km",
+   "value": 58.1,
+   "unit": "km",
+   "sourceId": "obs-epimetheus"
+  },
+  {
+   "entityId": "epimetheus",
+   "quantity": "mass_kg",
+   "value": 5.27e+17,
+   "unit": "kg",
+   "sourceId": "obs-epimetheus"
+  },
+  {
+   "entityId": "epimetheus",
+   "quantity": "density_g_cm3",
+   "value": 0.641,
+   "unit": "g/cm3",
+   "sourceId": "obs-epimetheus"
+  },
+  {
+   "entityId": "epimetheus",
+   "quantity": "gravity_m_s2",
+   "value": 0.0104,
+   "unit": "m/s2",
+   "sourceId": "obs-epimetheus"
+  },
+  {
+   "entityId": "epimetheus",
+   "quantity": "orbital_period_days",
+   "value": 0.695,
+   "unit": "d",
+   "sourceId": "obs-epimetheus"
+  },
+  {
+   "entityId": "epimetheus",
+   "quantity": "rotation_hours",
+   "value": 16.68,
+   "unit": "h",
+   "sourceId": "obs-epimetheus"
+  },
+  {
+   "entityId": "epimetheus",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-epimetheus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "epimetheus",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 151452.0,
+    "periodDays": 0.695,
+    "inclinationDeg": 0.352,
+    "phaseDeg": 262.7,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-epimetheus"
+   ]
+  }
+ ]
+}

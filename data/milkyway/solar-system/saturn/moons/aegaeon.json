@@ -1,0 +1,120 @@
+{
+ "observations": [
+  {
+   "id": "obs-aegaeon",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2008 S1",
+   "entityId": "aegaeon",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Aegaeon' (2008). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "aegaeon",
+  "name": "Aegaeon",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2008 S1"
+  ],
+  "color": "#a8a29a",
+  "texture": "aegaeon",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Aegaeon (S/2008 S1) is a moon of Saturn, associated with the G ring; embedded. Semimajor axis 167494 km, period 0.808 d, eccentricity 0.00024, inclination 0.001°, mean diameter 0.5 km. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "aegaeon",
+   "quantity": "radius_km",
+   "value": 0.25,
+   "unit": "km",
+   "sourceId": "obs-aegaeon"
+  },
+  {
+   "entityId": "aegaeon",
+   "quantity": "orbital_period_days",
+   "value": 0.808,
+   "unit": "d",
+   "sourceId": "obs-aegaeon"
+  },
+  {
+   "entityId": "aegaeon",
+   "quantity": "rotation_hours",
+   "value": 19.39,
+   "unit": "h",
+   "sourceId": "obs-aegaeon"
+  },
+  {
+   "entityId": "aegaeon",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-aegaeon"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "aegaeon",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 167494.0,
+    "periodDays": 0.808,
+    "inclinationDeg": 0.001,
+    "phaseDeg": 114.4,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-aegaeon"
+   ]
+  }
+ ]
+}

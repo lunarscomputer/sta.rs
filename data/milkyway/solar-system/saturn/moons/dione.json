@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-dione",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1684 S2",
+   "entityId": "dione",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Dione' (1684). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "dione",
+  "name": "Dione",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1684 S2"
+  ],
+  "color": "#a8a49d",
+  "texture": "dione",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Dione (S/1684 S2) is a moon of Saturn. Semimajor axis 377400 km, period 2.737 d, eccentricity 0.0022, inclination 0.028°, mean diameter 1123 km, mass 1.10e21 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      102,
+      97
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      164,
+      157
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      184,
+      179
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "dione",
+   "quantity": "radius_km",
+   "value": 561.5,
+   "unit": "km",
+   "sourceId": "obs-dione"
+  },
+  {
+   "entityId": "dione",
+   "quantity": "mass_kg",
+   "value": 1.1e+21,
+   "unit": "kg",
+   "sourceId": "obs-dione"
+  },
+  {
+   "entityId": "dione",
+   "quantity": "density_g_cm3",
+   "value": 1.483,
+   "unit": "g/cm3",
+   "sourceId": "obs-dione"
+  },
+  {
+   "entityId": "dione",
+   "quantity": "gravity_m_s2",
+   "value": 0.2329,
+   "unit": "m/s2",
+   "sourceId": "obs-dione"
+  },
+  {
+   "entityId": "dione",
+   "quantity": "orbital_period_days",
+   "value": 2.737,
+   "unit": "d",
+   "sourceId": "obs-dione"
+  },
+  {
+   "entityId": "dione",
+   "quantity": "rotation_hours",
+   "value": 65.69,
+   "unit": "h",
+   "sourceId": "obs-dione"
+  },
+  {
+   "entityId": "dione",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-dione"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "dione",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 377400.0,
+    "periodDays": 2.737,
+    "inclinationDeg": 0.028,
+    "phaseDeg": 5.6,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-dione"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-pan",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1981 S13",
+   "entityId": "pan",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Pan' (1990). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "pan",
+  "name": "Pan",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1981 S13"
+  ],
+  "color": "#8c8983",
+  "texture": "pan",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Pan (S/1981 S13) is a moon of Saturn, associated with the A ring; Encke gap. Semimajor axis 133584 km, period 0.575 d, eccentricity 0.00001, inclination 0.0001°, mean diameter 28 km, mass 4.95e15 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      87,
+      85,
+      81
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      137,
+      131
+     ]
+    ],
+    [
+     1,
+     [
+      165,
+      163,
+      158
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "pan",
+   "quantity": "radius_km",
+   "value": 14.0,
+   "unit": "km",
+   "sourceId": "obs-pan"
+  },
+  {
+   "entityId": "pan",
+   "quantity": "mass_kg",
+   "value": 4950000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-pan"
+  },
+  {
+   "entityId": "pan",
+   "quantity": "density_g_cm3",
+   "value": 0.431,
+   "unit": "g/cm3",
+   "sourceId": "obs-pan"
+  },
+  {
+   "entityId": "pan",
+   "quantity": "gravity_m_s2",
+   "value": 0.0017,
+   "unit": "m/s2",
+   "sourceId": "obs-pan"
+  },
+  {
+   "entityId": "pan",
+   "quantity": "orbital_period_days",
+   "value": 0.575,
+   "unit": "d",
+   "sourceId": "obs-pan"
+  },
+  {
+   "entityId": "pan",
+   "quantity": "rotation_hours",
+   "value": 13.8,
+   "unit": "h",
+   "sourceId": "obs-pan"
+  },
+  {
+   "entityId": "pan",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-pan"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pan",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 133584.0,
+    "periodDays": 0.575,
+    "inclinationDeg": 0.0001,
+    "phaseDeg": 273.8,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-pan"
+   ]
+  }
+ ]
+}

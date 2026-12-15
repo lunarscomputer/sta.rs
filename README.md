@@ -16,8 +16,10 @@ elements, Newton–Raphson Kepler solver) compiled to WebAssembly and
 running in the page, and served natively by the same Rust engine behind
 a zero-dependency HTTP server. Rendering is Three.js with real or
 deterministic-procedural surfaces, a spring-driven UI in the Mirage
-typeface, unlimited inertial zoom, and a catalogue of 26 bodies (Sun,
-8 planets, 5 dwarf planets, 12 moons) with live physical data.
+typeface, unlimited inertial zoom, and a catalogue of 306 bodies
+(47 rendered — Sun, 8 planets, 5 dwarf planets, 33 moons incl. 21 Saturn
+moons imported from CSV; 259 further Saturn moons as catalogue-only
+entries pending sourced orbital elements) with live physical data.
 
 No loading screen: the scene starts rendering immediately and bodies
 materialise progressively as they are built.
@@ -72,7 +74,7 @@ The server (`crates/server`, standard library only) exposes:
 | Click a planet | Select + follow |
 | Double-click | Fly to body |
 | Click a label | Fly to body |
-| Search (top right, or press `/`) | Find any of the 26 bodies; ↑↓ + Enter flies there |
+| Search (top right, or press `/`) | Universal search over all 306 catalogue bodies; ↑↓ + Enter flies there |
 | `Space` | Pause / resume time |
 | `+` / `−` | Simulation speed up / down |
 | Time bar | Play/pause, reverse, speed steps, jump to any date (UTC), “Now” |
@@ -119,9 +121,17 @@ returns to the system overview following the Sun.
   Database osculating elements at epoch JD 2461200.5, propagated by
   Kepler's third law. Rust tests cover the Kepler solver round-trip,
   Earth's distance/speed at J2000, and Mercury's orbital bounds.
-- **Bodies (26)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris, Haumea,
-  Makemake; Moon, Phobos, Deimos, Io, Europa, Ganymede, Callisto,
-  Titan, Enceladus, Rhea, Triton, Charon. Each carries mean radius, mass,
+- **Bodies (47 rendered + 259 catalogue-only)** — Sun; Mercury–Neptune;
+  Ceres, Pluto, Eris, Haumea, Makemake; Moon, Phobos, Deimos, Io, Europa,
+  Ganymede, Callisto, Titan, Enceladus, Rhea, Triton, Charon, plus 21 Saturn
+  moons imported from `tempdata/saturn_moons_and_ring_moonlets.csv` with full
+  orbits (Mimas, Tethys, Dione, Hyperion, Iapetus, Phoebe, Janus, Epimetheus,
+  Helene, Telesto, Calypso, Atlas, Prometheus, Pandora, Pan, Methone, Pallene,
+  Polydeuces, Anthe, Aegaeon, Daphnis). A further 259 Saturn moons (named
+  irregulars, provisional designations, B-ring moonlet S/2009 S1) are
+  catalogue-only `unknown_orbit` entries — searchable and inspectable, not
+  rendered until sourced elements exist; the CSV's four ring-population rows
+  are not individual bodies and were not ingested. Each rendered body carries mean radius, mass,
   density, surface gravity, sidereal rotation, orbital period, axial
   tilt, mean temperature, moon count, and a composition summary in the
   catalogue data (the panel shows the essentials: live distance and
@@ -300,7 +310,10 @@ camera/streaming-region separation) is specified in `PLAN.md` in the
 working tree. Its deliberately boring Phase 1 is done: canonical
 schema crate, the bodies migrated to layered per-body JSON sources under
 `data/milkyway/solar-system/` (field-by-field identical to the legacy
-literals for the original 25, plus Rhea added as a drop-in file),
+literals for the original 25, plus Rhea added as a drop-in file, and the
+Saturn-moon CSV import — 21 full-orbit moons rendered, 259 catalogue-only
+entries with honest `unknown_orbit` models, existing Enceladus/Rhea/Titan
+checked against the CSV and kept at their higher-precision values),
 deterministic compilation from the tree alone, the renderer consuming
 the compiled catalogue, and the Saturn gate (rings/tilt/Titan/ephemeris)
 reverified after the restructure. Next is the Phase 1.5 octree

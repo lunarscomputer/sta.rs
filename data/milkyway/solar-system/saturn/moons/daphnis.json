@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-daphnis",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/2005 S1",
+   "entityId": "daphnis",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Daphnis' (2005). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "daphnis",
+  "name": "Daphnis",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2005 S1"
+  ],
+  "color": "#a8a29a",
+  "texture": "daphnis",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Daphnis (S/2005 S1) is a moon of Saturn, associated with the A ring; Keeler gap. Semimajor axis 136504 km, period 0.594 d, eccentricity 0.00003, inclination 0.0036°, mean diameter 7.6e0 km, mass 7.70e13 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "daphnis",
+   "quantity": "radius_km",
+   "value": 3.8,
+   "unit": "km",
+   "sourceId": "obs-daphnis"
+  },
+  {
+   "entityId": "daphnis",
+   "quantity": "mass_kg",
+   "value": 77000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-daphnis"
+  },
+  {
+   "entityId": "daphnis",
+   "quantity": "density_g_cm3",
+   "value": 0.335,
+   "unit": "g/cm3",
+   "sourceId": "obs-daphnis"
+  },
+  {
+   "entityId": "daphnis",
+   "quantity": "gravity_m_s2",
+   "value": 0.0004,
+   "unit": "m/s2",
+   "sourceId": "obs-daphnis"
+  },
+  {
+   "entityId": "daphnis",
+   "quantity": "orbital_period_days",
+   "value": 0.594,
+   "unit": "d",
+   "sourceId": "obs-daphnis"
+  },
+  {
+   "entityId": "daphnis",
+   "quantity": "rotation_hours",
+   "value": 14.26,
+   "unit": "h",
+   "sourceId": "obs-daphnis"
+  },
+  {
+   "entityId": "daphnis",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-daphnis"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "daphnis",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 136504.0,
+    "periodDays": 0.594,
+    "inclinationDeg": 0.0036,
+    "phaseDeg": 58.3,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-daphnis"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-prometheus",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S27",
+   "entityId": "prometheus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Prometheus' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "prometheus",
+  "name": "Prometheus",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S27"
+  ],
+  "color": "#8c8983",
+  "texture": "prometheus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Prometheus (S/1980 S27) is a moon of Saturn, associated with the F ring; Roche division. Semimajor axis 139378 km, period 0.613 d, eccentricity 0.0022, inclination 0.007°, mean diameter 84.2 km, mass 1.59e17 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      87,
+      85,
+      81
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      137,
+      131
+     ]
+    ],
+    [
+     1,
+     [
+      165,
+      163,
+      158
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "prometheus",
+   "quantity": "radius_km",
+   "value": 42.1,
+   "unit": "km",
+   "sourceId": "obs-prometheus"
+  },
+  {
+   "entityId": "prometheus",
+   "quantity": "mass_kg",
+   "value": 1.59e+17,
+   "unit": "kg",
+   "sourceId": "obs-prometheus"
+  },
+  {
+   "entityId": "prometheus",
+   "quantity": "density_g_cm3",
+   "value": 0.509,
+   "unit": "g/cm3",
+   "sourceId": "obs-prometheus"
+  },
+  {
+   "entityId": "prometheus",
+   "quantity": "gravity_m_s2",
+   "value": 0.006,
+   "unit": "m/s2",
+   "sourceId": "obs-prometheus"
+  },
+  {
+   "entityId": "prometheus",
+   "quantity": "orbital_period_days",
+   "value": 0.613,
+   "unit": "d",
+   "sourceId": "obs-prometheus"
+  },
+  {
+   "entityId": "prometheus",
+   "quantity": "rotation_hours",
+   "value": 14.71,
+   "unit": "h",
+   "sourceId": "obs-prometheus"
+  },
+  {
+   "entityId": "prometheus",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-prometheus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "prometheus",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 139378.0,
+    "periodDays": 0.613,
+    "inclinationDeg": 0.007,
+    "phaseDeg": 343.5,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-prometheus"
+   ]
+  }
+ ]
+}

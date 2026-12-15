@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-iapetus",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1671 S1",
+   "entityId": "iapetus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Iapetus' (1671). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "iapetus",
+  "name": "Iapetus",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1671 S1"
+  ],
+  "color": "#6c6965",
+  "texture": "iapetus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Iapetus (S/1671 S1) is a moon of Saturn. Semimajor axis 3560851 km, period 79.33 d, eccentricity 0.0293, inclination 8.313°, mean diameter 1471 km, mass 1.81e21 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      67,
+      65,
+      63
+     ]
+    ],
+    [
+     0.5,
+     [
+      108,
+      105,
+      101
+     ]
+    ],
+    [
+     1,
+     [
+      140,
+      138,
+      135
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "iapetus",
+   "quantity": "radius_km",
+   "value": 735.5,
+   "unit": "km",
+   "sourceId": "obs-iapetus"
+  },
+  {
+   "entityId": "iapetus",
+   "quantity": "mass_kg",
+   "value": 1.81e+21,
+   "unit": "kg",
+   "sourceId": "obs-iapetus"
+  },
+  {
+   "entityId": "iapetus",
+   "quantity": "density_g_cm3",
+   "value": 1.086,
+   "unit": "g/cm3",
+   "sourceId": "obs-iapetus"
+  },
+  {
+   "entityId": "iapetus",
+   "quantity": "gravity_m_s2",
+   "value": 0.2233,
+   "unit": "m/s2",
+   "sourceId": "obs-iapetus"
+  },
+  {
+   "entityId": "iapetus",
+   "quantity": "orbital_period_days",
+   "value": 79.33,
+   "unit": "d",
+   "sourceId": "obs-iapetus"
+  },
+  {
+   "entityId": "iapetus",
+   "quantity": "rotation_hours",
+   "value": 1903.92,
+   "unit": "h",
+   "sourceId": "obs-iapetus"
+  },
+  {
+   "entityId": "iapetus",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-iapetus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "iapetus",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 3560851.0,
+    "periodDays": 79.33,
+    "inclinationDeg": 8.313,
+    "phaseDeg": 321.0,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-iapetus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "observations": [
+  {
+   "id": "obs-phoebe",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1898 S1",
+   "entityId": "phoebe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Phoebe' (1898). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "phoebe",
+  "name": "Phoebe",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1898 S1"
+  ],
+  "color": "#514f4c",
+  "texture": "phoebe",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Phoebe (S/1898 S1) is a moon of Saturn, associated with the Phoebe ring. Semimajor axis 12948000 km, period 548.02 d, eccentricity 0.1635, inclination 175.243°, mean diameter 213 km, mass 8.29e18 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      50,
+      49,
+      47
+     ]
+    ],
+    [
+     0.5,
+     [
+      81,
+      79,
+      76
+     ]
+    ],
+    [
+     1,
+     [
+      119,
+      118,
+      115
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "phoebe",
+   "quantity": "radius_km",
+   "value": 106.5,
+   "unit": "km",
+   "sourceId": "obs-phoebe"
+  },
+  {
+   "entityId": "phoebe",
+   "quantity": "mass_kg",
+   "value": 8.29e+18,
+   "unit": "kg",
+   "sourceId": "obs-phoebe"
+  },
+  {
+   "entityId": "phoebe",
+   "quantity": "density_g_cm3",
+   "value": 1.638,
+   "unit": "g/cm3",
+   "sourceId": "obs-phoebe"
+  },
+  {
+   "entityId": "phoebe",
+   "quantity": "gravity_m_s2",
+   "value": 0.0488,
+   "unit": "m/s2",
+   "sourceId": "obs-phoebe"
+  },
+  {
+   "entityId": "phoebe",
+   "quantity": "orbital_period_days",
+   "value": 548.02,
+   "unit": "d",
+   "sourceId": "obs-phoebe"
+  },
+  {
+   "entityId": "phoebe",
+   "quantity": "rotation_note",
+   "value": "Not synchronous (see description)",
+   "unit": "text",
+   "sourceId": "obs-phoebe"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "phoebe",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 12948000.0,
+    "periodDays": 548.02,
+    "inclinationDeg": 175.243,
+    "phaseDeg": 74.0,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-phoebe"
+   ]
+  }
+ ]
+}

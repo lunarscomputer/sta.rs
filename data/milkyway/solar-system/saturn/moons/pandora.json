@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-pandora",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S26",
+   "entityId": "pandora",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Pandora' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "pandora",
+  "name": "Pandora",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S26"
+  ],
+  "color": "#a8a49d",
+  "texture": "pandora",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Pandora (S/1980 S26) is a moon of Saturn, associated with the F ring. Semimajor axis 141713 km, period 0.629 d, eccentricity 0.0042, inclination 0.05°, mean diameter 81.4 km, mass 1.37e17 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      102,
+      97
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      164,
+      157
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      184,
+      179
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "pandora",
+   "quantity": "radius_km",
+   "value": 40.7,
+   "unit": "km",
+   "sourceId": "obs-pandora"
+  },
+  {
+   "entityId": "pandora",
+   "quantity": "mass_kg",
+   "value": 1.37e+17,
+   "unit": "kg",
+   "sourceId": "obs-pandora"
+  },
+  {
+   "entityId": "pandora",
+   "quantity": "density_g_cm3",
+   "value": 0.485,
+   "unit": "g/cm3",
+   "sourceId": "obs-pandora"
+  },
+  {
+   "entityId": "pandora",
+   "quantity": "gravity_m_s2",
+   "value": 0.0055,
+   "unit": "m/s2",
+   "sourceId": "obs-pandora"
+  },
+  {
+   "entityId": "pandora",
+   "quantity": "orbital_period_days",
+   "value": 0.629,
+   "unit": "d",
+   "sourceId": "obs-pandora"
+  },
+  {
+   "entityId": "pandora",
+   "quantity": "rotation_hours",
+   "value": 15.1,
+   "unit": "h",
+   "sourceId": "obs-pandora"
+  },
+  {
+   "entityId": "pandora",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-pandora"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pandora",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 141713.0,
+    "periodDays": 0.629,
+    "inclinationDeg": 0.05,
+    "phaseDeg": 355.7,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-pandora"
+   ]
+  }
+ ]
+}

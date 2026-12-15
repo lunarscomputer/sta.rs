@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-atlas",
+   "source": "NASA NSSDC / PDS Rings",
+   "sourceId": "S/1980 S28",
+   "entityId": "atlas",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Atlas' (1980). Named moon; blank fields are not reported here"
+  }
+ ],
+ "entity": {
+  "id": "atlas",
+  "name": "Atlas",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1980 S28"
+  ],
+  "color": "#b6b2ab",
+  "texture": "atlas",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Atlas (S/1980 S28) is a moon of Saturn, associated with the A ring; Roche division. Semimajor axis 137666 km, period 0.602 d, eccentricity 0.0012, inclination 0.003°, mean diameter 30.2 km, mass 6.60e15 kg. Imported from NASA NSSDC / PDS Rings CSV; rendered with a simplified circular orbit.",
+  "composition": "Water ice and rock (typical Saturnian moon; specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      113,
+      110,
+      106
+     ]
+    ],
+    [
+     0.5,
+     [
+      182,
+      178,
+      171
+     ]
+    ],
+    [
+     1,
+     [
+      198,
+      195,
+      189
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "atlas",
+   "quantity": "radius_km",
+   "value": 15.1,
+   "unit": "km",
+   "sourceId": "obs-atlas"
+  },
+  {
+   "entityId": "atlas",
+   "quantity": "mass_kg",
+   "value": 6600000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-atlas"
+  },
+  {
+   "entityId": "atlas",
+   "quantity": "density_g_cm3",
+   "value": 0.458,
+   "unit": "g/cm3",
+   "sourceId": "obs-atlas"
+  },
+  {
+   "entityId": "atlas",
+   "quantity": "gravity_m_s2",
+   "value": 0.0019,
+   "unit": "m/s2",
+   "sourceId": "obs-atlas"
+  },
+  {
+   "entityId": "atlas",
+   "quantity": "orbital_period_days",
+   "value": 0.602,
+   "unit": "d",
+   "sourceId": "obs-atlas"
+  },
+  {
+   "entityId": "atlas",
+   "quantity": "rotation_hours",
+   "value": 14.45,
+   "unit": "h",
+   "sourceId": "obs-atlas"
+  },
+  {
+   "entityId": "atlas",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-atlas"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "atlas",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 137666.0,
+    "periodDays": 0.602,
+    "inclinationDeg": 0.003,
+    "phaseDeg": 246.2,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-atlas"
+   ]
+  }
+ ]
+}

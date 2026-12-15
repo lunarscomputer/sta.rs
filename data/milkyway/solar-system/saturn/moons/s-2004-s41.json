@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2004-s41",
+   "source": "NASA Saturn Moons page",
+   "sourceId": "S/2004 S41",
+   "entityId": "s-2004-s41",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'S/2004 S41' (2004 S41). Provisional designation; physical/orbital fields intentionally blank unless separately sourced"
+  }
+ ],
+ "entity": {
+  "id": "s-2004-s41",
+  "name": "S/2004 S41",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2004 S41"
+  ],
+  "color": "#a8a29a",
+  "texture": "s-2004-s41",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2004 S41 is a provisionally designated moon of Saturn. No physical or orbital data in the source CSV; catalogue-only entry.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "s-2004-s41",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-s-2004-s41"
+   ]
+  }
+ ]
+}
