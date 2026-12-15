@@ -585,9 +585,10 @@ function updatePositions() {
     if (!node) continue;
     node.jsState = null;
 
-    if (!body.parentId) {
+    if (!body.parentId && !body.elements) {
+      // System origin (the fixed-model star): sits at the barycentre.
       node.realPos.set(0, 0, 0); node.realVel.set(0, 0, 0);
-    } else if (body.parentId === STAR_ID) {
+    } else if (body.elements) {
       const wi = WASM_ORDER.indexOf(body.id);
       if (rust && wi >= 0) {
         const o = wi * 6;
@@ -1333,12 +1334,12 @@ async function boot() {
   starGroup = makeStars();
   animate();
 
-  let done = 0;
+  let done = 0, starSelected = false;
   for (const body of BODIES) {
     buildBodyNode(body);
     applyRadiusScale(); // each body must enter at true size, not unit-sphere size
     done++;
-    if (body.type === "Star") selectBody(body.id, { follow: true });
+    if (body.type === "Star" && !starSelected) { starSelected = true; selectBody(body.id, { follow: true }); }
     if (done % 2 === 0) await tick();
   }
   buildMoonOrbitLines();
