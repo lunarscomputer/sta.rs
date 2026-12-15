@@ -1,0 +1,179 @@
+{
+ "object": {
+  "des": "1995 O1",
+  "fullname": "C/1995 O1 (Hale-Bopp)",
+  "kind": "cu",
+  "neo": false,
+  "orbit_class": {
+   "code": "COM",
+   "name": "Comet"
+  },
+  "orbit_id": "226",
+  "pha": false,
+  "prefix": "C",
+  "spkid": "1000132"
+ },
+ "orbit": {
+  "comment": null,
+  "condition_code": null,
+  "cov_epoch": "2459837.5",
+  "data_arc": "10665",
+  "elements": [
+   {
+    "label": "e",
+    "name": "e",
+    "sigma": "2.3e-07",
+    "title": "eccentricity",
+    "units": null,
+    "value": "0.995"
+   },
+   {
+    "label": "a",
+    "name": "a",
+    "sigma": "0.0083",
+    "title": "semi-major axis",
+    "units": "au",
+    "value": "177"
+   },
+   {
+    "label": "q",
+    "name": "q",
+    "sigma": "1.3e-06",
+    "title": "perihelion distance",
+    "units": "au",
+    "value": "0.891"
+   },
+   {
+    "label": "i",
+    "name": "i",
+    "sigma": "1.9e-05",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "units": "deg",
+    "value": "89.3"
+   },
+   {
+    "label": "node",
+    "name": "om",
+    "sigma": "4.1e-05",
+    "title": "longitude of the ascending node",
+    "units": "deg",
+    "value": "283"
+   },
+   {
+    "label": "peri",
+    "name": "w",
+    "sigma": "4.2e-05",
+    "title": "argument of perihelion",
+    "units": "deg",
+    "value": "130"
+   },
+   {
+    "label": "M",
+    "name": "ma",
+    "sigma": "0.00027",
+    "title": "mean anomaly",
+    "units": "deg",
+    "value": "3.88"
+   },
+   {
+    "label": "tp",
+    "name": "tp",
+    "sigma": "0.0014",
+    "title": "time of perihelion passage",
+    "units": "TDB",
+    "value": "2450537.135"
+   },
+   {
+    "label": "period",
+    "name": "per",
+    "sigma": "61",
+    "title": "sidereal orbital period",
+    "units": "d",
+    "value": "863000"
+   },
+   {
+    "label": "n",
+    "name": "n",
+    "sigma": "2.9e-08",
+    "title": "mean motion",
+    "units": "deg/d",
+    "value": "0.000417"
+   },
+   {
+    "label": "Q",
+    "name": "ad",
+    "sigma": "0.017",
+    "title": "aphelion distance",
+    "units": "au",
+    "value": "354"
+   }
+  ],
+  "epoch": "2459837.5",
+  "equinox": "J2000",
+  "first_obs": "1993-04-27",
+  "last_obs": "2022-07-09",
+  "model_pars": [],
+  "moid": "0.0878",
+  "moid_jup": "0.0791",
+  "n_del_obs_used": null,
+  "n_dop_obs_used": null,
+  "n_obs_used": 66,
+  "not_valid_after": null,
+  "not_valid_before": null,
+  "orbit_id": "226",
+  "pe_used": "DE441",
+  "producer": "Davide Farnocchia",
+  "rms": "0.38",
+  "sb_used": "SB441-N16",
+  "soln_date": "2022-08-01 01:56:46",
+  "source": "JPL",
+  "t_jup": "0.044",
+  "two_body": null
+ },
+ "phys_par": [
+  {
+   "desc": "absolute magnitude of comet and coma (i.e. total)",
+   "name": "M1",
+   "notes": "from 444 observations, assumed slope, autocmod 3.0b",
+   "ref": "226",
+   "sigma": "1.",
+   "title": "comet total magnitude",
+   "units": null,
+   "value": "4.8"
+  },
+  {
+   "desc": "comet total magnitude slope parameter",
+   "name": "K1",
+   "notes": "autocmod 3.0b",
+   "ref": "226",
+   "sigma": null,
+   "title": "comet total magnitude slope",
+   "units": null,
+   "value": "4."
+  },
+  {
+   "desc": "effective body diameter",
+   "name": "diameter",
+   "notes": null,
+   "ref": "Fernandez (2002) Earth, Moon and Planets 89:3-25",
+   "sigma": "20",
+   "title": "diameter",
+   "units": "km",
+   "value": "60"
+  },
+  {
+   "desc": "geometric albedo",
+   "name": "albedo",
+   "notes": null,
+   "ref": "Earth, Moon, and Planets, v. 89, Issue 1, p. 117-134 (2002)",
+   "sigma": "0.03",
+   "title": "geometric albedo",
+   "units": null,
+   "value": "0.04"
+  }
+ ],
+ "signature": {
+  "source": "NASA/JPL Small-Body Database (SBDB) API",
+  "version": "1.3"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "observations": [
+  {
+   "id": "obs-phaethon",
+   "source": "jpl-sbdb",
+   "sourceId": "3200",
+   "entityId": "phaethon",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/phaethon.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.27 AU, e=0.89, i=22.3 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 6.25 km (Taylor et al, \"Arecibo Radar Observations of near-Earth asteroid (3200) Phaethon during the 2017 apparition\", Planetary and Space Science. 10.1016/j.pss.2019.01.009); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "phaethon",
+  "name": "3200 Phaethon",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "3200 Phaethon (1983 TB)",
+   "3200"
+  ],
+  "color": "#a89880",
+  "texture": "phaethon",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "3200 Phaethon — Apollo. Orbit: a=1.27 AU, e=0.89, i=22.3°, period 524 d. Mean radius 3.12 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "phaethon",
+   "quantity": "radius_km",
+   "value": 3.12,
+   "unit": "km",
+   "sourceId": "obs-phaethon"
+  },
+  {
+   "entityId": "phaethon",
+   "quantity": "rotation_hours",
+   "value": 3.604,
+   "unit": "h",
+   "sourceId": "obs-phaethon"
+  },
+  {
+   "entityId": "phaethon",
+   "quantity": "orbital_period_days",
+   "value": 524.0,
+   "unit": "d",
+   "sourceId": "obs-phaethon"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "phaethon",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 1.27,
+    "e": 0.89,
+    "i": 22.3,
+    "om": 265.0,
+    "w": 322.0,
+    "ma": 301.0
+   },
+   "fittedFrom": [
+    "obs-phaethon"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-55p-tempel-tuttle",
+   "source": "jpl-sbdb",
+   "sourceId": "55P",
+   "entityId": "55p-tempel-tuttle",
+   "epochJd": 2451040.5,
+   "epochLabel": "JD 2.45104e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/55p-tempel-tuttle.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45104e+06 (a=10.3 AU, e=0.906, i=162 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 3.6 km (Lamy,P.L.,Toth,I.,Fernandez,Y.R.,Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "55p-tempel-tuttle",
+  "name": "55P/Tempel–Tuttle",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "55P",
+   "55P/Tempel-Tuttle"
+  ],
+  "color": "#bcd8f0",
+  "texture": "55p-tempel-tuttle",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "55P/Tempel–Tuttle — Halley-type Comet*. Orbit: a=10.3 AU, e=0.906, i=162°, period 1.21e+04 d. Mean radius 1.8 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "55p-tempel-tuttle",
+   "quantity": "radius_km",
+   "value": 1.8,
+   "unit": "km",
+   "sourceId": "obs-55p-tempel-tuttle"
+  },
+  {
+   "entityId": "55p-tempel-tuttle",
+   "quantity": "orbital_period_days",
+   "value": 12100.0,
+   "unit": "d",
+   "sourceId": "obs-55p-tempel-tuttle"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "55p-tempel-tuttle",
+   "kind": "osculating",
+   "epochJd": 2451040.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2451040.5,
+    "a": 10.3,
+    "e": 0.906,
+    "i": 162.0,
+    "om": 235.0,
+    "w": 173.0,
+    "ma": 4.98
+   },
+   "fittedFrom": [
+    "obs-55p-tempel-tuttle"
+   ]
+  }
+ ]
+}

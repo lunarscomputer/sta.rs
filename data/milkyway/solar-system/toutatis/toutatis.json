@@ -1,0 +1,116 @@
+{
+ "observations": [
+  {
+   "id": "obs-toutatis",
+   "source": "jpl-sbdb",
+   "sourceId": "4179",
+   "entityId": "toutatis",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/toutatis.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.54 AU, e=0.625, i=0.448 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 5.4 km (Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "toutatis",
+  "name": "4179 Toutatis",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "4179 Toutatis (1989 AC)",
+   "4179"
+  ],
+  "color": "#a89880",
+  "texture": "toutatis",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "4179 Toutatis — Apollo. Orbit: a=2.54 AU, e=0.625, i=0.448°, period 1480 d. Mean radius 2.7 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "toutatis",
+   "quantity": "radius_km",
+   "value": 2.7,
+   "unit": "km",
+   "sourceId": "obs-toutatis"
+  },
+  {
+   "entityId": "toutatis",
+   "quantity": "rotation_hours",
+   "value": 176.0,
+   "unit": "h",
+   "sourceId": "obs-toutatis"
+  },
+  {
+   "entityId": "toutatis",
+   "quantity": "orbital_period_days",
+   "value": 1480.0,
+   "unit": "d",
+   "sourceId": "obs-toutatis"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "toutatis",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 2.54,
+    "e": 0.625,
+    "i": 0.448,
+    "om": 125.0,
+    "w": 278.0,
+    "ma": 126.0
+   },
+   "fittedFrom": [
+    "obs-toutatis"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-109p-swift-tuttle",
+   "source": "jpl-sbdb",
+   "sourceId": "109P",
+   "entityId": "109p-swift-tuttle",
+   "epochJd": 2450000.5,
+   "epochLabel": "JD 2.45e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/109p-swift-tuttle.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45e+06 (a=26.1 AU, e=0.963, i=113 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 26 km (Lamy,P.L.;Toth,I.;Fernandez,Y.R.;Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "109p-swift-tuttle",
+  "name": "109P/Swift–Tuttle",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "109P/Swift-Tuttle",
+   "109P"
+  ],
+  "color": "#bcd8f0",
+  "texture": "109p-swift-tuttle",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "109P/Swift–Tuttle — Halley-type Comet*. Orbit: a=26.1 AU, e=0.963, i=113°, period 4.87e+04 d. Mean radius 13 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "109p-swift-tuttle",
+   "quantity": "radius_km",
+   "value": 13.0,
+   "unit": "km",
+   "sourceId": "obs-109p-swift-tuttle"
+  },
+  {
+   "entityId": "109p-swift-tuttle",
+   "quantity": "orbital_period_days",
+   "value": 48700.0,
+   "unit": "d",
+   "sourceId": "obs-109p-swift-tuttle"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "109p-swift-tuttle",
+   "kind": "osculating",
+   "epochJd": 2450000.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2450000.5,
+    "a": 26.1,
+    "e": 0.963,
+    "i": 113.0,
+    "om": 139.0,
+    "w": 153.0,
+    "ma": 7.63
+   },
+   "fittedFrom": [
+    "obs-109p-swift-tuttle"
+   ]
+  }
+ ]
+}

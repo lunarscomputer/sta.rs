@@ -111,6 +111,7 @@ button, input, select { font-family: "Mirage", sans-serif; }
   display: flex; align-items: center; justify-content: center;
 }
 .search-clear:hover { color: #fff; background: var(--hover); }
+.search-clear[hidden] { display: none; }
 /* The × is always present in the expanded bar (Eyes), even when empty. */
 .search-wrap.open .search-clear { display: flex; color: #c8c8c8; font-size: 15px; }
 .search-results {

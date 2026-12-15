@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-29p-schwassmann-wachmann",
+   "source": "jpl-sbdb",
+   "sourceId": "29P",
+   "entityId": "29p-schwassmann-wachmann",
+   "epochJd": 2459866.5,
+   "epochLabel": "JD 2.45987e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/29p-schwassmann-wachmann.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45987e+06 (a=6.05 AU, e=0.0448, i=9.36 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 60.4 km (Schambeau, C. A.; Fernandez, Y. R.; Lisse, C. M.; Samarasinha, N.; Woodney, L. M. (2015), Icarus 260, pp. 60-72); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "29p-schwassmann-wachmann",
+  "name": "29P/Schwassmann–Wachmann",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "29P/Schwassmann-Wachmann 1",
+   "29P"
+  ],
+  "color": "#bcd8f0",
+  "texture": "29p-schwassmann-wachmann",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "29P/Schwassmann–Wachmann — Jupiter-family Comet. Orbit: a=6.05 AU, e=0.0448, i=9.36°, period 5430 d. Mean radius 30.2 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "29p-schwassmann-wachmann",
+   "quantity": "radius_km",
+   "value": 30.2,
+   "unit": "km",
+   "sourceId": "obs-29p-schwassmann-wachmann"
+  },
+  {
+   "entityId": "29p-schwassmann-wachmann",
+   "quantity": "orbital_period_days",
+   "value": 5430.0,
+   "unit": "d",
+   "sourceId": "obs-29p-schwassmann-wachmann"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "29p-schwassmann-wachmann",
+   "kind": "osculating",
+   "epochJd": 2459866.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2459866.5,
+    "a": 6.05,
+    "e": 0.0448,
+    "i": 9.36,
+    "om": 312.0,
+    "w": 50.7,
+    "ma": 84.6
+   },
+   "fittedFrom": [
+    "obs-29p-schwassmann-wachmann"
+   ]
+  }
+ ]
+}

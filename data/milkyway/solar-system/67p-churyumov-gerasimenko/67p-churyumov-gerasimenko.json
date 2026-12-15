@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-67p-churyumov-gerasimenko",
+   "source": "jpl-sbdb",
+   "sourceId": "67P",
+   "entityId": "67p-churyumov-gerasimenko",
+   "epochJd": 2457305.5,
+   "epochLabel": "JD 2.45731e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/67p-churyumov-gerasimenko.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45731e+06 (a=3.46 AU, e=0.641, i=7.04 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 3.4 km (Sierks et al., Science 347, aaa1044 (2015)); radius is diameter/2. Mass from GM = 662.2e-9 km^3/s^2."
+  }
+ ],
+ "entity": {
+  "id": "67p-churyumov-gerasimenko",
+  "name": "67P/Churyumov–Gerasimenko",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "67P/Churyumov-Gerasimenko",
+   "67P"
+  ],
+  "color": "#bcd8f0",
+  "texture": "67p-churyumov-gerasimenko",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "67P/Churyumov–Gerasimenko — Jupiter-family Comet. Orbit: a=3.46 AU, e=0.641, i=7.04°, period 2350 d. Mean radius 1.7 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "67p-churyumov-gerasimenko",
+   "quantity": "radius_km",
+   "value": 1.7,
+   "unit": "km",
+   "sourceId": "obs-67p-churyumov-gerasimenko"
+  },
+  {
+   "entityId": "67p-churyumov-gerasimenko",
+   "quantity": "mass_kg",
+   "value": 9921639722517.717,
+   "unit": "kg",
+   "sourceId": "obs-67p-churyumov-gerasimenko"
+  },
+  {
+   "entityId": "67p-churyumov-gerasimenko",
+   "quantity": "density_g_cm3",
+   "value": 0.533,
+   "unit": "g/cm3",
+   "sourceId": "obs-67p-churyumov-gerasimenko"
+  },
+  {
+   "entityId": "67p-churyumov-gerasimenko",
+   "quantity": "rotation_hours",
+   "value": 12.76129,
+   "unit": "h",
+   "sourceId": "obs-67p-churyumov-gerasimenko"
+  },
+  {
+   "entityId": "67p-churyumov-gerasimenko",
+   "quantity": "orbital_period_days",
+   "value": 2350.0,
+   "unit": "d",
+   "sourceId": "obs-67p-churyumov-gerasimenko"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "67p-churyumov-gerasimenko",
+   "kind": "osculating",
+   "epochJd": 2457305.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2457305.5,
+    "a": 3.46,
+    "e": 0.641,
+    "i": 7.04,
+    "om": 50.1,
+    "w": 12.8,
+    "ma": 8.86
+   },
+   "fittedFrom": [
+    "obs-67p-churyumov-gerasimenko"
+   ]
+  }
+ ]
+}

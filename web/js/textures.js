@@ -421,6 +421,45 @@ export function createRingTexture(kind) {
 
 /** Soft radial glow sprite tinted by an [r,g,b] colour (for stars,
  *  derived from their effective temperature by the caller). */
+/** Irregular multi-blob aggregate texture for nebulae / clusters /
+ *  dust: seeded soft ellipses around a common centre so each landmark
+ *  has its own (deterministic) morphology. Tinted by catalogue colour;
+ *  alpha comes from blob coverage, fading to transparent at the edge. */
+export function createNebulaTexture(seedText, rgb = [200, 210, 240]) {
+  const s = 384;
+  const canvas = makeCanvas(s, s);
+  const ctx = canvas.getContext("2d");
+  let h = 2166136261;
+  for (let i = 0; i < String(seedText).length; i++) { h ^= String(seedText).charCodeAt(i); h = Math.imul(h, 16777619); }
+  const rand = mulberry32(h >>> 0);
+  const [r, g, b] = rgb;
+  ctx.globalCompositeOperation = "lighter";
+  for (let i = 0; i < 46; i++) {
+    const ang = rand() * Math.PI * 2;
+    const dist = Math.pow(rand(), 1.6) * s * 0.30;
+    const x = s / 2 + Math.cos(ang) * dist;
+    const y = s / 2 + Math.sin(ang) * dist * 0.78;
+    const rad = s * (0.05 + rand() * 0.16);
+    const a = 0.05 + rand() * 0.13;
+    const grad = ctx.createRadialGradient(x, y, 0, x, y, rad);
+    grad.addColorStop(0, `rgba(${r},${g},${b},${a})`);
+    grad.addColorStop(1, `rgba(${r},${g},${b},0)`);
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(x, y, rad, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  // Bright core (stars concentrated / emission peak).
+  const core = ctx.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s * 0.16);
+  core.addColorStop(0, `rgba(${r},${g},${b},0.5)`);
+  core.addColorStop(1, `rgba(${r},${g},${b},0)`);
+  ctx.fillStyle = core;
+  ctx.fillRect(0, 0, s, s);
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
 export function createGlowTexture(rgb = [255, 240, 200]) {
   const s = 512;
   const canvas = makeCanvas(s, s);

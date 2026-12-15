@@ -187,7 +187,7 @@ pub fn placement_errors(rel_components: &[String], entity: &Entity, root_ids: &s
         "moon" => "moons",
         "star" => "stars",
         "barycentre" => "barycentres",
-        "planet" | "dwarf_planet" => "planets",
+        "planet" | "dwarf_planet" | "asteroid" | "comet" => "planets",
         _ => "moons",
     };
     match rel_components.len() {
@@ -202,8 +202,11 @@ pub fn placement_errors(rel_components: &[String], entity: &Entity, root_ids: &s
             }
             match entity.parent_id.as_deref() {
                 None => {
-                    if entity.kind != "star" && entity.kind != "barycentre" {
-                        err(format!("placement: '{}' has no parentId but is not a star/barycentre", entity.id));
+                    // Legal system roots: primaries (star/barycentre) and
+                    // standalone Milky Way landmarks (black hole, nebula,
+                    // cluster, dust cloud) placed by fixed_offset.
+                    if !matches!(entity.kind.as_str(), "star" | "barycentre" | "black_hole" | "nebula" | "star_cluster" | "dust_cloud") {
+                        err(format!("placement: '{}' has no parentId but is not a legal system root kind", entity.id));
                     }
                 }
                 Some(p) if root_ids.contains(p) => {}
@@ -270,7 +273,7 @@ pub fn merge_slices(mut slices: Vec<(Vec<String>, BodyFile)>) -> Result<SourceCa
     }
 }
 
-const KINDS: &[&str] = &["star", "planet", "dwarf_planet", "moon", "minor_body", "barycentre"];
+const KINDS: &[&str] = &["star", "planet", "dwarf_planet", "moon", "minor_body", "barycentre", "asteroid", "comet", "black_hole", "nebula", "star_cluster", "dust_cloud"];
 const MODEL_KINDS: &[&str] = &["fixed", "fixed_offset", "jpl2000", "osculating", "circular_orbit", "kepler_orbit", "unknown_orbit"];
 
 fn expected_unit(quantity: &str) -> Option<&'static str> {
@@ -419,7 +422,7 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
 
     // Appearance: known generator kind; stars must carry an effective
     // temperature (their colour is derived from it, never hardcoded).
-    const APPEARANCE_KINDS: &[&str] = &["star", "bands", "earthlike", "surface"];
+    const APPEARANCE_KINDS: &[&str] = &["star", "bands", "earthlike", "surface", "blackhole", "glow", "dust"];
     for e in &cat.entities {
         if let Some(app) = &e.appearance {
             match app.get("kind").and_then(Value::as_str) {
@@ -740,6 +743,12 @@ fn display_type(kind: &str) -> &'static str {
         "dwarf_planet" => "Dwarf planet",
         "moon" => "Moon",
         "barycentre" => "Barycentre",
+        "asteroid" => "Asteroid",
+        "comet" => "Comet",
+        "black_hole" => "Black hole",
+        "nebula" => "Nebula",
+        "star_cluster" => "Star cluster",
+        "dust_cloud" => "Dust cloud",
         _ => "Minor body",
     }
 }
@@ -989,6 +998,26 @@ mod tests {
             atmosphere: None, rings: None, clouds: false, appearance: None,
             description: String::new(), composition: String::new(),
         }
+    }
+
+    #[test]
+    fn placement_landmark_roots_and_minor_bodies_ok() {
+        // Milky Way landmark roots (fixed_offset, parentId null) at depth 2,
+        // and asteroid/comet children of the Sun under planets/.
+        let roots: std::collections::HashSet<String> = ["sun".into(), "sgr-a-star".into()].into_iter().collect();
+        let bh = entity("sgr-a-star", "black_hole", None);
+        assert!(placement_errors(&["sgr-a-star".into(), "sgr-a-star.json".into()], &bh, &roots).is_empty());
+        let neb = entity("orion-nebula", "nebula", None);
+        assert!(placement_errors(&["orion-nebula".into(), "orion-nebula.json".into()], &neb, &roots).is_empty());
+        let vesta = entity("vesta", "asteroid", Some("sun"));
+        assert!(placement_errors(
+            &["sun".into(), "planets".into(), "vesta.json".into()], &vesta, &roots).is_empty());
+        let halley = entity("1p-halley", "comet", Some("sun"));
+        assert!(placement_errors(
+            &["sun".into(), "planets".into(), "1p-halley.json".into()], &halley, &roots).is_empty());
+        // A planet with no parent is still not a legal root.
+        let orphan = entity("nowhere-planet", "planet", None);
+        assert!(!placement_errors(&["nowhere-planet".into(), "nowhere-planet.json".into()], &orphan, &roots).is_empty());
     }
 
     #[test]

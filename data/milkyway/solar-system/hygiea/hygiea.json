@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-hygiea",
+   "source": "jpl-sbdb",
+   "sourceId": "10",
+   "entityId": "hygiea",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/hygiea.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=3.15 AU, e=0.107, i=3.83 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 407.12 km (IRAS-A-FPA-3-RDR-IMPS-V6.0); radius is diameter/2. Mass from GM = 7. km^3/s^2."
+  }
+ ],
+ "entity": {
+  "id": "hygiea",
+  "name": "10 Hygiea",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "10 Hygiea (A849 GA)",
+   "10"
+  ],
+  "color": "#a89880",
+  "texture": "hygiea",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "10 Hygiea — Main-belt Asteroid. Orbit: a=3.15 AU, e=0.107, i=3.83°, period 2040 d. Mean radius 203.56 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "hygiea",
+   "quantity": "radius_km",
+   "value": 203.56,
+   "unit": "km",
+   "sourceId": "obs-hygiea"
+  },
+  {
+   "entityId": "hygiea",
+   "quantity": "mass_kg",
+   "value": 1.048799125001873e+20,
+   "unit": "kg",
+   "sourceId": "obs-hygiea"
+  },
+  {
+   "entityId": "hygiea",
+   "quantity": "density_g_cm3",
+   "value": 2.968,
+   "unit": "g/cm3",
+   "sourceId": "obs-hygiea"
+  },
+  {
+   "entityId": "hygiea",
+   "quantity": "rotation_hours",
+   "value": 13.828,
+   "unit": "h",
+   "sourceId": "obs-hygiea"
+  },
+  {
+   "entityId": "hygiea",
+   "quantity": "orbital_period_days",
+   "value": 2040.0,
+   "unit": "d",
+   "sourceId": "obs-hygiea"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "hygiea",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 3.15,
+    "e": 0.107,
+    "i": 3.83,
+    "om": 283.0,
+    "w": 312.0,
+    "ma": 252.0
+   },
+   "fittedFrom": [
+    "obs-hygiea"
+   ]
+  }
+ ]
+}

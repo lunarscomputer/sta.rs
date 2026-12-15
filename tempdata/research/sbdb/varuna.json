@@ -1,0 +1,180 @@
+{
+ "object": {
+  "des": "20000",
+  "fullname": "20000 Varuna (2000 WR106)",
+  "kind": "an",
+  "neo": false,
+  "orbit_class": {
+   "code": "TNO",
+   "name": "TransNeptunian Object"
+  },
+  "orbit_id": "65",
+  "pha": false,
+  "prefix": null,
+  "shortname": "20000 Varuna",
+  "spkid": "20020000"
+ },
+ "orbit": {
+  "comment": null,
+  "condition_code": "0",
+  "cov_epoch": "2457833.5",
+  "data_arc": "26038",
+  "elements": [
+   {
+    "label": "e",
+    "name": "e",
+    "sigma": "1.3e-06",
+    "title": "eccentricity",
+    "units": null,
+    "value": "0.0516"
+   },
+   {
+    "label": "a",
+    "name": "a",
+    "sigma": "2.2e-05",
+    "title": "semi-major axis",
+    "units": "au",
+    "value": "43.2"
+   },
+   {
+    "label": "q",
+    "name": "q",
+    "sigma": "5.6e-05",
+    "title": "perihelion distance",
+    "units": "au",
+    "value": "41"
+   },
+   {
+    "label": "i",
+    "name": "i",
+    "sigma": "2.6e-06",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "units": "deg",
+    "value": "17.1"
+   },
+   {
+    "label": "node",
+    "name": "om",
+    "sigma": "3.6e-06",
+    "title": "longitude of the ascending node",
+    "units": "deg",
+    "value": "97.2"
+   },
+   {
+    "label": "peri",
+    "name": "w",
+    "sigma": "0.00063",
+    "title": "argument of perihelion",
+    "units": "deg",
+    "value": "273"
+   },
+   {
+    "label": "M",
+    "name": "ma",
+    "sigma": "0.00076",
+    "title": "mean anomaly",
+    "units": "deg",
+    "value": "116"
+   },
+   {
+    "label": "tp",
+    "name": "tp",
+    "sigma": "0.2",
+    "title": "time of perihelion passage",
+    "units": "TDB",
+    "value": "2427878.216"
+   },
+   {
+    "label": "period",
+    "name": "per",
+    "sigma": "0.08",
+    "title": "sidereal orbital period",
+    "units": "d",
+    "value": "104000"
+   },
+   {
+    "label": "n",
+    "name": "n",
+    "sigma": "2.7e-09",
+    "title": "mean motion",
+    "units": "deg/d",
+    "value": "0.00347"
+   },
+   {
+    "label": "Q",
+    "name": "ad",
+    "sigma": "2.3e-05",
+    "title": "aphelion distance",
+    "units": "au",
+    "value": "45.4"
+   }
+  ],
+  "epoch": "2461200.5",
+  "equinox": "J2000",
+  "first_obs": "1954-11-24",
+  "last_obs": "2026-03-09",
+  "model_pars": [],
+  "moid": "40",
+  "moid_jup": "36.2",
+  "n_del_obs_used": null,
+  "n_dop_obs_used": null,
+  "n_obs_used": 1364,
+  "not_valid_after": null,
+  "not_valid_before": null,
+  "orbit_id": "65",
+  "pe_used": "DE441",
+  "producer": "Otto Matic",
+  "rms": "0.45",
+  "sb_used": "SB441-N16",
+  "soln_date": "2026-06-05 17:43:19",
+  "source": "JPL",
+  "t_jup": "5.620",
+  "two_body": null
+ },
+ "phys_par": [
+  {
+   "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+   "name": "H",
+   "notes": null,
+   "ref": "E2025B71",
+   "sigma": null,
+   "title": "absolute magnitude",
+   "units": null,
+   "value": "3.79"
+  },
+  {
+   "desc": "effective body diameter",
+   "name": "diameter",
+   "notes": null,
+   "ref": "Earth, Moon, and Planets, v. 89, Issue 1, p. 117-134 (2002)",
+   "sigma": "140",
+   "title": "diameter",
+   "units": "km",
+   "value": "900"
+  },
+  {
+   "desc": "body rotation period (synodic)",
+   "name": "rot_per",
+   "notes": "REFERENCE LIST:[Farnham, T.L. (2001) IAUC 7583.], [Jewitt, D.C.; Sheppard, S.S. (2002) Astron. J. 123, 2110-2120.], [Lellouch, E.; Moreno, R.; Ortiz, J.L.; Paubert, G.; et al. (2002) Astron. Astrophys. 391, 1133-1139.], [Sheppard, S.S.; Jewitt, D.C. (2002) Astron. J. 124, 1757-1775; Proc. ACM 2002, ESA SP 500, 21-24; Sheppard, S.S. (2001) IAUC 7619.], [Ortiz, J.L.; Gutierrez, P.J.; Casanova, V.; Sota, A. (2003) Astron. Astrophys. 407, 1149-1155.], [Hicks, M.D.; Simonelli, D.P.; Buratti, B.J. (2005) Icarus 176, 492-498.], [Rabinowitz, D.L.; Schaefer, B.E.; Tourtellotte, S.W. (2007) Astron. J. 133, 26-43.], [Behrend, R. (2008) Observatoire de Geneve web site, http://obswww.unige.ch/~behrend/page_cou.html], [Thirouin, A.; Ortiz, J.L.; Duffard, R.; Santos-Sanz, P.; et al. (2010) Astron. Astrophys. 522, A93.], [Fernandez-Valenzuela, E.; Ortiz, J.L.; Morales, N.; Santos-Sanz, P.; et al. (2019) Ap. J. Letters 883, id. L21.]",
+   "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+   "sigma": null,
+   "title": "rotation period",
+   "units": "h",
+   "value": "6.3436"
+  },
+  {
+   "desc": "geometric albedo",
+   "name": "albedo",
+   "notes": null,
+   "ref": "Earth, Moon, and Planets, v. 89, Issue 1, p. 117-134 (2002)",
+   "sigma": "0.025",
+   "title": "geometric albedo",
+   "units": null,
+   "value": "0.07"
+  }
+ ],
+ "signature": {
+  "source": "NASA/JPL Small-Body Database (SBDB) API",
+  "version": "1.3"
+ }
+}

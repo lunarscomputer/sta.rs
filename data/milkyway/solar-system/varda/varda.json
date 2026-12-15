@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-varda",
+   "source": "jpl-sbdb",
+   "sourceId": "174567",
+   "entityId": "varda",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/varda.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=45.6 AU, e=0.142, i=21.5 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled."
+  }
+ ],
+ "entity": {
+  "id": "varda",
+  "name": "174567 Varda",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "174567",
+   "174567 Varda (2003 MW12)"
+  ],
+  "color": "#b0a090",
+  "texture": "varda",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      92,
+      96
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      134,
+      128
+     ]
+    ],
+    [
+     1,
+     [
+      186,
+      176,
+      162
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "174567 Varda — TransNeptunian Object. Orbit: a=45.6 AU, e=0.142, i=21.5°, period 1.12e+05 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured."
+ },
+ "properties": [
+  {
+   "entityId": "varda",
+   "quantity": "rotation_hours",
+   "value": 5.91,
+   "unit": "h",
+   "sourceId": "obs-varda"
+  },
+  {
+   "entityId": "varda",
+   "quantity": "orbital_period_days",
+   "value": 112000.0,
+   "unit": "d",
+   "sourceId": "obs-varda"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "varda",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 45.6,
+    "e": 0.142,
+    "i": 21.5,
+    "om": 184.0,
+    "w": 185.0,
+    "ma": 277.0
+   },
+   "fittedFrom": [
+    "obs-varda"
+   ]
+  }
+ ]
+}

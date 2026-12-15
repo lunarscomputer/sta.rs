@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-ryugu",
+   "source": "jpl-sbdb",
+   "sourceId": "162173",
+   "entityId": "ryugu",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/ryugu.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.19 AU, e=0.191, i=5.87 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.896 km (Watanabe, S.; Hirabayashi, M.; Hirata, N.; Hirata, Na.; et al. (2019) Science 364, 267-272.); radius is diameter/2. Mass from GM = 3.00e-8 km^3/s^2."
+  }
+ ],
+ "entity": {
+  "id": "ryugu",
+  "name": "162173 Ryugu",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "162173 Ryugu (1999 JU3)",
+   "162173"
+  ],
+  "color": "#a89880",
+  "texture": "ryugu",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "162173 Ryugu — Apollo. Orbit: a=1.19 AU, e=0.191, i=5.87°, period 475 d. Mean radius 0.45 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "ryugu",
+   "quantity": "radius_km",
+   "value": 0.45,
+   "unit": "km",
+   "sourceId": "obs-ryugu"
+  },
+  {
+   "entityId": "ryugu",
+   "quantity": "mass_kg",
+   "value": 449485339286.5169,
+   "unit": "kg",
+   "sourceId": "obs-ryugu"
+  },
+  {
+   "entityId": "ryugu",
+   "quantity": "density_g_cm3",
+   "value": 1.19,
+   "unit": "g/cm3",
+   "sourceId": "obs-ryugu"
+  },
+  {
+   "entityId": "ryugu",
+   "quantity": "rotation_hours",
+   "value": 7.63262,
+   "unit": "h",
+   "sourceId": "obs-ryugu"
+  },
+  {
+   "entityId": "ryugu",
+   "quantity": "orbital_period_days",
+   "value": 475.0,
+   "unit": "d",
+   "sourceId": "obs-ryugu"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ryugu",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 1.19,
+    "e": 0.191,
+    "i": 5.87,
+    "om": 251.0,
+    "w": 212.0,
+    "ma": 62.3
+   },
+   "fittedFrom": [
+    "obs-ryugu"
+   ]
+  }
+ ]
+}

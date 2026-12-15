@@ -2107,6 +2107,1005 @@
     },
     {
       "aliases": [
+        "103P",
+        "103P/Hartley 2"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "103P/Hartley — Jupiter-family Comet. Orbit: a=3.48 AU, e=0.694, i=13.6°, period 2370 d. Mean radius 0.8 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 3.48,
+        "e": 0.694,
+        "epochJD": 2457152.5,
+        "i": 13.6,
+        "kind": "osculating",
+        "ma": 252.0,
+        "om": 220.0,
+        "w": 181.0
+      },
+      "gravity": null,
+      "id": "103p-hartley",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "103P/Hartley",
+      "orbitalPeriodDays": 2370.0,
+      "parentId": "sun",
+      "radiusKm": 0.8,
+      "rings": null,
+      "rotationHours": 18.1,
+      "rotationNote": "",
+      "texture": "103p-hartley",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "109P/Swift-Tuttle",
+        "109P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "109P/Swift–Tuttle — Halley-type Comet*. Orbit: a=26.1 AU, e=0.963, i=113°, period 4.87e+04 d. Mean radius 13 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 26.1,
+        "e": 0.963,
+        "epochJD": 2450000.5,
+        "i": 113.0,
+        "kind": "osculating",
+        "ma": 7.63,
+        "om": 139.0,
+        "w": 153.0
+      },
+      "gravity": null,
+      "id": "109p-swift-tuttle",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "109P/Swift–Tuttle",
+      "orbitalPeriodDays": 48700.0,
+      "parentId": "sun",
+      "radiusKm": 13.0,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "109p-swift-tuttle",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "12P/Pons-Brooks",
+        "12P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "12P/Pons–Brooks — Halley-type Comet*. Orbit: a=17.2 AU, e=0.955, i=74.2°, period 2.6e+04 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 17.2,
+        "e": 0.955,
+        "epochJD": 2460211.5,
+        "i": 74.2,
+        "kind": "osculating",
+        "ma": 357.0,
+        "om": 256.0,
+        "w": 199.0
+      },
+      "gravity": null,
+      "id": "12p-pons-brooks",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "12P/Pons–Brooks",
+      "orbitalPeriodDays": 26000.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "12p-pons-brooks",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "1P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "1P/Halley — Halley-type Comet*. Orbit: a=17.9 AU, e=0.968, i=162°, period 2.77e+04 d. Mean radius 5.5 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 17.9,
+        "e": 0.968,
+        "epochJD": 2439875.5,
+        "i": 162.0,
+        "kind": "osculating",
+        "ma": 274.0,
+        "om": 59.1,
+        "w": 112.0
+      },
+      "gravity": null,
+      "id": "1p-halley",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "1P/Halley",
+      "orbitalPeriodDays": 27700.0,
+      "parentId": "sun",
+      "radiusKm": 5.5,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "1p-halley",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "29P/Schwassmann-Wachmann 1",
+        "29P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "29P/Schwassmann–Wachmann — Jupiter-family Comet. Orbit: a=6.05 AU, e=0.0448, i=9.36°, period 5430 d. Mean radius 30.2 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 6.05,
+        "e": 0.0448,
+        "epochJD": 2459866.5,
+        "i": 9.36,
+        "kind": "osculating",
+        "ma": 84.6,
+        "om": 312.0,
+        "w": 50.7
+      },
+      "gravity": null,
+      "id": "29p-schwassmann-wachmann",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "29P/Schwassmann–Wachmann",
+      "orbitalPeriodDays": 5430.0,
+      "parentId": "sun",
+      "radiusKm": 30.2,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "29p-schwassmann-wachmann",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "2P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "2P/Encke — Encke-type Comet. Orbit: a=2.22 AU, e=0.847, i=11.3°, period 1210 d. Mean radius 2.4 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 2.22,
+        "e": 0.847,
+        "epochJD": 2460735.5,
+        "i": 11.3,
+        "kind": "osculating",
+        "ma": 148.0,
+        "om": 334.0,
+        "w": 187.0
+      },
+      "gravity": null,
+      "id": "2p-encke",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "2P/Encke",
+      "orbitalPeriodDays": 1210.0,
+      "parentId": "sun",
+      "radiusKm": 2.4,
+      "rings": null,
+      "rotationHours": 11.083,
+      "rotationNote": "",
+      "texture": "2p-encke",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "55P",
+        "55P/Tempel-Tuttle"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "55P/Tempel–Tuttle — Halley-type Comet*. Orbit: a=10.3 AU, e=0.906, i=162°, period 1.21e+04 d. Mean radius 1.8 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 10.3,
+        "e": 0.906,
+        "epochJD": 2451040.5,
+        "i": 162.0,
+        "kind": "osculating",
+        "ma": 4.98,
+        "om": 235.0,
+        "w": 173.0
+      },
+      "gravity": null,
+      "id": "55p-tempel-tuttle",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "55P/Tempel–Tuttle",
+      "orbitalPeriodDays": 12100.0,
+      "parentId": "sun",
+      "radiusKm": 1.8,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "55p-tempel-tuttle",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "67P/Churyumov-Gerasimenko",
+        "67P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": 0.533,
+      "description": "67P/Churyumov–Gerasimenko — Jupiter-family Comet. Orbit: a=3.46 AU, e=0.641, i=7.04°, period 2350 d. Mean radius 1.7 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 3.46,
+        "e": 0.641,
+        "epochJD": 2457305.5,
+        "i": 7.04,
+        "kind": "osculating",
+        "ma": 8.86,
+        "om": 50.1,
+        "w": 12.8
+      },
+      "gravity": null,
+      "id": "67p-churyumov-gerasimenko",
+      "massKg": 9921639722517.717,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "67P/Churyumov–Gerasimenko",
+      "orbitalPeriodDays": 2350.0,
+      "parentId": "sun",
+      "radiusKm": 1.7,
+      "rings": null,
+      "rotationHours": 12.76129,
+      "rotationNote": "",
+      "texture": "67p-churyumov-gerasimenko",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "81P/Wild 2",
+        "81P"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "81P/Wild — Jupiter-family Comet. Orbit: a=3.45 AU, e=0.537, i=3.24°, period 2340 d. Mean radius 2 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 3.45,
+        "e": 0.537,
+        "epochJD": 2458808.5,
+        "i": 3.24,
+        "kind": "osculating",
+        "ma": 188.0,
+        "om": 136.0,
+        "w": 41.7
+      },
+      "gravity": null,
+      "id": "81p-wild",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "81P/Wild",
+      "orbitalPeriodDays": 2340.0,
+      "parentId": "sun",
+      "radiusKm": 2.0,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "81p-wild",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
+        "1862",
+        "1862 Apollo (1932 HA)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "1862 Apollo — Apollo. Orbit: a=1.47 AU, e=0.56, i=6.35°, period 651 d. Mean radius 0.75 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 1.47,
+        "e": 0.56,
+        "epochJD": 2461200.5,
+        "i": 6.35,
+        "kind": "osculating",
+        "ma": 224.0,
+        "om": 35.5,
+        "w": 286.0
+      },
+      "gravity": null,
+      "id": "apollo",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "1862 Apollo",
+      "orbitalPeriodDays": 651.0,
+      "parentId": "sun",
+      "radiusKm": 0.75,
+      "rings": null,
+      "rotationHours": 3.065,
+      "rotationNote": "",
+      "texture": "apollo",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "99942",
+        "99942 Apophis (2004 MN4)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "99942 Apophis — Aten. Orbit: a=0.922 AU, e=0.191, i=3.34°, period 324 d. Mean radius 0.17 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 0.922,
+        "e": 0.191,
+        "epochJD": 2461200.5,
+        "i": 3.34,
+        "kind": "osculating",
+        "ma": 175.0,
+        "om": 204.0,
+        "w": 127.0
+      },
+      "gravity": null,
+      "id": "apophis",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "99942 Apophis",
+      "orbitalPeriodDays": 324.0,
+      "parentId": "sun",
+      "radiusKm": 0.17,
+      "rings": null,
+      "rotationHours": 30.56,
+      "rotationNote": "",
+      "texture": "apophis",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "2062",
+        "2062 Aten (1976 AA)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "2062 Aten — Aten. Orbit: a=0.967 AU, e=0.183, i=18.9°, period 347 d. Mean radius 0.55 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 0.967,
+        "e": 0.183,
+        "epochJD": 2461200.5,
+        "i": 18.9,
+        "kind": "osculating",
+        "ma": 240.0,
+        "om": 109.0,
+        "w": 148.0
+      },
+      "gravity": null,
+      "id": "aten",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "2062 Aten",
+      "orbitalPeriodDays": 347.0,
+      "parentId": "sun",
+      "radiusKm": 0.55,
+      "rings": null,
+      "rotationHours": 42.15,
+      "rotationNote": "",
+      "texture": "aten",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "101955 Bennu (1999 RQ36)",
+        "101955"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": 1.194,
+      "description": "101955 Bennu — Apollo. Orbit: a=1.13 AU, e=0.204, i=6.03°, period 437 d. Mean radius 0.24 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 1.13,
+        "e": 0.204,
+        "epochJD": 2455562.5,
+        "i": 6.03,
+        "kind": "osculating",
+        "ma": 102.0,
+        "om": 2.06,
+        "w": 66.2
+      },
+      "gravity": null,
+      "id": "bennu",
+      "massKg": 73272103441.55943,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "101955 Bennu",
+      "orbitalPeriodDays": 437.0,
+      "parentId": "sun",
+      "radiusKm": 0.24,
+      "rings": null,
+      "rotationHours": 4.296061,
+      "rotationNote": "",
+      "texture": "bennu",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
         "1 ceres",
         "dwarf planet ceres"
       ],
@@ -2190,6 +3189,160 @@
       "rotationNote": "9.07 h",
       "texture": "ceres",
       "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "203753",
+        "203753 (2002 RY117)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "3753 Cruithne — Main-belt Asteroid. Orbit: a=3.04 AU, e=0.162, i=8.84°, period 1940 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 3.04,
+        "e": 0.162,
+        "epochJD": 2461200.5,
+        "i": 8.84,
+        "kind": "osculating",
+        "ma": 159.0,
+        "om": 219.0,
+        "w": 151.0
+      },
+      "gravity": null,
+      "id": "cruithne",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "3753 Cruithne",
+      "orbitalPeriodDays": 1940.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "cruithne",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "265803 (2005 XE5)",
+        "265803"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "65803 Didymos — Main-belt Asteroid. Orbit: a=2.71 AU, e=0.18, i=6.01°, period 1630 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 2.71,
+        "e": 0.18,
+        "epochJD": 2461200.5,
+        "i": 6.01,
+        "kind": "osculating",
+        "ma": 259.0,
+        "om": 129.0,
+        "w": 244.0
+      },
+      "gravity": null,
+      "id": "didymos",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "65803 Didymos",
+      "orbitalPeriodDays": 1630.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "didymos",
+      "type": "Asteroid"
     },
     {
       "aliases": [
@@ -2484,6 +3637,237 @@
     },
     {
       "aliases": [
+        "433 Eros (A898 PA)",
+        "433"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": 2.67,
+      "description": "433 Eros — Amor. Orbit: a=1.46 AU, e=0.223, i=10.8°, period 643 d. Mean radius 8.42 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 1.46,
+        "e": 0.223,
+        "epochJD": 2461200.5,
+        "i": 10.8,
+        "kind": "osculating",
+        "ma": 62.5,
+        "om": 304.0,
+        "w": 179.0
+      },
+      "gravity": null,
+      "id": "eros",
+      "massKg": 6686843564119084.0,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "433 Eros",
+      "orbitalPeriodDays": 643.0,
+      "parentId": "sun",
+      "radiusKm": 8.42,
+      "rings": null,
+      "rotationHours": 5.27,
+      "rotationNote": "",
+      "texture": "eros",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "225088",
+        "225088 Gonggong (2007 OR10)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "225088 Gonggong — TransNeptunian Object. Orbit: a=66.9 AU, e=0.504, i=30.9°, period 2e+05 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 66.9,
+        "e": 0.504,
+        "epochJD": 2461200.5,
+        "i": 30.9,
+        "kind": "osculating",
+        "ma": 112.0,
+        "om": 337.0,
+        "w": 207.0
+      },
+      "gravity": null,
+      "id": "gonggong",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "225088 Gonggong",
+      "orbitalPeriodDays": 200000.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": 22.4,
+      "rotationNote": "",
+      "texture": "gonggong",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "C/1995 O1 (Hale-Bopp)",
+        "1995 O1"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.15,
+            "count": 18,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.55
+        },
+        "palette": [
+          [
+            0,
+            [
+              146,
+              168,
+              190
+            ]
+          ],
+          [
+            0.5,
+            [
+              202,
+              220,
+              236
+            ]
+          ],
+          [
+            1,
+            [
+              238,
+              246,
+              252
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd8f0",
+      "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit).",
+      "density": null,
+      "description": "C/1995 O1 (Hale–Bopp) — Comet. Orbit: a=177 AU, e=0.995, i=89.3°, period 8.63e+05 d. Mean radius 30 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+      "elements": {
+        "a": 177.0,
+        "e": 0.995,
+        "epochJD": 2459837.5,
+        "i": 89.3,
+        "kind": "osculating",
+        "ma": 3.88,
+        "om": 283.0,
+        "w": 130.0
+      },
+      "gravity": null,
+      "id": "hale-bopp",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "C/1995 O1 (Hale–Bopp)",
+      "orbitalPeriodDays": 863000.0,
+      "parentId": "sun",
+      "radiusKm": 30.0,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "hale-bopp",
+      "type": "Comet"
+    },
+    {
+      "aliases": [
         "haumea dwarf",
         "2003 el61"
       ],
@@ -2567,6 +3951,237 @@
       "rotationNote": "3.92 h — one of the fastest spins known",
       "texture": "rock",
       "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "10 Hygiea (A849 GA)",
+        "10"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": 2.968,
+      "description": "10 Hygiea — Main-belt Asteroid. Orbit: a=3.15 AU, e=0.107, i=3.83°, period 2040 d. Mean radius 203.56 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 3.15,
+        "e": 0.107,
+        "epochJD": 2461200.5,
+        "i": 3.83,
+        "kind": "osculating",
+        "ma": 252.0,
+        "om": 283.0,
+        "w": 312.0
+      },
+      "gravity": null,
+      "id": "hygiea",
+      "massKg": 1.048799125001873e+20,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "10 Hygiea",
+      "orbitalPeriodDays": 2040.0,
+      "parentId": "sun",
+      "radiusKm": 203.56,
+      "rings": null,
+      "rotationHours": 13.828,
+      "rotationNote": "",
+      "texture": "hygiea",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "225143 (2008 FW123)",
+        "225143"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "25143 Itokawa — Main-belt Asteroid. Orbit: a=2.3 AU, e=0.0758, i=7.07°, period 1280 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 2.3,
+        "e": 0.0758,
+        "epochJD": 2461200.5,
+        "i": 7.07,
+        "kind": "osculating",
+        "ma": 216.0,
+        "om": 183.0,
+        "w": 243.0
+      },
+      "gravity": null,
+      "id": "itokawa",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "25143 Itokawa",
+      "orbitalPeriodDays": 1280.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "itokawa",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "28978 Ixion (2001 KX76)",
+        "28978"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "28978 Ixion — TransNeptunian Object. Orbit: a=39.3 AU, e=0.244, i=19.7°, period 9.01e+04 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 39.3,
+        "e": 0.244,
+        "epochJD": 2461200.5,
+        "i": 19.7,
+        "kind": "osculating",
+        "ma": 295.0,
+        "om": 71.1,
+        "w": 301.0
+      },
+      "gravity": null,
+      "id": "ixion",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "28978 Ixion",
+      "orbitalPeriodDays": 90100.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ixion",
+      "type": "Asteroid"
     },
     {
       "aliases": [
@@ -12924,6 +14539,314 @@
     },
     {
       "aliases": [
+        "4660 Nereus (1982 DB)",
+        "4660"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "4660 Nereus — Apollo. Orbit: a=1.49 AU, e=0.359, i=1.45°, period 661 d. Mean radius 0.17 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 1.49,
+        "e": 0.359,
+        "epochJD": 2461200.5,
+        "i": 1.45,
+        "kind": "osculating",
+        "ma": 159.0,
+        "om": 313.0,
+        "w": 160.0
+      },
+      "gravity": null,
+      "id": "nereus",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "4660 Nereus",
+      "orbitalPeriodDays": 661.0,
+      "parentId": "sun",
+      "radiusKm": 0.17,
+      "rings": null,
+      "rotationHours": 15.1749,
+      "rotationNote": "",
+      "texture": "nereus",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "90482",
+        "90482 Orcus (2004 DW)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "90482 Orcus — TransNeptunian Object. Orbit: a=39.4 AU, e=0.221, i=20.6°, period 9.03e+04 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 39.4,
+        "e": 0.221,
+        "epochJD": 2461200.5,
+        "i": 20.6,
+        "kind": "osculating",
+        "ma": 189.0,
+        "om": 268.0,
+        "w": 73.6
+      },
+      "gravity": null,
+      "id": "orcus",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "90482 Orcus",
+      "orbitalPeriodDays": 90300.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": 13.188,
+      "rotationNote": "",
+      "texture": "orcus",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "2 Pallas (A802 FA)",
+        "2"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": 2.89,
+      "description": "2 Pallas — Main-belt Asteroid. Orbit: a=2.77 AU, e=0.231, i=34.9°, period 1680 d. Mean radius 256.5 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 2.77,
+        "e": 0.231,
+        "epochJD": 2461200.5,
+        "i": 34.9,
+        "kind": "osculating",
+        "ma": 254.0,
+        "om": 173.0,
+        "w": 311.0
+      },
+      "gravity": null,
+      "id": "pallas",
+      "massKg": 2.042161724825075e+20,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "2 Pallas",
+      "orbitalPeriodDays": 1680.0,
+      "parentId": "sun",
+      "radiusKm": 256.5,
+      "rings": null,
+      "rotationHours": 7.8132214,
+      "rotationNote": "",
+      "texture": "pallas",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "3200 Phaethon (1983 TB)",
+        "3200"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "3200 Phaethon — Apollo. Orbit: a=1.27 AU, e=0.89, i=22.3°, period 524 d. Mean radius 3.12 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 1.27,
+        "e": 0.89,
+        "epochJD": 2461200.5,
+        "i": 22.3,
+        "kind": "osculating",
+        "ma": 301.0,
+        "om": 265.0,
+        "w": 322.0
+      },
+      "gravity": null,
+      "id": "phaethon",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "3200 Phaethon",
+      "orbitalPeriodDays": 524.0,
+      "parentId": "sun",
+      "radiusKm": 3.12,
+      "rings": null,
+      "rotationHours": 3.604,
+      "rotationNote": "",
+      "texture": "phaethon",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
         "charon pluto moon"
       ],
       "appearance": {
@@ -13102,6 +15025,237 @@
       "rotationNote": "6.39 d — retrograde, tidally locked with Charon",
       "texture": "pluto",
       "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "50000",
+        "50000 Quaoar (2002 LM60)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "50000 Quaoar — TransNeptunian Object. Orbit: a=43.2 AU, e=0.0352, i=7.99°, period 1.04e+05 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 43.2,
+        "e": 0.0352,
+        "epochJD": 2461200.5,
+        "i": 7.99,
+        "kind": "osculating",
+        "ma": 293.0,
+        "om": 189.0,
+        "w": 163.0
+      },
+      "gravity": null,
+      "id": "quaoar",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "50000 Quaoar",
+      "orbitalPeriodDays": 104000.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": 8.84,
+      "rotationNote": "",
+      "texture": "quaoar",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "162173 Ryugu (1999 JU3)",
+        "162173"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": 1.19,
+      "description": "162173 Ryugu — Apollo. Orbit: a=1.19 AU, e=0.191, i=5.87°, period 475 d. Mean radius 0.45 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 1.19,
+        "e": 0.191,
+        "epochJD": 2461200.5,
+        "i": 5.87,
+        "kind": "osculating",
+        "ma": 62.3,
+        "om": 251.0,
+        "w": 212.0
+      },
+      "gravity": null,
+      "id": "ryugu",
+      "massKg": 449485339286.5169,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "162173 Ryugu",
+      "orbitalPeriodDays": 475.0,
+      "parentId": "sun",
+      "radiusKm": 0.45,
+      "rings": null,
+      "rotationHours": 7.63262,
+      "rotationNote": "",
+      "texture": "ryugu",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "120347",
+        "120347 Salacia (2004 SB60)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "120347 Salacia — TransNeptunian Object. Orbit: a=42.1 AU, e=0.105, i=23.9°, period 9.96e+04 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 42.1,
+        "e": 0.105,
+        "epochJD": 2461200.5,
+        "i": 23.9,
+        "kind": "osculating",
+        "ma": 135.0,
+        "om": 280.0,
+        "w": 309.0
+      },
+      "gravity": null,
+      "id": "salacia",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "120347 Salacia",
+      "orbitalPeriodDays": 99600.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": 6.09,
+      "rotationNote": "",
+      "texture": "salacia",
+      "type": "Asteroid"
     },
     {
       "aliases": [
@@ -34847,6 +37001,83 @@
     },
     {
       "aliases": [
+        "90377 Sedna (2003 VB12)",
+        "90377"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "90377 Sedna — TransNeptunian Object. Orbit: a=544 AU, e=0.86, i=11.9°, period 4.63e+06 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 544.0,
+        "e": 0.86,
+        "epochJD": 2461200.5,
+        "i": 11.9,
+        "kind": "osculating",
+        "ma": 359.0,
+        "om": 145.0,
+        "w": 311.0
+      },
+      "gravity": null,
+      "id": "sedna",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "90377 Sedna",
+      "orbitalPeriodDays": 4630000.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": 10.273,
+      "rotationNote": "",
+      "texture": "sedna",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
         "sol",
         "solar",
         "star"
@@ -34876,6 +37107,83 @@
       "rotationNote": "25.38 d sidereal (equator)",
       "texture": "sun",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "4179 Toutatis (1989 AC)",
+        "4179"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": null,
+      "description": "4179 Toutatis — Apollo. Orbit: a=2.54 AU, e=0.625, i=0.448°, period 1480 d. Mean radius 2.7 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 2.54,
+        "e": 0.625,
+        "epochJD": 2461200.5,
+        "i": 0.448,
+        "kind": "osculating",
+        "ma": 126.0,
+        "om": 125.0,
+        "w": 278.0
+      },
+      "gravity": null,
+      "id": "toutatis",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "4179 Toutatis",
+      "orbitalPeriodDays": 1480.0,
+      "parentId": "sun",
+      "radiusKm": 2.7,
+      "rings": null,
+      "rotationHours": 176.0,
+      "rotationNote": "",
+      "texture": "toutatis",
+      "type": "Asteroid"
     },
     {
       "aliases": [],
@@ -37098,6 +39406,160 @@
     },
     {
       "aliases": [
+        "174567",
+        "174567 Varda (2003 MW12)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "174567 Varda — TransNeptunian Object. Orbit: a=45.6 AU, e=0.142, i=21.5°, period 1.12e+05 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 45.6,
+        "e": 0.142,
+        "epochJD": 2461200.5,
+        "i": 21.5,
+        "kind": "osculating",
+        "ma": 277.0,
+        "om": 184.0,
+        "w": 185.0
+      },
+      "gravity": null,
+      "id": "varda",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "174567 Varda",
+      "orbitalPeriodDays": 112000.0,
+      "parentId": "sun",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": 5.91,
+      "rotationNote": "",
+      "texture": "varda",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
+        "20000 Varuna (2000 WR106)",
+        "20000"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              134,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              186,
+              176,
+              162
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0a090",
+      "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured.",
+      "density": null,
+      "description": "20000 Varuna — TransNeptunian Object. Orbit: a=43.2 AU, e=0.0516, i=17.1°, period 1.04e+05 d. Mean radius 450 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 43.2,
+        "e": 0.0516,
+        "epochJD": 2461200.5,
+        "i": 17.1,
+        "kind": "osculating",
+        "ma": 116.0,
+        "om": 97.2,
+        "w": 273.0
+      },
+      "gravity": null,
+      "id": "varuna",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "20000 Varuna",
+      "orbitalPeriodDays": 104000.0,
+      "parentId": "sun",
+      "radiusKm": 450.0,
+      "rings": null,
+      "rotationHours": 6.3436,
+      "rotationNote": "",
+      "texture": "varuna",
+      "type": "Asteroid"
+    },
+    {
+      "aliases": [
         "venus planet"
       ],
       "appearance": {
@@ -37181,6 +39643,83 @@
       "rotationNote": "243.02 d — retrograde (solar day 117 d)",
       "texture": "venus",
       "type": "Planet"
+    },
+    {
+      "aliases": [
+        "4",
+        "4 Vesta (A807 FA)"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 90,
+            "maxR": 6
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.03,
+          "roughness": 0.85
+        },
+        "palette": [
+          [
+            0,
+            [
+              84,
+              76,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              126,
+              116,
+              104
+            ]
+          ],
+          [
+            1,
+            [
+              164,
+              154,
+              140
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a89880",
+      "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue).",
+      "density": 3.46,
+      "description": "4 Vesta — Main-belt Asteroid. Orbit: a=2.36 AU, e=0.0902, i=7.14°, period 1330 d. Mean radius 261.38 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+      "elements": {
+        "a": 2.36,
+        "e": 0.0902,
+        "epochJD": 2461200.5,
+        "i": 7.14,
+        "kind": "osculating",
+        "ma": 81.2,
+        "om": 104.0,
+        "w": 151.0
+      },
+      "gravity": null,
+      "id": "vesta",
+      "massKg": 2.590276793071933e+20,
+      "meanTemp": "",
+      "modelKind": "osculating",
+      "moons": "",
+      "name": "4 Vesta",
+      "orbitalPeriodDays": 1330.0,
+      "parentId": "sun",
+      "radiusKm": 261.38,
+      "rings": null,
+      "rotationHours": 5.3421276322,
+      "rotationNote": "",
+      "texture": "vesta",
+      "type": "Asteroid"
     },
     {
       "aliases": [

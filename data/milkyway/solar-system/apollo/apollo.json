@@ -1,0 +1,116 @@
+{
+ "observations": [
+  {
+   "id": "obs-apollo",
+   "source": "jpl-sbdb",
+   "sourceId": "1862",
+   "entityId": "apollo",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/apollo.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.47 AU, e=0.56, i=6.35 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 1.5 km (Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "apollo",
+  "name": "1862 Apollo",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "1862",
+   "1862 Apollo (1932 HA)"
+  ],
+  "color": "#a89880",
+  "texture": "apollo",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "1862 Apollo — Apollo. Orbit: a=1.47 AU, e=0.56, i=6.35°, period 651 d. Mean radius 0.75 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "apollo",
+   "quantity": "radius_km",
+   "value": 0.75,
+   "unit": "km",
+   "sourceId": "obs-apollo"
+  },
+  {
+   "entityId": "apollo",
+   "quantity": "rotation_hours",
+   "value": 3.065,
+   "unit": "h",
+   "sourceId": "obs-apollo"
+  },
+  {
+   "entityId": "apollo",
+   "quantity": "orbital_period_days",
+   "value": 651.0,
+   "unit": "d",
+   "sourceId": "obs-apollo"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "apollo",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 1.47,
+    "e": 0.56,
+    "i": 6.35,
+    "om": 35.5,
+    "w": 286.0,
+    "ma": 224.0
+   },
+   "fittedFrom": [
+    "obs-apollo"
+   ]
+  }
+ ]
+}

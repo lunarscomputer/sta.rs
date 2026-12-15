@@ -343,9 +343,99 @@
       "parentId": "sirius-barycentre"
     },
     {
+      "id": "103p-hartley",
+      "kind": "comet",
+      "name": "103P/Hartley",
+      "parentId": "sun"
+    },
+    {
+      "id": "109p-swift-tuttle",
+      "kind": "comet",
+      "name": "109P/Swift–Tuttle",
+      "parentId": "sun"
+    },
+    {
+      "id": "12p-pons-brooks",
+      "kind": "comet",
+      "name": "12P/Pons–Brooks",
+      "parentId": "sun"
+    },
+    {
+      "id": "1p-halley",
+      "kind": "comet",
+      "name": "1P/Halley",
+      "parentId": "sun"
+    },
+    {
+      "id": "29p-schwassmann-wachmann",
+      "kind": "comet",
+      "name": "29P/Schwassmann–Wachmann",
+      "parentId": "sun"
+    },
+    {
+      "id": "2p-encke",
+      "kind": "comet",
+      "name": "2P/Encke",
+      "parentId": "sun"
+    },
+    {
+      "id": "55p-tempel-tuttle",
+      "kind": "comet",
+      "name": "55P/Tempel–Tuttle",
+      "parentId": "sun"
+    },
+    {
+      "id": "67p-churyumov-gerasimenko",
+      "kind": "comet",
+      "name": "67P/Churyumov–Gerasimenko",
+      "parentId": "sun"
+    },
+    {
+      "id": "81p-wild",
+      "kind": "comet",
+      "name": "81P/Wild",
+      "parentId": "sun"
+    },
+    {
+      "id": "apollo",
+      "kind": "asteroid",
+      "name": "1862 Apollo",
+      "parentId": "sun"
+    },
+    {
+      "id": "apophis",
+      "kind": "asteroid",
+      "name": "99942 Apophis",
+      "parentId": "sun"
+    },
+    {
+      "id": "aten",
+      "kind": "asteroid",
+      "name": "2062 Aten",
+      "parentId": "sun"
+    },
+    {
+      "id": "bennu",
+      "kind": "asteroid",
+      "name": "101955 Bennu",
+      "parentId": "sun"
+    },
+    {
       "id": "ceres",
       "kind": "dwarf_planet",
       "name": "Ceres",
+      "parentId": "sun"
+    },
+    {
+      "id": "cruithne",
+      "kind": "asteroid",
+      "name": "3753 Cruithne",
+      "parentId": "sun"
+    },
+    {
+      "id": "didymos",
+      "kind": "asteroid",
+      "name": "65803 Didymos",
       "parentId": "sun"
     },
     {
@@ -367,9 +457,45 @@
       "parentId": "sun"
     },
     {
+      "id": "eros",
+      "kind": "asteroid",
+      "name": "433 Eros",
+      "parentId": "sun"
+    },
+    {
+      "id": "gonggong",
+      "kind": "asteroid",
+      "name": "225088 Gonggong",
+      "parentId": "sun"
+    },
+    {
+      "id": "hale-bopp",
+      "kind": "comet",
+      "name": "C/1995 O1 (Hale–Bopp)",
+      "parentId": "sun"
+    },
+    {
       "id": "haumea",
       "kind": "dwarf_planet",
       "name": "Haumea",
+      "parentId": "sun"
+    },
+    {
+      "id": "hygiea",
+      "kind": "asteroid",
+      "name": "10 Hygiea",
+      "parentId": "sun"
+    },
+    {
+      "id": "itokawa",
+      "kind": "asteroid",
+      "name": "25143 Itokawa",
+      "parentId": "sun"
+    },
+    {
+      "id": "ixion",
+      "kind": "asteroid",
+      "name": "28978 Ixion",
       "parentId": "sun"
     },
     {
@@ -1201,6 +1327,30 @@
       "parentId": "sun"
     },
     {
+      "id": "nereus",
+      "kind": "asteroid",
+      "name": "4660 Nereus",
+      "parentId": "sun"
+    },
+    {
+      "id": "orcus",
+      "kind": "asteroid",
+      "name": "90482 Orcus",
+      "parentId": "sun"
+    },
+    {
+      "id": "pallas",
+      "kind": "asteroid",
+      "name": "2 Pallas",
+      "parentId": "sun"
+    },
+    {
+      "id": "phaethon",
+      "kind": "asteroid",
+      "name": "3200 Phaethon",
+      "parentId": "sun"
+    },
+    {
       "id": "charon",
       "kind": "moon",
       "name": "Charon",
@@ -1210,6 +1360,24 @@
       "id": "pluto",
       "kind": "dwarf_planet",
       "name": "Pluto",
+      "parentId": "sun"
+    },
+    {
+      "id": "quaoar",
+      "kind": "asteroid",
+      "name": "50000 Quaoar",
+      "parentId": "sun"
+    },
+    {
+      "id": "ryugu",
+      "kind": "asteroid",
+      "name": "162173 Ryugu",
+      "parentId": "sun"
+    },
+    {
+      "id": "salacia",
+      "kind": "asteroid",
+      "name": "120347 Salacia",
       "parentId": "sun"
     },
     {
@@ -2977,10 +3145,22 @@
       "parentId": "sun"
     },
     {
+      "id": "sedna",
+      "kind": "asteroid",
+      "name": "90377 Sedna",
+      "parentId": "sun"
+    },
+    {
       "id": "sun",
       "kind": "star",
       "name": "Sun",
       "parentId": null
+    },
+    {
+      "id": "toutatis",
+      "kind": "asteroid",
+      "name": "4179 Toutatis",
+      "parentId": "sun"
     },
     {
       "id": "ariel",
@@ -3163,9 +3343,27 @@
       "parentId": "sun"
     },
     {
+      "id": "varda",
+      "kind": "asteroid",
+      "name": "174567 Varda",
+      "parentId": "sun"
+    },
+    {
+      "id": "varuna",
+      "kind": "asteroid",
+      "name": "20000 Varuna",
+      "parentId": "sun"
+    },
+    {
       "id": "venus",
       "kind": "planet",
       "name": "Venus",
+      "parentId": "sun"
+    },
+    {
+      "id": "vesta",
+      "kind": "asteroid",
+      "name": "4 Vesta",
       "parentId": "sun"
     },
     {
@@ -4012,6 +4210,240 @@
       "timescale": "TT"
     },
     {
+      "entityId": "103p-hartley",
+      "epochJd": 2457152.5,
+      "fittedFrom": [
+        "obs-103p-hartley"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 3.48,
+        "e": 0.694,
+        "epochJD": 2457152.5,
+        "i": 13.6,
+        "ma": 252.0,
+        "om": 220.0,
+        "w": 181.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "109p-swift-tuttle",
+      "epochJd": 2450000.5,
+      "fittedFrom": [
+        "obs-109p-swift-tuttle"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 26.1,
+        "e": 0.963,
+        "epochJD": 2450000.5,
+        "i": 113.0,
+        "ma": 7.63,
+        "om": 139.0,
+        "w": 153.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "12p-pons-brooks",
+      "epochJd": 2460211.5,
+      "fittedFrom": [
+        "obs-12p-pons-brooks"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 17.2,
+        "e": 0.955,
+        "epochJD": 2460211.5,
+        "i": 74.2,
+        "ma": 357.0,
+        "om": 256.0,
+        "w": 199.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "1p-halley",
+      "epochJd": 2439875.5,
+      "fittedFrom": [
+        "obs-1p-halley"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 17.9,
+        "e": 0.968,
+        "epochJD": 2439875.5,
+        "i": 162.0,
+        "ma": 274.0,
+        "om": 59.1,
+        "w": 112.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "29p-schwassmann-wachmann",
+      "epochJd": 2459866.5,
+      "fittedFrom": [
+        "obs-29p-schwassmann-wachmann"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 6.05,
+        "e": 0.0448,
+        "epochJD": 2459866.5,
+        "i": 9.36,
+        "ma": 84.6,
+        "om": 312.0,
+        "w": 50.7
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "2p-encke",
+      "epochJd": 2460735.5,
+      "fittedFrom": [
+        "obs-2p-encke"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 2.22,
+        "e": 0.847,
+        "epochJD": 2460735.5,
+        "i": 11.3,
+        "ma": 148.0,
+        "om": 334.0,
+        "w": 187.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "55p-tempel-tuttle",
+      "epochJd": 2451040.5,
+      "fittedFrom": [
+        "obs-55p-tempel-tuttle"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 10.3,
+        "e": 0.906,
+        "epochJD": 2451040.5,
+        "i": 162.0,
+        "ma": 4.98,
+        "om": 235.0,
+        "w": 173.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "epochJd": 2457305.5,
+      "fittedFrom": [
+        "obs-67p-churyumov-gerasimenko"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 3.46,
+        "e": 0.641,
+        "epochJD": 2457305.5,
+        "i": 7.04,
+        "ma": 8.86,
+        "om": 50.1,
+        "w": 12.8
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "81p-wild",
+      "epochJd": 2458808.5,
+      "fittedFrom": [
+        "obs-81p-wild"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 3.45,
+        "e": 0.537,
+        "epochJD": 2458808.5,
+        "i": 3.24,
+        "ma": 188.0,
+        "om": 136.0,
+        "w": 41.7
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "apollo",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-apollo"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 1.47,
+        "e": 0.56,
+        "epochJD": 2461200.5,
+        "i": 6.35,
+        "ma": 224.0,
+        "om": 35.5,
+        "w": 286.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "apophis",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-apophis"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 0.922,
+        "e": 0.191,
+        "epochJD": 2461200.5,
+        "i": 3.34,
+        "ma": 175.0,
+        "om": 204.0,
+        "w": 127.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "aten",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-aten"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 0.967,
+        "e": 0.183,
+        "epochJD": 2461200.5,
+        "i": 18.9,
+        "ma": 240.0,
+        "om": 109.0,
+        "w": 148.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "bennu",
+      "epochJd": 2455562.5,
+      "fittedFrom": [
+        "obs-bennu"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 1.13,
+        "e": 0.204,
+        "epochJD": 2455562.5,
+        "i": 6.03,
+        "ma": 102.0,
+        "om": 2.06,
+        "w": 66.2
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "ceres",
       "epochJd": 2461200.5,
       "fittedFrom": [
@@ -4028,6 +4460,42 @@
         "w": 73.29421
       },
       "timescale": "TDB"
+    },
+    {
+      "entityId": "cruithne",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-cruithne"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 3.04,
+        "e": 0.162,
+        "epochJD": 2461200.5,
+        "i": 8.84,
+        "ma": 159.0,
+        "om": 219.0,
+        "w": 151.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "didymos",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-didymos"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 2.71,
+        "e": 0.18,
+        "epochJD": 2461200.5,
+        "i": 6.01,
+        "ma": 259.0,
+        "om": 129.0,
+        "w": 244.0
+      },
+      "timescale": "TT"
     },
     {
       "entityId": "earth",
@@ -4090,6 +4558,60 @@
       "timescale": "TDB"
     },
     {
+      "entityId": "eros",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-eros"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 1.46,
+        "e": 0.223,
+        "epochJD": 2461200.5,
+        "i": 10.8,
+        "ma": 62.5,
+        "om": 304.0,
+        "w": 179.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gonggong",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-gonggong"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 66.9,
+        "e": 0.504,
+        "epochJD": 2461200.5,
+        "i": 30.9,
+        "ma": 112.0,
+        "om": 337.0,
+        "w": 207.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hale-bopp",
+      "epochJd": 2459837.5,
+      "fittedFrom": [
+        "obs-hale-bopp"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 177.0,
+        "e": 0.995,
+        "epochJD": 2459837.5,
+        "i": 89.3,
+        "ma": 3.88,
+        "om": 283.0,
+        "w": 130.0
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "haumea",
       "epochJd": 2461200.5,
       "fittedFrom": [
@@ -4106,6 +4628,60 @@
         "w": 240.69055
       },
       "timescale": "TDB"
+    },
+    {
+      "entityId": "hygiea",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-hygiea"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 3.15,
+        "e": 0.107,
+        "epochJD": 2461200.5,
+        "i": 3.83,
+        "ma": 252.0,
+        "om": 283.0,
+        "w": 312.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "itokawa",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-itokawa"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 2.3,
+        "e": 0.0758,
+        "epochJD": 2461200.5,
+        "i": 7.07,
+        "ma": 216.0,
+        "om": 183.0,
+        "w": 243.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ixion",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-ixion"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 39.3,
+        "e": 0.244,
+        "epochJD": 2461200.5,
+        "i": 19.7,
+        "ma": 295.0,
+        "om": 71.1,
+        "w": 301.0
+      },
+      "timescale": "TT"
     },
     {
       "entityId": "jupiter",
@@ -6480,6 +7056,78 @@
       "timescale": "TT"
     },
     {
+      "entityId": "nereus",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-nereus"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 1.49,
+        "e": 0.359,
+        "epochJD": 2461200.5,
+        "i": 1.45,
+        "ma": 159.0,
+        "om": 313.0,
+        "w": 160.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "orcus",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-orcus"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 39.4,
+        "e": 0.221,
+        "epochJD": 2461200.5,
+        "i": 20.6,
+        "ma": 189.0,
+        "om": 268.0,
+        "w": 73.6
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pallas",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-pallas"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 2.77,
+        "e": 0.231,
+        "epochJD": 2461200.5,
+        "i": 34.9,
+        "ma": 254.0,
+        "om": 173.0,
+        "w": 311.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "phaethon",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-phaethon"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 1.27,
+        "e": 0.89,
+        "epochJD": 2461200.5,
+        "i": 22.3,
+        "ma": 301.0,
+        "om": 265.0,
+        "w": 322.0
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "charon",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -6517,6 +7165,60 @@
           "varpi": -0.04062942
         },
         "varpi": 224.06891629
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "quaoar",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-quaoar"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 43.2,
+        "e": 0.0352,
+        "epochJD": 2461200.5,
+        "i": 7.99,
+        "ma": 293.0,
+        "om": 189.0,
+        "w": 163.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ryugu",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-ryugu"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 1.19,
+        "e": 0.191,
+        "epochJD": 2461200.5,
+        "i": 5.87,
+        "ma": 62.3,
+        "om": 251.0,
+        "w": 212.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "salacia",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-salacia"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 42.1,
+        "e": 0.105,
+        "epochJD": 2461200.5,
+        "i": 23.9,
+        "ma": 135.0,
+        "om": 280.0,
+        "w": 309.0
       },
       "timescale": "TT"
     },
@@ -11503,6 +12205,24 @@
       "timescale": "TT"
     },
     {
+      "entityId": "sedna",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-sedna"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 544.0,
+        "e": 0.86,
+        "epochJD": 2461200.5,
+        "i": 11.9,
+        "ma": 359.0,
+        "om": 145.0,
+        "w": 311.0
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "sun",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -11510,6 +12230,24 @@
       ],
       "kind": "fixed",
       "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "toutatis",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-toutatis"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 2.54,
+        "e": 0.625,
+        "epochJD": 2461200.5,
+        "i": 0.448,
+        "ma": 126.0,
+        "om": 125.0,
+        "w": 278.0
+      },
       "timescale": "TT"
     },
     {
@@ -12031,6 +12769,42 @@
       "timescale": "TT"
     },
     {
+      "entityId": "varda",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-varda"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 45.6,
+        "e": 0.142,
+        "epochJD": 2461200.5,
+        "i": 21.5,
+        "ma": 277.0,
+        "om": 184.0,
+        "w": 185.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "varuna",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-varuna"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 43.2,
+        "e": 0.0516,
+        "epochJD": 2461200.5,
+        "i": 17.1,
+        "ma": 116.0,
+        "om": 97.2,
+        "w": 273.0
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "venus",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -12052,6 +12826,24 @@
           "varpi": 0.00268329
         },
         "varpi": 131.60246718
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "vesta",
+      "epochJd": 2461200.5,
+      "fittedFrom": [
+        "obs-vesta"
+      ],
+      "kind": "osculating",
+      "params": {
+        "a": 2.36,
+        "e": 0.0902,
+        "epochJD": 2461200.5,
+        "i": 7.14,
+        "ma": 81.2,
+        "om": 104.0,
+        "w": 151.0
       },
       "timescale": "TT"
     },
@@ -12851,6 +13643,149 @@
       "timescale": "TT"
     },
     {
+      "entityId": "103p-hartley",
+      "epochJd": 2457152.5,
+      "epochLabel": "JD 2.45715e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-103p-hartley",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/103p-hartley.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45715e+06 (a=3.48 AU, e=0.694, i=13.6 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 1.6 km (Lamy,P.L.,Toth,I.,Fernandez,Y.R.,Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "103P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "109p-swift-tuttle",
+      "epochJd": 2450000.5,
+      "epochLabel": "JD 2.45e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-109p-swift-tuttle",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/109p-swift-tuttle.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45e+06 (a=26.1 AU, e=0.963, i=113 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 26 km (Lamy,P.L.;Toth,I.;Fernandez,Y.R.;Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "109P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "12p-pons-brooks",
+      "epochJd": 2460211.5,
+      "epochLabel": "JD 2.46021e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-12p-pons-brooks",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/12p-pons-brooks.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.46021e+06 (a=17.2 AU, e=0.955, i=74.2 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "12P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "1p-halley",
+      "epochJd": 2439875.5,
+      "epochLabel": "JD 2.43988e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-1p-halley",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/1p-halley.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.43988e+06 (a=17.9 AU, e=0.968, i=162 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 11.0 km (Lamy,P.L.;Toth,I.;Fernandez,Y.R.;Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "1P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "29p-schwassmann-wachmann",
+      "epochJd": 2459866.5,
+      "epochLabel": "JD 2.45987e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-29p-schwassmann-wachmann",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/29p-schwassmann-wachmann.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45987e+06 (a=6.05 AU, e=0.0448, i=9.36 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 60.4 km (Schambeau, C. A.; Fernandez, Y. R.; Lisse, C. M.; Samarasinha, N.; Woodney, L. M. (2015), Icarus 260, pp. 60-72); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "29P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "2p-encke",
+      "epochJd": 2460735.5,
+      "epochLabel": "JD 2.46074e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-2p-encke",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/2p-encke.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.46074e+06 (a=2.22 AU, e=0.847, i=11.3 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 4.8 km (Lamy,P.L.;Toth,I.;Fernandez,Y.R.;Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "2P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "55p-tempel-tuttle",
+      "epochJd": 2451040.5,
+      "epochLabel": "JD 2.45104e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-55p-tempel-tuttle",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/55p-tempel-tuttle.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45104e+06 (a=10.3 AU, e=0.906, i=162 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 3.6 km (Lamy,P.L.,Toth,I.,Fernandez,Y.R.,Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "55P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "epochJd": 2457305.5,
+      "epochLabel": "JD 2.45731e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-67p-churyumov-gerasimenko",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/67p-churyumov-gerasimenko.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45731e+06 (a=3.46 AU, e=0.641, i=7.04 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 3.4 km (Sierks et al., Science 347, aaa1044 (2015)); radius is diameter/2. Mass from GM = 662.2e-9 km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "67P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "81p-wild",
+      "epochJd": 2458808.5,
+      "epochLabel": "JD 2.45881e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-81p-wild",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/81p-wild.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45881e+06 (a=3.45 AU, e=0.537, i=3.24 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 4.0 km (Lamy,P.L.,Toth,I.,Fernandez,Y.R.,Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "81P",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "apollo",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-apollo",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/apollo.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.47 AU, e=0.56, i=6.35 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 1.5 km (Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "1862",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "apophis",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-apophis",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/apophis.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=0.922 AU, e=0.191, i=3.34 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.34 km (Brozovic et al., Icarus 300, 115-128 (2018)); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "99942",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "aten",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-aten",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/aten.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=0.967 AU, e=0.183, i=18.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 1.1 km (Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "2062",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "bennu",
+      "epochJd": 2455562.5,
+      "epochLabel": "JD 2.45556e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-bennu",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/bennu.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45556e+06 (a=1.13 AU, e=0.204, i=6.03 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.48444 km (Daly, M.G., et al., Sci. Adv. 6, eabd3649 (2020)); radius is diameter/2. Mass from GM = 4.8904e-9 km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "101955",
+      "timescale": "TT"
+    },
+    {
       "entityId": "ceres",
       "epochJd": 2461200.5,
       "epochLabel": "JD 2461200.5",
@@ -12860,6 +13795,28 @@
       "source": "jpl-sbdb",
       "sourceId": "2000001",
       "timescale": "TDB"
+    },
+    {
+      "entityId": "cruithne",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-cruithne",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/cruithne.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=3.04 AU, e=0.162, i=8.84 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "203753",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "didymos",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-didymos",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/didymos.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.71 AU, e=0.18, i=6.01 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "265803",
+      "timescale": "TT"
     },
     {
       "entityId": "earth",
@@ -12895,6 +13852,39 @@
       "timescale": "TDB"
     },
     {
+      "entityId": "eros",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-eros",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/eros.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.46 AU, e=0.223, i=10.8 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 16.84 km (Yeomans et al. (2000) Science v.289,pp.2085-2088); radius is diameter/2. Mass from GM = 4.463e-04 km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "433",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gonggong",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-gonggong",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/gonggong.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=66.9 AU, e=0.504, i=30.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "225088",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hale-bopp",
+      "epochJd": 2459837.5,
+      "epochLabel": "JD 2.45984e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-hale-bopp",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/hale-bopp.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45984e+06 (a=177 AU, e=0.995, i=89.3 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 60 km (Fernandez (2002) Earth, Moon and Planets 89:3-25); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "1995 O1",
+      "timescale": "TT"
+    },
+    {
       "entityId": "haumea",
       "epochJd": 2461200.5,
       "epochLabel": "JD 2461200.5",
@@ -12904,6 +13894,39 @@
       "source": "jpl-sbdb",
       "sourceId": "136108",
       "timescale": "TDB"
+    },
+    {
+      "entityId": "hygiea",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-hygiea",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/hygiea.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=3.15 AU, e=0.107, i=3.83 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 407.12 km (IRAS-A-FPA-3-RDR-IMPS-V6.0); radius is diameter/2. Mass from GM = 7. km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "10",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "itokawa",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-itokawa",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/itokawa.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.3 AU, e=0.0758, i=7.07 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "225143",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ixion",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-ixion",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/ixion.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=39.3 AU, e=0.244, i=19.7 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "28978",
+      "timescale": "TT"
     },
     {
       "entityId": "jupiter",
@@ -15502,6 +16525,50 @@
       "timescale": "TT"
     },
     {
+      "entityId": "nereus",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-nereus",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/nereus.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.49 AU, e=0.359, i=1.45 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.33 km (Delbo et al. (2003). Icarus, v. 166, pp. 116-130); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "4660",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "orcus",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-orcus",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/orcus.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=39.4 AU, e=0.221, i=20.6 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "90482",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pallas",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-pallas",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/pallas.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.77 AU, e=0.231, i=34.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 513 km (Marsset et al., Nature Astronomy 4, 569-576 (2020)); radius is diameter/2. Mass from GM = 13.63 km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "phaethon",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-phaethon",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/phaethon.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.27 AU, e=0.89, i=22.3 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 6.25 km (Taylor et al, \"Arecibo Radar Observations of near-Earth asteroid (3200) Phaethon during the 2017 apparition\", Planetary and Space Science. 10.1016/j.pss.2019.01.009); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "3200",
+      "timescale": "TT"
+    },
+    {
       "entityId": "charon",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -15521,6 +16588,39 @@
       "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
       "source": "jpl-keplerian-table1",
       "sourceId": "pluto",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "quaoar",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-quaoar",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/quaoar.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=43.2 AU, e=0.0352, i=7.99 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "50000",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ryugu",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-ryugu",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/ryugu.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.19 AU, e=0.191, i=5.87 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.896 km (Watanabe, S.; Hirabayashi, M.; Hirata, N.; Hirata, Na.; et al. (2019) Science 364, 267-272.); radius is diameter/2. Mass from GM = 3.00e-8 km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "162173",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "salacia",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-salacia",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/salacia.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=42.1 AU, e=0.105, i=23.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "120347",
       "timescale": "TT"
     },
     {
@@ -21607,6 +22707,17 @@
       "timescale": "TT"
     },
     {
+      "entityId": "sedna",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-sedna",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/sedna.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=544 AU, e=0.86, i=11.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "90377",
+      "timescale": "TT"
+    },
+    {
       "entityId": "sun",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -21615,6 +22726,17 @@
       "note": "IAU nominal solar radius; constants from NASA NSSDC.",
       "source": "iau-nominal",
       "sourceId": "sun",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "toutatis",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-toutatis",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/toutatis.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.54 AU, e=0.625, i=0.448 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 5.4 km (Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "4179",
       "timescale": "TT"
     },
     {
@@ -22212,6 +23334,28 @@
       "timescale": "TT"
     },
     {
+      "entityId": "varda",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-varda",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/varda.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=45.6 AU, e=0.142, i=21.5 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled.",
+      "source": "jpl-sbdb",
+      "sourceId": "174567",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "varuna",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-varuna",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/varuna.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=43.2 AU, e=0.0516, i=17.1 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 900 km (Earth, Moon, and Planets, v. 89, Issue 1, p. 117-134 (2002)); radius is diameter/2.",
+      "source": "jpl-sbdb",
+      "sourceId": "20000",
+      "timescale": "TT"
+    },
+    {
       "entityId": "venus",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -22220,6 +23364,17 @@
       "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
       "source": "jpl-keplerian-table1",
       "sourceId": "venus",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "vesta",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2.4612e+06",
+      "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+      "id": "obs-vesta",
+      "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/vesta.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.36 AU, e=0.0902, i=7.14 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 522.77 km (Park, R.S. et al. 2025, Nat Astron, DOI: 10.1038/s41550-025-02533-7); radius is diameter/2. Mass from GM = 17.2882844 km^3/s^2.",
+      "source": "jpl-sbdb",
+      "sourceId": "4",
       "timescale": "TT"
     },
     {
@@ -23138,6 +24293,258 @@
       "value": 25200
     },
     {
+      "entityId": "103p-hartley",
+      "quantity": "radius_km",
+      "sourceId": "obs-103p-hartley",
+      "unit": "km",
+      "value": 0.8
+    },
+    {
+      "entityId": "103p-hartley",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-103p-hartley",
+      "unit": "h",
+      "value": 18.1
+    },
+    {
+      "entityId": "103p-hartley",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-103p-hartley",
+      "unit": "d",
+      "value": 2370.0
+    },
+    {
+      "entityId": "109p-swift-tuttle",
+      "quantity": "radius_km",
+      "sourceId": "obs-109p-swift-tuttle",
+      "unit": "km",
+      "value": 13.0
+    },
+    {
+      "entityId": "109p-swift-tuttle",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-109p-swift-tuttle",
+      "unit": "d",
+      "value": 48700.0
+    },
+    {
+      "entityId": "12p-pons-brooks",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-12p-pons-brooks",
+      "unit": "d",
+      "value": 26000.0
+    },
+    {
+      "entityId": "1p-halley",
+      "quantity": "radius_km",
+      "sourceId": "obs-1p-halley",
+      "unit": "km",
+      "value": 5.5
+    },
+    {
+      "entityId": "1p-halley",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-1p-halley",
+      "unit": "d",
+      "value": 27700.0
+    },
+    {
+      "entityId": "29p-schwassmann-wachmann",
+      "quantity": "radius_km",
+      "sourceId": "obs-29p-schwassmann-wachmann",
+      "unit": "km",
+      "value": 30.2
+    },
+    {
+      "entityId": "29p-schwassmann-wachmann",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-29p-schwassmann-wachmann",
+      "unit": "d",
+      "value": 5430.0
+    },
+    {
+      "entityId": "2p-encke",
+      "quantity": "radius_km",
+      "sourceId": "obs-2p-encke",
+      "unit": "km",
+      "value": 2.4
+    },
+    {
+      "entityId": "2p-encke",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-2p-encke",
+      "unit": "h",
+      "value": 11.083
+    },
+    {
+      "entityId": "2p-encke",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-2p-encke",
+      "unit": "d",
+      "value": 1210.0
+    },
+    {
+      "entityId": "55p-tempel-tuttle",
+      "quantity": "radius_km",
+      "sourceId": "obs-55p-tempel-tuttle",
+      "unit": "km",
+      "value": 1.8
+    },
+    {
+      "entityId": "55p-tempel-tuttle",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-55p-tempel-tuttle",
+      "unit": "d",
+      "value": 12100.0
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "quantity": "radius_km",
+      "sourceId": "obs-67p-churyumov-gerasimenko",
+      "unit": "km",
+      "value": 1.7
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "quantity": "mass_kg",
+      "sourceId": "obs-67p-churyumov-gerasimenko",
+      "unit": "kg",
+      "value": 9921639722517.717
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-67p-churyumov-gerasimenko",
+      "unit": "g/cm3",
+      "value": 0.533
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-67p-churyumov-gerasimenko",
+      "unit": "h",
+      "value": 12.76129
+    },
+    {
+      "entityId": "67p-churyumov-gerasimenko",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-67p-churyumov-gerasimenko",
+      "unit": "d",
+      "value": 2350.0
+    },
+    {
+      "entityId": "81p-wild",
+      "quantity": "radius_km",
+      "sourceId": "obs-81p-wild",
+      "unit": "km",
+      "value": 2.0
+    },
+    {
+      "entityId": "81p-wild",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-81p-wild",
+      "unit": "d",
+      "value": 2340.0
+    },
+    {
+      "entityId": "apollo",
+      "quantity": "radius_km",
+      "sourceId": "obs-apollo",
+      "unit": "km",
+      "value": 0.75
+    },
+    {
+      "entityId": "apollo",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-apollo",
+      "unit": "h",
+      "value": 3.065
+    },
+    {
+      "entityId": "apollo",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-apollo",
+      "unit": "d",
+      "value": 651.0
+    },
+    {
+      "entityId": "apophis",
+      "quantity": "radius_km",
+      "sourceId": "obs-apophis",
+      "unit": "km",
+      "value": 0.17
+    },
+    {
+      "entityId": "apophis",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-apophis",
+      "unit": "h",
+      "value": 30.56
+    },
+    {
+      "entityId": "apophis",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-apophis",
+      "unit": "d",
+      "value": 324.0
+    },
+    {
+      "entityId": "aten",
+      "quantity": "radius_km",
+      "sourceId": "obs-aten",
+      "unit": "km",
+      "value": 0.55
+    },
+    {
+      "entityId": "aten",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-aten",
+      "unit": "h",
+      "value": 42.15
+    },
+    {
+      "entityId": "aten",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-aten",
+      "unit": "d",
+      "value": 347.0
+    },
+    {
+      "entityId": "bennu",
+      "quantity": "radius_km",
+      "sourceId": "obs-bennu",
+      "unit": "km",
+      "value": 0.24
+    },
+    {
+      "entityId": "bennu",
+      "quantity": "mass_kg",
+      "sourceId": "obs-bennu",
+      "unit": "kg",
+      "value": 73272103441.55943
+    },
+    {
+      "entityId": "bennu",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-bennu",
+      "unit": "g/cm3",
+      "value": 1.194
+    },
+    {
+      "entityId": "bennu",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-bennu",
+      "unit": "h",
+      "value": 4.296061
+    },
+    {
+      "entityId": "bennu",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-bennu",
+      "unit": "d",
+      "value": 437.0
+    },
+    {
       "entityId": "ceres",
       "quantity": "radius_km",
       "sourceId": "obs-ceres",
@@ -23206,6 +24613,20 @@
       "sourceId": "obs-ceres",
       "unit": "text",
       "value": "0"
+    },
+    {
+      "entityId": "cruithne",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-cruithne",
+      "unit": "d",
+      "value": 1940.0
+    },
+    {
+      "entityId": "didymos",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-didymos",
+      "unit": "d",
+      "value": 1630.0
     },
     {
       "entityId": "earth",
@@ -23418,6 +24839,69 @@
       "value": "1 (Dysnomia)"
     },
     {
+      "entityId": "eros",
+      "quantity": "radius_km",
+      "sourceId": "obs-eros",
+      "unit": "km",
+      "value": 8.42
+    },
+    {
+      "entityId": "eros",
+      "quantity": "mass_kg",
+      "sourceId": "obs-eros",
+      "unit": "kg",
+      "value": 6686843564119084.0
+    },
+    {
+      "entityId": "eros",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-eros",
+      "unit": "g/cm3",
+      "value": 2.67
+    },
+    {
+      "entityId": "eros",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-eros",
+      "unit": "h",
+      "value": 5.27
+    },
+    {
+      "entityId": "eros",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-eros",
+      "unit": "d",
+      "value": 643.0
+    },
+    {
+      "entityId": "gonggong",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-gonggong",
+      "unit": "h",
+      "value": 22.4
+    },
+    {
+      "entityId": "gonggong",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-gonggong",
+      "unit": "d",
+      "value": 200000.0
+    },
+    {
+      "entityId": "hale-bopp",
+      "quantity": "radius_km",
+      "sourceId": "obs-hale-bopp",
+      "unit": "km",
+      "value": 30.0
+    },
+    {
+      "entityId": "hale-bopp",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-hale-bopp",
+      "unit": "d",
+      "value": 863000.0
+    },
+    {
       "entityId": "haumea",
       "quantity": "radius_km",
       "sourceId": "obs-haumea",
@@ -23486,6 +24970,55 @@
       "sourceId": "obs-haumea",
       "unit": "text",
       "value": "2 (Hiʻiaka, Namaka)"
+    },
+    {
+      "entityId": "hygiea",
+      "quantity": "radius_km",
+      "sourceId": "obs-hygiea",
+      "unit": "km",
+      "value": 203.56
+    },
+    {
+      "entityId": "hygiea",
+      "quantity": "mass_kg",
+      "sourceId": "obs-hygiea",
+      "unit": "kg",
+      "value": 1.048799125001873e+20
+    },
+    {
+      "entityId": "hygiea",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-hygiea",
+      "unit": "g/cm3",
+      "value": 2.968
+    },
+    {
+      "entityId": "hygiea",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-hygiea",
+      "unit": "h",
+      "value": 13.828
+    },
+    {
+      "entityId": "hygiea",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-hygiea",
+      "unit": "d",
+      "value": 2040.0
+    },
+    {
+      "entityId": "itokawa",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-itokawa",
+      "unit": "d",
+      "value": 1280.0
+    },
+    {
+      "entityId": "ixion",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-ixion",
+      "unit": "d",
+      "value": 90100.0
     },
     {
       "entityId": "jupiter",
@@ -28745,6 +30278,97 @@
       "value": "16 recognised"
     },
     {
+      "entityId": "nereus",
+      "quantity": "radius_km",
+      "sourceId": "obs-nereus",
+      "unit": "km",
+      "value": 0.17
+    },
+    {
+      "entityId": "nereus",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-nereus",
+      "unit": "h",
+      "value": 15.1749
+    },
+    {
+      "entityId": "nereus",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-nereus",
+      "unit": "d",
+      "value": 661.0
+    },
+    {
+      "entityId": "orcus",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-orcus",
+      "unit": "h",
+      "value": 13.188
+    },
+    {
+      "entityId": "orcus",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-orcus",
+      "unit": "d",
+      "value": 90300.0
+    },
+    {
+      "entityId": "pallas",
+      "quantity": "radius_km",
+      "sourceId": "obs-pallas",
+      "unit": "km",
+      "value": 256.5
+    },
+    {
+      "entityId": "pallas",
+      "quantity": "mass_kg",
+      "sourceId": "obs-pallas",
+      "unit": "kg",
+      "value": 2.042161724825075e+20
+    },
+    {
+      "entityId": "pallas",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-pallas",
+      "unit": "g/cm3",
+      "value": 2.89
+    },
+    {
+      "entityId": "pallas",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-pallas",
+      "unit": "h",
+      "value": 7.8132214
+    },
+    {
+      "entityId": "pallas",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-pallas",
+      "unit": "d",
+      "value": 1680.0
+    },
+    {
+      "entityId": "phaethon",
+      "quantity": "radius_km",
+      "sourceId": "obs-phaethon",
+      "unit": "km",
+      "value": 3.12
+    },
+    {
+      "entityId": "phaethon",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-phaethon",
+      "unit": "h",
+      "value": 3.604
+    },
+    {
+      "entityId": "phaethon",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-phaethon",
+      "unit": "d",
+      "value": 524.0
+    },
+    {
       "entityId": "charon",
       "quantity": "radius_km",
       "sourceId": "obs-charon",
@@ -28883,6 +30507,69 @@
       "sourceId": "obs-pluto",
       "unit": "text",
       "value": "5"
+    },
+    {
+      "entityId": "quaoar",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-quaoar",
+      "unit": "h",
+      "value": 8.84
+    },
+    {
+      "entityId": "quaoar",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-quaoar",
+      "unit": "d",
+      "value": 104000.0
+    },
+    {
+      "entityId": "ryugu",
+      "quantity": "radius_km",
+      "sourceId": "obs-ryugu",
+      "unit": "km",
+      "value": 0.45
+    },
+    {
+      "entityId": "ryugu",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ryugu",
+      "unit": "kg",
+      "value": 449485339286.5169
+    },
+    {
+      "entityId": "ryugu",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-ryugu",
+      "unit": "g/cm3",
+      "value": 1.19
+    },
+    {
+      "entityId": "ryugu",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-ryugu",
+      "unit": "h",
+      "value": 7.63262
+    },
+    {
+      "entityId": "ryugu",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-ryugu",
+      "unit": "d",
+      "value": 475.0
+    },
+    {
+      "entityId": "salacia",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-salacia",
+      "unit": "h",
+      "value": 6.09
+    },
+    {
+      "entityId": "salacia",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-salacia",
+      "unit": "d",
+      "value": 99600.0
     },
     {
       "entityId": "aegaeon",
@@ -39448,6 +41135,20 @@
       "value": "146 recognised"
     },
     {
+      "entityId": "sedna",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-sedna",
+      "unit": "h",
+      "value": 10.273
+    },
+    {
+      "entityId": "sedna",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-sedna",
+      "unit": "d",
+      "value": 4630000.0
+    },
+    {
       "entityId": "sun",
       "quantity": "radius_km",
       "sourceId": "obs-sun",
@@ -39516,6 +41217,27 @@
       "sourceId": "obs-sun",
       "unit": "K",
       "value": 5778.0
+    },
+    {
+      "entityId": "toutatis",
+      "quantity": "radius_km",
+      "sourceId": "obs-toutatis",
+      "unit": "km",
+      "value": 2.7
+    },
+    {
+      "entityId": "toutatis",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-toutatis",
+      "unit": "h",
+      "value": 176.0
+    },
+    {
+      "entityId": "toutatis",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-toutatis",
+      "unit": "d",
+      "value": 1480.0
     },
     {
       "entityId": "ariel",
@@ -40869,6 +42591,41 @@
       "value": "28 recognised"
     },
     {
+      "entityId": "varda",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-varda",
+      "unit": "h",
+      "value": 5.91
+    },
+    {
+      "entityId": "varda",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-varda",
+      "unit": "d",
+      "value": 112000.0
+    },
+    {
+      "entityId": "varuna",
+      "quantity": "radius_km",
+      "sourceId": "obs-varuna",
+      "unit": "km",
+      "value": 450.0
+    },
+    {
+      "entityId": "varuna",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-varuna",
+      "unit": "h",
+      "value": 6.3436
+    },
+    {
+      "entityId": "varuna",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-varuna",
+      "unit": "d",
+      "value": 104000.0
+    },
+    {
       "entityId": "venus",
       "quantity": "radius_km",
       "sourceId": "obs-venus",
@@ -40937,6 +42694,41 @@
       "sourceId": "obs-venus",
       "unit": "text",
       "value": "0"
+    },
+    {
+      "entityId": "vesta",
+      "quantity": "radius_km",
+      "sourceId": "obs-vesta",
+      "unit": "km",
+      "value": 261.38
+    },
+    {
+      "entityId": "vesta",
+      "quantity": "mass_kg",
+      "sourceId": "obs-vesta",
+      "unit": "kg",
+      "value": 2.590276793071933e+20
+    },
+    {
+      "entityId": "vesta",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-vesta",
+      "unit": "g/cm3",
+      "value": 3.46
+    },
+    {
+      "entityId": "vesta",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-vesta",
+      "unit": "h",
+      "value": 5.3421276322
+    },
+    {
+      "entityId": "vesta",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-vesta",
+      "unit": "d",
+      "value": 1330.0
     },
     {
       "entityId": "struve-2398-a",

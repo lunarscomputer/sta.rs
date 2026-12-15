@@ -1,0 +1,270 @@
+{
+ "object": {
+  "des": "433",
+  "fullname": "433 Eros (A898 PA)",
+  "kind": "an",
+  "neo": true,
+  "orbit_class": {
+   "code": "AMO",
+   "name": "Amor"
+  },
+  "orbit_id": "659",
+  "pha": false,
+  "prefix": null,
+  "shortname": "433 Eros",
+  "spkid": "20000433"
+ },
+ "orbit": {
+  "comment": null,
+  "condition_code": "0",
+  "cov_epoch": "2453311.5",
+  "data_arc": "46582",
+  "elements": [
+   {
+    "label": "e",
+    "name": "e",
+    "sigma": "9.4e-09",
+    "title": "eccentricity",
+    "units": null,
+    "value": "0.223"
+   },
+   {
+    "label": "a",
+    "name": "a",
+    "sigma": "1.5e-10",
+    "title": "semi-major axis",
+    "units": "au",
+    "value": "1.46"
+   },
+   {
+    "label": "q",
+    "name": "q",
+    "sigma": "1.4e-08",
+    "title": "perihelion distance",
+    "units": "au",
+    "value": "1.13"
+   },
+   {
+    "label": "i",
+    "name": "i",
+    "sigma": "1.2e-06",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "units": "deg",
+    "value": "10.8"
+   },
+   {
+    "label": "node",
+    "name": "om",
+    "sigma": "3.6e-06",
+    "title": "longitude of the ascending node",
+    "units": "deg",
+    "value": "304"
+   },
+   {
+    "label": "peri",
+    "name": "w",
+    "sigma": "4e-06",
+    "title": "argument of perihelion",
+    "units": "deg",
+    "value": "179"
+   },
+   {
+    "label": "M",
+    "name": "ma",
+    "sigma": "1.5e-06",
+    "title": "mean anomaly",
+    "units": "deg",
+    "value": "62.5"
+   },
+   {
+    "label": "tp",
+    "name": "tp",
+    "sigma": "2.6e-06",
+    "title": "time of perihelion passage",
+    "units": "TDB",
+    "value": "2461088.813"
+   },
+   {
+    "label": "period",
+    "name": "per",
+    "sigma": "1e-07",
+    "title": "sidereal orbital period",
+    "units": "d",
+    "value": "643"
+   },
+   {
+    "label": "n",
+    "name": "n",
+    "sigma": "8.7e-11",
+    "title": "mean motion",
+    "units": "deg/d",
+    "value": "0.56"
+   },
+   {
+    "label": "Q",
+    "name": "ad",
+    "sigma": "1.9e-10",
+    "title": "aphelion distance",
+    "units": "au",
+    "value": "1.78"
+   }
+  ],
+  "epoch": "2461200.5",
+  "equinox": "J2000",
+  "first_obs": "1893-10-29",
+  "last_obs": "2021-05-13",
+  "model_pars": [],
+  "moid": "0.149",
+  "moid_jup": "3.3",
+  "n_del_obs_used": 4,
+  "n_dop_obs_used": 2,
+  "n_obs_used": 9130,
+  "not_valid_after": null,
+  "not_valid_before": null,
+  "orbit_id": "659",
+  "pe_used": "DE441",
+  "producer": "Giorgini",
+  "rms": "0.3",
+  "sb_used": "SB441-N16",
+  "soln_date": "2021-05-24 17:55:05",
+  "source": "JPL",
+  "t_jup": "4.582",
+  "two_body": null
+ },
+ "phys_par": [
+  {
+   "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+   "name": "H",
+   "notes": null,
+   "ref": "E2026L10",
+   "sigma": null,
+   "title": "absolute magnitude",
+   "units": null,
+   "value": "10.40"
+  },
+  {
+   "desc": "magnitude slope parameter used in the standard asteroid H/G magnitude law",
+   "name": "G",
+   "notes": "Fit",
+   "ref": "PDS3 (MPC 17258)",
+   "sigma": null,
+   "title": "magnitude slope",
+   "units": null,
+   "value": "0.46"
+  },
+  {
+   "desc": "effective body diameter",
+   "name": "diameter",
+   "notes": "sphere having the measured volume of 2503 +/- 25 km^3",
+   "ref": "Yeomans et al. (2000) Science v.289,pp.2085-2088",
+   "sigma": "0.06",
+   "title": "diameter",
+   "units": "km",
+   "value": "16.84"
+  },
+  {
+   "desc": "tri(or bi)-axial body dimensions",
+   "name": "extent",
+   "notes": null,
+   "ref": "Veverka et al. (2000) Science v.289,pp.2088-2097",
+   "sigma": null,
+   "title": "extent",
+   "units": "km",
+   "value": "34.4x11.2x11.2"
+  },
+  {
+   "desc": "standard gravitational parameter: product of the mass (M) and gravitational constant (G)",
+   "name": "GM",
+   "notes": null,
+   "ref": "Yeomans et al. (2000) Science v.289,pp.2085-2088",
+   "sigma": "0.001e-04",
+   "title": "GM",
+   "units": "km^3/s^2",
+   "value": "4.463e-04"
+  },
+  {
+   "desc": "bulk density",
+   "name": "density",
+   "notes": "based on a volume of 2503 +/- 25 km^3. Porosity 10-30%.",
+   "ref": "Yeomans et al. (2000) Science v.289,pp.2085-2088",
+   "sigma": "0.03",
+   "title": "bulk density",
+   "units": "g/cm^3",
+   "value": "2.67"
+  },
+  {
+   "desc": "body rotation period (synodic)",
+   "name": "rot_per",
+   "notes": "REFERENCE LIST:[Campa, M. (1938) Mem. Soc. Astron. Ital. 11, 285-301.], [Beyer, M. (1953) Astron. Nachr. 281, 121-130.], [Cailliate, C. (1956) Publ. Observ. Lyon 3, fasc. 28.], [Cristescu, C. (1976) Icarus 28, 39-42.], [Dunlap, J.L. (1976) Icarus 28, 69-78.], [Millis, R.L.; Bowell, E.; Thompson, D.T. (1976) Icarus 28, 53-67.], [Scaltriti, F.; Zappala, V. (1976) Icarus 28, 29-35.], [Taylor, R.C. (1985) Icarus 61, 3, 490-496.], [Hicks, M.; Buratti, B.J.; Rabinowitz, D.L.; Genevier, G. (1999) Icarus 141, 411-414.], [Yeomans, D.K.; Antreasian, P.G.; Bariiot, J.-P.; Chesley, S.R.; et al. (2000) Science 289, 2085-2087.], [Kaasalainen, M.; Torppa, J.; Muinonen, K. (2001) Icarus 153, 37-51.], [Miller, J.K.; Konopliv, A.S.; Antreasian, P.G.; Bordi, J.J.; et al. (2002) Icarus 155, 3-17.], [Wolters, S.D.; Green, S.F.; McBride, N.; Davies, J.K. (2008) Icarus 193, 535-552.], [Behrend, R. (2009) Observatoire de Geneve web site, http://obswww.unige.ch/~behrend/page_cou.html], [Koehn, B.W.; Bowell, E.L.G.; Skiff, B.A.; Sanborn, J.J.; et al. (2014) Minor Planet Bull. 41, 286-300.], [Warner, B.D. (2017) Minor Planet Bull. 44, 22-36.], [Aznar, A.M.; Predatu, M.; Vaduvescu, O.; Oey, J. (2018) arXiv:1801.09420. Romanian J. Phys. 62, 904 (2017).], [Hasegawa, S.; Kuroda, D.; Kitazato, K.; Kasuga, T.; et al. (2018) Pub. Astron. Soc. Japan 70, A114.], [Skiff, B.A.; McLelland, K.P.; Sanborn, J.J.; Pravec, P.; Koehn, B.W. (2019) Minor Planet Bull. 46, 238-265.], [Warner, B.D.; Stephens, R.D. (2019) Minor Planet Bull. 46, 27-40.]",
+   "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+   "sigma": null,
+   "title": "rotation period",
+   "units": "h",
+   "value": "5.27"
+  },
+  {
+   "desc": "spin-pole direction in R.A./Dec.",
+   "name": "pole",
+   "notes": null,
+   "ref": "Yeomans et al. (2000) Science v.289,pp.2085-2088",
+   "sigma": "0.05",
+   "title": "pole direction",
+   "units": null,
+   "value": "11.37/17.22"
+  },
+  {
+   "desc": "geometric albedo",
+   "name": "albedo",
+   "notes": "average",
+   "ref": "Veverka et al. (2000) Science v.289,pp.2088-2097",
+   "sigma": "0.06",
+   "title": "geometric albedo",
+   "units": null,
+   "value": "0.25"
+  },
+  {
+   "desc": "color index B-V magnitude difference",
+   "name": "BV",
+   "notes": "#obs=48; phase (min.=8.73, mean=34.88, max.=57.19) deg.",
+   "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+   "sigma": "0.021",
+   "title": "B-V",
+   "units": null,
+   "value": "0.921"
+  },
+  {
+   "desc": "color index U-B magnitude difference",
+   "name": "UB",
+   "notes": "#obs=45; phase (min.=7.37, mean=34.55, max.=57.19) deg.",
+   "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+   "sigma": "0.027",
+   "title": "U-B",
+   "units": null,
+   "value": "0.531"
+  },
+  {
+   "desc": "Tholen spectral taxonomic classification",
+   "name": "spec_T",
+   "notes": "used 7 color indices; used ground-based radiometric albedo",
+   "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+   "sigma": null,
+   "title": "Tholen spectral type",
+   "units": null,
+   "value": "S"
+  },
+  {
+   "desc": "SMASSII spectral taxonomic classification",
+   "name": "spec_B",
+   "notes": "based on a high-resolution spectrum by Xu et al. (1995) or Bus and Binzel (2002)",
+   "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+   "sigma": null,
+   "title": "SMASSII spectral type",
+   "units": null,
+   "value": "S"
+  }
+ ],
+ "signature": {
+  "source": "NASA/JPL Small-Body Database (SBDB) API",
+  "version": "1.3"
+ }
+}

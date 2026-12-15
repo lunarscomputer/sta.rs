@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-orcus",
+   "source": "jpl-sbdb",
+   "sourceId": "90482",
+   "entityId": "orcus",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/orcus.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=39.4 AU, e=0.221, i=20.6 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled."
+  }
+ ],
+ "entity": {
+  "id": "orcus",
+  "name": "90482 Orcus",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "90482",
+   "90482 Orcus (2004 DW)"
+  ],
+  "color": "#b0a090",
+  "texture": "orcus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      92,
+      96
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      134,
+      128
+     ]
+    ],
+    [
+     1,
+     [
+      186,
+      176,
+      162
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "90482 Orcus — TransNeptunian Object. Orbit: a=39.4 AU, e=0.221, i=20.6°, period 9.03e+04 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured."
+ },
+ "properties": [
+  {
+   "entityId": "orcus",
+   "quantity": "rotation_hours",
+   "value": 13.188,
+   "unit": "h",
+   "sourceId": "obs-orcus"
+  },
+  {
+   "entityId": "orcus",
+   "quantity": "orbital_period_days",
+   "value": 90300.0,
+   "unit": "d",
+   "sourceId": "obs-orcus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "orcus",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 39.4,
+    "e": 0.221,
+    "i": 20.6,
+    "om": 268.0,
+    "w": 73.6,
+    "ma": 189.0
+   },
+   "fittedFrom": [
+    "obs-orcus"
+   ]
+  }
+ ]
+}

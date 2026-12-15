@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-hale-bopp",
+   "source": "jpl-sbdb",
+   "sourceId": "1995 O1",
+   "entityId": "hale-bopp",
+   "epochJd": 2459837.5,
+   "epochLabel": "JD 2.45984e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/hale-bopp.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45984e+06 (a=177 AU, e=0.995, i=89.3 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 60 km (Fernandez (2002) Earth, Moon and Planets 89:3-25); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "hale-bopp",
+  "name": "C/1995 O1 (Hale–Bopp)",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "C/1995 O1 (Hale-Bopp)",
+   "1995 O1"
+  ],
+  "color": "#bcd8f0",
+  "texture": "hale-bopp",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "C/1995 O1 (Hale–Bopp) — Comet. Orbit: a=177 AU, e=0.995, i=89.3°, period 8.63e+05 d. Mean radius 30 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "hale-bopp",
+   "quantity": "radius_km",
+   "value": 30.0,
+   "unit": "km",
+   "sourceId": "obs-hale-bopp"
+  },
+  {
+   "entityId": "hale-bopp",
+   "quantity": "orbital_period_days",
+   "value": 863000.0,
+   "unit": "d",
+   "sourceId": "obs-hale-bopp"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "hale-bopp",
+   "kind": "osculating",
+   "epochJd": 2459837.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2459837.5,
+    "a": 177.0,
+    "e": 0.995,
+    "i": 89.3,
+    "om": 283.0,
+    "w": 130.0,
+    "ma": 3.88
+   },
+   "fittedFrom": [
+    "obs-hale-bopp"
+   ]
+  }
+ ]
+}

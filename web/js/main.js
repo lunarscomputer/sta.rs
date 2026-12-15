@@ -17,7 +17,7 @@ let STAR_ID = null;
 let BELT_CFG = null;
 let BODY_ORDER = []; // topological (parents before children), set at boot
 import {
-  createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture,
+  createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture, createNebulaTexture,
   blackbodyColor, rgbCss,
 } from "./textures.js";
 import {
@@ -162,8 +162,10 @@ function buildBodyNode(body) {
   let material;
   const app = body.appearance || {};
   const matCfg = app.material || {};
-  if (body.type === "Barycentre") {
-    material = null; // invisible anchor point: group only, no mesh
+  if (["Barycentre", "Nebula", "Star cluster", "Dust cloud"].includes(body.type)) {
+    material = null; // anchor point / sprite-only aggregate: no mesh
+  } else if (body.type === "Black hole") {
+    material = new THREE.MeshBasicMaterial({ color: 0x000000, toneMapped: false });
   } else if (body.type === "Star") {
     material = new THREE.MeshBasicMaterial({ map: createBodyTexture(body), toneMapped: false, side: THREE.DoubleSide });
   } else {
@@ -199,18 +201,63 @@ function buildBodyNode(body) {
     pickMeshes.push(mesh);
   }
 
-  // Non-Sun stars get a PSF glow sprite (scene-level, like the Sun's
-  // corona): at true scale a star disc is sub-pixel from any useful
-  // distance, but a star's image is a point source — the glow floors
-  // its angular size so the star stays visible without inventing size.
+  // Accretion ring for black holes (unit-sphere space, tilted frame).
+  if (body.type === "Black hole") {
+    const ring = new THREE.Mesh(
+      new THREE.RingGeometry(1.5, 2.7, 96, 1),
+      new THREE.MeshBasicMaterial({
+        color: new THREE.Color(body.color || "#ff9a3c"), transparent: true, opacity: 0.75,
+        side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false,
+      })
+    );
+    ring.rotation.x = -Math.PI / 2;
+    ring.userData.bodyId = body.id;
+    tiltGroup.add(ring);
+    pickMeshes.push(ring);
+  }
+
+  // Scene-level sprites: PSF glows for stars/black holes (angular floor,
+  // like the Sun's corona), coma for comets, and real-size aggregate
+  // sprites for nebulae/clusters/dust. Scaled per-frame in updateStarGlows.
   let glowSprite = null;
-  if (body.type === "Star" && body.id !== STAR_ID) {
-    const rgb = blackbodyColor(body.effectiveTempK);
-    glowSprite = new THREE.Sprite(new THREE.SpriteMaterial({
-      map: createGlowTexture(rgb), transparent: true, opacity: 0.9,
-      blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false,
+  const hexRgb = (hex) => {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
+    return m ? [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4, 6), 16)] : [255, 255, 255];
+  };
+  const mkSprite = (map, opacity, blending = THREE.AdditiveBlending) => {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({
+      map, transparent: true, opacity, blending, depthWrite: false, toneMapped: false,
     }));
-    scene.add(glowSprite);
+    scene.add(s);
+    return s;
+  };
+  if (body.type === "Star" && body.id !== STAR_ID) {
+    glowSprite = mkSprite(createGlowTexture(blackbodyColor(body.effectiveTempK)), 0.9);
+  } else if (body.type === "Black hole") {
+    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.85);
+  } else if (body.type === "Comet") {
+    glowSprite = mkSprite(createGlowTexture([190, 220, 255]), 0);
+  } else if (body.type === "Nebula" || body.type === "Star cluster") {
+    glowSprite = mkSprite(createNebulaTexture(body.id, hexRgb(body.color)), 0.9);
+    glowSprite.renderOrder = 2;
+  } else if (body.type === "Dust cloud") {
+    glowSprite = mkSprite(createNebulaTexture(body.id, hexRgb(body.color)), 0.5, THREE.NormalBlending);
+    glowSprite.renderOrder = 3; // over the galactic dome: darkens it
+  }
+
+  // Comet dust/ion tail: additive cone, apex at the nucleus, opening
+  // anti-sunward; length/opacity driven by heliocentric activity.
+  let cometTail = null;
+  if (body.type === "Comet") {
+    cometTail = new THREE.Mesh(
+      new THREE.ConeGeometry(1, 1, 20, 1, true),
+      new THREE.MeshBasicMaterial({
+        color: 0x9fc8ff, transparent: true, opacity: 0, side: THREE.DoubleSide,
+        blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false,
+      })
+    );
+    cometTail.frustumCulled = false;
+    scene.add(cometTail);
   }
 
   let cloudMesh = null;
@@ -267,7 +314,7 @@ function buildBodyNode(body) {
 
   scene.add(group);
   const node = {
-    body, group, tiltGroup, spinGroup, mesh, cloudMesh, glowSprite,
+    body, group, tiltGroup, spinGroup, mesh, cloudMesh, glowSprite, cometTail,
     realPos: new THREE.Vector3(), realVel: new THREE.Vector3(),
     displayPos: new THREE.Vector3(), lastDisplayPos: new THREE.Vector3(),
     initialized: false, labelEl, orbitLine: null, moonOrbitLine: null,
@@ -278,20 +325,25 @@ function buildBodyNode(body) {
 }
 
 /* ---------------- streaming residency (PLAN §3) ----------------
-   The Solar System builds eagerly at boot. Distant systems start as
-   star points at their true catalogue positions (real stars, real
-   colours — NOT a decorative starfield) and are promoted to full
-   nodes on approach, on explicit travel (search/fly-to/select), or
-   when the camera reaches interstellar vantage where their labels
-   matter. Eviction back to points happens only near the Solar System
-   and never for the selected/fly target system (hysteresis between
-   the promote/evict conditions prevents thrash). Shell radii are
-   configuration here, not architecture (PLAN §6). */
+   Camera-centric streaming (user spec, supersedes focus-centred
+   shells for residency): a system is FULLY built (meshes, textures,
+   labels) only while its barycentre is within 1 ly of the CAMERA on
+   all sides. Outside that sphere it renders as a bright glimmer point
+   at its true catalogue position (real stars/colours — NOT a
+   decorative starfield). Explicit travel (search/fly-to/select)
+   promotes its target system immediately regardless of distance;
+   the selected/fly-target system is exempt from eviction. Eviction
+   at 1.3 ly gives hysteresis so the boundary doesn't thrash. This
+   bounds resident memory by catalogue density near the camera, not
+   by catalogue size — essential before importing thousands of stars.
+   The Solar System always builds eagerly at boot (it is the home
+   system and already resident-sized). Shell radii are configuration
+   here, not architecture (PLAN §6). */
+const LY_AU = 63241.077;
 const RESIDENCY = {
-  buildRadiusAu: 20000,       // camera this close to a barycentre -> build
-  evictRadiusAu: 200000,      // camera farther than this -> evict (solar zoom only)
-  interstellarRadiusAu: 30000, // camera this far from origin -> build (labels)
-  sceneRadiusAu: 2000000,     // far-plane coverage for all system barycentres
+  buildRadiusAu: 1.0 * LY_AU,  // barycentre within 1 ly of camera -> fully build
+  evictRadiusAu: 1.3 * LY_AU,  // barycentre beyond 1.3 ly -> back to glimmer points
+  sceneRadiusAu: 2000000,      // far-plane coverage for all system barycentres (grows with catalogue extent)
 };
 const SYSTEM_BODIES = new Map(); // rootId -> bodies (topological order)
 const ROOT_OF = new Map(); // bodyId -> rootId
@@ -344,17 +396,22 @@ function createUnbuiltPoints(rootId) {
   geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
   geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
   const pts = new THREE.Points(geo, new THREE.PointsMaterial({
-    size: 2.4, sizeAttenuation: false, vertexColors: true, transparent: true,
-    opacity: 0.95, depthWrite: false, toneMapped: false,
+    size: 2.6, sizeAttenuation: false, vertexColors: true, transparent: true,
+    opacity: 0.95, depthWrite: false, toneMapped: false, blending: THREE.AdditiveBlending,
   }));
   pts.frustumCulled = false;
   scene.add(pts);
-  unbuiltPoints.set(rootId, { points: pts, starBodies: stars });
+  let phase = 0;
+  for (let i = 0; i < rootId.length; i++) phase += rootId.charCodeAt(i) * (i + 1);
+  unbuiltPoints.set(rootId, { points: pts, starBodies: stars, phase: (phase % 628) / 100 });
 }
 const _upTmp = new THREE.Vector3();
-function updateUnbuiltPoints(jd) {
+function updateUnbuiltPoints(jd, nowMs = 0) {
   for (const [rootId, entry] of unbuiltPoints) {
     if (builtSystems.has(rootId)) continue;
+    // Glimmer: gentle per-system twinkle so distant stars read as
+    // bright points of light, not texture-generated discs.
+    entry.points.material.size = 2.6 + 0.5 * Math.sin(nowMs * 0.0016 + entry.phase);
     const base = rootPos3(rootId);
     const attr = entry.points.geometry.getAttribute("position");
     entry.starBodies.forEach((b, i) => {
@@ -414,6 +471,11 @@ function evictSystem(rootId) {
       if (node.glowSprite.material.map) node.glowSprite.material.map.dispose();
       node.glowSprite.material.dispose();
     }
+    if (node.cometTail) {
+      scene.remove(node.cometTail);
+      node.cometTail.geometry.dispose();
+      node.cometTail.material.dispose();
+    }
     if (node.moonOrbitLine) {
       scene.remove(node.moonOrbitLine);
       node.moonOrbitLine.geometry.dispose();
@@ -435,25 +497,60 @@ function updateResidency(dt) {
   if (residencyTimer < 0.5) return;
   residencyTimer = 0;
   const camPos = camera.position;
-  const farFromOrigin = camPos.length();
   const selectedRoot = state.selectedId && BODY_BY_ID[state.selectedId] ? systemRootId(BODY_BY_ID[state.selectedId]) : null;
   for (const rootId of SYSTEM_BODIES.keys()) {
     if (rootId === SOLAR_ROOT) continue;
     const d = camPos.distanceTo(rootPos3(rootId));
     if (!builtSystems.has(rootId)) {
-      if (d < RESIDENCY.buildRadiusAu || farFromOrigin > RESIDENCY.interstellarRadiusAu) ensureSystemBuilt(rootId);
-    } else if (d > RESIDENCY.evictRadiusAu && farFromOrigin < 1000 && rootId !== selectedRoot) {
-      evictSystem(rootId);
+      if (d < RESIDENCY.buildRadiusAu) ensureSystemBuilt(rootId);
+    } else if (d > RESIDENCY.evictRadiusAu && rootId !== selectedRoot) {
+      evictSystem(rootId); // also guards the fly target internally
     }
   }
 }
+const _glowDir = new THREE.Vector3();
+const _glowY = new THREE.Vector3(0, 1, 0);
 function updateStarGlows() {
+  const sunNode = nodes.get(STAR_ID);
   for (const node of nodes.values()) {
+    const t = node.body.type;
+    if (t === "Comet") {
+      if (!node.initialized) continue;
+      const dCam = camera.position.distanceTo(node.displayPos);
+      const rAU = Math.max(node.realPos.length(), 0.05);
+      const act = clamp(Math.pow(2.6 / rAU, 1.6), 0, 2.2);
+      if (node.glowSprite) {
+        node.glowSprite.position.copy(node.displayPos);
+        node.glowSprite.material.opacity = 0.85 * clamp(act, 0, 1);
+        const s = Math.max((node.displayRadius || 0) * 7, dCam * 0.014 * (0.3 + act));
+        node.glowSprite.scale.set(s, s, 1);
+      }
+      if (node.cometTail && sunNode) {
+        _glowDir.subVectors(node.displayPos, sunNode.displayPos);
+        const len = _glowDir.length();
+        if (len > 1e-12) {
+          _glowDir.multiplyScalar(1 / len);
+          const tailLen = Math.max((node.displayRadius || 0) * 10, dCam * 0.07 * act);
+          node.cometTail.visible = act > 0.03;
+          node.cometTail.position.copy(node.displayPos).addScaledVector(_glowDir, tailLen / 2);
+          node.cometTail.quaternion.setFromUnitVectors(_glowY, _glowDir.clone().negate());
+          node.cometTail.scale.set(tailLen * 0.16, tailLen, tailLen * 0.16);
+          node.cometTail.material.opacity = 0.16 * clamp(act, 0, 1);
+        }
+      }
+      continue;
+    }
     if (!node.glowSprite || !node.initialized) continue;
     node.glowSprite.position.copy(node.displayPos);
     const dCam = camera.position.distanceTo(node.displayPos);
-    const s = Math.max((node.displayRadius || 0) * 11, dCam * 0.018);
-    node.glowSprite.scale.set(s, s, 1);
+    if (t === "Nebula" || t === "Star cluster" || t === "Dust cloud") {
+      // Aggregate sprite at true physical size (radiusKm from catalogue).
+      const s = (node.displayRadius || 0) * 2.3;
+      node.glowSprite.scale.set(s, s, 1);
+    } else {
+      const s = Math.max((node.displayRadius || 0) * 11, dCam * 0.018);
+      node.glowSprite.scale.set(s, s, 1);
+    }
   }
 }
 
@@ -1087,8 +1184,10 @@ function populateInfo(body) {
   const elm = body.elements ? computeBodyState(body, state.jd)?.elements : null;
   $("infoStats").innerHTML = statRows([
     ["Radius", body.radiusKm ? `${fmtInt(body.radiusKm)} km` : "unknown"],
-    ["Mass", `${fmtSci(body.massKg)} kg`],
-    body.type === "Star" ? ["Surface", body.effectiveTempK ? `${fmtInt(body.effectiveTempK)} K` : "—"] : ["Period", orbitalPeriodText(body, elm)],
+    ["Mass", body.massKg ? `${fmtSci(body.massKg)} kg` : "unknown"],
+    body.type === "Star" ? ["Surface", body.effectiveTempK ? `${fmtInt(body.effectiveTempK)} K` : "—"]
+      : ["Nebula", "Star cluster", "Dust cloud"].includes(body.type) ? null
+      : ["Period", orbitalPeriodText(body, elm)],
   ]);
   $("infoLive").innerHTML = "";
   updateLiveInfo(body, true);
@@ -1349,6 +1448,12 @@ function classTerms(body) {
   if (body.type === "Moon") terms.push("moon", "moons", "satellite", "satellites");
   if (body.type === "Dwarf planet") terms.push("dwarf", "dwarf planet", "dwarf planets");
   if (body.type === "Minor body") terms.push("minor body", "asteroid", "small body");
+  if (body.type === "Asteroid") terms.push("asteroid", "asteroids", "planetoid", "planetoids", "minor planet");
+  if (body.type === "Comet") terms.push("comet", "comets");
+  if (body.type === "Black hole") terms.push("black hole", "blackhole", "singularity");
+  if (body.type === "Nebula") terms.push("nebula", "nebulae");
+  if (body.type === "Star cluster") terms.push("cluster", "clusters", "globular", "open cluster");
+  if (body.type === "Dust cloud") terms.push("dust", "dark nebula", "molecular cloud");
   if (kind === "bands") terms.push((body.radiusKm || 0) >= 40000 ? "gas giant" : "ice giant");
   return terms.join(" ");
 }
@@ -1688,6 +1793,8 @@ function updateLabels() {
     }
     // Distant-system stars: only label them at interstellar zoom (or when selected)
     if (body.type === "Star" && body.parentId && body.id !== state.selectedId && camera.position.length() < 1000) visible = false;
+    // Distant landmarks (black holes, nebulae, clusters, dust): same rule
+    if (["Black hole", "Nebula", "Star cluster", "Dust cloud"].includes(body.type) && body.id !== state.selectedId && camera.position.length() < 1000) visible = false;
     // Hide inner labels crowded onto the Sun at system zoom
     if (visible && body.id !== STAR_ID && body.id !== state.selectedId) {
       if (Math.hypot(sx - sunSx, sy - sunSy) < 58) visible = false;
@@ -1761,7 +1868,7 @@ function animate() {
   } else reticle.visible = false;
 
   updateResidency(dt);
-  updateUnbuiltPoints(state.jd);
+  updateUnbuiltPoints(state.jd, now);
   updateStarGlows();
 
   // Dynamic clipping across AU <-> planet radii scales. The far plane

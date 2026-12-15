@@ -1,0 +1,116 @@
+{
+ "observations": [
+  {
+   "id": "obs-varuna",
+   "source": "jpl-sbdb",
+   "sourceId": "20000",
+   "entityId": "varuna",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/varuna.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=43.2 AU, e=0.0516, i=17.1 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 900 km (Earth, Moon, and Planets, v. 89, Issue 1, p. 117-134 (2002)); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "varuna",
+  "name": "20000 Varuna",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "20000 Varuna (2000 WR106)",
+   "20000"
+  ],
+  "color": "#b0a090",
+  "texture": "varuna",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      92,
+      96
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      134,
+      128
+     ]
+    ],
+    [
+     1,
+     [
+      186,
+      176,
+      162
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "20000 Varuna — TransNeptunian Object. Orbit: a=43.2 AU, e=0.0516, i=17.1°, period 1.04e+05 d. Mean radius 450 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured."
+ },
+ "properties": [
+  {
+   "entityId": "varuna",
+   "quantity": "radius_km",
+   "value": 450.0,
+   "unit": "km",
+   "sourceId": "obs-varuna"
+  },
+  {
+   "entityId": "varuna",
+   "quantity": "rotation_hours",
+   "value": 6.3436,
+   "unit": "h",
+   "sourceId": "obs-varuna"
+  },
+  {
+   "entityId": "varuna",
+   "quantity": "orbital_period_days",
+   "value": 104000.0,
+   "unit": "d",
+   "sourceId": "obs-varuna"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "varuna",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 43.2,
+    "e": 0.0516,
+    "i": 17.1,
+    "om": 97.2,
+    "w": 273.0,
+    "ma": 116.0
+   },
+   "fittedFrom": [
+    "obs-varuna"
+   ]
+  }
+ ]
+}

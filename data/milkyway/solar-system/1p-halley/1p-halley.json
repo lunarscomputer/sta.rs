@@ -1,0 +1,108 @@
+{
+ "observations": [
+  {
+   "id": "obs-1p-halley",
+   "source": "jpl-sbdb",
+   "sourceId": "1P",
+   "entityId": "1p-halley",
+   "epochJd": 2439875.5,
+   "epochLabel": "JD 2.43988e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/1p-halley.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.43988e+06 (a=17.9 AU, e=0.968, i=162 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 11.0 km (Lamy,P.L.;Toth,I.;Fernandez,Y.R.;Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "1p-halley",
+  "name": "1P/Halley",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "1P"
+  ],
+  "color": "#bcd8f0",
+  "texture": "1p-halley",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "1P/Halley — Halley-type Comet*. Orbit: a=17.9 AU, e=0.968, i=162°, period 2.77e+04 d. Mean radius 5.5 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "1p-halley",
+   "quantity": "radius_km",
+   "value": 5.5,
+   "unit": "km",
+   "sourceId": "obs-1p-halley"
+  },
+  {
+   "entityId": "1p-halley",
+   "quantity": "orbital_period_days",
+   "value": 27700.0,
+   "unit": "d",
+   "sourceId": "obs-1p-halley"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "1p-halley",
+   "kind": "osculating",
+   "epochJd": 2439875.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2439875.5,
+    "a": 17.9,
+    "e": 0.968,
+    "i": 162.0,
+    "om": 59.1,
+    "w": 112.0,
+    "ma": 274.0
+   },
+   "fittedFrom": [
+    "obs-1p-halley"
+   ]
+  }
+ ]
+}

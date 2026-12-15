@@ -1,0 +1,115 @@
+{
+ "observations": [
+  {
+   "id": "obs-2p-encke",
+   "source": "jpl-sbdb",
+   "sourceId": "2P",
+   "entityId": "2p-encke",
+   "epochJd": 2460735.5,
+   "epochLabel": "JD 2.46074e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/2p-encke.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.46074e+06 (a=2.22 AU, e=0.847, i=11.3 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 4.8 km (Lamy,P.L.;Toth,I.;Fernandez,Y.R.;Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "2p-encke",
+  "name": "2P/Encke",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "2P"
+  ],
+  "color": "#bcd8f0",
+  "texture": "2p-encke",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "2P/Encke — Encke-type Comet. Orbit: a=2.22 AU, e=0.847, i=11.3°, period 1210 d. Mean radius 2.4 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "2p-encke",
+   "quantity": "radius_km",
+   "value": 2.4,
+   "unit": "km",
+   "sourceId": "obs-2p-encke"
+  },
+  {
+   "entityId": "2p-encke",
+   "quantity": "rotation_hours",
+   "value": 11.083,
+   "unit": "h",
+   "sourceId": "obs-2p-encke"
+  },
+  {
+   "entityId": "2p-encke",
+   "quantity": "orbital_period_days",
+   "value": 1210.0,
+   "unit": "d",
+   "sourceId": "obs-2p-encke"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "2p-encke",
+   "kind": "osculating",
+   "epochJd": 2460735.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2460735.5,
+    "a": 2.22,
+    "e": 0.847,
+    "i": 11.3,
+    "om": 334.0,
+    "w": 187.0,
+    "ma": 148.0
+   },
+   "fittedFrom": [
+    "obs-2p-encke"
+   ]
+  }
+ ]
+}

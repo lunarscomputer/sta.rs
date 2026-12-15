@@ -1,0 +1,116 @@
+{
+ "observations": [
+  {
+   "id": "obs-103p-hartley",
+   "source": "jpl-sbdb",
+   "sourceId": "103P",
+   "entityId": "103p-hartley",
+   "epochJd": 2457152.5,
+   "epochLabel": "JD 2.45715e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/103p-hartley.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45715e+06 (a=3.48 AU, e=0.694, i=13.6 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 1.6 km (Lamy,P.L.,Toth,I.,Fernandez,Y.R.,Weaver,H.A. (2004) Comets II, pp. 223-264); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "103p-hartley",
+  "name": "103P/Hartley",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "103P",
+   "103P/Hartley 2"
+  ],
+  "color": "#bcd8f0",
+  "texture": "103p-hartley",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "103P/Hartley — Jupiter-family Comet. Orbit: a=3.48 AU, e=0.694, i=13.6°, period 2370 d. Mean radius 0.8 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "103p-hartley",
+   "quantity": "radius_km",
+   "value": 0.8,
+   "unit": "km",
+   "sourceId": "obs-103p-hartley"
+  },
+  {
+   "entityId": "103p-hartley",
+   "quantity": "rotation_hours",
+   "value": 18.1,
+   "unit": "h",
+   "sourceId": "obs-103p-hartley"
+  },
+  {
+   "entityId": "103p-hartley",
+   "quantity": "orbital_period_days",
+   "value": 2370.0,
+   "unit": "d",
+   "sourceId": "obs-103p-hartley"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "103p-hartley",
+   "kind": "osculating",
+   "epochJd": 2457152.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2457152.5,
+    "a": 3.48,
+    "e": 0.694,
+    "i": 13.6,
+    "om": 220.0,
+    "w": 181.0,
+    "ma": 252.0
+   },
+   "fittedFrom": [
+    "obs-103p-hartley"
+   ]
+  }
+ ]
+}

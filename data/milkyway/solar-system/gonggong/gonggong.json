@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-gonggong",
+   "source": "jpl-sbdb",
+   "sourceId": "225088",
+   "entityId": "gonggong",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/gonggong.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=66.9 AU, e=0.504, i=30.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled."
+  }
+ ],
+ "entity": {
+  "id": "gonggong",
+  "name": "225088 Gonggong",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "225088",
+   "225088 Gonggong (2007 OR10)"
+  ],
+  "color": "#b0a090",
+  "texture": "gonggong",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      92,
+      96
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      134,
+      128
+     ]
+    ],
+    [
+     1,
+     [
+      186,
+      176,
+      162
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "225088 Gonggong — TransNeptunian Object. Orbit: a=66.9 AU, e=0.504, i=30.9°, period 2e+05 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured."
+ },
+ "properties": [
+  {
+   "entityId": "gonggong",
+   "quantity": "rotation_hours",
+   "value": 22.4,
+   "unit": "h",
+   "sourceId": "obs-gonggong"
+  },
+  {
+   "entityId": "gonggong",
+   "quantity": "orbital_period_days",
+   "value": 200000.0,
+   "unit": "d",
+   "sourceId": "obs-gonggong"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gonggong",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 66.9,
+    "e": 0.504,
+    "i": 30.9,
+    "om": 337.0,
+    "w": 207.0,
+    "ma": 112.0
+   },
+   "fittedFrom": [
+    "obs-gonggong"
+   ]
+  }
+ ]
+}

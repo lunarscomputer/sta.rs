@@ -1,0 +1,109 @@
+{
+ "observations": [
+  {
+   "id": "obs-quaoar",
+   "source": "jpl-sbdb",
+   "sourceId": "50000",
+   "entityId": "quaoar",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/quaoar.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=43.2 AU, e=0.0352, i=7.99 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled."
+  }
+ ],
+ "entity": {
+  "id": "quaoar",
+  "name": "50000 Quaoar",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "50000",
+   "50000 Quaoar (2002 LM60)"
+  ],
+  "color": "#b0a090",
+  "texture": "quaoar",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      92,
+      96
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      134,
+      128
+     ]
+    ],
+    [
+     1,
+     [
+      186,
+      176,
+      162
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "50000 Quaoar — TransNeptunian Object. Orbit: a=43.2 AU, e=0.0352, i=7.99°, period 1.04e+05 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Icy/rocky trans-Neptunian body; bulk composition from SBDB phys_par where measured."
+ },
+ "properties": [
+  {
+   "entityId": "quaoar",
+   "quantity": "rotation_hours",
+   "value": 8.84,
+   "unit": "h",
+   "sourceId": "obs-quaoar"
+  },
+  {
+   "entityId": "quaoar",
+   "quantity": "orbital_period_days",
+   "value": 104000.0,
+   "unit": "d",
+   "sourceId": "obs-quaoar"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "quaoar",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 43.2,
+    "e": 0.0352,
+    "i": 7.99,
+    "om": 189.0,
+    "w": 163.0,
+    "ma": 293.0
+   },
+   "fittedFrom": [
+    "obs-quaoar"
+   ]
+  }
+ ]
+}

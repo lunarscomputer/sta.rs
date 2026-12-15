@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-pallas",
+   "source": "jpl-sbdb",
+   "sourceId": "2",
+   "entityId": "pallas",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/pallas.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=2.77 AU, e=0.231, i=34.9 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 513 km (Marsset et al., Nature Astronomy 4, 569-576 (2020)); radius is diameter/2. Mass from GM = 13.63 km^3/s^2."
+  }
+ ],
+ "entity": {
+  "id": "pallas",
+  "name": "2 Pallas",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "2 Pallas (A802 FA)",
+   "2"
+  ],
+  "color": "#a89880",
+  "texture": "pallas",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "2 Pallas — Main-belt Asteroid. Orbit: a=2.77 AU, e=0.231, i=34.9°, period 1680 d. Mean radius 256.5 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "pallas",
+   "quantity": "radius_km",
+   "value": 256.5,
+   "unit": "km",
+   "sourceId": "obs-pallas"
+  },
+  {
+   "entityId": "pallas",
+   "quantity": "mass_kg",
+   "value": 2.0421617248250754e+20,
+   "unit": "kg",
+   "sourceId": "obs-pallas"
+  },
+  {
+   "entityId": "pallas",
+   "quantity": "density_g_cm3",
+   "value": 2.89,
+   "unit": "g/cm3",
+   "sourceId": "obs-pallas"
+  },
+  {
+   "entityId": "pallas",
+   "quantity": "rotation_hours",
+   "value": 7.8132214,
+   "unit": "h",
+   "sourceId": "obs-pallas"
+  },
+  {
+   "entityId": "pallas",
+   "quantity": "orbital_period_days",
+   "value": 1680.0,
+   "unit": "d",
+   "sourceId": "obs-pallas"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pallas",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 2.77,
+    "e": 0.231,
+    "i": 34.9,
+    "om": 173.0,
+    "w": 311.0,
+    "ma": 254.0
+   },
+   "fittedFrom": [
+    "obs-pallas"
+   ]
+  }
+ ]
+}

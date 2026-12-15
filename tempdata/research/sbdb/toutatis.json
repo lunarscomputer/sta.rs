@@ -1,0 +1,231 @@
+{
+ "object": {
+  "des": "4179",
+  "fullname": "4179 Toutatis (1989 AC)",
+  "kind": "an",
+  "neo": true,
+  "orbit_class": {
+   "code": "APO",
+   "name": "Apollo"
+  },
+  "orbit_id": "726",
+  "pha": true,
+  "prefix": null,
+  "shortname": "4179 Toutatis",
+  "spkid": "20004179"
+ },
+ "orbit": {
+  "comment": null,
+  "condition_code": "0",
+  "cov_epoch": "2456751.5",
+  "data_arc": "33698",
+  "elements": [
+   {
+    "label": "e",
+    "name": "e",
+    "sigma": "1.3e-09",
+    "title": "eccentricity",
+    "units": null,
+    "value": "0.625"
+   },
+   {
+    "label": "a",
+    "name": "a",
+    "sigma": "6.1e-10",
+    "title": "semi-major axis",
+    "units": "au",
+    "value": "2.54"
+   },
+   {
+    "label": "q",
+    "name": "q",
+    "sigma": "3.6e-09",
+    "title": "perihelion distance",
+    "units": "au",
+    "value": "0.955"
+   },
+   {
+    "label": "i",
+    "name": "i",
+    "sigma": "1.8e-07",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "units": "deg",
+    "value": "0.448"
+   },
+   {
+    "label": "node",
+    "name": "om",
+    "sigma": "2.2e-05",
+    "title": "longitude of the ascending node",
+    "units": "deg",
+    "value": "125"
+   },
+   {
+    "label": "peri",
+    "name": "w",
+    "sigma": "2.2e-05",
+    "title": "argument of perihelion",
+    "units": "deg",
+    "value": "278"
+   },
+   {
+    "label": "M",
+    "name": "ma",
+    "sigma": "3.7e-07",
+    "title": "mean anomaly",
+    "units": "deg",
+    "value": "126"
+   },
+   {
+    "label": "tp",
+    "name": "tp",
+    "sigma": "1.4e-06",
+    "title": "time of perihelion passage",
+    "units": "TDB",
+    "value": "2460684.051"
+   },
+   {
+    "label": "period",
+    "name": "per",
+    "sigma": "5.3e-07",
+    "title": "sidereal orbital period",
+    "units": "d",
+    "value": "1480"
+   },
+   {
+    "label": "n",
+    "name": "n",
+    "sigma": "8.8e-11",
+    "title": "mean motion",
+    "units": "deg/d",
+    "value": "0.243"
+   },
+   {
+    "label": "Q",
+    "name": "ad",
+    "sigma": "9.9e-10",
+    "title": "aphelion distance",
+    "units": "au",
+    "value": "4.13"
+   }
+  ],
+  "epoch": "2461200.5",
+  "equinox": "J2000",
+  "first_obs": "1934-02-10",
+  "last_obs": "2026-05-16",
+  "model_pars": [
+   {
+    "desc": "non-gravitational radial acceleration parameter",
+    "kind": "EST",
+    "n": 1,
+    "name": "A1",
+    "sigma": "9.279E-14",
+    "title": "non-grav. radial accel.",
+    "units": "au/d^2",
+    "value": "-3.149e-13"
+   },
+   {
+    "desc": "non-gravitational transverse acceleration parameter",
+    "kind": "EST",
+    "n": 2,
+    "name": "A2",
+    "sigma": "9.761E-16",
+    "title": "non-grav. transverse accel.",
+    "units": "au/d^2",
+    "value": "-7.655e-15"
+   }
+  ],
+  "moid": "0.00651",
+  "moid_jup": "1.29",
+  "n_del_obs_used": 35,
+  "n_dop_obs_used": 27,
+  "n_obs_used": 7141,
+  "not_valid_after": null,
+  "not_valid_before": null,
+  "orbit_id": "726",
+  "pe_used": "DE441",
+  "producer": "Otto Matic",
+  "rms": "0.27",
+  "sb_used": "SB441-N16",
+  "soln_date": "2026-06-16 11:32:22",
+  "source": "JPL",
+  "t_jup": "3.138",
+  "two_body": null
+ },
+ "phys_par": [
+  {
+   "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+   "name": "H",
+   "notes": null,
+   "ref": "E2024-XR3",
+   "sigma": null,
+   "title": "absolute magnitude",
+   "units": null,
+   "value": "15.29"
+  },
+  {
+   "desc": "magnitude slope parameter used in the standard asteroid H/G magnitude law",
+   "name": "G",
+   "notes": "Fit",
+   "ref": "PDS3 (MPC 28111)",
+   "sigma": null,
+   "title": "magnitude slope",
+   "units": null,
+   "value": "0.10"
+  },
+  {
+   "desc": "effective body diameter",
+   "name": "diameter",
+   "notes": "based on assumed medium albedo (0.15)",
+   "ref": "Hazards due to Comets and Asteroids (1994), Ed. T. Gehrels, pp.540-543",
+   "sigma": null,
+   "title": "diameter",
+   "units": "km",
+   "value": "5.4"
+  },
+  {
+   "desc": "tri(or bi)-axial body dimensions",
+   "name": "extent",
+   "notes": "dynamically equivalent, equal volume ellipsoid",
+   "ref": "Hudson et al. (2003) Icarus 161:346-355",
+   "sigma": "0.08",
+   "title": "extent",
+   "units": "km",
+   "value": "1.70x2.03x4.26"
+  },
+  {
+   "desc": "body rotation period (synodic)",
+   "name": "rot_per",
+   "notes": "REFERENCE LIST:[Nakamura, T.; Fuse, T. (1998) Pub. Astron. Soc. Japan 50, 531-536.], [Pravec, P.; et al. (2005) Icarus 173, 108-131.]",
+   "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+   "sigma": null,
+   "title": "rotation period",
+   "units": "h",
+   "value": "176."
+  },
+  {
+   "desc": "geometric albedo",
+   "name": "albedo",
+   "notes": null,
+   "ref": "urn:nasa:pds:neowise_diameters_albedos::2.0[neos] (http://adsabs.harvard.edu/abs/2017AJ....154..168M)",
+   "sigma": "0.137",
+   "title": "geometric albedo",
+   "units": null,
+   "value": "0.405"
+  },
+  {
+   "desc": "SMASSII spectral taxonomic classification",
+   "name": "spec_B",
+   "notes": "based on a high-resolution spectrum by Xu et al. (1995) or Bus and Binzel (2002)",
+   "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+   "sigma": null,
+   "title": "SMASSII spectral type",
+   "units": null,
+   "value": "Sk"
+  }
+ ],
+ "signature": {
+  "source": "NASA/JPL Small-Body Database (SBDB) API",
+  "version": "1.3"
+ }
+}

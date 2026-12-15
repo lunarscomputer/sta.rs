@@ -1,0 +1,230 @@
+{
+ "object": {
+  "des": "10",
+  "fullname": "10 Hygiea (A849 GA)",
+  "kind": "an",
+  "neo": false,
+  "orbit_class": {
+   "code": "MBA",
+   "name": "Main-belt Asteroid"
+  },
+  "orbit_id": "129",
+  "pha": false,
+  "prefix": null,
+  "shortname": "10 Hygiea",
+  "spkid": "20000010"
+ },
+ "orbit": {
+  "comment": null,
+  "condition_code": "0",
+  "cov_epoch": "2458286.5",
+  "data_arc": "64599",
+  "elements": [
+   {
+    "label": "e",
+    "name": "e",
+    "sigma": "4.3e-09",
+    "title": "eccentricity",
+    "units": null,
+    "value": "0.107"
+   },
+   {
+    "label": "a",
+    "name": "a",
+    "sigma": "2.5e-09",
+    "title": "semi-major axis",
+    "units": "au",
+    "value": "3.15"
+   },
+   {
+    "label": "q",
+    "name": "q",
+    "sigma": "1.3e-08",
+    "title": "perihelion distance",
+    "units": "au",
+    "value": "2.81"
+   },
+   {
+    "label": "i",
+    "name": "i",
+    "sigma": "3.8e-07",
+    "title": "inclination; angle with respect to x-y ecliptic plane",
+    "units": "deg",
+    "value": "3.83"
+   },
+   {
+    "label": "node",
+    "name": "om",
+    "sigma": "5.4e-06",
+    "title": "longitude of the ascending node",
+    "units": "deg",
+    "value": "283"
+   },
+   {
+    "label": "peri",
+    "name": "w",
+    "sigma": "5.6e-06",
+    "title": "argument of perihelion",
+    "units": "deg",
+    "value": "312"
+   },
+   {
+    "label": "M",
+    "name": "ma",
+    "sigma": "2.1e-06",
+    "title": "mean anomaly",
+    "units": "deg",
+    "value": "252"
+   },
+   {
+    "label": "tp",
+    "name": "tp",
+    "sigma": "1.3e-05",
+    "title": "time of perihelion passage",
+    "units": "TDB",
+    "value": "2461813.201"
+   },
+   {
+    "label": "period",
+    "name": "per",
+    "sigma": "2.4e-06",
+    "title": "sidereal orbital period",
+    "units": "d",
+    "value": "2040"
+   },
+   {
+    "label": "n",
+    "name": "n",
+    "sigma": "2.1e-10",
+    "title": "mean motion",
+    "units": "deg/d",
+    "value": "0.176"
+   },
+   {
+    "label": "Q",
+    "name": "ad",
+    "sigma": "2.8e-09",
+    "title": "aphelion distance",
+    "units": "au",
+    "value": "3.49"
+   }
+  ],
+  "epoch": "2461200.5",
+  "equinox": "J2000",
+  "first_obs": "1849-05-26",
+  "last_obs": "2026-04-07",
+  "model_pars": [],
+  "moid": "1.81",
+  "moid_jup": "1.54",
+  "n_del_obs_used": null,
+  "n_dop_obs_used": null,
+  "n_obs_used": 5207,
+  "not_valid_after": null,
+  "not_valid_before": null,
+  "orbit_id": "129",
+  "pe_used": "DE441",
+  "producer": "Otto Matic",
+  "rms": "0.48",
+  "sb_used": "SB441-N16",
+  "soln_date": "2026-06-16 11:32:04",
+  "source": "JPL",
+  "t_jup": "3.195",
+  "two_body": null
+ },
+ "phys_par": [
+  {
+   "desc": "absolute magnitude (magnitude at 1 au from Sun and observer)",
+   "name": "H",
+   "notes": "IRAS observations used: 22",
+   "ref": "E2026E39",
+   "sigma": null,
+   "title": "absolute magnitude",
+   "units": null,
+   "value": "5.65"
+  },
+  {
+   "desc": "effective body diameter",
+   "name": "diameter",
+   "notes": "IRAS observations used: 22",
+   "ref": "IRAS-A-FPA-3-RDR-IMPS-V6.0",
+   "sigma": "6.8",
+   "title": "diameter",
+   "units": "km",
+   "value": "407.12"
+  },
+  {
+   "desc": "standard gravitational parameter: product of the mass (M) and gravitational constant (G)",
+   "name": "GM",
+   "notes": null,
+   "ref": "Scholl et al., A&A, v.179, p.311, 1987",
+   "sigma": null,
+   "title": "GM",
+   "units": "km^3/s^2",
+   "value": "7."
+  },
+  {
+   "desc": "body rotation period (synodic)",
+   "name": "rot_per",
+   "notes": "REFERENCE LIST:[Pilcher, F. (2020) Minor Planet Bull. 47, 133-135.], [Vernazza, P.; Jorda, L.; Sevecek, P.; Broz, M.; et al. (2020) Nature Astronomy 4, 136-141.], [Ferrais, M.; Jehin, E.; Vernazza, P.; Jorda, L.; et al. (2021) Minor Planet Bull. 48, 166-167.], [Vernazza, P.; Ferrais, M.; Jorda, L.; Hanus, J.; et al. (2021) Astron. Astrophys 654, id. A56.]",
+   "ref": "LCDB (Rev. 2023-October); Warner et al., 2009",
+   "sigma": null,
+   "title": "rotation period",
+   "units": "h",
+   "value": "13.828"
+  },
+  {
+   "desc": "geometric albedo",
+   "name": "albedo",
+   "notes": "IRAS observations used: 22",
+   "ref": "IRAS-A-FPA-3-RDR-IMPS-V6.0",
+   "sigma": "0.002",
+   "title": "geometric albedo",
+   "units": null,
+   "value": "0.0717"
+  },
+  {
+   "desc": "color index B-V magnitude difference",
+   "name": "BV",
+   "notes": "#obs=11; phase (min.=4.77, mean=10.97, max.=18.25) deg.",
+   "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+   "sigma": "0.020",
+   "title": "B-V",
+   "units": null,
+   "value": "0.696"
+  },
+  {
+   "desc": "color index U-B magnitude difference",
+   "name": "UB",
+   "notes": "#obs=11; phase (min.=4.77, mean=10.97, max.=18.25) deg.",
+   "ref": "EAR-A-5-DDR-UBV-MEAN-VALUES-V1.2",
+   "sigma": "0.034",
+   "title": "U-B",
+   "units": null,
+   "value": "0.351"
+  },
+  {
+   "desc": "Tholen spectral taxonomic classification",
+   "name": "spec_T",
+   "notes": "used 7 color indices; used ground-based radiometric albedo",
+   "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+   "sigma": null,
+   "title": "Tholen spectral type",
+   "units": null,
+   "value": "C"
+  },
+  {
+   "desc": "SMASSII spectral taxonomic classification",
+   "name": "spec_B",
+   "notes": "based on a high-resolution spectrum by Xu et al. (1995) or Bus and Binzel (2002)",
+   "ref": "EAR-A-5-DDR-TAXONOMY-V4.0",
+   "sigma": null,
+   "title": "SMASSII spectral type",
+   "units": null,
+   "value": "C"
+  }
+ ],
+ "signature": {
+  "source": "NASA/JPL Small-Body Database (SBDB) API",
+  "version": "1.3"
+ }
+}

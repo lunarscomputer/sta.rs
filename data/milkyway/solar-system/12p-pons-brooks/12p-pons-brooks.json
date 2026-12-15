@@ -1,0 +1,102 @@
+{
+ "observations": [
+  {
+   "id": "obs-12p-pons-brooks",
+   "source": "jpl-sbdb",
+   "sourceId": "12P",
+   "entityId": "12p-pons-brooks",
+   "epochJd": 2460211.5,
+   "epochLabel": "JD 2.46021e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/12p-pons-brooks.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.46021e+06 (a=17.2 AU, e=0.955, i=74.2 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled."
+  }
+ ],
+ "entity": {
+  "id": "12p-pons-brooks",
+  "name": "12P/Pons–Brooks",
+  "kind": "comet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "12P/Pons-Brooks",
+   "12P"
+  ],
+  "color": "#bcd8f0",
+  "texture": "12p-pons-brooks",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      146,
+      168,
+      190
+     ]
+    ],
+    [
+     0.5,
+     [
+      202,
+      220,
+      236
+     ]
+    ],
+    [
+     1,
+     [
+      238,
+      246,
+      252
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 18,
+     "maxR": 6,
+     "alpha": 0.15
+    }
+   },
+   "material": {
+    "roughness": 0.55,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "12P/Pons–Brooks — Halley-type Comet*. Orbit: a=17.2 AU, e=0.955, i=74.2°, period 2.6e+04 d. Radius unmeasured. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit. Coma/tail rendering scales with heliocentric distance (activity), the orbit is purely gravitational.",
+  "composition": "Icy nucleus (water ice, dust, organic material); coma and tail grow near perihelion (activity modelled in the renderer, not in the orbit)."
+ },
+ "properties": [
+  {
+   "entityId": "12p-pons-brooks",
+   "quantity": "orbital_period_days",
+   "value": 26000.0,
+   "unit": "d",
+   "sourceId": "obs-12p-pons-brooks"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "12p-pons-brooks",
+   "kind": "osculating",
+   "epochJd": 2460211.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2460211.5,
+    "a": 17.2,
+    "e": 0.955,
+    "i": 74.2,
+    "om": 256.0,
+    "w": 199.0,
+    "ma": 357.0
+   },
+   "fittedFrom": [
+    "obs-12p-pons-brooks"
+   ]
+  }
+ ]
+}

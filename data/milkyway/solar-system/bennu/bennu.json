@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-bennu",
+   "source": "jpl-sbdb",
+   "sourceId": "101955",
+   "entityId": "bennu",
+   "epochJd": 2455562.5,
+   "epochLabel": "JD 2.45556e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/bennu.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.45556e+06 (a=1.13 AU, e=0.204, i=6.03 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.48444 km (Daly, M.G., et al., Sci. Adv. 6, eabd3649 (2020)); radius is diameter/2. Mass from GM = 4.8904e-9 km^3/s^2."
+  }
+ ],
+ "entity": {
+  "id": "bennu",
+  "name": "101955 Bennu",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "101955 Bennu (1999 RQ36)",
+   "101955"
+  ],
+  "color": "#a89880",
+  "texture": "bennu",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "101955 Bennu — Apollo. Orbit: a=1.13 AU, e=0.204, i=6.03°, period 437 d. Mean radius 0.24 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "bennu",
+   "quantity": "radius_km",
+   "value": 0.24,
+   "unit": "km",
+   "sourceId": "obs-bennu"
+  },
+  {
+   "entityId": "bennu",
+   "quantity": "mass_kg",
+   "value": 73272103441.55943,
+   "unit": "kg",
+   "sourceId": "obs-bennu"
+  },
+  {
+   "entityId": "bennu",
+   "quantity": "density_g_cm3",
+   "value": 1.194,
+   "unit": "g/cm3",
+   "sourceId": "obs-bennu"
+  },
+  {
+   "entityId": "bennu",
+   "quantity": "rotation_hours",
+   "value": 4.296061,
+   "unit": "h",
+   "sourceId": "obs-bennu"
+  },
+  {
+   "entityId": "bennu",
+   "quantity": "orbital_period_days",
+   "value": 437.0,
+   "unit": "d",
+   "sourceId": "obs-bennu"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "bennu",
+   "kind": "osculating",
+   "epochJd": 2455562.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2455562.5,
+    "a": 1.13,
+    "e": 0.204,
+    "i": 6.03,
+    "om": 2.06,
+    "w": 66.2,
+    "ma": 102.0
+   },
+   "fittedFrom": [
+    "obs-bennu"
+   ]
+  }
+ ]
+}

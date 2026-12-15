@@ -1,0 +1,116 @@
+{
+ "observations": [
+  {
+   "id": "obs-nereus",
+   "source": "jpl-sbdb",
+   "sourceId": "4660",
+   "entityId": "nereus",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2.4612e+06",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000 (SBDB osculating elements)",
+   "note": "JPL Small-Body Database snapshot (tempdata/research/sbdb/nereus.json, fetched 2026-12-15): osculating heliocentric ecliptic J2000 elements at epoch JD 2.4612e+06 (a=1.49 AU, e=0.359, i=1.45 deg). Two-body Kepler propagation; non-gravitational forces and planetary perturbations are not modelled. Diameter 0.33 km (Delbo et al. (2003). Icarus, v. 166, pp. 116-130); radius is diameter/2."
+  }
+ ],
+ "entity": {
+  "id": "nereus",
+  "name": "4660 Nereus",
+  "kind": "asteroid",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "4660 Nereus (1982 DB)",
+   "4660"
+  ],
+  "color": "#a89880",
+  "texture": "nereus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      84,
+      76,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      126,
+      116,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      154,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 90,
+     "maxR": 6,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.85,
+    "bumpScale": 0.03
+   }
+  },
+  "description": "4660 Nereus — Apollo. Orbit: a=1.49 AU, e=0.359, i=1.45°, period 661 d. Mean radius 0.17 km. Osculating elements at the SBDB epoch above, propagated as a two-body Kepler orbit.",
+  "composition": "Rocky/metallic minor planet; surface appearance procedural (no resolved surface maps in catalogue)."
+ },
+ "properties": [
+  {
+   "entityId": "nereus",
+   "quantity": "radius_km",
+   "value": 0.17,
+   "unit": "km",
+   "sourceId": "obs-nereus"
+  },
+  {
+   "entityId": "nereus",
+   "quantity": "rotation_hours",
+   "value": 15.1749,
+   "unit": "h",
+   "sourceId": "obs-nereus"
+  },
+  {
+   "entityId": "nereus",
+   "quantity": "orbital_period_days",
+   "value": 661.0,
+   "unit": "d",
+   "sourceId": "obs-nereus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "nereus",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TT",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 1.49,
+    "e": 0.359,
+    "i": 1.45,
+    "om": 313.0,
+    "w": 160.0,
+    "ma": 159.0
+   },
+   "fittedFrom": [
+    "obs-nereus"
+   ]
+  }
+ ]
+}
