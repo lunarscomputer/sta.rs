@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-metis",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/1979 J3",
+   "entityId": "metis",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Metis'. "
+  }
+ ],
+ "entity": {
+  "id": "metis",
+  "name": "Metis",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1979 J3"
+  ],
+  "color": "#a19d98",
+  "texture": "metis",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Metis is a moon of Jupiter. Semimajor axis 128000 km, period 0.295 d, eccentricity 0.0002, inclination 0.06°, mean diameter 43 km, mass 3.6e+16 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      100,
+      97,
+      94
+     ]
+    ],
+    [
+     0.5,
+     [
+      161,
+      157,
+      152
+     ]
+    ],
+    [
+     1,
+     [
+      182,
+      179,
+      175
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "metis",
+   "quantity": "radius_km",
+   "value": 21.5,
+   "unit": "km",
+   "sourceId": "obs-metis"
+  },
+  {
+   "entityId": "metis",
+   "quantity": "mass_kg",
+   "value": 3.6e+16,
+   "unit": "kg",
+   "sourceId": "obs-metis"
+  },
+  {
+   "entityId": "metis",
+   "quantity": "density_g_cm3",
+   "value": 0.865,
+   "unit": "g/cm3",
+   "sourceId": "obs-metis"
+  },
+  {
+   "entityId": "metis",
+   "quantity": "gravity_m_s2",
+   "value": 0.0052,
+   "unit": "m/s2",
+   "sourceId": "obs-metis"
+  },
+  {
+   "entityId": "metis",
+   "quantity": "orbital_period_days",
+   "value": 0.295,
+   "unit": "d",
+   "sourceId": "obs-metis"
+  },
+  {
+   "entityId": "metis",
+   "quantity": "rotation_hours",
+   "value": 7.08,
+   "unit": "h",
+   "sourceId": "obs-metis"
+  },
+  {
+   "entityId": "metis",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-metis"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "metis",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 128000.0,
+    "periodDays": 0.295,
+    "inclinationDeg": 0.06,
+    "phaseDeg": 266.6,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-metis"
+   ]
+  }
+ ]
+}

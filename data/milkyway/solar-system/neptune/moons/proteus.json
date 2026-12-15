@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-proteus",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/1989 N1",
+   "entityId": "proteus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Proteus'. "
+  }
+ ],
+ "entity": {
+  "id": "proteus",
+  "name": "Proteus",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1989 N1"
+  ],
+  "color": "#bdb9b3",
+  "texture": "proteus",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Proteus is a moon of Neptune. Semimajor axis 117647 km, period 1.122 d, eccentricity 0.0005, inclination 0.075°, mean diameter 420 km, mass 4.4e+19 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      117,
+      115,
+      111
+     ]
+    ],
+    [
+     0.5,
+     [
+      189,
+      185,
+      179
+     ]
+    ],
+    [
+     1,
+     [
+      204,
+      200,
+      196
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "proteus",
+   "quantity": "radius_km",
+   "value": 210.0,
+   "unit": "km",
+   "sourceId": "obs-proteus"
+  },
+  {
+   "entityId": "proteus",
+   "quantity": "mass_kg",
+   "value": 4.4e+19,
+   "unit": "kg",
+   "sourceId": "obs-proteus"
+  },
+  {
+   "entityId": "proteus",
+   "quantity": "density_g_cm3",
+   "value": 1.134,
+   "unit": "g/cm3",
+   "sourceId": "obs-proteus"
+  },
+  {
+   "entityId": "proteus",
+   "quantity": "gravity_m_s2",
+   "value": 0.0666,
+   "unit": "m/s2",
+   "sourceId": "obs-proteus"
+  },
+  {
+   "entityId": "proteus",
+   "quantity": "orbital_period_days",
+   "value": 1.122,
+   "unit": "d",
+   "sourceId": "obs-proteus"
+  },
+  {
+   "entityId": "proteus",
+   "quantity": "rotation_hours",
+   "value": 26.93,
+   "unit": "h",
+   "sourceId": "obs-proteus"
+  },
+  {
+   "entityId": "proteus",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-proteus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "proteus",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 117647.0,
+    "periodDays": 1.122,
+    "inclinationDeg": 0.075,
+    "phaseDeg": 44.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-proteus"
+   ]
+  }
+ ]
+}

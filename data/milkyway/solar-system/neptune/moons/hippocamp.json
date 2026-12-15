@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-hippocamp",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/2004 N1",
+   "entityId": "hippocamp",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Hippocamp'. "
+  }
+ ],
+ "entity": {
+  "id": "hippocamp",
+  "name": "Hippocamp",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2004 N1"
+  ],
+  "color": "#74716e",
+  "texture": "hippocamp",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Hippocamp is a moon of Neptune. Semimajor axis 105283 km, period 0.936 d, eccentricity 0.0001, inclination 0.064°, mean diameter 35 km, mass 5e+16 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      72,
+      70,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      116,
+      113,
+      110
+     ]
+    ],
+    [
+     1,
+     [
+      147,
+      144,
+      142
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "hippocamp",
+   "quantity": "radius_km",
+   "value": 17.5,
+   "unit": "km",
+   "sourceId": "obs-hippocamp"
+  },
+  {
+   "entityId": "hippocamp",
+   "quantity": "mass_kg",
+   "value": 5e+16,
+   "unit": "kg",
+   "sourceId": "obs-hippocamp"
+  },
+  {
+   "entityId": "hippocamp",
+   "quantity": "density_g_cm3",
+   "value": 2.227,
+   "unit": "g/cm3",
+   "sourceId": "obs-hippocamp"
+  },
+  {
+   "entityId": "hippocamp",
+   "quantity": "gravity_m_s2",
+   "value": 0.0109,
+   "unit": "m/s2",
+   "sourceId": "obs-hippocamp"
+  },
+  {
+   "entityId": "hippocamp",
+   "quantity": "orbital_period_days",
+   "value": 0.936,
+   "unit": "d",
+   "sourceId": "obs-hippocamp"
+  },
+  {
+   "entityId": "hippocamp",
+   "quantity": "rotation_hours",
+   "value": 22.46,
+   "unit": "h",
+   "sourceId": "obs-hippocamp"
+  },
+  {
+   "entityId": "hippocamp",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-hippocamp"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "hippocamp",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 105283.0,
+    "periodDays": 0.936,
+    "inclinationDeg": 0.064,
+    "phaseDeg": 342.5,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-hippocamp"
+   ]
+  }
+ ]
+}

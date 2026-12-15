@@ -520,6 +520,12 @@ fn validate_model_params(m: &Model, errs: &mut Vec<String>) {
             if let Some(p) = num(&m.params, "periodDays") {
                 if p == 0.0 { bad("circular_orbit periodDays must be != 0"); }
             }
+            if let Some(fr) = m.params.get("frame") {
+                match fr.as_str() {
+                    Some("ecliptic") | Some("equatorial") => {}
+                    _ => bad("circular_orbit frame must be 'ecliptic' or 'equatorial'"),
+                }
+            }
         }
         // Catalogue-only: no sourced elements yet; params carry only a reason.
         "unknown_orbit" => {}
@@ -714,13 +720,17 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
             }
             "circular_orbit" => {
                 let p = &model.params;
-                body.insert("moonOrbit".into(), json!({
+                let mut mo = json!({
                     "distanceKm": num(p, "distanceKm").unwrap_or(0.0),
                     "periodDays": num(p, "periodDays").unwrap_or(0.0),
                     "inclinationDeg": num(p, "inclinationDeg").unwrap_or(0.0),
                     "phaseDeg": num(p, "phaseDeg").unwrap_or(0.0),
                     "epochJD": num(p, "epochJd").unwrap_or(2451545.0),
-                }));
+                });
+                if let Some(fr) = p.get("frame").and_then(Value::as_str) {
+                    mo["frame"] = json!(fr);
+                }
+                body.insert("moonOrbit".into(), mo);
             }
             _ => {} // "fixed": no elements/moonOrbit keys, as before
         }

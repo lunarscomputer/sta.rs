@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2025-u1",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+   "sourceId": "S/2025 U1",
+   "entityId": "s-2025-u1",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from uranus_moons.csv row 'S/2025 U1'. Unnamed satellite; provisional designation"
+  }
+ ],
+ "entity": {
+  "id": "s-2025-u1",
+  "name": "S/2025 U1",
+  "kind": "moon",
+  "parentId": "uranus",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2025 U1"
+  ],
+  "color": "#b7b3ad",
+  "texture": "s-2025-u1",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2025 U1 is a provisionally designated moon of Uranus. No physical or orbital data in the source CSV; catalogue-only entry.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "s-2025-u1",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-s-2025-u1"
+   ]
+  }
+ ]
+}

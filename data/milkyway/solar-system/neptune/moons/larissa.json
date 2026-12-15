@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-larissa",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/1989 N2",
+   "entityId": "larissa",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Larissa'. "
+  }
+ ],
+ "entity": {
+  "id": "larissa",
+  "name": "Larissa",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1989 N2"
+  ],
+  "color": "#9a9692",
+  "texture": "larissa",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Larissa is a moon of Neptune. Semimajor axis 73548 km, period 0.555 d, eccentricity 0.0014, inclination 0.205°, mean diameter 194 km, mass 4.2e+18 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      95,
+      93,
+      91
+     ]
+    ],
+    [
+     0.5,
+     [
+      154,
+      150,
+      146
+     ]
+    ],
+    [
+     1,
+     [
+      176,
+      173,
+      170
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "larissa",
+   "quantity": "radius_km",
+   "value": 97.0,
+   "unit": "km",
+   "sourceId": "obs-larissa"
+  },
+  {
+   "entityId": "larissa",
+   "quantity": "mass_kg",
+   "value": 4.2e+18,
+   "unit": "kg",
+   "sourceId": "obs-larissa"
+  },
+  {
+   "entityId": "larissa",
+   "quantity": "density_g_cm3",
+   "value": 1.099,
+   "unit": "g/cm3",
+   "sourceId": "obs-larissa"
+  },
+  {
+   "entityId": "larissa",
+   "quantity": "gravity_m_s2",
+   "value": 0.0298,
+   "unit": "m/s2",
+   "sourceId": "obs-larissa"
+  },
+  {
+   "entityId": "larissa",
+   "quantity": "orbital_period_days",
+   "value": 0.555,
+   "unit": "d",
+   "sourceId": "obs-larissa"
+  },
+  {
+   "entityId": "larissa",
+   "quantity": "rotation_hours",
+   "value": 13.32,
+   "unit": "h",
+   "sourceId": "obs-larissa"
+  },
+  {
+   "entityId": "larissa",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-larissa"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "larissa",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 73548.0,
+    "periodDays": 0.555,
+    "inclinationDeg": 0.205,
+    "phaseDeg": 32.2,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-larissa"
+   ]
+  }
+ ]
+}

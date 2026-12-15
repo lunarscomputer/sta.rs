@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2002-n5",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/2002 N5",
+   "entityId": "s-2002-n5",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'S/2002 N5'. Unnamed satellite; provisional designation"
+  }
+ ],
+ "entity": {
+  "id": "s-2002-n5",
+  "name": "S/2002 N5",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2002 N5"
+  ],
+  "color": "#9e9a96",
+  "texture": "s-2002-n5",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2002 N5 is a provisionally designated moon of Neptune. No physical or orbital data in the source CSV; catalogue-only entry.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "s-2002-n5",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-s-2002-n5"
+   ]
+  }
+ ]
+}

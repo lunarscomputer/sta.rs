@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-galatea",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/1989 N4",
+   "entityId": "galatea",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Galatea'. "
+  }
+ ],
+ "entity": {
+  "id": "galatea",
+  "name": "Galatea",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1989 N4"
+  ],
+  "color": "#bab6b0",
+  "texture": "galatea",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Galatea is a moon of Neptune. Semimajor axis 61953 km, period 0.429 d, eccentricity 0.0002, inclination 0.05°, mean diameter 176 km, mass 2.1e+18 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      115,
+      113,
+      109
+     ]
+    ],
+    [
+     0.5,
+     [
+      186,
+      182,
+      176
+     ]
+    ],
+    [
+     1,
+     [
+      201,
+      198,
+      193
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "galatea",
+   "quantity": "radius_km",
+   "value": 88.0,
+   "unit": "km",
+   "sourceId": "obs-galatea"
+  },
+  {
+   "entityId": "galatea",
+   "quantity": "mass_kg",
+   "value": 2.1e+18,
+   "unit": "kg",
+   "sourceId": "obs-galatea"
+  },
+  {
+   "entityId": "galatea",
+   "quantity": "density_g_cm3",
+   "value": 0.736,
+   "unit": "g/cm3",
+   "sourceId": "obs-galatea"
+  },
+  {
+   "entityId": "galatea",
+   "quantity": "gravity_m_s2",
+   "value": 0.0181,
+   "unit": "m/s2",
+   "sourceId": "obs-galatea"
+  },
+  {
+   "entityId": "galatea",
+   "quantity": "orbital_period_days",
+   "value": 0.429,
+   "unit": "d",
+   "sourceId": "obs-galatea"
+  },
+  {
+   "entityId": "galatea",
+   "quantity": "rotation_hours",
+   "value": 10.3,
+   "unit": "h",
+   "sourceId": "obs-galatea"
+  },
+  {
+   "entityId": "galatea",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-galatea"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "galatea",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 61953.0,
+    "periodDays": 0.429,
+    "inclinationDeg": 0.05,
+    "phaseDeg": 330.0,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-galatea"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-pasithee",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/2001 J6",
+   "entityId": "pasithee",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Pasithee'. "
+  }
+ ],
+ "entity": {
+  "id": "pasithee",
+  "name": "Pasithee",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2001 J6"
+  ],
+  "color": "#817e7a",
+  "texture": "pasithee",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Pasithee is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "pasithee",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-pasithee"
+   ]
+  }
+ ]
+}

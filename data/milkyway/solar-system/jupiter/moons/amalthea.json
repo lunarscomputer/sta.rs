@@ -1,0 +1,140 @@
+{
+ "observations": [
+  {
+   "id": "obs-amalthea",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "Amalthea",
+   "entityId": "amalthea",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Amalthea'. "
+  }
+ ],
+ "entity": {
+  "id": "amalthea",
+  "name": "Amalthea",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#a5a19c",
+  "texture": "amalthea",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Amalthea is a moon of Jupiter. Semimajor axis 181400 km, period 0.498 d, eccentricity 0.003, inclination 0.374°, mean diameter 167 km, mass 2.08e+18 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      102,
+      100,
+      97
+     ]
+    ],
+    [
+     0.5,
+     [
+      165,
+      161,
+      156
+     ]
+    ],
+    [
+     1,
+     [
+      185,
+      182,
+      178
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "amalthea",
+   "quantity": "radius_km",
+   "value": 83.5,
+   "unit": "km",
+   "sourceId": "obs-amalthea"
+  },
+  {
+   "entityId": "amalthea",
+   "quantity": "mass_kg",
+   "value": 2.08e+18,
+   "unit": "kg",
+   "sourceId": "obs-amalthea"
+  },
+  {
+   "entityId": "amalthea",
+   "quantity": "density_g_cm3",
+   "value": 0.853,
+   "unit": "g/cm3",
+   "sourceId": "obs-amalthea"
+  },
+  {
+   "entityId": "amalthea",
+   "quantity": "gravity_m_s2",
+   "value": 0.0199,
+   "unit": "m/s2",
+   "sourceId": "obs-amalthea"
+  },
+  {
+   "entityId": "amalthea",
+   "quantity": "orbital_period_days",
+   "value": 0.498,
+   "unit": "d",
+   "sourceId": "obs-amalthea"
+  },
+  {
+   "entityId": "amalthea",
+   "quantity": "rotation_hours",
+   "value": 11.95,
+   "unit": "h",
+   "sourceId": "obs-amalthea"
+  },
+  {
+   "entityId": "amalthea",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-amalthea"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "amalthea",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 181400.0,
+    "periodDays": 0.498,
+    "inclinationDeg": 0.374,
+    "phaseDeg": 3.2,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-amalthea"
+   ]
+  }
+ ]
+}

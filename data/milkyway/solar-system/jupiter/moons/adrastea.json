@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-adrastea",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/1979 J1",
+   "entityId": "adrastea",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Adrastea'. "
+  }
+ ],
+ "entity": {
+  "id": "adrastea",
+  "name": "Adrastea",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1979 J1"
+  ],
+  "color": "#aba7a2",
+  "texture": "adrastea",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Adrastea is a moon of Jupiter. Semimajor axis 129000 km, period 0.298 d, eccentricity 0.0015, inclination 0.03°, mean diameter 16.4 km, mass 2000000000000000.0 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      106,
+      104,
+      100
+     ]
+    ],
+    [
+     0.5,
+     [
+      171,
+      167,
+      162
+     ]
+    ],
+    [
+     1,
+     [
+      189,
+      186,
+      182
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 80,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "adrastea",
+   "quantity": "radius_km",
+   "value": 8.2,
+   "unit": "km",
+   "sourceId": "obs-adrastea"
+  },
+  {
+   "entityId": "adrastea",
+   "quantity": "mass_kg",
+   "value": 2000000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-adrastea"
+  },
+  {
+   "entityId": "adrastea",
+   "quantity": "density_g_cm3",
+   "value": 0.866,
+   "unit": "g/cm3",
+   "sourceId": "obs-adrastea"
+  },
+  {
+   "entityId": "adrastea",
+   "quantity": "gravity_m_s2",
+   "value": 0.002,
+   "unit": "m/s2",
+   "sourceId": "obs-adrastea"
+  },
+  {
+   "entityId": "adrastea",
+   "quantity": "orbital_period_days",
+   "value": 0.298,
+   "unit": "d",
+   "sourceId": "obs-adrastea"
+  },
+  {
+   "entityId": "adrastea",
+   "quantity": "rotation_hours",
+   "value": 7.15,
+   "unit": "h",
+   "sourceId": "obs-adrastea"
+  },
+  {
+   "entityId": "adrastea",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-adrastea"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "adrastea",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 129000.0,
+    "periodDays": 0.298,
+    "inclinationDeg": 0.03,
+    "phaseDeg": 64.6,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-adrastea"
+   ]
+  }
+ ]
+}

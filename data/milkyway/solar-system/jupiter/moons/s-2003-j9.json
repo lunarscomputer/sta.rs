@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2003-j9",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/2003 J9",
+   "entityId": "s-2003-j9",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'S/2003 J9'. Unnamed satellite; designation retained as catalogue identifier"
+  }
+ ],
+ "entity": {
+  "id": "s-2003-j9",
+  "name": "S/2003 J9",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2003 J9"
+  ],
+  "color": "#b7b3ad",
+  "texture": "s-2003-j9",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2003 J9 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "s-2003-j9",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-s-2003-j9"
+   ]
+  }
+ ]
+}

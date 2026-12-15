@@ -1,0 +1,140 @@
+{
+ "observations": [
+  {
+   "id": "obs-ariel",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+   "sourceId": "Ariel",
+   "entityId": "ariel",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from uranus_moons.csv row 'Ariel'. "
+  }
+ ],
+ "entity": {
+  "id": "ariel",
+  "name": "Ariel",
+  "kind": "moon",
+  "parentId": "uranus",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#95928d",
+  "texture": "ariel",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Ariel is a moon of Uranus. Semimajor axis 190900 km, period 2.52 d, eccentricity 0.0012, inclination 0.041°, mean diameter 1157.8 km, mass 1.35e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      92,
+      91,
+      87
+     ]
+    ],
+    [
+     0.5,
+     [
+      149,
+      146,
+      141
+     ]
+    ],
+    [
+     1,
+     [
+      172,
+      170,
+      166
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "ariel",
+   "quantity": "radius_km",
+   "value": 578.9,
+   "unit": "km",
+   "sourceId": "obs-ariel"
+  },
+  {
+   "entityId": "ariel",
+   "quantity": "mass_kg",
+   "value": 1.35e+21,
+   "unit": "kg",
+   "sourceId": "obs-ariel"
+  },
+  {
+   "entityId": "ariel",
+   "quantity": "density_g_cm3",
+   "value": 1.661,
+   "unit": "g/cm3",
+   "sourceId": "obs-ariel"
+  },
+  {
+   "entityId": "ariel",
+   "quantity": "gravity_m_s2",
+   "value": 0.2689,
+   "unit": "m/s2",
+   "sourceId": "obs-ariel"
+  },
+  {
+   "entityId": "ariel",
+   "quantity": "orbital_period_days",
+   "value": 2.52,
+   "unit": "d",
+   "sourceId": "obs-ariel"
+  },
+  {
+   "entityId": "ariel",
+   "quantity": "rotation_hours",
+   "value": 60.48,
+   "unit": "h",
+   "sourceId": "obs-ariel"
+  },
+  {
+   "entityId": "ariel",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-ariel"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ariel",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 190900.0,
+    "periodDays": 2.52,
+    "inclinationDeg": 0.041,
+    "phaseDeg": 40.6,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-ariel"
+   ]
+  }
+ ]
+}

@@ -658,6 +658,298 @@
     },
     {
       "aliases": [
+        "S/1979 J1"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 80,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              106,
+              104,
+              100
+            ]
+          ],
+          [
+            0.5,
+            [
+              171,
+              167,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              189,
+              186,
+              182
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#aba7a2",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 0.866,
+      "description": "Adrastea is a moon of Jupiter. Semimajor axis 129000 km, period 0.298 d, eccentricity 0.0015, inclination 0.03°, mean diameter 16.4 km, mass 2000000000000000.0 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+      "gravity": 0.002,
+      "id": "adrastea",
+      "massKg": 2000000000000000.0,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 129000.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.03,
+        "periodDays": 0.298,
+        "phaseDeg": 64.6
+      },
+      "moons": "",
+      "name": "Adrastea",
+      "orbitalPeriodDays": 0.298,
+      "parentId": "jupiter",
+      "radiusKm": 8.2,
+      "rings": null,
+      "rotationHours": 7.15,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "adrastea",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J11"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b6b2ac",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Aitne is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "aitne",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Aitne",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "aitne",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              102,
+              100,
+              97
+            ]
+          ],
+          [
+            0.5,
+            [
+              165,
+              161,
+              156
+            ]
+          ],
+          [
+            1,
+            [
+              185,
+              182,
+              178
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a5a19c",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 0.853,
+      "description": "Amalthea is a moon of Jupiter. Semimajor axis 181400 km, period 0.498 d, eccentricity 0.003, inclination 0.374°, mean diameter 167 km, mass 2.08e+18 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+      "gravity": 0.0199,
+      "id": "amalthea",
+      "massKg": 2.08e+18,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 181400.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.374,
+        "periodDays": 0.498,
+        "phaseDeg": 3.2
+      },
+      "moons": "",
+      "name": "Amalthea",
+      "orbitalPeriodDays": 0.498,
+      "parentId": "jupiter",
+      "radiusKm": 83.5,
+      "rings": null,
+      "rotationHours": 11.95,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "amalthea",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7d7a76",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Ananke is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "ananke",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Ananke",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ananke",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J7"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ada9a4",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Aoede is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "aoede",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Aoede",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "aoede",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2002 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#84817d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Arche is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "arche",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Arche",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "arche",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7f7c78",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Autonoe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "autonoe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Autonoe",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "autonoe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1999 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a29e99",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Callirrhoe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "callirrhoe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Callirrhoe",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "callirrhoe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
         "callisto jupiter moon"
       ],
       "appearance": {
@@ -723,6 +1015,327 @@
       "rotationHours": 400.5,
       "rotationNote": "Tidally locked",
       "texture": "callisto",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#75726f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Carme is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "carme",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Carme",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "carme",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J20"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bab6b0",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Carpo is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "carpo",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Carpo",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "carpo",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J10"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a9a5a0",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Chaldene is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "chaldene",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Chaldene",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "chaldene",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J13"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a19d98",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Cyllene is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "cyllene",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Cyllene",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "cyllene",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J11"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8e8b86",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Dia is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "dia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Dia",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "dia",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#97938f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Eirene is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "eirene",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Eirene",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "eirene",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b1ada8",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Elara is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "elara",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Elara",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "elara",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#74716e",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Erinome is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "erinome",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Erinome",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "erinome",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2018 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#73706d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Ersa is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "ersa",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Ersa",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ersa",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J7"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#73706d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Euanthe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "euanthe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Euanthe",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "euanthe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8c8985",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Eukelade is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "eukelade",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Eukelade",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "eukelade",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#aaa6a1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Eupheme is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "eupheme",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Eupheme",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "eupheme",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J10"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a19d98",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Euporie is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "euporie",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Euporie",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "euporie",
       "type": "Moon"
     },
     {
@@ -792,6 +1405,31 @@
       "rotationHours": 85.2,
       "rotationNote": "Tidally locked",
       "texture": "europa",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#797672",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Eurydome is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "eurydome",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Eurydome",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "eurydome",
       "type": "Moon"
     },
     {
@@ -866,6 +1504,154 @@
       "rotationHours": 171.7,
       "rotationNote": "Tidally locked",
       "texture": "ganymede",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b6b2ac",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Harpalyke is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "harpalyke",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Harpalyke",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "harpalyke",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J8"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b6b2ac",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Hegemone is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "hegemone",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Hegemone",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "hegemone",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J6"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7c7975",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Helike is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "helike",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Helike",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "helike",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a39f9a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Hermippe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "hermippe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Hermippe",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "hermippe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J17"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b3afaa",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Herse is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "herse",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Herse",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "herse",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a39f9a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Himalia is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "himalia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Himalia",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "himalia",
       "type": "Moon"
     },
     {
@@ -951,6 +1737,1769 @@
       "rotationHours": 42.46,
       "rotationNote": "Tidally locked",
       "texture": "io",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ada9a4",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Iocaste is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "iocaste",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Iocaste",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "iocaste",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J6"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9f9b97",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Isonoe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "isonoe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Isonoe",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "isonoe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J8"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#878480",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Kale is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "kale",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Kale",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "kale",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J11"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9c9894",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Kallichore is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "kallichore",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Kallichore",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "kallichore",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a29e99",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Kalyke is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "kalyke",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Kalyke",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "kalyke",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J14"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#84817d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Kore is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "kore",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Kore",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "kore",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a4a09b",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Leda is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "leda",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Leda",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "leda",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a7a39e",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Lysithea is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "lysithea",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Lysithea",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "lysithea",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J8"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#95928d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Megaclite is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "megaclite",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Megaclite",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "megaclite",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1979 J3"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 200,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              100,
+              97,
+              94
+            ]
+          ],
+          [
+            0.5,
+            [
+              161,
+              157,
+              152
+            ]
+          ],
+          [
+            1,
+            [
+              182,
+              179,
+              175
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a19d98",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 0.865,
+      "description": "Metis is a moon of Jupiter. Semimajor axis 128000 km, period 0.295 d, eccentricity 0.0002, inclination 0.06°, mean diameter 43 km, mass 3.6e+16 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+      "gravity": 0.0052,
+      "id": "metis",
+      "massKg": 3.6e+16,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 128000.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.06,
+        "periodDays": 0.295,
+        "phaseDeg": 266.6
+      },
+      "moons": "",
+      "name": "Metis",
+      "orbitalPeriodDays": 0.295,
+      "parentId": "jupiter",
+      "radiusKm": 21.5,
+      "rings": null,
+      "rotationHours": 7.08,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "metis",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J21"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#75726f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Mneme is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "mneme",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Mneme",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "mneme",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J9"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a6a29d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Orthosie is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "orthosie",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Orthosie",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "orthosie",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b4b0ab",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Pandia is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "pandia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Pandia",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "pandia",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#928f8a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Pasiphae is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "pasiphae",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Pasiphae",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "pasiphae",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J6"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#817e7a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Pasithee is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "pasithee",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Pasithee",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "pasithee",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J15"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#85827e",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Philophrosyne is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "philophrosyne",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Philophrosyne",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "philophrosyne",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J7"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ada9a4",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Praxidike is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "praxidike",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Praxidike",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "praxidike",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J10"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9d9995",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J10 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j10",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J10",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j10",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J12"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7c7975",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J12 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j12",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J12",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j12",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J16"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b9b5af",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J16 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j16",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J16",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j16",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J18"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b4b0ab",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J18 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j18",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J18",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j18",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J19"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b1ada8",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J19 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j19",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J19",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j19",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#afaba6",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J23"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#84817d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J23 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j23",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J23",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j23",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J24"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bbb7b1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J24 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j24",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J24",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j24",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#928f8a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J4 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j4",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J4",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j4",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J9"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b7b3ad",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2003 J9 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2003-j9",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2003 J9",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2003-j9",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2010 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#726f6c",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2010 J1 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2010-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2010 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2010-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2010 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#84817d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2010 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2010-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2010 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2010-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2011 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#797672",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2011 J1 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2011-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2011 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2011-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2011 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b2aea9",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2011 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2011-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2011 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2011-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2011 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#777471",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2011 J3 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2011-j3",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2011 J3",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2011-j3",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2011 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a4a09b",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2011 J4 (S/2011 J4) is a moon of Jupiter with an MPC-confirmed provisional designation. No physical or orbital data in the source CSV; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "s-2011-j4",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2011 J4",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2011-j4",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2011 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#95928d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2011 J5 (S/2011 J5) is a moon of Jupiter with an MPC-confirmed provisional designation. No physical or orbital data in the source CSV; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "s-2011-j5",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2011 J5",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2011-j5",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2016 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#97938f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2016 J1 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2016-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2016 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2016-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2016 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#999591",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2016 J3 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2016-j3",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2016 J3",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2016-j3",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2016 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#827f7b",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2016 J4 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2016-j4",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2016 J4",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2016-j4",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7e7b77",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J1 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#807d79",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#989490",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J3 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j3",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J3",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j3",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#aaa6a1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J5 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j5",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J5",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j5",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J6"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#726f6c",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J6 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j6",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J6",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j6",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J7"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#97938f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J7 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j7",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J7",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j7",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J8"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#75726f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J8 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j8",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J8",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j8",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2017 J9"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7e7b77",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2017 J9 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2017-j9",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2017 J9",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2017-j9",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2018 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#989490",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2018 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2018-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2018 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2018-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2018 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#aeaaa5",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2018 J3 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2018-j3",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2018 J3",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2018-j3",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2018 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a8a49f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2018 J4 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2018-j4",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2018 J4",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2018-j4",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2018 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#94918c",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2018 J5 (S/2018 J5) is a moon of Jupiter with an MPC-confirmed provisional designation. No physical or orbital data in the source CSV; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "s-2018-j5",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2018 J5",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2018-j5",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#97938f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 J1 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a7a39e",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#767370",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 J3 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-j3",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 J3",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-j3",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 J4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b7b3ad",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 J4 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-j4",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 J4",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-j4",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#726f6c",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 J5 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-j5",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 J5",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-j5",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 J6"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#918e89",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 J6 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-j6",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 J6",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-j6",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2022 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#898682",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2022 J1 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2022-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2022 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2022-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2022 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#86837f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2022 J2 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2022-j2",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2022 J2",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2022-j2",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2022 J3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b6b2ac",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2022 J3 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2022-j3",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2022 J3",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2022-j3",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2024 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#aaa6a1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2024 J1 (S/2024 J1) is a moon of Jupiter with an MPC-confirmed provisional designation. No physical or orbital data in the source CSV; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "s-2024-j1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2024 J1",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2024-j1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b9b5af",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Sinope is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "sinope",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Sinope",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sinope",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#787572",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Sponde is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "sponde",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Sponde",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sponde",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2000 J9"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#807d79",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Taygete is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "taygete",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Taygete",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "taygete",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1979 J2"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 200,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              113,
+              111,
+              107
+            ]
+          ],
+          [
+            0.5,
+            [
+              183,
+              179,
+              173
+            ]
+          ],
+          [
+            1,
+            [
+              199,
+              196,
+              191
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b7b3ad",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 0.846,
+      "description": "Thebe is a moon of Jupiter. Semimajor axis 221900 km, period 0.675 d, eccentricity 0.018, inclination 1.08°, mean diameter 99 km, mass 4.3e+17 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+      "gravity": 0.0117,
+      "id": "thebe",
+      "massKg": 4.3e+17,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 221900.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 1.08,
+        "periodDays": 0.675,
+        "phaseDeg": 269.7
+      },
+      "moons": "",
+      "name": "Thebe",
+      "orbitalPeriodDays": 0.675,
+      "parentId": "jupiter",
+      "radiusKm": 49.5,
+      "rings": null,
+      "rotationHours": 16.2,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "thebe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 J22"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bab6b0",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Thelxinoe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "thelxinoe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Thelxinoe",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "thelxinoe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1975 J1 = S/2000 J1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b4b0ab",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Themisto is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "themisto",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Themisto",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "themisto",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#888581",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Thyone is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "thyone",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Thyone",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "thyone",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2016 J2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0aca7",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Valetudo is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "valetudo",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Valetudo",
+      "orbitalPeriodDays": null,
+      "parentId": "jupiter",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "valetudo",
       "type": "Moon"
     },
     {
@@ -1391,6 +3940,763 @@
       "rotationNote": "58.65 d sidereal · 3:2 spin-orbit resonance",
       "texture": "mercury",
       "type": "Planet"
+    },
+    {
+      "aliases": [
+        "S/1989 N3"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              115,
+              113,
+              109
+            ]
+          ],
+          [
+            0.5,
+            [
+              186,
+              182,
+              176
+            ]
+          ],
+          [
+            1,
+            [
+              201,
+              198,
+              193
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bab6b0",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.188,
+      "description": "Despina is a moon of Neptune. Semimajor axis 52526 km, period 0.335 d, eccentricity 0.0002, inclination 0.068°, mean diameter 150 km, mass 2.1e+18 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0249,
+      "id": "despina",
+      "massKg": 2.1e+18,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 52526.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.068,
+        "periodDays": 0.335,
+        "phaseDeg": 96.5
+      },
+      "moons": "",
+      "name": "Despina",
+      "orbitalPeriodDays": 0.335,
+      "parentId": "neptune",
+      "radiusKm": 75.0,
+      "rings": null,
+      "rotationHours": 8.04,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "despina",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1989 N4"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              115,
+              113,
+              109
+            ]
+          ],
+          [
+            0.5,
+            [
+              186,
+              182,
+              176
+            ]
+          ],
+          [
+            1,
+            [
+              201,
+              198,
+              193
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bab6b0",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 0.736,
+      "description": "Galatea is a moon of Neptune. Semimajor axis 61953 km, period 0.429 d, eccentricity 0.0002, inclination 0.05°, mean diameter 176 km, mass 2.1e+18 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0181,
+      "id": "galatea",
+      "massKg": 2.1e+18,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 61953.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.05,
+        "periodDays": 0.429,
+        "phaseDeg": 330.0
+      },
+      "moons": "",
+      "name": "Galatea",
+      "orbitalPeriodDays": 0.429,
+      "parentId": "neptune",
+      "radiusKm": 88.0,
+      "rings": null,
+      "rotationHours": 10.3,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "galatea",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2002 N1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9f9b97",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Halimede is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "halimede",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Halimede",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "halimede",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2004 N1"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 200,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              72,
+              70,
+              68
+            ]
+          ],
+          [
+            0.5,
+            [
+              116,
+              113,
+              110
+            ]
+          ],
+          [
+            1,
+            [
+              147,
+              144,
+              142
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#74716e",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 2.227,
+      "description": "Hippocamp is a moon of Neptune. Semimajor axis 105283 km, period 0.936 d, eccentricity 0.0001, inclination 0.064°, mean diameter 35 km, mass 5e+16 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0109,
+      "id": "hippocamp",
+      "massKg": 5e+16,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 105283.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.064,
+        "periodDays": 0.936,
+        "phaseDeg": 342.5
+      },
+      "moons": "",
+      "name": "Hippocamp",
+      "orbitalPeriodDays": 0.936,
+      "parentId": "neptune",
+      "radiusKm": 17.5,
+      "rings": null,
+      "rotationHours": 22.46,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "hippocamp",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2002 N3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8783",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Laomedeia is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "laomedeia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Laomedeia",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "laomedeia",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1989 N2"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              95,
+              93,
+              91
+            ]
+          ],
+          [
+            0.5,
+            [
+              154,
+              150,
+              146
+            ]
+          ],
+          [
+            1,
+            [
+              176,
+              173,
+              170
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9a9692",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.099,
+      "description": "Larissa is a moon of Neptune. Semimajor axis 73548 km, period 0.555 d, eccentricity 0.0014, inclination 0.205°, mean diameter 194 km, mass 4.2e+18 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0298,
+      "id": "larissa",
+      "massKg": 4.2e+18,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 73548.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.205,
+        "periodDays": 0.555,
+        "phaseDeg": 32.2
+      },
+      "moons": "",
+      "name": "Larissa",
+      "orbitalPeriodDays": 0.555,
+      "parentId": "neptune",
+      "radiusKm": 97.0,
+      "rings": null,
+      "rotationHours": 13.32,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "larissa",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1989 N6"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 200,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              102,
+              99,
+              96
+            ]
+          ],
+          [
+            0.5,
+            [
+              164,
+              160,
+              155
+            ]
+          ],
+          [
+            1,
+            [
+              184,
+              181,
+              177
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a4a09b",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.262,
+      "description": "Naiad is a moon of Neptune. Semimajor axis 48227 km, period 0.294 d, eccentricity 0.0003, inclination 4.75°, mean diameter 66 km, mass 1.9e+17 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0116,
+      "id": "naiad",
+      "massKg": 1.9e+17,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 48227.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 4.75,
+        "periodDays": 0.294,
+        "phaseDeg": 17.2
+      },
+      "moons": "",
+      "name": "Naiad",
+      "orbitalPeriodDays": 0.294,
+      "parentId": "neptune",
+      "radiusKm": 33.0,
+      "rings": null,
+      "rotationHours": 7.06,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "naiad",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              75,
+              73,
+              71
+            ]
+          ],
+          [
+            0.5,
+            [
+              121,
+              118,
+              114
+            ]
+          ],
+          [
+            1,
+            [
+              150,
+              148,
+              145
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#797672",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 0.972,
+      "description": "Nereid is a moon of Neptune. Semimajor axis 5513400 km, period 360.14 d, eccentricity 0.751, inclination 7.23°, mean diameter 340 km, mass 2e+19 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0462,
+      "id": "nereid",
+      "massKg": 2e+19,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 5513400.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 7.23,
+        "periodDays": 360.14,
+        "phaseDeg": 119.0
+      },
+      "moons": "",
+      "name": "Nereid",
+      "orbitalPeriodDays": 360.14,
+      "parentId": "neptune",
+      "radiusKm": 170.0,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "nereid",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2002 N4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#908d88",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Neso is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "neso",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Neso",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "neso",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1989 N1"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              117,
+              115,
+              111
+            ]
+          ],
+          [
+            0.5,
+            [
+              189,
+              185,
+              179
+            ]
+          ],
+          [
+            1,
+            [
+              204,
+              200,
+              196
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bdb9b3",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.134,
+      "description": "Proteus is a moon of Neptune. Semimajor axis 117647 km, period 1.122 d, eccentricity 0.0005, inclination 0.075°, mean diameter 420 km, mass 4.4e+19 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0666,
+      "id": "proteus",
+      "massKg": 4.4e+19,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 117647.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.075,
+        "periodDays": 1.122,
+        "phaseDeg": 44.7
+      },
+      "moons": "",
+      "name": "Proteus",
+      "orbitalPeriodDays": 1.122,
+      "parentId": "neptune",
+      "radiusKm": 210.0,
+      "rings": null,
+      "rotationHours": 26.93,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "proteus",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 N1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7a7773",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Psamathe is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "psamathe",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Psamathe",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "psamathe",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2002 N5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9e9a96",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2002 N5 is a provisionally designated moon of Neptune. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2002-n5",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2002 N5",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2002-n5",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2021 N1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b6b2ac",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2021 N1 is a provisionally designated moon of Neptune. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2021-n1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2021 N1",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2021-n1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2002 N2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ada9a4",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Sao is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "sao",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Sao",
+      "orbitalPeriodDays": null,
+      "parentId": "neptune",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sao",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1989 N5"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 200,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              109,
+              107,
+              104
+            ]
+          ],
+          [
+            0.5,
+            [
+              176,
+              172,
+              167
+            ]
+          ],
+          [
+            1,
+            [
+              193,
+              190,
+              186
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0aca7",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.212,
+      "description": "Thalassa is a moon of Neptune. Semimajor axis 50074 km, period 0.311 d, eccentricity 0.0002, inclination 0.21°, mean diameter 82 km, mass 3.5e+17 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+      "gravity": 0.0139,
+      "id": "thalassa",
+      "massKg": 3.5e+17,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 50074.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.21,
+        "periodDays": 0.311,
+        "phaseDeg": 20.6
+      },
+      "moons": "",
+      "name": "Thalassa",
+      "orbitalPeriodDays": 0.311,
+      "parentId": "neptune",
+      "radiusKm": 41.0,
+      "rings": null,
+      "rotationHours": 7.46,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "thalassa",
+      "type": "Moon"
     },
     {
       "aliases": [
@@ -10084,6 +13390,961 @@
       "rotationNote": "25.38 d sidereal (equator)",
       "texture": "sun",
       "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 500,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              92,
+              91,
+              87
+            ]
+          ],
+          [
+            0.5,
+            [
+              149,
+              146,
+              141
+            ]
+          ],
+          [
+            1,
+            [
+              172,
+              170,
+              166
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#95928d",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.661,
+      "description": "Ariel is a moon of Uranus. Semimajor axis 190900 km, period 2.52 d, eccentricity 0.0012, inclination 0.041°, mean diameter 1157.8 km, mass 1.35e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+      "gravity": 0.2689,
+      "id": "ariel",
+      "massKg": 1.35e+21,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 190900.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.041,
+        "periodDays": 2.52,
+        "phaseDeg": 40.6
+      },
+      "moons": "",
+      "name": "Ariel",
+      "orbitalPeriodDays": 2.52,
+      "parentId": "uranus",
+      "radiusKm": 578.9,
+      "rings": null,
+      "rotationHours": 60.48,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "ariel",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U5"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#797672",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Belinda is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "belinda",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Belinda",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "belinda",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U9"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#84817d",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Bianca is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "bianca",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Bianca",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "bianca",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1997 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bbb7b1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Caliban is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "caliban",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Caliban",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "caliban",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U7"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9f9b97",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Cordelia is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "cordelia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Cordelia",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "cordelia",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#716e6b",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Cressida is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "cressida",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Cressida",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "cressida",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 U2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#aaa6a1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Cupid is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "cupid",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Cupid",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "cupid",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U6"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bbb7b1",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Desdemona is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "desdemona",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Desdemona",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "desdemona",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 U2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a8a49f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Ferdinand is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "ferdinand",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Ferdinand",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ferdinand",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 U3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a19d98",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Francisco is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "francisco",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Francisco",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "francisco",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#878480",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Juliet is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "juliet",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Juliet",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "juliet",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9e9a96",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Mab is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "mab",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Mab",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "mab",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2003 U3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#807d79",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Margaret is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "margaret",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Margaret",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "margaret",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              73,
+              71,
+              69
+            ]
+          ],
+          [
+            0.5,
+            [
+              117,
+              114,
+              111
+            ]
+          ],
+          [
+            1,
+            [
+              147,
+              145,
+              143
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#75726f",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.2,
+      "description": "Miranda is a moon of Uranus. Semimajor axis 129900 km, period 1.413 d, eccentricity 0.0013, inclination 4.338°, mean diameter 471.6 km, mass 6.59e+19 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+      "gravity": 0.0791,
+      "id": "miranda",
+      "massKg": 6.59e+19,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 129900.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 4.338,
+        "periodDays": 1.413,
+        "phaseDeg": 67.6
+      },
+      "moons": "",
+      "name": "Miranda",
+      "orbitalPeriodDays": 1.413,
+      "parentId": "uranus",
+      "radiusKm": 235.8,
+      "rings": null,
+      "rotationHours": 33.91,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "miranda",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 500,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              95,
+              93,
+              91
+            ]
+          ],
+          [
+            0.5,
+            [
+              154,
+              150,
+              146
+            ]
+          ],
+          [
+            1,
+            [
+              176,
+              173,
+              170
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9a9692",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.628,
+      "description": "Oberon is a moon of Uranus. Semimajor axis 583520 km, period 13.463 d, eccentricity 0.0014, inclination 0.068°, mean diameter 1522.8 km, mass 3.01e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+      "gravity": 0.3465,
+      "id": "oberon",
+      "massKg": 3.01e+21,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 583520.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.068,
+        "periodDays": 13.463,
+        "phaseDeg": 218.1
+      },
+      "moons": "",
+      "name": "Oberon",
+      "orbitalPeriodDays": 13.463,
+      "parentId": "uranus",
+      "radiusKm": 761.4,
+      "rings": null,
+      "rotationHours": 323.11,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "oberon",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U8"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a7a39e",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Ophelia is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "ophelia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Ophelia",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ophelia",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U10"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b0aca7",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Perdita is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "perdita",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Perdita",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "perdita",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#898682",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Portia is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "portia",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Portia",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "portia",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1999 U3"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#94918c",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Prospero is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "prospero",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Prospero",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "prospero",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1985 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a39f9a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Puck is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "puck",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Puck",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "puck",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1986 U4"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#97938f",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Rosalind is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "rosalind",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Rosalind",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "rosalind",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2023 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a29e99",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2023 U1 is a provisionally designated moon of Uranus. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2023-u1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2023 U1",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2023-u1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2025 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#b7b3ad",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "S/2025 U1 is a provisionally designated moon of Uranus. No physical or orbital data in the source CSV; catalogue-only entry.",
+      "gravity": null,
+      "id": "s-2025-u1",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "S/2025 U1",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "s-2025-u1",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1999 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#74716e",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Setebos is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "setebos",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Setebos",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "setebos",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1999 U2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#928f8a",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Stephano is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "stephano",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Stephano",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "stephano",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/1997 U2"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#726f6c",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Sycorax is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "sycorax",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Sycorax",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sycorax",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 500,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              117,
+              114,
+              110
+            ]
+          ],
+          [
+            0.5,
+            [
+              188,
+              184,
+              178
+            ]
+          ],
+          [
+            1,
+            [
+              203,
+              200,
+              195
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcb8b2",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.716,
+      "description": "Titania is a moon of Uranus. Semimajor axis 435910 km, period 8.706 d, eccentricity 0.0011, inclination 0.079°, mean diameter 1577.8 km, mass 3.53e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+      "gravity": 0.3786,
+      "id": "titania",
+      "massKg": 3.53e+21,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 435910.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.079,
+        "periodDays": 8.706,
+        "phaseDeg": 160.0
+      },
+      "moons": "",
+      "name": "Titania",
+      "orbitalPeriodDays": 8.706,
+      "parentId": "uranus",
+      "radiusKm": 788.9,
+      "rings": null,
+      "rotationHours": 208.94,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "titania",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "S/2001 U1"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#6e6b68",
+      "composition": "Not specified in source CSV.",
+      "density": null,
+      "description": "Trinculo is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+      "gravity": null,
+      "id": "trinculo",
+      "massKg": null,
+      "meanTemp": "",
+      "moons": "",
+      "name": "Trinculo",
+      "orbitalPeriodDays": null,
+      "parentId": "uranus",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "trinculo",
+      "type": "Moon"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 500,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              117,
+              115,
+              111
+            ]
+          ],
+          [
+            0.5,
+            [
+              189,
+              185,
+              179
+            ]
+          ],
+          [
+            1,
+            [
+              204,
+              200,
+              196
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bdb9b3",
+      "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+      "density": 1.397,
+      "description": "Umbriel is a moon of Uranus. Semimajor axis 266000 km, period 4.144 d, eccentricity 0.0039, inclination 0.128°, mean diameter 1169.4 km, mass 1.17e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+      "gravity": 0.2284,
+      "id": "umbriel",
+      "massKg": 1.17e+21,
+      "meanTemp": "",
+      "moonOrbit": {
+        "distanceKm": 266000.0,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.128,
+        "periodDays": 4.144,
+        "phaseDeg": 114.3
+      },
+      "moons": "",
+      "name": "Umbriel",
+      "orbitalPeriodDays": 4.144,
+      "parentId": "uranus",
+      "radiusKm": 584.7,
+      "rings": null,
+      "rotationHours": 99.46,
+      "rotationNote": "Tidally locked (synchronous)",
+      "texture": "umbriel",
+      "type": "Moon"
     },
     {
       "aliases": [

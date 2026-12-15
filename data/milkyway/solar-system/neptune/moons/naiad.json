@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-naiad",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/1989 N6",
+   "entityId": "naiad",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Naiad'. "
+  }
+ ],
+ "entity": {
+  "id": "naiad",
+  "name": "Naiad",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1989 N6"
+  ],
+  "color": "#a4a09b",
+  "texture": "naiad",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Naiad is a moon of Neptune. Semimajor axis 48227 km, period 0.294 d, eccentricity 0.0003, inclination 4.75°, mean diameter 66 km, mass 1.9e+17 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      102,
+      99,
+      96
+     ]
+    ],
+    [
+     0.5,
+     [
+      164,
+      160,
+      155
+     ]
+    ],
+    [
+     1,
+     [
+      184,
+      181,
+      177
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "naiad",
+   "quantity": "radius_km",
+   "value": 33.0,
+   "unit": "km",
+   "sourceId": "obs-naiad"
+  },
+  {
+   "entityId": "naiad",
+   "quantity": "mass_kg",
+   "value": 1.9e+17,
+   "unit": "kg",
+   "sourceId": "obs-naiad"
+  },
+  {
+   "entityId": "naiad",
+   "quantity": "density_g_cm3",
+   "value": 1.262,
+   "unit": "g/cm3",
+   "sourceId": "obs-naiad"
+  },
+  {
+   "entityId": "naiad",
+   "quantity": "gravity_m_s2",
+   "value": 0.0116,
+   "unit": "m/s2",
+   "sourceId": "obs-naiad"
+  },
+  {
+   "entityId": "naiad",
+   "quantity": "orbital_period_days",
+   "value": 0.294,
+   "unit": "d",
+   "sourceId": "obs-naiad"
+  },
+  {
+   "entityId": "naiad",
+   "quantity": "rotation_hours",
+   "value": 7.06,
+   "unit": "h",
+   "sourceId": "obs-naiad"
+  },
+  {
+   "entityId": "naiad",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-naiad"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "naiad",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 48227.0,
+    "periodDays": 0.294,
+    "inclinationDeg": 4.75,
+    "phaseDeg": 17.2,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-naiad"
+   ]
+  }
+ ]
+}

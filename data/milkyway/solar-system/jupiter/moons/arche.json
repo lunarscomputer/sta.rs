@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-arche",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/2002 J1",
+   "entityId": "arche",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Arche'. "
+  }
+ ],
+ "entity": {
+  "id": "arche",
+  "name": "Arche",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2002 J1"
+  ],
+  "color": "#84817d",
+  "texture": "arche",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Arche is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "arche",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-arche"
+   ]
+  }
+ ]
+}

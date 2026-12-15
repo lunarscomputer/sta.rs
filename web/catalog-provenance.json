@@ -37,9 +37,135 @@
       "parentId": "sun"
     },
     {
+      "id": "adrastea",
+      "kind": "moon",
+      "name": "Adrastea",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "aitne",
+      "kind": "moon",
+      "name": "Aitne",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "amalthea",
+      "kind": "moon",
+      "name": "Amalthea",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "ananke",
+      "kind": "moon",
+      "name": "Ananke",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "aoede",
+      "kind": "moon",
+      "name": "Aoede",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "arche",
+      "kind": "moon",
+      "name": "Arche",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "autonoe",
+      "kind": "moon",
+      "name": "Autonoe",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "callirrhoe",
+      "kind": "moon",
+      "name": "Callirrhoe",
+      "parentId": "jupiter"
+    },
+    {
       "id": "callisto",
       "kind": "moon",
       "name": "Callisto",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "carme",
+      "kind": "moon",
+      "name": "Carme",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "carpo",
+      "kind": "moon",
+      "name": "Carpo",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "chaldene",
+      "kind": "moon",
+      "name": "Chaldene",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "cyllene",
+      "kind": "moon",
+      "name": "Cyllene",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "dia",
+      "kind": "moon",
+      "name": "Dia",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "eirene",
+      "kind": "moon",
+      "name": "Eirene",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "elara",
+      "kind": "moon",
+      "name": "Elara",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "erinome",
+      "kind": "moon",
+      "name": "Erinome",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "ersa",
+      "kind": "moon",
+      "name": "Ersa",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "euanthe",
+      "kind": "moon",
+      "name": "Euanthe",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "eukelade",
+      "kind": "moon",
+      "name": "Eukelade",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "eupheme",
+      "kind": "moon",
+      "name": "Eupheme",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "euporie",
+      "kind": "moon",
+      "name": "Euporie",
       "parentId": "jupiter"
     },
     {
@@ -49,15 +175,459 @@
       "parentId": "jupiter"
     },
     {
+      "id": "eurydome",
+      "kind": "moon",
+      "name": "Eurydome",
+      "parentId": "jupiter"
+    },
+    {
       "id": "ganymede",
       "kind": "moon",
       "name": "Ganymede",
       "parentId": "jupiter"
     },
     {
+      "id": "harpalyke",
+      "kind": "moon",
+      "name": "Harpalyke",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "hegemone",
+      "kind": "moon",
+      "name": "Hegemone",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "helike",
+      "kind": "moon",
+      "name": "Helike",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "hermippe",
+      "kind": "moon",
+      "name": "Hermippe",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "herse",
+      "kind": "moon",
+      "name": "Herse",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "himalia",
+      "kind": "moon",
+      "name": "Himalia",
+      "parentId": "jupiter"
+    },
+    {
       "id": "io",
       "kind": "moon",
       "name": "Io",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "iocaste",
+      "kind": "moon",
+      "name": "Iocaste",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "isonoe",
+      "kind": "moon",
+      "name": "Isonoe",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "kale",
+      "kind": "moon",
+      "name": "Kale",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "kallichore",
+      "kind": "moon",
+      "name": "Kallichore",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "kalyke",
+      "kind": "moon",
+      "name": "Kalyke",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "kore",
+      "kind": "moon",
+      "name": "Kore",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "leda",
+      "kind": "moon",
+      "name": "Leda",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "lysithea",
+      "kind": "moon",
+      "name": "Lysithea",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "megaclite",
+      "kind": "moon",
+      "name": "Megaclite",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "metis",
+      "kind": "moon",
+      "name": "Metis",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "mneme",
+      "kind": "moon",
+      "name": "Mneme",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "orthosie",
+      "kind": "moon",
+      "name": "Orthosie",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "pandia",
+      "kind": "moon",
+      "name": "Pandia",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "pasiphae",
+      "kind": "moon",
+      "name": "Pasiphae",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "pasithee",
+      "kind": "moon",
+      "name": "Pasithee",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "philophrosyne",
+      "kind": "moon",
+      "name": "Philophrosyne",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "praxidike",
+      "kind": "moon",
+      "name": "Praxidike",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j10",
+      "kind": "moon",
+      "name": "S/2003 J10",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j12",
+      "kind": "moon",
+      "name": "S/2003 J12",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j16",
+      "kind": "moon",
+      "name": "S/2003 J16",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j18",
+      "kind": "moon",
+      "name": "S/2003 J18",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j19",
+      "kind": "moon",
+      "name": "S/2003 J19",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j2",
+      "kind": "moon",
+      "name": "S/2003 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j23",
+      "kind": "moon",
+      "name": "S/2003 J23",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j24",
+      "kind": "moon",
+      "name": "S/2003 J24",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j4",
+      "kind": "moon",
+      "name": "S/2003 J4",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2003-j9",
+      "kind": "moon",
+      "name": "S/2003 J9",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2010-j1",
+      "kind": "moon",
+      "name": "S/2010 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2010-j2",
+      "kind": "moon",
+      "name": "S/2010 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2011-j1",
+      "kind": "moon",
+      "name": "S/2011 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2011-j2",
+      "kind": "moon",
+      "name": "S/2011 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2011-j3",
+      "kind": "moon",
+      "name": "S/2011 J3",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2011-j4",
+      "kind": "moon",
+      "name": "S/2011 J4",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2011-j5",
+      "kind": "moon",
+      "name": "S/2011 J5",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2016-j1",
+      "kind": "moon",
+      "name": "S/2016 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2016-j3",
+      "kind": "moon",
+      "name": "S/2016 J3",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2016-j4",
+      "kind": "moon",
+      "name": "S/2016 J4",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j1",
+      "kind": "moon",
+      "name": "S/2017 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j2",
+      "kind": "moon",
+      "name": "S/2017 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j3",
+      "kind": "moon",
+      "name": "S/2017 J3",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j5",
+      "kind": "moon",
+      "name": "S/2017 J5",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j6",
+      "kind": "moon",
+      "name": "S/2017 J6",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j7",
+      "kind": "moon",
+      "name": "S/2017 J7",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j8",
+      "kind": "moon",
+      "name": "S/2017 J8",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2017-j9",
+      "kind": "moon",
+      "name": "S/2017 J9",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2018-j2",
+      "kind": "moon",
+      "name": "S/2018 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2018-j3",
+      "kind": "moon",
+      "name": "S/2018 J3",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2018-j4",
+      "kind": "moon",
+      "name": "S/2018 J4",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2018-j5",
+      "kind": "moon",
+      "name": "S/2018 J5",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2021-j1",
+      "kind": "moon",
+      "name": "S/2021 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2021-j2",
+      "kind": "moon",
+      "name": "S/2021 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2021-j3",
+      "kind": "moon",
+      "name": "S/2021 J3",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2021-j4",
+      "kind": "moon",
+      "name": "S/2021 J4",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2021-j5",
+      "kind": "moon",
+      "name": "S/2021 J5",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2021-j6",
+      "kind": "moon",
+      "name": "S/2021 J6",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2022-j1",
+      "kind": "moon",
+      "name": "S/2022 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2022-j2",
+      "kind": "moon",
+      "name": "S/2022 J2",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2022-j3",
+      "kind": "moon",
+      "name": "S/2022 J3",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "s-2024-j1",
+      "kind": "moon",
+      "name": "S/2024 J1",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "sinope",
+      "kind": "moon",
+      "name": "Sinope",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "sponde",
+      "kind": "moon",
+      "name": "Sponde",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "taygete",
+      "kind": "moon",
+      "name": "Taygete",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "thebe",
+      "kind": "moon",
+      "name": "Thebe",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "thelxinoe",
+      "kind": "moon",
+      "name": "Thelxinoe",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "themisto",
+      "kind": "moon",
+      "name": "Themisto",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "thyone",
+      "kind": "moon",
+      "name": "Thyone",
+      "parentId": "jupiter"
+    },
+    {
+      "id": "valetudo",
+      "kind": "moon",
+      "name": "Valetudo",
       "parentId": "jupiter"
     },
     {
@@ -89,6 +659,96 @@
       "kind": "planet",
       "name": "Mercury",
       "parentId": "sun"
+    },
+    {
+      "id": "despina",
+      "kind": "moon",
+      "name": "Despina",
+      "parentId": "neptune"
+    },
+    {
+      "id": "galatea",
+      "kind": "moon",
+      "name": "Galatea",
+      "parentId": "neptune"
+    },
+    {
+      "id": "halimede",
+      "kind": "moon",
+      "name": "Halimede",
+      "parentId": "neptune"
+    },
+    {
+      "id": "hippocamp",
+      "kind": "moon",
+      "name": "Hippocamp",
+      "parentId": "neptune"
+    },
+    {
+      "id": "laomedeia",
+      "kind": "moon",
+      "name": "Laomedeia",
+      "parentId": "neptune"
+    },
+    {
+      "id": "larissa",
+      "kind": "moon",
+      "name": "Larissa",
+      "parentId": "neptune"
+    },
+    {
+      "id": "naiad",
+      "kind": "moon",
+      "name": "Naiad",
+      "parentId": "neptune"
+    },
+    {
+      "id": "nereid",
+      "kind": "moon",
+      "name": "Nereid",
+      "parentId": "neptune"
+    },
+    {
+      "id": "neso",
+      "kind": "moon",
+      "name": "Neso",
+      "parentId": "neptune"
+    },
+    {
+      "id": "proteus",
+      "kind": "moon",
+      "name": "Proteus",
+      "parentId": "neptune"
+    },
+    {
+      "id": "psamathe",
+      "kind": "moon",
+      "name": "Psamathe",
+      "parentId": "neptune"
+    },
+    {
+      "id": "s-2002-n5",
+      "kind": "moon",
+      "name": "S/2002 N5",
+      "parentId": "neptune"
+    },
+    {
+      "id": "s-2021-n1",
+      "kind": "moon",
+      "name": "S/2021 N1",
+      "parentId": "neptune"
+    },
+    {
+      "id": "sao",
+      "kind": "moon",
+      "name": "Sao",
+      "parentId": "neptune"
+    },
+    {
+      "id": "thalassa",
+      "kind": "moon",
+      "name": "Thalassa",
+      "parentId": "neptune"
     },
     {
       "id": "triton",
@@ -1825,6 +2485,180 @@
       "parentId": null
     },
     {
+      "id": "ariel",
+      "kind": "moon",
+      "name": "Ariel",
+      "parentId": "uranus"
+    },
+    {
+      "id": "belinda",
+      "kind": "moon",
+      "name": "Belinda",
+      "parentId": "uranus"
+    },
+    {
+      "id": "bianca",
+      "kind": "moon",
+      "name": "Bianca",
+      "parentId": "uranus"
+    },
+    {
+      "id": "caliban",
+      "kind": "moon",
+      "name": "Caliban",
+      "parentId": "uranus"
+    },
+    {
+      "id": "cordelia",
+      "kind": "moon",
+      "name": "Cordelia",
+      "parentId": "uranus"
+    },
+    {
+      "id": "cressida",
+      "kind": "moon",
+      "name": "Cressida",
+      "parentId": "uranus"
+    },
+    {
+      "id": "cupid",
+      "kind": "moon",
+      "name": "Cupid",
+      "parentId": "uranus"
+    },
+    {
+      "id": "desdemona",
+      "kind": "moon",
+      "name": "Desdemona",
+      "parentId": "uranus"
+    },
+    {
+      "id": "ferdinand",
+      "kind": "moon",
+      "name": "Ferdinand",
+      "parentId": "uranus"
+    },
+    {
+      "id": "francisco",
+      "kind": "moon",
+      "name": "Francisco",
+      "parentId": "uranus"
+    },
+    {
+      "id": "juliet",
+      "kind": "moon",
+      "name": "Juliet",
+      "parentId": "uranus"
+    },
+    {
+      "id": "mab",
+      "kind": "moon",
+      "name": "Mab",
+      "parentId": "uranus"
+    },
+    {
+      "id": "margaret",
+      "kind": "moon",
+      "name": "Margaret",
+      "parentId": "uranus"
+    },
+    {
+      "id": "miranda",
+      "kind": "moon",
+      "name": "Miranda",
+      "parentId": "uranus"
+    },
+    {
+      "id": "oberon",
+      "kind": "moon",
+      "name": "Oberon",
+      "parentId": "uranus"
+    },
+    {
+      "id": "ophelia",
+      "kind": "moon",
+      "name": "Ophelia",
+      "parentId": "uranus"
+    },
+    {
+      "id": "perdita",
+      "kind": "moon",
+      "name": "Perdita",
+      "parentId": "uranus"
+    },
+    {
+      "id": "portia",
+      "kind": "moon",
+      "name": "Portia",
+      "parentId": "uranus"
+    },
+    {
+      "id": "prospero",
+      "kind": "moon",
+      "name": "Prospero",
+      "parentId": "uranus"
+    },
+    {
+      "id": "puck",
+      "kind": "moon",
+      "name": "Puck",
+      "parentId": "uranus"
+    },
+    {
+      "id": "rosalind",
+      "kind": "moon",
+      "name": "Rosalind",
+      "parentId": "uranus"
+    },
+    {
+      "id": "s-2023-u1",
+      "kind": "moon",
+      "name": "S/2023 U1",
+      "parentId": "uranus"
+    },
+    {
+      "id": "s-2025-u1",
+      "kind": "moon",
+      "name": "S/2025 U1",
+      "parentId": "uranus"
+    },
+    {
+      "id": "setebos",
+      "kind": "moon",
+      "name": "Setebos",
+      "parentId": "uranus"
+    },
+    {
+      "id": "stephano",
+      "kind": "moon",
+      "name": "Stephano",
+      "parentId": "uranus"
+    },
+    {
+      "id": "sycorax",
+      "kind": "moon",
+      "name": "Sycorax",
+      "parentId": "uranus"
+    },
+    {
+      "id": "titania",
+      "kind": "moon",
+      "name": "Titania",
+      "parentId": "uranus"
+    },
+    {
+      "id": "trinculo",
+      "kind": "moon",
+      "name": "Trinculo",
+      "parentId": "uranus"
+    },
+    {
+      "id": "umbriel",
+      "kind": "moon",
+      "name": "Umbriel",
+      "parentId": "uranus"
+    },
+    {
       "id": "uranus",
       "kind": "planet",
       "name": "Uranus",
@@ -1960,6 +2794,112 @@
       "timescale": "TT"
     },
     {
+      "entityId": "adrastea",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-adrastea"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 129000.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.03,
+        "periodDays": 0.298,
+        "phaseDeg": 64.6
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "aitne",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-aitne"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "amalthea",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-amalthea"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 181400.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.374,
+        "periodDays": 0.498,
+        "phaseDeg": 3.2
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ananke",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ananke"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "aoede",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-aoede"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "arche",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-arche"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "autonoe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-autonoe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "callirrhoe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-callirrhoe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "callisto",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -1972,6 +2912,162 @@
         "inclinationDeg": 0.192,
         "periodDays": 16.689018,
         "phaseDeg": 270
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "carme",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-carme"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "carpo",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-carpo"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "chaldene",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-chaldene"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cyllene",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-cyllene"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "dia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-dia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "eirene",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-eirene"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "elara",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-elara"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "erinome",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-erinome"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ersa",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ersa"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "euanthe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-euanthe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "eukelade",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-eukelade"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "eupheme",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-eupheme"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "euporie",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-euporie"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
       },
       "timescale": "TT"
     },
@@ -1992,6 +3088,18 @@
       "timescale": "TT"
     },
     {
+      "entityId": "eurydome",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-eurydome"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "ganymede",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -2008,6 +3116,78 @@
       "timescale": "TT"
     },
     {
+      "entityId": "harpalyke",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-harpalyke"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hegemone",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-hegemone"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "helike",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-helike"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hermippe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-hermippe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "herse",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-herse"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "himalia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-himalia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "io",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -2020,6 +3200,820 @@
         "inclinationDeg": 0.05,
         "periodDays": 1.769138,
         "phaseDeg": 0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "iocaste",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-iocaste"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "isonoe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-isonoe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kale",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-kale"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kallichore",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-kallichore"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kalyke",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-kalyke"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kore",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-kore"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "leda",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-leda"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "lysithea",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-lysithea"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "megaclite",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-megaclite"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "metis",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-metis"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 128000.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.06,
+        "periodDays": 0.295,
+        "phaseDeg": 266.6
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "mneme",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-mneme"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "orthosie",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-orthosie"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pandia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pandia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pasiphae",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pasiphae"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pasithee",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pasithee"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "philophrosyne",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-philophrosyne"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "praxidike",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-praxidike"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j10",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j10"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j12",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j12"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j16",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j16"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j18",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j18"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j19",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j19"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j23",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j23"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j24",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j24"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j4",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j4"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j9",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2003-j9"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2010-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2010-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2010-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2010-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2011-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2011-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j3",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2011-j3"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j4",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2011-j4"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j5",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2011-j5"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2016-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2016-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2016-j3",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2016-j3"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2016-j4",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2016-j4"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j3",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j3"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j5",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j5"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j6",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j6"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j7",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j7"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j8",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j8"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j9",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2017-j9"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2018-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j3",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2018-j3"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j4",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2018-j4"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j5",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2018-j5"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j3",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-j3"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j4",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-j4"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j5",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-j5"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j6",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-j6"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2022-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2022-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2022-j2",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2022-j2"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2022-j3",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2022-j3"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2024-j1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2024-j1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sinope",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sinope"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sponde",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sponde"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "taygete",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-taygete"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thebe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-thebe"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 221900.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 1.08,
+        "periodDays": 0.675,
+        "phaseDeg": 269.7
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thelxinoe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-thelxinoe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "themisto",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-themisto"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thyone",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-thyone"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "valetudo",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-valetudo"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
       },
       "timescale": "TT"
     },
@@ -2120,6 +4114,226 @@
           "varpi": 0.16047689
         },
         "varpi": 77.45779628
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "despina",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-despina"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 52526.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.068,
+        "periodDays": 0.335,
+        "phaseDeg": 96.5
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "galatea",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-galatea"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 61953.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.05,
+        "periodDays": 0.429,
+        "phaseDeg": 330.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "halimede",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-halimede"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hippocamp",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-hippocamp"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 105283.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.064,
+        "periodDays": 0.936,
+        "phaseDeg": 342.5
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "laomedeia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-laomedeia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "larissa",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-larissa"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 73548.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.205,
+        "periodDays": 0.555,
+        "phaseDeg": 32.2
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "naiad",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-naiad"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 48227.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 4.75,
+        "periodDays": 0.294,
+        "phaseDeg": 17.2
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "nereid",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-nereid"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 5513400.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 7.23,
+        "periodDays": 360.14,
+        "phaseDeg": 119.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "neso",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-neso"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proteus",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-proteus"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 117647.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.075,
+        "periodDays": 1.122,
+        "phaseDeg": 44.7
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "psamathe",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-psamathe"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2002-n5",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2002-n5"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-n1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2021-n1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sao",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sao"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thalassa",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-thalassa"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 50074.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.21,
+        "periodDays": 0.311,
+        "phaseDeg": 20.6
       },
       "timescale": "TT"
     },
@@ -5733,6 +7947,379 @@
       "timescale": "TT"
     },
     {
+      "entityId": "ariel",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ariel"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 190900.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.041,
+        "periodDays": 2.52,
+        "phaseDeg": 40.6
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "belinda",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-belinda"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "bianca",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-bianca"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "caliban",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-caliban"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cordelia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-cordelia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cressida",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-cressida"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cupid",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-cupid"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "desdemona",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-desdemona"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ferdinand",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ferdinand"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "francisco",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-francisco"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "juliet",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-juliet"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "mab",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-mab"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "margaret",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-margaret"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "miranda",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-miranda"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 129900.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 4.338,
+        "periodDays": 1.413,
+        "phaseDeg": 67.6
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "oberon",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-oberon"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 583520.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.068,
+        "periodDays": 13.463,
+        "phaseDeg": 218.1
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ophelia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ophelia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "perdita",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-perdita"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "portia",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-portia"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "prospero",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-prospero"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "puck",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-puck"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "rosalind",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-rosalind"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2023-u1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2023-u1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2025-u1",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-s-2025-u1"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "setebos",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-setebos"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "stephano",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-stephano"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sycorax",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sycorax"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "titania",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-titania"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 435910.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.079,
+        "periodDays": 8.706,
+        "phaseDeg": 160.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "trinculo",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-trinculo"
+      ],
+      "kind": "unknown_orbit",
+      "params": {
+        "reason": "orbital elements not reported in source CSV"
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "umbriel",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-umbriel"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 266000.0,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.128,
+        "periodDays": 4.144,
+        "phaseDeg": 114.3
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "uranus",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -5851,6 +8438,94 @@
       "timescale": "TT"
     },
     {
+      "entityId": "adrastea",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-adrastea",
+      "note": "Imported from jupiter_moons.csv row 'Adrastea'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/1979 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "aitne",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-aitne",
+      "note": "Imported from jupiter_moons.csv row 'Aitne'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J11",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "amalthea",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-amalthea",
+      "note": "Imported from jupiter_moons.csv row 'Amalthea'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Amalthea",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ananke",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-ananke",
+      "note": "Imported from jupiter_moons.csv row 'Ananke'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Ananke",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "aoede",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-aoede",
+      "note": "Imported from jupiter_moons.csv row 'Aoede'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J7",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "arche",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-arche",
+      "note": "Imported from jupiter_moons.csv row 'Arche'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2002 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "autonoe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-autonoe",
+      "note": "Imported from jupiter_moons.csv row 'Autonoe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "callirrhoe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-callirrhoe",
+      "note": "Imported from jupiter_moons.csv row 'Callirrhoe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/1999 J1",
+      "timescale": "TT"
+    },
+    {
       "entityId": "callisto",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -5859,6 +8534,149 @@
       "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
       "source": "nasa-nssdc",
       "sourceId": "callisto",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "carme",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-carme",
+      "note": "Imported from jupiter_moons.csv row 'Carme'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Carme",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "carpo",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-carpo",
+      "note": "Imported from jupiter_moons.csv row 'Carpo'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J20",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "chaldene",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-chaldene",
+      "note": "Imported from jupiter_moons.csv row 'Chaldene'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J10",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cyllene",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-cyllene",
+      "note": "Imported from jupiter_moons.csv row 'Cyllene'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J13",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "dia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-dia",
+      "note": "Imported from jupiter_moons.csv row 'Dia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J11",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "eirene",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-eirene",
+      "note": "Imported from jupiter_moons.csv row 'Eirene'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "elara",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-elara",
+      "note": "Imported from jupiter_moons.csv row 'Elara'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Elara",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "erinome",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-erinome",
+      "note": "Imported from jupiter_moons.csv row 'Erinome'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ersa",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-ersa",
+      "note": "Imported from jupiter_moons.csv row 'Ersa'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2018 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "euanthe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-euanthe",
+      "note": "Imported from jupiter_moons.csv row 'Euanthe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J7",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "eukelade",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-eukelade",
+      "note": "Imported from jupiter_moons.csv row 'Eukelade'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "eupheme",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-eupheme",
+      "note": "Imported from jupiter_moons.csv row 'Eupheme'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "euporie",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-euporie",
+      "note": "Imported from jupiter_moons.csv row 'Euporie'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J10",
       "timescale": "TT"
     },
     {
@@ -5873,6 +8691,17 @@
       "timescale": "TT"
     },
     {
+      "entityId": "eurydome",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-eurydome",
+      "note": "Imported from jupiter_moons.csv row 'Eurydome'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J4",
+      "timescale": "TT"
+    },
+    {
       "entityId": "ganymede",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -5884,6 +8713,72 @@
       "timescale": "TT"
     },
     {
+      "entityId": "harpalyke",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-harpalyke",
+      "note": "Imported from jupiter_moons.csv row 'Harpalyke'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hegemone",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-hegemone",
+      "note": "Imported from jupiter_moons.csv row 'Hegemone'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J8",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "helike",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-helike",
+      "note": "Imported from jupiter_moons.csv row 'Helike'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hermippe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-hermippe",
+      "note": "Imported from jupiter_moons.csv row 'Hermippe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "herse",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-herse",
+      "note": "Imported from jupiter_moons.csv row 'Herse'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J17",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "himalia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-himalia",
+      "note": "Imported from jupiter_moons.csv row 'Himalia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Himalia",
+      "timescale": "TT"
+    },
+    {
       "entityId": "io",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -5892,6 +8787,743 @@
       "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
       "source": "nasa-nssdc",
       "sourceId": "io",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "iocaste",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-iocaste",
+      "note": "Imported from jupiter_moons.csv row 'Iocaste'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "isonoe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-isonoe",
+      "note": "Imported from jupiter_moons.csv row 'Isonoe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kale",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-kale",
+      "note": "Imported from jupiter_moons.csv row 'Kale'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J8",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kallichore",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-kallichore",
+      "note": "Imported from jupiter_moons.csv row 'Kallichore'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J11",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kalyke",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-kalyke",
+      "note": "Imported from jupiter_moons.csv row 'Kalyke'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "kore",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-kore",
+      "note": "Imported from jupiter_moons.csv row 'Kore'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J14",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "leda",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-leda",
+      "note": "Imported from jupiter_moons.csv row 'Leda'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Leda",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "lysithea",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-lysithea",
+      "note": "Imported from jupiter_moons.csv row 'Lysithea'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Lysithea",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "megaclite",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-megaclite",
+      "note": "Imported from jupiter_moons.csv row 'Megaclite'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J8",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "metis",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-metis",
+      "note": "Imported from jupiter_moons.csv row 'Metis'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/1979 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "mneme",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-mneme",
+      "note": "Imported from jupiter_moons.csv row 'Mneme'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J21",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "orthosie",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-orthosie",
+      "note": "Imported from jupiter_moons.csv row 'Orthosie'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J9",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pandia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-pandia",
+      "note": "Imported from jupiter_moons.csv row 'Pandia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pasiphae",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-pasiphae",
+      "note": "Imported from jupiter_moons.csv row 'Pasiphae'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Pasiphae",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pasithee",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-pasithee",
+      "note": "Imported from jupiter_moons.csv row 'Pasithee'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "philophrosyne",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-philophrosyne",
+      "note": "Imported from jupiter_moons.csv row 'Philophrosyne'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J15",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "praxidike",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-praxidike",
+      "note": "Imported from jupiter_moons.csv row 'Praxidike'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J7",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j10",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j10",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J10'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J10",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j12",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j12",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J12'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J12",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j16",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j16",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J16'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J16",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j18",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j18",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J18'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J18",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j19",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j19",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J19'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J19",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j23",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j23",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J23'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J23",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j24",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j24",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J24'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J24",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j4",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j4",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J4'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2003-j9",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2003-j9",
+      "note": "Imported from jupiter_moons.csv row 'S/2003 J9'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J9",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2010-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2010-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2010 J1'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2010 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2010-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2010-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2010 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2010 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2011-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2011 J1'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2011 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2011-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2011 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2011 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j3",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2011-j3",
+      "note": "Imported from jupiter_moons.csv row 'S/2011 J3'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2011 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j4",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2011-j4",
+      "note": "Imported from jupiter_moons.csv row 'S/2011 J4'. Additional Jovian satellites confirmed by the IAU Minor Planet Center on 2026-03-26",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2011 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2011-j5",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2011-j5",
+      "note": "Imported from jupiter_moons.csv row 'S/2011 J5'. Additional Jovian satellites confirmed by the IAU Minor Planet Center on 2026-03-26",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2011 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2016-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2016-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2016 J1'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2016 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2016-j3",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2016-j3",
+      "note": "Imported from jupiter_moons.csv row 'S/2016 J3'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2016 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2016-j4",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2016-j4",
+      "note": "Imported from jupiter_moons.csv row 'S/2016 J4'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2016 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J1'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j3",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j3",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J3'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j5",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j5",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J5'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j6",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j6",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J6'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j7",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j7",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J7'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J7",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j8",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j8",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J8'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J8",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2017-j9",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2017-j9",
+      "note": "Imported from jupiter_moons.csv row 'S/2017 J9'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2017 J9",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2018-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2018 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2018 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j3",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2018-j3",
+      "note": "Imported from jupiter_moons.csv row 'S/2018 J3'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2018 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j4",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2018-j4",
+      "note": "Imported from jupiter_moons.csv row 'S/2018 J4'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2018 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2018-j5",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2018-j5",
+      "note": "Imported from jupiter_moons.csv row 'S/2018 J5'. Additional Jovian satellites confirmed by the IAU Minor Planet Center on 2026-03-26",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2018 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2021 J1'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2021 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2021 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2021 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j3",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-j3",
+      "note": "Imported from jupiter_moons.csv row 'S/2021 J3'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2021 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j4",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-j4",
+      "note": "Imported from jupiter_moons.csv row 'S/2021 J4'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2021 J4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j5",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-j5",
+      "note": "Imported from jupiter_moons.csv row 'S/2021 J5'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2021 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-j6",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-j6",
+      "note": "Imported from jupiter_moons.csv row 'S/2021 J6'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2021 J6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2022-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2022-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2022 J1'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2022 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2022-j2",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2022-j2",
+      "note": "Imported from jupiter_moons.csv row 'S/2022 J2'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2022 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2022-j3",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2022-j3",
+      "note": "Imported from jupiter_moons.csv row 'S/2022 J3'. Unnamed satellite; designation retained as catalogue identifier",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2022 J3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2024-j1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2024-j1",
+      "note": "Imported from jupiter_moons.csv row 'S/2024 J1'. Additional Jovian satellites confirmed by the IAU Minor Planet Center on 2026-03-26",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2024 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sinope",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-sinope",
+      "note": "Imported from jupiter_moons.csv row 'Sinope'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "Sinope",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sponde",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-sponde",
+      "note": "Imported from jupiter_moons.csv row 'Sponde'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "taygete",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-taygete",
+      "note": "Imported from jupiter_moons.csv row 'Taygete'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2000 J9",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thebe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-thebe",
+      "note": "Imported from jupiter_moons.csv row 'Thebe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/1979 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thelxinoe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-thelxinoe",
+      "note": "Imported from jupiter_moons.csv row 'Thelxinoe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2003 J22",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "themisto",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-themisto",
+      "note": "Imported from jupiter_moons.csv row 'Themisto'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/1975 J1 = S/2000 J1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thyone",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-thyone",
+      "note": "Imported from jupiter_moons.csv row 'Thyone'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2001 J2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "valetudo",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-valetudo",
+      "note": "Imported from jupiter_moons.csv row 'Valetudo'. ",
+      "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+      "sourceId": "S/2016 J2",
       "timescale": "TT"
     },
     {
@@ -5947,6 +9579,171 @@
       "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
       "source": "jpl-keplerian-table1",
       "sourceId": "mercury",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "despina",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-despina",
+      "note": "Imported from neptune_moons.csv row 'Despina'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/1989 N3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "galatea",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-galatea",
+      "note": "Imported from neptune_moons.csv row 'Galatea'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/1989 N4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "halimede",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-halimede",
+      "note": "Imported from neptune_moons.csv row 'Halimede'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2002 N1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "hippocamp",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-hippocamp",
+      "note": "Imported from neptune_moons.csv row 'Hippocamp'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2004 N1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "laomedeia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-laomedeia",
+      "note": "Imported from neptune_moons.csv row 'Laomedeia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2002 N3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "larissa",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-larissa",
+      "note": "Imported from neptune_moons.csv row 'Larissa'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/1989 N2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "naiad",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-naiad",
+      "note": "Imported from neptune_moons.csv row 'Naiad'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/1989 N6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "nereid",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-nereid",
+      "note": "Imported from neptune_moons.csv row 'Nereid'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "Nereid",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "neso",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-neso",
+      "note": "Imported from neptune_moons.csv row 'Neso'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2002 N4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proteus",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-proteus",
+      "note": "Imported from neptune_moons.csv row 'Proteus'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/1989 N1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "psamathe",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-psamathe",
+      "note": "Imported from neptune_moons.csv row 'Psamathe'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2003 N1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2002-n5",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2002-n5",
+      "note": "Imported from neptune_moons.csv row 'S/2002 N5'. Unnamed satellite; provisional designation",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2002 N5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2021-n1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2021-n1",
+      "note": "Imported from neptune_moons.csv row 'S/2021 N1'. Unnamed satellite; provisional designation",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2021 N1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sao",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-sao",
+      "note": "Imported from neptune_moons.csv row 'Sao'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/2002 N2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "thalassa",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-thalassa",
+      "note": "Imported from neptune_moons.csv row 'Thalassa'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+      "sourceId": "S/1989 N5",
       "timescale": "TT"
     },
     {
@@ -9129,6 +12926,325 @@
       "timescale": "TT"
     },
     {
+      "entityId": "ariel",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-ariel",
+      "note": "Imported from uranus_moons.csv row 'Ariel'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "Ariel",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "belinda",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-belinda",
+      "note": "Imported from uranus_moons.csv row 'Belinda'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U5",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "bianca",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-bianca",
+      "note": "Imported from uranus_moons.csv row 'Bianca'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U9",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "caliban",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-caliban",
+      "note": "Imported from uranus_moons.csv row 'Caliban'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1997 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cordelia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-cordelia",
+      "note": "Imported from uranus_moons.csv row 'Cordelia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U7",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cressida",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-cressida",
+      "note": "Imported from uranus_moons.csv row 'Cressida'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cupid",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-cupid",
+      "note": "Imported from uranus_moons.csv row 'Cupid'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2003 U2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "desdemona",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-desdemona",
+      "note": "Imported from uranus_moons.csv row 'Desdemona'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U6",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ferdinand",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-ferdinand",
+      "note": "Imported from uranus_moons.csv row 'Ferdinand'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2001 U2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "francisco",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-francisco",
+      "note": "Imported from uranus_moons.csv row 'Francisco'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2001 U3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "juliet",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-juliet",
+      "note": "Imported from uranus_moons.csv row 'Juliet'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "mab",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-mab",
+      "note": "Imported from uranus_moons.csv row 'Mab'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2003 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "margaret",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-margaret",
+      "note": "Imported from uranus_moons.csv row 'Margaret'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2003 U3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "miranda",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-miranda",
+      "note": "Imported from uranus_moons.csv row 'Miranda'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "Miranda",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "oberon",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-oberon",
+      "note": "Imported from uranus_moons.csv row 'Oberon'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "Oberon",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ophelia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-ophelia",
+      "note": "Imported from uranus_moons.csv row 'Ophelia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U8",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "perdita",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-perdita",
+      "note": "Imported from uranus_moons.csv row 'Perdita'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U10",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "portia",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-portia",
+      "note": "Imported from uranus_moons.csv row 'Portia'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "prospero",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-prospero",
+      "note": "Imported from uranus_moons.csv row 'Prospero'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1999 U3",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "puck",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-puck",
+      "note": "Imported from uranus_moons.csv row 'Puck'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1985 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "rosalind",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-rosalind",
+      "note": "Imported from uranus_moons.csv row 'Rosalind'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1986 U4",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2023-u1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2023-u1",
+      "note": "Imported from uranus_moons.csv row 'S/2023 U1'. Unnamed satellite; provisional designation",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2023 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "s-2025-u1",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-s-2025-u1",
+      "note": "Imported from uranus_moons.csv row 'S/2025 U1'. Unnamed satellite; provisional designation",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2025 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "setebos",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-setebos",
+      "note": "Imported from uranus_moons.csv row 'Setebos'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1999 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "stephano",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-stephano",
+      "note": "Imported from uranus_moons.csv row 'Stephano'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1999 U2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sycorax",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-sycorax",
+      "note": "Imported from uranus_moons.csv row 'Sycorax'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/1997 U2",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "titania",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-titania",
+      "note": "Imported from uranus_moons.csv row 'Titania'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "Titania",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "trinculo",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-trinculo",
+      "note": "Imported from uranus_moons.csv row 'Trinculo'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "S/2001 U1",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "umbriel",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-umbriel",
+      "note": "Imported from uranus_moons.csv row 'Umbriel'. ",
+      "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+      "sourceId": "Umbriel",
+      "timescale": "TT"
+    },
+    {
       "entityId": "uranus",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -9573,6 +13689,104 @@
       "value": "95 recognised"
     },
     {
+      "entityId": "adrastea",
+      "quantity": "radius_km",
+      "sourceId": "obs-adrastea",
+      "unit": "km",
+      "value": 8.2
+    },
+    {
+      "entityId": "adrastea",
+      "quantity": "mass_kg",
+      "sourceId": "obs-adrastea",
+      "unit": "kg",
+      "value": 2000000000000000.0
+    },
+    {
+      "entityId": "adrastea",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-adrastea",
+      "unit": "g/cm3",
+      "value": 0.866
+    },
+    {
+      "entityId": "adrastea",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-adrastea",
+      "unit": "m/s2",
+      "value": 0.002
+    },
+    {
+      "entityId": "adrastea",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-adrastea",
+      "unit": "d",
+      "value": 0.298
+    },
+    {
+      "entityId": "adrastea",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-adrastea",
+      "unit": "h",
+      "value": 7.15
+    },
+    {
+      "entityId": "adrastea",
+      "quantity": "rotation_note",
+      "sourceId": "obs-adrastea",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "radius_km",
+      "sourceId": "obs-amalthea",
+      "unit": "km",
+      "value": 83.5
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "mass_kg",
+      "sourceId": "obs-amalthea",
+      "unit": "kg",
+      "value": 2.08e+18
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-amalthea",
+      "unit": "g/cm3",
+      "value": 0.853
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-amalthea",
+      "unit": "m/s2",
+      "value": 0.0199
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-amalthea",
+      "unit": "d",
+      "value": 0.498
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-amalthea",
+      "unit": "h",
+      "value": 11.95
+    },
+    {
+      "entityId": "amalthea",
+      "quantity": "rotation_note",
+      "sourceId": "obs-amalthea",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
       "entityId": "callisto",
       "quantity": "radius_km",
       "sourceId": "obs-callisto",
@@ -9851,6 +14065,104 @@
       "sourceId": "obs-io",
       "unit": "text",
       "value": "0"
+    },
+    {
+      "entityId": "metis",
+      "quantity": "radius_km",
+      "sourceId": "obs-metis",
+      "unit": "km",
+      "value": 21.5
+    },
+    {
+      "entityId": "metis",
+      "quantity": "mass_kg",
+      "sourceId": "obs-metis",
+      "unit": "kg",
+      "value": 3.6e+16
+    },
+    {
+      "entityId": "metis",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-metis",
+      "unit": "g/cm3",
+      "value": 0.865
+    },
+    {
+      "entityId": "metis",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-metis",
+      "unit": "m/s2",
+      "value": 0.0052
+    },
+    {
+      "entityId": "metis",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-metis",
+      "unit": "d",
+      "value": 0.295
+    },
+    {
+      "entityId": "metis",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-metis",
+      "unit": "h",
+      "value": 7.08
+    },
+    {
+      "entityId": "metis",
+      "quantity": "rotation_note",
+      "sourceId": "obs-metis",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "radius_km",
+      "sourceId": "obs-thebe",
+      "unit": "km",
+      "value": 49.5
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "mass_kg",
+      "sourceId": "obs-thebe",
+      "unit": "kg",
+      "value": 4.3e+17
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-thebe",
+      "unit": "g/cm3",
+      "value": 0.846
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-thebe",
+      "unit": "m/s2",
+      "value": 0.0117
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-thebe",
+      "unit": "d",
+      "value": 0.675
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-thebe",
+      "unit": "h",
+      "value": 16.2
+    },
+    {
+      "entityId": "thebe",
+      "quantity": "rotation_note",
+      "sourceId": "obs-thebe",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
     },
     {
       "entityId": "makemake",
@@ -10201,6 +14513,384 @@
       "sourceId": "obs-mercury",
       "unit": "text",
       "value": "0"
+    },
+    {
+      "entityId": "despina",
+      "quantity": "radius_km",
+      "sourceId": "obs-despina",
+      "unit": "km",
+      "value": 75.0
+    },
+    {
+      "entityId": "despina",
+      "quantity": "mass_kg",
+      "sourceId": "obs-despina",
+      "unit": "kg",
+      "value": 2.1e+18
+    },
+    {
+      "entityId": "despina",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-despina",
+      "unit": "g/cm3",
+      "value": 1.188
+    },
+    {
+      "entityId": "despina",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-despina",
+      "unit": "m/s2",
+      "value": 0.0249
+    },
+    {
+      "entityId": "despina",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-despina",
+      "unit": "d",
+      "value": 0.335
+    },
+    {
+      "entityId": "despina",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-despina",
+      "unit": "h",
+      "value": 8.04
+    },
+    {
+      "entityId": "despina",
+      "quantity": "rotation_note",
+      "sourceId": "obs-despina",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "radius_km",
+      "sourceId": "obs-galatea",
+      "unit": "km",
+      "value": 88.0
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "mass_kg",
+      "sourceId": "obs-galatea",
+      "unit": "kg",
+      "value": 2.1e+18
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-galatea",
+      "unit": "g/cm3",
+      "value": 0.736
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-galatea",
+      "unit": "m/s2",
+      "value": 0.0181
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-galatea",
+      "unit": "d",
+      "value": 0.429
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-galatea",
+      "unit": "h",
+      "value": 10.3
+    },
+    {
+      "entityId": "galatea",
+      "quantity": "rotation_note",
+      "sourceId": "obs-galatea",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "radius_km",
+      "sourceId": "obs-hippocamp",
+      "unit": "km",
+      "value": 17.5
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "mass_kg",
+      "sourceId": "obs-hippocamp",
+      "unit": "kg",
+      "value": 5e+16
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-hippocamp",
+      "unit": "g/cm3",
+      "value": 2.227
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-hippocamp",
+      "unit": "m/s2",
+      "value": 0.0109
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-hippocamp",
+      "unit": "d",
+      "value": 0.936
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-hippocamp",
+      "unit": "h",
+      "value": 22.46
+    },
+    {
+      "entityId": "hippocamp",
+      "quantity": "rotation_note",
+      "sourceId": "obs-hippocamp",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "radius_km",
+      "sourceId": "obs-larissa",
+      "unit": "km",
+      "value": 97.0
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "mass_kg",
+      "sourceId": "obs-larissa",
+      "unit": "kg",
+      "value": 4.2e+18
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-larissa",
+      "unit": "g/cm3",
+      "value": 1.099
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-larissa",
+      "unit": "m/s2",
+      "value": 0.0298
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-larissa",
+      "unit": "d",
+      "value": 0.555
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-larissa",
+      "unit": "h",
+      "value": 13.32
+    },
+    {
+      "entityId": "larissa",
+      "quantity": "rotation_note",
+      "sourceId": "obs-larissa",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "radius_km",
+      "sourceId": "obs-naiad",
+      "unit": "km",
+      "value": 33.0
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "mass_kg",
+      "sourceId": "obs-naiad",
+      "unit": "kg",
+      "value": 1.9e+17
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-naiad",
+      "unit": "g/cm3",
+      "value": 1.262
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-naiad",
+      "unit": "m/s2",
+      "value": 0.0116
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-naiad",
+      "unit": "d",
+      "value": 0.294
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-naiad",
+      "unit": "h",
+      "value": 7.06
+    },
+    {
+      "entityId": "naiad",
+      "quantity": "rotation_note",
+      "sourceId": "obs-naiad",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "nereid",
+      "quantity": "radius_km",
+      "sourceId": "obs-nereid",
+      "unit": "km",
+      "value": 170.0
+    },
+    {
+      "entityId": "nereid",
+      "quantity": "mass_kg",
+      "sourceId": "obs-nereid",
+      "unit": "kg",
+      "value": 2e+19
+    },
+    {
+      "entityId": "nereid",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-nereid",
+      "unit": "g/cm3",
+      "value": 0.972
+    },
+    {
+      "entityId": "nereid",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-nereid",
+      "unit": "m/s2",
+      "value": 0.0462
+    },
+    {
+      "entityId": "nereid",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-nereid",
+      "unit": "d",
+      "value": 360.14
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "radius_km",
+      "sourceId": "obs-proteus",
+      "unit": "km",
+      "value": 210.0
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "mass_kg",
+      "sourceId": "obs-proteus",
+      "unit": "kg",
+      "value": 4.4e+19
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-proteus",
+      "unit": "g/cm3",
+      "value": 1.134
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-proteus",
+      "unit": "m/s2",
+      "value": 0.0666
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-proteus",
+      "unit": "d",
+      "value": 1.122
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-proteus",
+      "unit": "h",
+      "value": 26.93
+    },
+    {
+      "entityId": "proteus",
+      "quantity": "rotation_note",
+      "sourceId": "obs-proteus",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "radius_km",
+      "sourceId": "obs-thalassa",
+      "unit": "km",
+      "value": 41.0
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "mass_kg",
+      "sourceId": "obs-thalassa",
+      "unit": "kg",
+      "value": 3.5e+17
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-thalassa",
+      "unit": "g/cm3",
+      "value": 1.212
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-thalassa",
+      "unit": "m/s2",
+      "value": 0.0139
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-thalassa",
+      "unit": "d",
+      "value": 0.311
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-thalassa",
+      "unit": "h",
+      "value": 7.46
+    },
+    {
+      "entityId": "thalassa",
+      "quantity": "rotation_note",
+      "sourceId": "obs-thalassa",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
     },
     {
       "entityId": "triton",
@@ -11699,6 +16389,251 @@
       "sourceId": "obs-sun",
       "unit": "K",
       "value": 5778.0
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "radius_km",
+      "sourceId": "obs-ariel",
+      "unit": "km",
+      "value": 578.9
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ariel",
+      "unit": "kg",
+      "value": 1.35e+21
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-ariel",
+      "unit": "g/cm3",
+      "value": 1.661
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-ariel",
+      "unit": "m/s2",
+      "value": 0.2689
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-ariel",
+      "unit": "d",
+      "value": 2.52
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-ariel",
+      "unit": "h",
+      "value": 60.48
+    },
+    {
+      "entityId": "ariel",
+      "quantity": "rotation_note",
+      "sourceId": "obs-ariel",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "radius_km",
+      "sourceId": "obs-miranda",
+      "unit": "km",
+      "value": 235.8
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "mass_kg",
+      "sourceId": "obs-miranda",
+      "unit": "kg",
+      "value": 6.59e+19
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-miranda",
+      "unit": "g/cm3",
+      "value": 1.2
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-miranda",
+      "unit": "m/s2",
+      "value": 0.0791
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-miranda",
+      "unit": "d",
+      "value": 1.413
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-miranda",
+      "unit": "h",
+      "value": 33.91
+    },
+    {
+      "entityId": "miranda",
+      "quantity": "rotation_note",
+      "sourceId": "obs-miranda",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "radius_km",
+      "sourceId": "obs-oberon",
+      "unit": "km",
+      "value": 761.4
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "mass_kg",
+      "sourceId": "obs-oberon",
+      "unit": "kg",
+      "value": 3.01e+21
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-oberon",
+      "unit": "g/cm3",
+      "value": 1.628
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-oberon",
+      "unit": "m/s2",
+      "value": 0.3465
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-oberon",
+      "unit": "d",
+      "value": 13.463
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-oberon",
+      "unit": "h",
+      "value": 323.11
+    },
+    {
+      "entityId": "oberon",
+      "quantity": "rotation_note",
+      "sourceId": "obs-oberon",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "titania",
+      "quantity": "radius_km",
+      "sourceId": "obs-titania",
+      "unit": "km",
+      "value": 788.9
+    },
+    {
+      "entityId": "titania",
+      "quantity": "mass_kg",
+      "sourceId": "obs-titania",
+      "unit": "kg",
+      "value": 3.53e+21
+    },
+    {
+      "entityId": "titania",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-titania",
+      "unit": "g/cm3",
+      "value": 1.716
+    },
+    {
+      "entityId": "titania",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-titania",
+      "unit": "m/s2",
+      "value": 0.3786
+    },
+    {
+      "entityId": "titania",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-titania",
+      "unit": "d",
+      "value": 8.706
+    },
+    {
+      "entityId": "titania",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-titania",
+      "unit": "h",
+      "value": 208.94
+    },
+    {
+      "entityId": "titania",
+      "quantity": "rotation_note",
+      "sourceId": "obs-titania",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "radius_km",
+      "sourceId": "obs-umbriel",
+      "unit": "km",
+      "value": 584.7
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "mass_kg",
+      "sourceId": "obs-umbriel",
+      "unit": "kg",
+      "value": 1.17e+21
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-umbriel",
+      "unit": "g/cm3",
+      "value": 1.397
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-umbriel",
+      "unit": "m/s2",
+      "value": 0.2284
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-umbriel",
+      "unit": "d",
+      "value": 4.144
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-umbriel",
+      "unit": "h",
+      "value": 99.46
+    },
+    {
+      "entityId": "umbriel",
+      "quantity": "rotation_note",
+      "sourceId": "obs-umbriel",
+      "unit": "text",
+      "value": "Tidally locked (synchronous)"
     },
     {
       "entityId": "uranus",

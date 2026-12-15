@@ -1,0 +1,140 @@
+{
+ "observations": [
+  {
+   "id": "obs-titania",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+   "sourceId": "Titania",
+   "entityId": "titania",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from uranus_moons.csv row 'Titania'. "
+  }
+ ],
+ "entity": {
+  "id": "titania",
+  "name": "Titania",
+  "kind": "moon",
+  "parentId": "uranus",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#bcb8b2",
+  "texture": "titania",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Titania is a moon of Uranus. Semimajor axis 435910 km, period 8.706 d, eccentricity 0.0011, inclination 0.079°, mean diameter 1577.8 km, mass 3.53e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      117,
+      114,
+      110
+     ]
+    ],
+    [
+     0.5,
+     [
+      188,
+      184,
+      178
+     ]
+    ],
+    [
+     1,
+     [
+      203,
+      200,
+      195
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "titania",
+   "quantity": "radius_km",
+   "value": 788.9,
+   "unit": "km",
+   "sourceId": "obs-titania"
+  },
+  {
+   "entityId": "titania",
+   "quantity": "mass_kg",
+   "value": 3.53e+21,
+   "unit": "kg",
+   "sourceId": "obs-titania"
+  },
+  {
+   "entityId": "titania",
+   "quantity": "density_g_cm3",
+   "value": 1.716,
+   "unit": "g/cm3",
+   "sourceId": "obs-titania"
+  },
+  {
+   "entityId": "titania",
+   "quantity": "gravity_m_s2",
+   "value": 0.3786,
+   "unit": "m/s2",
+   "sourceId": "obs-titania"
+  },
+  {
+   "entityId": "titania",
+   "quantity": "orbital_period_days",
+   "value": 8.706,
+   "unit": "d",
+   "sourceId": "obs-titania"
+  },
+  {
+   "entityId": "titania",
+   "quantity": "rotation_hours",
+   "value": 208.94,
+   "unit": "h",
+   "sourceId": "obs-titania"
+  },
+  {
+   "entityId": "titania",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-titania"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "titania",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 435910.0,
+    "periodDays": 8.706,
+    "inclinationDeg": 0.079,
+    "phaseDeg": 160.0,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-titania"
+   ]
+  }
+ ]
+}

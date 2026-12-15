@@ -1,0 +1,140 @@
+{
+ "observations": [
+  {
+   "id": "obs-oberon",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+   "sourceId": "Oberon",
+   "entityId": "oberon",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from uranus_moons.csv row 'Oberon'. "
+  }
+ ],
+ "entity": {
+  "id": "oberon",
+  "name": "Oberon",
+  "kind": "moon",
+  "parentId": "uranus",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#9a9692",
+  "texture": "oberon",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Oberon is a moon of Uranus. Semimajor axis 583520 km, period 13.463 d, eccentricity 0.0014, inclination 0.068°, mean diameter 1522.8 km, mass 3.01e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      95,
+      93,
+      91
+     ]
+    ],
+    [
+     0.5,
+     [
+      154,
+      150,
+      146
+     ]
+    ],
+    [
+     1,
+     [
+      176,
+      173,
+      170
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "oberon",
+   "quantity": "radius_km",
+   "value": 761.4,
+   "unit": "km",
+   "sourceId": "obs-oberon"
+  },
+  {
+   "entityId": "oberon",
+   "quantity": "mass_kg",
+   "value": 3.01e+21,
+   "unit": "kg",
+   "sourceId": "obs-oberon"
+  },
+  {
+   "entityId": "oberon",
+   "quantity": "density_g_cm3",
+   "value": 1.628,
+   "unit": "g/cm3",
+   "sourceId": "obs-oberon"
+  },
+  {
+   "entityId": "oberon",
+   "quantity": "gravity_m_s2",
+   "value": 0.3465,
+   "unit": "m/s2",
+   "sourceId": "obs-oberon"
+  },
+  {
+   "entityId": "oberon",
+   "quantity": "orbital_period_days",
+   "value": 13.463,
+   "unit": "d",
+   "sourceId": "obs-oberon"
+  },
+  {
+   "entityId": "oberon",
+   "quantity": "rotation_hours",
+   "value": 323.11,
+   "unit": "h",
+   "sourceId": "obs-oberon"
+  },
+  {
+   "entityId": "oberon",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-oberon"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "oberon",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 583520.0,
+    "periodDays": 13.463,
+    "inclinationDeg": 0.068,
+    "phaseDeg": 218.1,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-oberon"
+   ]
+  }
+ ]
+}

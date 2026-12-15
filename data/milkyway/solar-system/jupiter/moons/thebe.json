@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-thebe",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/1979 J2",
+   "entityId": "thebe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Thebe'. "
+  }
+ ],
+ "entity": {
+  "id": "thebe",
+  "name": "Thebe",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1979 J2"
+  ],
+  "color": "#b7b3ad",
+  "texture": "thebe",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Thebe is a moon of Jupiter. Semimajor axis 221900 km, period 0.675 d, eccentricity 0.018, inclination 1.08°, mean diameter 99 km, mass 4.3e+17 kg. Imported from jupiter_moons.csv; rendered with a simplified circular orbit in Jupiter's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      113,
+      111,
+      107
+     ]
+    ],
+    [
+     0.5,
+     [
+      183,
+      179,
+      173
+     ]
+    ],
+    [
+     1,
+     [
+      199,
+      196,
+      191
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "thebe",
+   "quantity": "radius_km",
+   "value": 49.5,
+   "unit": "km",
+   "sourceId": "obs-thebe"
+  },
+  {
+   "entityId": "thebe",
+   "quantity": "mass_kg",
+   "value": 4.3e+17,
+   "unit": "kg",
+   "sourceId": "obs-thebe"
+  },
+  {
+   "entityId": "thebe",
+   "quantity": "density_g_cm3",
+   "value": 0.846,
+   "unit": "g/cm3",
+   "sourceId": "obs-thebe"
+  },
+  {
+   "entityId": "thebe",
+   "quantity": "gravity_m_s2",
+   "value": 0.0117,
+   "unit": "m/s2",
+   "sourceId": "obs-thebe"
+  },
+  {
+   "entityId": "thebe",
+   "quantity": "orbital_period_days",
+   "value": 0.675,
+   "unit": "d",
+   "sourceId": "obs-thebe"
+  },
+  {
+   "entityId": "thebe",
+   "quantity": "rotation_hours",
+   "value": 16.2,
+   "unit": "h",
+   "sourceId": "obs-thebe"
+  },
+  {
+   "entityId": "thebe",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-thebe"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "thebe",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 221900.0,
+    "periodDays": 0.675,
+    "inclinationDeg": 1.08,
+    "phaseDeg": 269.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-thebe"
+   ]
+  }
+ ]
+}

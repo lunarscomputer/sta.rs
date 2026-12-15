@@ -1,0 +1,140 @@
+{
+ "observations": [
+  {
+   "id": "obs-miranda",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+   "sourceId": "Miranda",
+   "entityId": "miranda",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from uranus_moons.csv row 'Miranda'. "
+  }
+ ],
+ "entity": {
+  "id": "miranda",
+  "name": "Miranda",
+  "kind": "moon",
+  "parentId": "uranus",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#75726f",
+  "texture": "miranda",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Miranda is a moon of Uranus. Semimajor axis 129900 km, period 1.413 d, eccentricity 0.0013, inclination 4.338°, mean diameter 471.6 km, mass 6.59e+19 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      73,
+      71,
+      69
+     ]
+    ],
+    [
+     0.5,
+     [
+      117,
+      114,
+      111
+     ]
+    ],
+    [
+     1,
+     [
+      147,
+      145,
+      143
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "miranda",
+   "quantity": "radius_km",
+   "value": 235.8,
+   "unit": "km",
+   "sourceId": "obs-miranda"
+  },
+  {
+   "entityId": "miranda",
+   "quantity": "mass_kg",
+   "value": 6.59e+19,
+   "unit": "kg",
+   "sourceId": "obs-miranda"
+  },
+  {
+   "entityId": "miranda",
+   "quantity": "density_g_cm3",
+   "value": 1.2,
+   "unit": "g/cm3",
+   "sourceId": "obs-miranda"
+  },
+  {
+   "entityId": "miranda",
+   "quantity": "gravity_m_s2",
+   "value": 0.0791,
+   "unit": "m/s2",
+   "sourceId": "obs-miranda"
+  },
+  {
+   "entityId": "miranda",
+   "quantity": "orbital_period_days",
+   "value": 1.413,
+   "unit": "d",
+   "sourceId": "obs-miranda"
+  },
+  {
+   "entityId": "miranda",
+   "quantity": "rotation_hours",
+   "value": 33.91,
+   "unit": "h",
+   "sourceId": "obs-miranda"
+  },
+  {
+   "entityId": "miranda",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-miranda"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "miranda",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 129900.0,
+    "periodDays": 1.413,
+    "inclinationDeg": 4.338,
+    "phaseDeg": 67.6,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-miranda"
+   ]
+  }
+ ]
+}

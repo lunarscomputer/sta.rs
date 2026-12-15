@@ -1,0 +1,126 @@
+{
+ "observations": [
+  {
+   "id": "obs-nereid",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "Nereid",
+   "entityId": "nereid",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Nereid'. "
+  }
+ ],
+ "entity": {
+  "id": "nereid",
+  "name": "Nereid",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#797672",
+  "texture": "nereid",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Nereid is a moon of Neptune. Semimajor axis 5513400 km, period 360.14 d, eccentricity 0.751, inclination 7.23°, mean diameter 340 km, mass 2e+19 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      75,
+      73,
+      71
+     ]
+    ],
+    [
+     0.5,
+     [
+      121,
+      118,
+      114
+     ]
+    ],
+    [
+     1,
+     [
+      150,
+      148,
+      145
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "nereid",
+   "quantity": "radius_km",
+   "value": 170.0,
+   "unit": "km",
+   "sourceId": "obs-nereid"
+  },
+  {
+   "entityId": "nereid",
+   "quantity": "mass_kg",
+   "value": 2e+19,
+   "unit": "kg",
+   "sourceId": "obs-nereid"
+  },
+  {
+   "entityId": "nereid",
+   "quantity": "density_g_cm3",
+   "value": 0.972,
+   "unit": "g/cm3",
+   "sourceId": "obs-nereid"
+  },
+  {
+   "entityId": "nereid",
+   "quantity": "gravity_m_s2",
+   "value": 0.0462,
+   "unit": "m/s2",
+   "sourceId": "obs-nereid"
+  },
+  {
+   "entityId": "nereid",
+   "quantity": "orbital_period_days",
+   "value": 360.14,
+   "unit": "d",
+   "sourceId": "obs-nereid"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "nereid",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 5513400.0,
+    "periodDays": 360.14,
+    "inclinationDeg": 7.23,
+    "phaseDeg": 119.0,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-nereid"
+   ]
+  }
+ ]
+}

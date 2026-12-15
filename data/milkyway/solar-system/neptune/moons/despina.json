@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-despina",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/1989 N3",
+   "entityId": "despina",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Despina'. "
+  }
+ ],
+ "entity": {
+  "id": "despina",
+  "name": "Despina",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1989 N3"
+  ],
+  "color": "#bab6b0",
+  "texture": "despina",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Despina is a moon of Neptune. Semimajor axis 52526 km, period 0.335 d, eccentricity 0.0002, inclination 0.068°, mean diameter 150 km, mass 2.1e+18 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      115,
+      113,
+      109
+     ]
+    ],
+    [
+     0.5,
+     [
+      186,
+      182,
+      176
+     ]
+    ],
+    [
+     1,
+     [
+      201,
+      198,
+      193
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "despina",
+   "quantity": "radius_km",
+   "value": 75.0,
+   "unit": "km",
+   "sourceId": "obs-despina"
+  },
+  {
+   "entityId": "despina",
+   "quantity": "mass_kg",
+   "value": 2.1e+18,
+   "unit": "kg",
+   "sourceId": "obs-despina"
+  },
+  {
+   "entityId": "despina",
+   "quantity": "density_g_cm3",
+   "value": 1.188,
+   "unit": "g/cm3",
+   "sourceId": "obs-despina"
+  },
+  {
+   "entityId": "despina",
+   "quantity": "gravity_m_s2",
+   "value": 0.0249,
+   "unit": "m/s2",
+   "sourceId": "obs-despina"
+  },
+  {
+   "entityId": "despina",
+   "quantity": "orbital_period_days",
+   "value": 0.335,
+   "unit": "d",
+   "sourceId": "obs-despina"
+  },
+  {
+   "entityId": "despina",
+   "quantity": "rotation_hours",
+   "value": 8.04,
+   "unit": "h",
+   "sourceId": "obs-despina"
+  },
+  {
+   "entityId": "despina",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-despina"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "despina",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 52526.0,
+    "periodDays": 0.335,
+    "inclinationDeg": 0.068,
+    "phaseDeg": 96.5,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-despina"
+   ]
+  }
+ ]
+}

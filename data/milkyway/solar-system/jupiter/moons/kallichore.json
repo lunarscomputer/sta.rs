@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-kallichore",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/2003 J11",
+   "entityId": "kallichore",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Kallichore'. "
+  }
+ ],
+ "entity": {
+  "id": "kallichore",
+  "name": "Kallichore",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2003 J11"
+  ],
+  "color": "#9c9894",
+  "texture": "kallichore",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Kallichore is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "kallichore",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-kallichore"
+   ]
+  }
+ ]
+}

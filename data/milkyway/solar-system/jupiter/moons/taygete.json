@@ -1,0 +1,47 @@
+{
+ "observations": [
+  {
+   "id": "obs-taygete",
+   "source": "NASA Science / JPL Solar System Dynamics; IAU Minor Planet Center 2026-03-26",
+   "sourceId": "S/2000 J9",
+   "entityId": "taygete",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from jupiter_moons.csv row 'Taygete'. "
+  }
+ ],
+ "entity": {
+  "id": "taygete",
+  "name": "Taygete",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/2000 J9"
+  ],
+  "color": "#807d79",
+  "texture": "taygete",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Taygete is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
+  "composition": "Not specified in source CSV."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "taygete",
+   "kind": "unknown_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "reason": "orbital elements not reported in source CSV"
+   },
+   "fittedFrom": [
+    "obs-taygete"
+   ]
+  }
+ ]
+}

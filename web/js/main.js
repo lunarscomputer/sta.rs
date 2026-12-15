@@ -439,13 +439,24 @@ function buildMoonOrbitLines() {
     const { body } = node;
     if (!body.moonOrbit) continue;
     const pts = [];
-    for (let i = 0; i < 128; i++) { const a = (i / 128) * Math.PI * 2; pts.push(Math.cos(a), 0, Math.sin(a)); }
+    const mo = body.moonOrbit;
+    if (mo.frame === "equatorial") {
+      const T = ((BODY_BY_ID[body.parentId]?.axialTiltDeg) || 0) * DEG;
+      const ci = Math.cos(mo.inclinationDeg * DEG), si = Math.sin(mo.inclinationDeg * DEG);
+      for (let i = 0; i < 128; i++) {
+        const a = (i / 128) * Math.PI * 2;
+        const ca = Math.cos(a), sa = Math.sin(a);
+        pts.push(Math.cos(T) * ca - Math.sin(T) * si * sa, Math.sin(T) * ca + Math.cos(T) * si * sa, -ci * sa);
+      }
+    } else {
+      for (let i = 0; i < 128; i++) { const a = (i / 128) * Math.PI * 2; pts.push(Math.cos(a), 0, Math.sin(a)); }
+    }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
     const line = new THREE.LineLoop(geo, new THREE.LineBasicMaterial({
       color: new THREE.Color(body.color), transparent: true, opacity: 0.4, depthWrite: false,
     }));
-    line.rotation.x = body.moonOrbit.inclinationDeg * DEG;
+    if (mo.frame !== "equatorial") line.rotation.x = mo.inclinationDeg * DEG;
     line.frustumCulled = false;
     scene.add(line);
     node.moonOrbitLine = line;
@@ -569,6 +580,14 @@ function moonOffsetThree(body, jd, out) {
   const ang = (mo.phaseDeg + 360 * (jd - mo.epochJD) / mo.periodDays) * DEG;
   const r = mo.distanceKm / AU_KM;
   const ci = Math.cos(mo.inclinationDeg * DEG), si = Math.sin(mo.inclinationDeg * DEG);
+  if (mo.frame === "equatorial") {
+    // Orbit in the parent's equatorial plane: basis E1=(cosT,sinT,0),
+    // E2=(0,0,-1), spin axis S=(-sinT,cosT,0), T = parent axial tilt.
+    const T = ((BODY_BY_ID[body.parentId]?.axialTiltDeg) || 0) * DEG;
+    const a = r * Math.cos(ang), b = r * Math.sin(ang) * ci, c = r * Math.sin(ang) * si;
+    out.set(Math.cos(T) * a - Math.sin(T) * c, Math.sin(T) * a + Math.cos(T) * c, -b);
+    return out;
+  }
   // ecliptic (x, y, z) -> three (x, z, -y)
   out.set(r * Math.cos(ang), r * Math.sin(ang) * si, -r * Math.sin(ang) * ci);
   return out;

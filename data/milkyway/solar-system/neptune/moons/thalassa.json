@@ -1,0 +1,142 @@
+{
+ "observations": [
+  {
+   "id": "obs-thalassa",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Neptune moons table, accessed 2026-12-15)",
+   "sourceId": "S/1989 N5",
+   "entityId": "thalassa",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from neptune_moons.csv row 'Thalassa'. "
+  }
+ ],
+ "entity": {
+  "id": "thalassa",
+  "name": "Thalassa",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "S/1989 N5"
+  ],
+  "color": "#b0aca7",
+  "texture": "thalassa",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Thalassa is a moon of Neptune. Semimajor axis 50074 km, period 0.311 d, eccentricity 0.0002, inclination 0.21°, mean diameter 82 km, mass 3.5e+17 kg. Imported from neptune_moons.csv; rendered with a simplified circular orbit in Neptune's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      109,
+      107,
+      104
+     ]
+    ],
+    [
+     0.5,
+     [
+      176,
+      172,
+      167
+     ]
+    ],
+    [
+     1,
+     [
+      193,
+      190,
+      186
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 200,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "thalassa",
+   "quantity": "radius_km",
+   "value": 41.0,
+   "unit": "km",
+   "sourceId": "obs-thalassa"
+  },
+  {
+   "entityId": "thalassa",
+   "quantity": "mass_kg",
+   "value": 3.5e+17,
+   "unit": "kg",
+   "sourceId": "obs-thalassa"
+  },
+  {
+   "entityId": "thalassa",
+   "quantity": "density_g_cm3",
+   "value": 1.212,
+   "unit": "g/cm3",
+   "sourceId": "obs-thalassa"
+  },
+  {
+   "entityId": "thalassa",
+   "quantity": "gravity_m_s2",
+   "value": 0.0139,
+   "unit": "m/s2",
+   "sourceId": "obs-thalassa"
+  },
+  {
+   "entityId": "thalassa",
+   "quantity": "orbital_period_days",
+   "value": 0.311,
+   "unit": "d",
+   "sourceId": "obs-thalassa"
+  },
+  {
+   "entityId": "thalassa",
+   "quantity": "rotation_hours",
+   "value": 7.46,
+   "unit": "h",
+   "sourceId": "obs-thalassa"
+  },
+  {
+   "entityId": "thalassa",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-thalassa"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "thalassa",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 50074.0,
+    "periodDays": 0.311,
+    "inclinationDeg": 0.21,
+    "phaseDeg": 20.6,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-thalassa"
+   ]
+  }
+ ]
+}

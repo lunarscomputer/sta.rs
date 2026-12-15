@@ -1,0 +1,140 @@
+{
+ "observations": [
+  {
+   "id": "obs-umbriel",
+   "source": "NASA Science / JPL Solar System Dynamics (NASA Uranus moons table, accessed 2026-12-15)",
+   "sourceId": "Umbriel",
+   "entityId": "umbriel",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Imported from uranus_moons.csv row 'Umbriel'. "
+  }
+ ],
+ "entity": {
+  "id": "umbriel",
+  "name": "Umbriel",
+  "kind": "moon",
+  "parentId": "uranus",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#bdb9b3",
+  "texture": "umbriel",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Umbriel is a moon of Uranus. Semimajor axis 266000 km, period 4.144 d, eccentricity 0.0039, inclination 0.128°, mean diameter 1169.4 km, mass 1.17e+21 kg. Imported from uranus_moons.csv; rendered with a simplified circular orbit in Uranus's equatorial plane.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source CSV).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      117,
+      115,
+      111
+     ]
+    ],
+    [
+     0.5,
+     [
+      189,
+      185,
+      179
+     ]
+    ],
+    [
+     1,
+     [
+      204,
+      200,
+      196
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "umbriel",
+   "quantity": "radius_km",
+   "value": 584.7,
+   "unit": "km",
+   "sourceId": "obs-umbriel"
+  },
+  {
+   "entityId": "umbriel",
+   "quantity": "mass_kg",
+   "value": 1.17e+21,
+   "unit": "kg",
+   "sourceId": "obs-umbriel"
+  },
+  {
+   "entityId": "umbriel",
+   "quantity": "density_g_cm3",
+   "value": 1.397,
+   "unit": "g/cm3",
+   "sourceId": "obs-umbriel"
+  },
+  {
+   "entityId": "umbriel",
+   "quantity": "gravity_m_s2",
+   "value": 0.2284,
+   "unit": "m/s2",
+   "sourceId": "obs-umbriel"
+  },
+  {
+   "entityId": "umbriel",
+   "quantity": "orbital_period_days",
+   "value": 4.144,
+   "unit": "d",
+   "sourceId": "obs-umbriel"
+  },
+  {
+   "entityId": "umbriel",
+   "quantity": "rotation_hours",
+   "value": 99.46,
+   "unit": "h",
+   "sourceId": "obs-umbriel"
+  },
+  {
+   "entityId": "umbriel",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-umbriel"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "umbriel",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 266000.0,
+    "periodDays": 4.144,
+    "inclinationDeg": 0.128,
+    "phaseDeg": 114.3,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-umbriel"
+   ]
+  }
+ ]
+}
