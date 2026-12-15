@@ -202,7 +202,7 @@ const atmosphereFrag = `
 function globeGeo(body) {
   // Tessellation from catalogue radius, not a per-body list.
   const r = body.radiusKm || 0;
-  const [wSeg, hSeg] = r >= 20000 ? [64, 48] : r >= 2000 ? [48, 32] : [36, 24];
+  const [wSeg, hSeg] = r >= 20000 ? [64, 48] : r >= 2000 ? [48, 32] : r >= 100 ? [36, 24] : [24, 16];
   return new THREE.SphereGeometry(1, wSeg, hSeg);
 }
 
@@ -690,7 +690,7 @@ function updatePositions() {
 /* ---------------- scaling / presets ---------------- */
 function applyRadiusScale() {
   for (const node of nodes.values()) {
-    const r = node.body.radiusKm / AU_KM * state.radiusExagg;
+    const r = (node.body.radiusKm || 1) / AU_KM * state.radiusExagg; // 1 km render marker if radius unmeasured (panel still shows "unknown")
     node.group.scale.setScalar(Math.max(r, 1e-12));
     node.displayRadius = r;
   }
@@ -1273,6 +1273,7 @@ function updateLabels() {
     sunSx = (_labelV.x * 0.5 + 0.5) * window.innerWidth;
     sunSy = (-_labelV.y * 0.5 + 0.5) * window.innerHeight;
   }
+  const candidates = [];
   for (const node of nodes.values()) {
     const el = node.labelEl;
     if (!show || !node.initialized) { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
@@ -1304,9 +1305,22 @@ function updateLabels() {
     if (visible && body.id !== STAR_ID && body.id !== state.selectedId) {
       if (Math.hypot(sx - sunSx, sy - sunSy) < 58) visible = false;
     }
-    el.style.opacity = visible ? "1" : "0";
-    el.style.pointerEvents = visible ? "auto" : "none";
-    if (visible) el.style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px) translate(-50%, -130%)`;
+    if (!visible) { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
+    const dCamAll = camera.position.distanceTo(node.displayPos);
+    candidates.push({ el, sx, sy, pr: body.id === state.selectedId ? 1e9 : (rDisp / Math.max(dCamAll, 1e-12)) });
+  }
+  // Declutter: highest-priority labels (selected, then largest angular
+  // size) win; labels within a pill-width of an accepted one are hidden.
+  // Essential with hundreds of small moons in one system view.
+  candidates.sort((a, b) => b.pr - a.pr);
+  const accepted = [];
+  for (const c of candidates) {
+    const clash = accepted.some((a) => Math.abs(a.sx - c.sx) < 92 && Math.abs(a.sy - c.sy) < 30);
+    if (clash) { c.el.style.opacity = "0"; c.el.style.pointerEvents = "none"; continue; }
+    accepted.push(c);
+    c.el.style.opacity = "1";
+    c.el.style.pointerEvents = "auto";
+    c.el.style.transform = `translate(${c.sx.toFixed(1)}px, ${c.sy.toFixed(1)}px) translate(-50%, -130%)`;
   }
 }
 

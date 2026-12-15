@@ -385,7 +385,9 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
         if model_kind == Some("unknown_orbit") {
             continue;
         }
-        if !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "radius_km") {
+        if matches!(e.kind.as_str(), "star" | "planet" | "dwarf_planet")
+            && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "radius_km")
+        {
             errs.push(format!("entity '{}': missing required property radius_km", e.id));
         }
         if matches!(e.kind.as_str(), "star" | "planet" | "dwarf_planet")
@@ -930,7 +932,16 @@ mod tests {
             fitted_from: vec!["obs-testmoon".into()],
         });
         assert!(validate(&cat).is_empty(), "{:?}", validate(&cat));
+        // A circular-orbit moon without a measured radius is also valid
+        // (radius is optional for moons/minor bodies) ...
         cat.models.last_mut().unwrap().kind = "circular_orbit".into();
+        cat.models.last_mut().unwrap().params = json!({
+            "distanceKm": 100000.0, "periodDays": 1.0, "inclinationDeg": 0.0,
+            "phaseDeg": 0.0, "epochJd": 2451545.0
+        });
+        assert!(validate(&cat).is_empty(), "{:?}", validate(&cat));
+        // ... but a planet without a radius is not.
+        cat.entities.iter_mut().find(|e| e.id == "testmoon").unwrap().kind = "planet".into();
         assert!(validate(&cat).iter().any(|e| e.contains("missing required property radius_km")));
     }
 

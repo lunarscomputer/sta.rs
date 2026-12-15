@@ -182,8 +182,8 @@ export function createBodyTexture(body) {
   const app = body.appearance || {};
   const kind = app.kind || "surface";
   const feats = app.features || {};
-  const big = (body.radiusKm || 0) >= 15000;
-  const w = big ? 2048 : 1024, h = big ? 1024 : 512;
+  const radKm = body.radiusKm || 0;
+  const [w, h] = radKm >= 15000 ? [2048, 1024] : radKm >= 500 ? [1024, 512] : radKm >= 50 ? [512, 256] : [256, 128];
   const canvas = makeCanvas(w, h);
   const ctx = canvas.getContext("2d");
   const field = noiseField(w, h, id, 8, 5);
