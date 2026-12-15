@@ -964,6 +964,12 @@ const ZOOM_DECAY = 7; // 1/s
 const ZOOM_MAX_VEL = 4.5; // log-units/s (~90x/s at full tilt)
 
 function zoomAnchor(clientX, clientY, dist, target) {
+  // While following a body, zoom anchors to the body/target itself:
+  // pure cursor anchoring makes any body not exactly under the cursor
+  // drift away exponentially as you zoom in (the Sun exits the frame
+  // when zooming toward screen centre, because it sits ~60px off it).
+  // Cursor anchoring applies in free navigation (follow off).
+  if (state.follow) return target.clone();
   // Camera matrixWorld is from the last render, but follow-tracking has
   // since translated the camera (a moving body at high sim speed moves
   // thousands of km/frame) — refresh it or the anchor ray originates
@@ -989,7 +995,21 @@ function zoomAnchor(clientX, clientY, dist, target) {
 }
 
 function handleWheelZoom(e) {
-  if (e.target !== renderer.domElement) return;
+  const t = e.target;
+  const onCanvas = t === renderer.domElement;
+  const onLabel = !!t.closest?.(".body-label");
+  const panel = t.closest?.("#infoPanel,#viewPanel") || null;
+  if (!onCanvas && !onLabel && !panel) return;
+  if (t.closest?.("input,select,textarea,.search-results")) return;
+  if (panel) {
+    // Zoom over panels too (movement method), unless the panel itself
+    // would scroll in that direction.
+    const canScroll = panel.scrollHeight > panel.clientHeight + 1 &&
+      (e.deltaY > 0
+        ? panel.scrollTop < panel.scrollHeight - panel.clientHeight - 1
+        : panel.scrollTop > 0);
+    if (canScroll) return;
+  }
   e.preventDefault();
   e.stopPropagation();
   flyAnim = null;
