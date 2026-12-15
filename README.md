@@ -90,7 +90,7 @@ whole system is a point of light, then keep going.
 
 ## Scale presets
 
-In the **Scale & view** panel (top right):
+In the **Menu** panel (top right, ≡ Menu or the sliders tool):
 
 - **1:1 Real** (default) — radii ×1, distances linear. The truth. The
   animated white pill indicates the active preset; moving the slider
@@ -121,7 +121,7 @@ returns to the system overview following the Sun.
   Database osculating elements at epoch JD 2461200.5, propagated by
   Kepler's third law. Rust tests cover the Kepler solver round-trip,
   Earth's distance/speed at J2000, and Mercury's orbital bounds.
-- **Bodies (471, all rendered)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris,
+- **Bodies (541, all rendered)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris,
   Haumea, Makemake; and the complete known moon populations: Earth 1, Mars 2,
   Jupiter 115, Saturn 293 (incl. B-ring moonlet S/2009 S1 with a published
   orbit), Uranus 29, Neptune 16, Pluto 1 (Charon). Populations were assembled
@@ -134,7 +134,15 @@ returns to the system overview following the Sun.
   density, surface gravity, sidereal rotation, orbital period, axial
   tilt, mean temperature, moon count, and a composition summary in the
   catalogue data (the panel shows the essentials: live distance and
-  velocity, radius, mass, period).
+  velocity, radius, mass, period). Beyond the Solar System, the 25
+  nearest stellar systems (≤ 12.5 ly) are catalogued with barycentres
+  at their true RA/Dec/distance: component stars (Gaia DR3 temperatures
+  and radii matched by position with proper-motion back-propagation;
+  Alpha Centauri AB and Proxima as mass-weighted Kepler components),
+  plus Proxima b/c/d (c disputed in the source) and Barnard's b/c/d/e
+  as circular equatorial models with labelled minimum masses. Distant
+  systems render as star points at their true positions and build
+  fully on approach or fly-to (streaming residency).
 - **Rotation & tilt** — true sidereal periods and axial tilts,
   including retrograde Venus (177.4°), Uranus (97.77°), Pluto, and
   Triton's retrograde orbit. Spin phase is anchored at J2000.
@@ -163,17 +171,25 @@ returns to the system overview following the Sun.
 - **Atmospheres & clouds** — fresnel-glow atmosphere shells (Earth's
   thickest-looking, Venus' haze, Titan's orange veil) and a rotating
   cloud layer over Earth.
-- **Sky** — ~9,000 spectrally coloured stars plus a concentrated
-  Milky Way band, following the camera so the sky has no edge.
+- **Sky** — no decorative starfield: the sky points are the real
+  catalogued stars (blackbody colours, luminosity-scaled brightness)
+  plus a smooth galactic aggregate glow that fades in only at
+  interstellar zoom.
 
 ## Interface
 
 - Mirage typeface (`web/assets/type/Mirage.woff2`, supplied with the
-  project; sans-serif fallback), floating-pill layout: brand pill and
-  **search pill** across the top, body card top-left, scale controls
-  top-right, pill time bar bottom-centre. Chrome text is kept to
-  labels that do work; the single accent colour (`#1144ff`) is reserved
-  for focus, selection, and status.
+  project; sans-serif fallback). The chrome follows NASA's *Eyes on
+  the Solar System* layout 1:1: wordmark + selected-body breadcrumb
+  top-left, search / Share / Menu top-right, `»` info toggle at the
+  left edge, icon toolbar at the right edge (information, labels,
+  zoom +/−, sunlight falloff, fullscreen, view menu), and a bottom
+  time bar — collapsed to **LIVE** + **TIME CONTROLS**, expanded to
+  date · REAL RATE · time over an arc rate slider. Body labels are
+  hollow ring markers with letterspaced names, Eyes-style. The app
+  boots at REAL RATE following the Sun with a clean view (no panel);
+  selecting a body opens its panel. LIVE green is reserved for
+  live/rate/selection status.
 - Selecting a body shows its live distance/velocity and key physical
   data, with a soft content-switch animation. **Fly** flies the camera
   to it; **Follow** toggles camera tracking as it orbits (on by default).
@@ -197,7 +213,7 @@ crates/
     src/main.rs             static files + /api/ephemeris + /api/health
 web/
   index.html                page shell (import map → vendored three.js)
-  css/main.css              Mirage @font-face + pill UI + motion system
+  css/main.css              Mirage @font-face + Eyes-style UI + motion system
   js/main.js                renderer, controls, custom zoom, custom slider,
                             preset animation, search, picking, boot
   js/ephemeris.js           WASM loader/reader + identical JS mirror +

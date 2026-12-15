@@ -34,7 +34,7 @@ const state = {
   jd: julianDateFromUnix(Date.now()),
   playing: true,
   direction: 1,
-  speedIndex: 3, // 86400 = 1 day/sec
+  speedIndex: 0, // boots at REAL RATE (LIVE), matching the Eyes opening state
   radiusExagg: 1,
   distMode: "linear", // target mode; distBlend animates linear->power
   distBlend: 0, // 0 = linear distances, 1 = power-compressed (Cinematic)
@@ -261,7 +261,7 @@ function buildBodyNode(body) {
   const labelEl = document.createElement("div");
   labelEl.className = "body-label";
   const labelColor = body.type === "Star" ? rgbCss(blackbodyColor(body.effectiveTempK)) : body.color;
-  labelEl.innerHTML = `<span class="dot" style="background:${labelColor}"></span>${body.name}`;
+  labelEl.innerHTML = `<span class="dot" style="border-color:${labelColor}"></span>${body.name}`;
   labelEl.addEventListener("click", (ev) => { ev.stopPropagation(); selectBody(body.id, { fly: true, follow: true }); });
   labelLayer.appendChild(labelEl);
 
@@ -529,7 +529,7 @@ function makeReticleTexture() {
   const s = 512, c = document.createElement("canvas");
   c.width = s; c.height = s;
   const ctx = c.getContext("2d");
-  ctx.strokeStyle = "rgba(17,68,255,0.95)"; // #1144ff — the single accent, for selection only
+  ctx.strokeStyle = "rgba(53,242,143,0.95)"; // NASA live-green, selection only
   ctx.lineWidth = 7;
   ctx.beginPath(); ctx.arc(s / 2, s / 2, 185, 0, Math.PI * 2); ctx.stroke();
   ctx.lineWidth = 9;
@@ -1082,6 +1082,7 @@ function populateInfo(body) {
   const parent = body.parentId && body.parentId !== STAR_ID ? BODY_BY_ID[body.parentId] : null;
   $("infoParent").textContent = parent ? `orbiting ${parent.name}` : (body.parentId === STAR_ID ? `orbiting ${BODY_BY_ID[STAR_ID]?.name || ""}` : "");
   $("infoName").textContent = body.name;
+  $("crumbName").textContent = body.name;
 
   const elm = body.elements ? computeBodyState(body, state.jd)?.elements : null;
   $("infoStats").innerHTML = statRows([
@@ -1120,6 +1121,12 @@ function updateLiveInfo(body, force = false) {
   }
   $("infoLive").innerHTML = statRows(rows);
 }
+function setInfoPanelVisible(v) {
+  $("infoPanel").style.display = v ? "" : "none";
+  $("tbInfo").classList.toggle("active", v);
+  $("infoToggle").textContent = v ? "«" : "»";
+}
+function toggleInfoPanel() { setInfoPanelVisible($("infoPanel").style.display === "none"); }
 function selectBody(id, opts = {}) {
   const body0 = BODY_BY_ID[id];
   if (body0) ensureSystemBuilt(systemRootId(body0)); // travel = residency promotion
@@ -1129,6 +1136,7 @@ function selectBody(id, opts = {}) {
   const node = nodes.get(id);
   if (node) node.labelEl.classList.add("selected");
   populateInfo(body);
+  if (!opts.quiet) setInfoPanelVisible(true); // boot selection stays clean (Eyes opening view)
   if (opts.follow) { state.follow = true; syncFollowBtn(); }
   if (opts.fly) flyToBody(id);
 }
@@ -1139,7 +1147,7 @@ function syncFollowBtn() {
 }
 $("followBtn").addEventListener("click", () => { state.follow = !state.follow; syncFollowBtn(); });
 $("flyBtn").addEventListener("click", () => { state.follow = true; syncFollowBtn(); flyToBody(state.selectedId); });
-$("infoClose").addEventListener("click", () => { $("infoPanel").style.display = "none"; });
+$("infoClose").addEventListener("click", () => setInfoPanelVisible(false));
 
 /* ---------------- fly-to ---------------- */
 let flyAnim = null;
@@ -1462,7 +1470,34 @@ document.addEventListener("click", (e) => {
 });
 
 /* ---------------- time controls ---------------- */
-function syncSpeedUI() { $("speedLabel").textContent = (state.direction < 0 ? "−" : "") + SPEED_LEVELS[state.speedIndex].label; }
+function syncSpeedUI() {
+  $("speedLabel").textContent = (state.direction < 0 ? "−" : "") + SPEED_LEVELS[state.speedIndex].label;
+  updateRateLabel();
+  updateSpeedArc();
+}
+function updateRateLabel() {
+  const el = $("rateLabel"), live = $("liveBtn");
+  if (!el) return;
+  const isLive = state.playing && state.direction > 0 && state.speedIndex === 0;
+  let txt;
+  if (!state.playing) txt = "PAUSED";
+  else if (state.direction < 0) txt = "REVERSE";
+  else if (state.speedIndex === 0) txt = "REAL RATE";
+  else txt = SPEED_LEVELS[state.speedIndex].label.toUpperCase();
+  el.textContent = txt;
+  el.classList.toggle("on", isLive);
+  if (live) live.classList.toggle("on", isLive);
+}
+function updateSpeedArc() {
+  const knob = $("arcKnob"), arc = $("speedArc");
+  if (!knob || !arc) return;
+  const t = state.speedIndex / (SPEED_LEVELS.length - 1);
+  // Quadratic bezier M0,6 Q500,52 1000,6 in a 1000x46 viewBox.
+  const y = Math.pow(1 - t, 2) * 6 + 2 * t * (1 - t) * 52 + Math.pow(t, 2) * 6;
+  knob.style.left = (t * 100) + "%";
+  knob.style.top = (y / 46 * 100) + "%";
+  arc.setAttribute("aria-valuenow", state.speedIndex);
+}
 function setPlaying(p) {
   state.playing = p;
   const btn = $("playBtn");
@@ -1471,6 +1506,7 @@ function setPlaying(p) {
   btn.classList.remove("pop");
   void btn.offsetWidth;
   btn.classList.add("pop");
+  updateRateLabel();
 }
 $("playBtn").addEventListener("click", () => setPlaying(!state.playing));
 $("reverseBtn").addEventListener("click", (e) => {
@@ -1491,6 +1527,40 @@ $("dateInput").addEventListener("change", (e) => {
   const ms = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]);
   state.jd = julianDateFromUnix(ms);
   refreshOrbitLines(); lastBeltJD = -1e9;
+  document.body.classList.remove("editing-date");
+});
+$("dateDisplay").addEventListener("click", () => {
+  document.body.classList.add("editing-date");
+  const di = $("dateInput");
+  di.value = jdToInputValue(state.jd);
+  di.focus();
+});
+$("liveBtn").addEventListener("click", () => setPlaying(!state.playing));
+$("timeToggle").addEventListener("click", () => {
+  const open = document.body.classList.toggle("time-open");
+  $("timePanel").classList.toggle("expanded", open);
+  $("timeToggle").setAttribute("aria-expanded", String(open));
+  updateSpeedArc();
+});
+let arcDragging = false;
+function arcSetFromEvent(e) {
+  const r = $("speedArc").getBoundingClientRect();
+  const t = clamp((e.clientX - r.left) / Math.max(r.width, 1), 0, 1);
+  state.speedIndex = Math.round(t * (SPEED_LEVELS.length - 1));
+  syncSpeedUI();
+}
+$("speedArc").addEventListener("pointerdown", (e) => {
+  arcDragging = true;
+  $("speedArc").classList.add("dragging");
+  try { $("speedArc").setPointerCapture(e.pointerId); } catch (_) { /* noop */ }
+  arcSetFromEvent(e);
+  e.preventDefault();
+});
+$("speedArc").addEventListener("pointermove", (e) => { if (arcDragging) arcSetFromEvent(e); });
+$("speedArc").addEventListener("pointerup", () => { arcDragging = false; $("speedArc").classList.remove("dragging"); });
+$("speedArc").addEventListener("keydown", (e) => {
+  if (e.key === "ArrowRight") { state.speedIndex = Math.min(SPEED_LEVELS.length - 1, state.speedIndex + 1); syncSpeedUI(); e.preventDefault(); }
+  else if (e.key === "ArrowLeft") { state.speedIndex = Math.max(0, state.speedIndex - 1); syncSpeedUI(); e.preventDefault(); }
 });
 document.addEventListener("keydown", (e) => {
   const tag = (e.target.tagName || "").toLowerCase();
@@ -1501,6 +1571,72 @@ document.addEventListener("keydown", (e) => {
   else if (e.key === "=" || e.key === "+") { state.speedIndex = Math.min(SPEED_LEVELS.length - 1, state.speedIndex + 1); syncSpeedUI(); }
   else if (e.key === "Escape") { hideSearch(); }
 });
+
+/* ---------------- NASA-chrome wiring: toolbar, menu, share, search ---------------- */
+function setViewPanelVisible(v) {
+  $("viewPanel").classList.toggle("panel-hidden", !v);
+  $("menuBtn").setAttribute("aria-expanded", String(v));
+  $("tbSliders").setAttribute("aria-expanded", String(v));
+  $("tbSliders").classList.toggle("active", v);
+  if (v) { const ab = document.querySelector(".preset-btn.active"); if (ab) movePresetPill(ab); }
+}
+function toggleViewPanel() { setViewPanelVisible($("viewPanel").classList.contains("panel-hidden")); }
+$("menuBtn").addEventListener("click", toggleViewPanel);
+$("tbSliders").addEventListener("click", toggleViewPanel);
+$("tbInfo").addEventListener("click", toggleInfoPanel);
+$("infoToggle").addEventListener("click", toggleInfoPanel);
+function syncLayersBtn() {
+  const on = $("tglLabels").checked;
+  $("tbLayers").classList.toggle("active", on);
+  $("tbLayers").setAttribute("aria-pressed", String(on));
+}
+function syncContrastBtn() {
+  const on = $("tglFalloff").checked;
+  $("tbContrast").classList.toggle("active", on);
+  $("tbContrast").setAttribute("aria-pressed", String(on));
+}
+$("tbLayers").addEventListener("click", () => {
+  const t = $("tglLabels"); t.checked = !t.checked;
+  t.dispatchEvent(new Event("change", { bubbles: true })); syncLayersBtn();
+});
+$("tbContrast").addEventListener("click", () => {
+  const t = $("tglFalloff"); t.checked = !t.checked;
+  t.dispatchEvent(new Event("change", { bubbles: true })); syncContrastBtn();
+});
+$("tbZoomIn").addEventListener("click", () => { zoomVel = clamp(zoomVel - 2.4, -ZOOM_MAX_VEL, ZOOM_MAX_VEL); });
+$("tbZoomOut").addEventListener("click", () => { zoomVel = clamp(zoomVel + 2.4, -ZOOM_MAX_VEL, ZOOM_MAX_VEL); });
+$("tbFullscreen").addEventListener("click", () => {
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
+});
+$("searchToggle").addEventListener("click", () => {
+  const open = $("searchWrap").classList.toggle("open");
+  if (open) $("searchInput").focus();
+});
+$("shareBtn").addEventListener("click", async () => {
+  const url = location.href;
+  if (navigator.share) {
+    try { await navigator.share({ title: document.title, url }); return; }
+    catch (e) { if (e && e.name === "AbortError") return; }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    const l = $("shareLabel"), old = l.textContent;
+    l.textContent = "Copied";
+    setTimeout(() => { l.textContent = old; }, 1400);
+  } catch (_) { /* clipboard unavailable */ }
+});
+
+function updateDateTimeReadout() {
+  const d = new Date(unixFromJulianDate(state.jd));
+  let h = d.getUTCHours();
+  const ap = h < 12 ? "AM" : "PM";
+  h = h % 12 || 12;
+  const p2 = (n) => String(n).padStart(2, "0");
+  $("dateDisplay").textContent = `${MONTHS[d.getUTCMonth()].toUpperCase()} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
+  $("timeDisplay").textContent = `${h}:${p2(d.getUTCMinutes())}:${p2(d.getUTCSeconds())} ${ap}`;
+  $("dateDisplay").title = formatDateUTC(state.jd);
+}
 
 /* ---------------- labels ---------------- */
 const _labelV = new THREE.Vector3();
@@ -1521,14 +1657,10 @@ function updateLabels() {
     if (!show || !node.initialized) { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
     const body = node.body;
     if (body.type === "Barycentre") { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
-    // Anchor above the limb so labels don't sit on a close-up planet face
+    // Ring marker sits on the body centre; the name reads to its right
+    // (Eyes-style). Declutter below handles collisions.
     _labelV.copy(node.displayPos);
     const rDisp = node.displayRadius || 0;
-    if (rDisp > 0) {
-      _camUp.set(0, 1, 0).applyQuaternion(camera.quaternion);
-      const dCam = camera.position.distanceTo(node.displayPos);
-      _labelV.addScaledVector(_camUp, Math.max(rDisp * 1.3, dCam * 0.006));
-    }
     _labelV.project(camera);
     if (_labelV.z > 1 || _labelV.z < -1) { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
     const sx = (_labelV.x * 0.5 + 0.5) * window.innerWidth;
@@ -1560,12 +1692,12 @@ function updateLabels() {
   candidates.sort((a, b) => b.pr - a.pr);
   const accepted = [];
   for (const c of candidates) {
-    const clash = accepted.some((a) => Math.abs(a.sx - c.sx) < 92 && Math.abs(a.sy - c.sy) < 30);
+    const clash = accepted.some((a) => Math.abs(a.sx - c.sx) < 118 && Math.abs(a.sy - c.sy) < 26);
     if (clash) { c.el.style.opacity = "0"; c.el.style.pointerEvents = "none"; continue; }
     accepted.push(c);
     c.el.style.opacity = "1";
     c.el.style.pointerEvents = "auto";
-    c.el.style.transform = `translate(${c.sx.toFixed(1)}px, ${c.sy.toFixed(1)}px) translate(-50%, -130%)`;
+    c.el.style.transform = `translate(${c.sx.toFixed(1)}px, ${c.sy.toFixed(1)}px) translate(10px, -50%)`;
   }
 }
 
@@ -1636,8 +1768,8 @@ function animate() {
   updateGalacticDome();
   updateLabels();
 
-  // Time readouts
-  $("dateDisplay").textContent = formatDateUTC(state.jd);
+  // Time readouts (Eyes format: "DEC 15, 2026" + "07:19:31 PM")
+  updateDateTimeReadout();
   infoTimer += dt;
   if (infoTimer > 0.12) {
     infoTimer = 0;
@@ -1721,7 +1853,8 @@ async function boot() {
     buildBodyNode(primaryStar);
     applyRadiusScale();
     done++; starSelected = true;
-    selectBody(primaryStar.id, { follow: true });
+    selectBody(primaryStar.id, { follow: true, quiet: true });
+    setInfoPanelVisible(false); // clean opening view; » / i / selection opens it
   }
   for (const body of BODIES) {
     if (!renderable(body)) continue; // catalogue-only: no sourced orbit yet
