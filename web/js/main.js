@@ -1034,29 +1034,89 @@ function pickAt(clientX, clientY, fly) {
 /* ---------------- search (top right) ---------------- */
 const searchInput = $("searchInput"), searchResults = $("searchResults"), searchClear = $("searchClear");
 let searchItems = [], searchActive = -1;
-function bodySearchText(body) {
-  const parent = body.parentId ? BODY_BY_ID[body.parentId]?.name || "" : "";
-  return `${body.name.toLowerCase()} ${body.type.toLowerCase()} ${parent.toLowerCase()} ${(body.aliases || []).join(" ").toLowerCase()}`;
+/* Universal search: indexes every loaded body over ALL its fields
+   (name, id, aliases, type + derived classification, parent, appearance
+   kind, numeric properties, description/composition). The index is
+   rebuilt per query from the currently loaded bodies, so bodies added
+   later (streaming, drop-in JSON) are searchable immediately. All
+   query tokens must match somewhere in the record (AND semantics). */
+function normText(s) {
+  return String(s || "")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+function classTerms(body) {
+  const terms = [];
+  const kind = body.appearance?.kind || "";
+  if (body.type === "Star") terms.push("star", "stars");
+  if (body.type === "Moon") terms.push("moon", "moons", "satellite", "satellites");
+  if (body.type === "Dwarf planet") terms.push("dwarf", "dwarf planet", "dwarf planets");
+  if (body.type === "Minor body") terms.push("minor body", "asteroid", "small body");
+  if (kind === "bands") terms.push((body.radiusKm || 0) >= 40000 ? "gas giant" : "ice giant");
+  return terms.join(" ");
+}
+function loadedBodiesForSearch() {
+  const seen = new Set(BODIES.map((b) => b.id));
+  const extra = [];
+  for (const node of nodes.values()) {
+    if (!seen.has(node.body.id)) extra.push(node.body);
+  }
+  return extra.length ? [...BODIES, ...extra] : BODIES;
+}
+function searchFields(body) {
+  const parentName = body.parentId
+    ? (BODY_BY_ID[body.parentId]?.name || [...nodes.values()].find((n) => n.body.id === body.parentId)?.body.name || "")
+    : "";
+  const nums = [
+    body.radiusKm, body.radiusKm ? fmtInt(body.radiusKm) : "",
+    body.massKg ? fmtSci(body.massKg) : "", body.massKg,
+    body.orbitalPeriodDays, body.effectiveTempK, body.meanTemp,
+    body.moonOrbit?.distanceKm,
+  ].filter((v) => v !== undefined && v !== null && v !== "").join(" ");
+  const fields = {
+    name: normText(body.name),
+    aliases: normText((body.aliases || []).join(" ")),
+    id: normText((body.id || "").replace(/-/g, " ")),
+    type: normText(`${body.type || ""} ${classTerms(body)} ${body.texture || ""} ${body.appearance?.kind || ""}`),
+    parent: normText(parentName),
+    nums: normText(nums),
+    desc: normText(`${body.description || ""} ${body.composition || ""}`),
+  };
+  fields.all = Object.values(fields).join(" ");
+  return fields;
 }
 function runSearch(qRaw) {
-  const q = qRaw.trim().toLowerCase();
+  const q = normText(qRaw);
   const tokens = q.split(/\s+/).filter(Boolean);
+  const all = loadedBodiesForSearch();
   let results;
   if (!q) {
-    results = BODIES.slice();
+    results = [...all].sort((a, b) => a.name.localeCompare(b.name));
   } else {
-    results = BODIES.map((body) => {
-      const text = bodySearchText(body);
-      let score = 0;
-      if (body.name.toLowerCase().startsWith(q)) score += 100;
-      if (body.name.toLowerCase().includes(q)) score += 70;
-      if ((body.aliases || []).some((a) => a.includes(q))) score += 55;
-      for (const t of tokens) { if (text.includes(t)) score += 12; }
-      if (tokens.every((t) => text.includes(t))) score += 30;
+    results = all.map((body) => {
+      const f = searchFields(body);
+      if (!tokens.every((t) => f.all.includes(t))) return null;
+      let score = 200; // all tokens matched
+      if (f.name === q) score += 1000;
+      else if (f.name.startsWith(q)) score += 700;
+      else if (f.name.includes(q)) score += 500;
+      if (f.aliases === q) score += 800;
+      else if (f.aliases.includes(q)) score += 450;
+      if (f.id === q) score += 600;
+      else if (f.id.includes(q)) score += 350;
+      for (const t of tokens) {
+        if (f.name.includes(t)) score += 60;
+        if (f.aliases.includes(t)) score += 50;
+        if (f.id.includes(t)) score += 40;
+        if (f.type.includes(t)) score += 45;
+        if (f.parent.includes(t)) score += 35;
+        if (f.nums.includes(t)) score += 25;
+        if (f.desc.includes(t)) score += 8;
+      }
       return { body, score };
-    }).filter((r) => r.score > 0).sort((a, b) => b.score - a.score).map((r) => r.body);
+    }).filter(Boolean).sort((a, b) => b.score - a.score).map((r) => r.body);
   }
-  searchItems = results.slice(0, 14);
+  searchItems = results.slice(0, 500);
   searchActive = searchItems.length ? 0 : -1;
   renderSearchResults(q);
 }
@@ -1084,7 +1144,10 @@ function renderSearchResults(q) {
   });
 }
 function paintSearchActive() {
-  searchResults.querySelectorAll(".search-result").forEach((el, i) => el.classList.toggle("active", i === searchActive));
+  searchResults.querySelectorAll(".search-result").forEach((el, i) => {
+    el.classList.toggle("active", i === searchActive);
+    if (i === searchActive) el.scrollIntoView({ block: "nearest" });
+  });
 }
 function hideSearch() { searchResults.hidden = true; }
 function chooseSearch(idx) {
