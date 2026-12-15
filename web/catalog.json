@@ -7,7 +7,9 @@
       "count": 2600,
       "eccentricityMax": 0.38,
       "gaps": [],
-      "inclinationMaxDeg": 18.0
+      "inclinationMaxDeg": 18.0,
+      "rockMaxKm": 230.0,
+      "rockMinKm": 30.0
     },
     "mainBelt": {
       "aMax": 3.25,

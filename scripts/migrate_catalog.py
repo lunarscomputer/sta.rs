@@ -101,7 +101,8 @@ BELTS = {
                  "gaps": [[2.47, 2.53], [2.8, 2.84], [2.93, 2.97], [3.24, 3.3]],
                  "rockMinKm": 8, "rockMaxKm": 228},
     "kuiperBelt": {"count": 2600, "aMin": 30, "aMax": 56, "aPower": 1.4,
-                   "eccentricityMax": 0.38, "inclinationMaxDeg": 18},
+                   "eccentricityMax": 0.38, "inclinationMaxDeg": 18,
+                   "rockMinKm": 30, "rockMaxKm": 230},
 }
 SKY = {"starCount": 9000, "milkyWayCount": 6000, "radius": 3000}
 

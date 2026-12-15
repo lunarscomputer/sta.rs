@@ -33,6 +33,8 @@
   "aMax": 56,
   "aPower": 1.4,
   "eccentricityMax": 0.38,
-  "inclinationMaxDeg": 18
+  "inclinationMaxDeg": 18,
+  "rockMinKm": 30,
+  "rockMaxKm": 230
  }
 }

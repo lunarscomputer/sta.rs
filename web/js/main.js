@@ -525,7 +525,8 @@ function buildBelts() {
     const a = kb.aMin + Math.pow(r(), kb.aPower ?? 1) * (kb.aMax - kb.aMin);
     const e = Math.min(kb.eccentricityMax, r() * kb.eccentricityMax);
     const inc = Math.abs(r() + r() - 1) * kb.inclinationMaxDeg * DEG;
-    return { a, e, i: inc, varpi: r() * Math.PI * 2, omega: r() * Math.PI * 2, L0: r() * Math.PI * 2, sizeKm: 30 + r() * 200, spin: r() * 9, phase: r() * 9 };
+    return { a, e, i: inc, varpi: r() * Math.PI * 2, omega: r() * Math.PI * 2, L0: r() * Math.PI * 2,
+             sizeKm: kb.rockMinKm + r() * (kb.rockMaxKm - kb.rockMinKm), spin: r() * 9, phase: r() * 9 };
   }, "kuiper", kb.gaps || []);
   kuiperPoints = mkPoints(kuiperEls, 0x9db8d8, 1.4, 0.45);
 }
