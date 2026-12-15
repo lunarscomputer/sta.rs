@@ -15,7 +15,6 @@ let BODY_BY_ID = {};
 let WASM_ORDER = [];
 let STAR_ID = null;
 let BELT_CFG = null;
-let SKY_CFG = null;
 let BODY_ORDER = []; // topological (parents before children), set at boot
 import {
   createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture,
@@ -125,60 +124,6 @@ scene.add(sunLight);
 const ambient = new THREE.AmbientLight(0x8899bb, 0.16);
 scene.add(ambient);
 
-/* Stars: bright-star sphere + concentrated Milky Way band. */
-function makeStars() {
-  const cfg = SKY_CFG;
-  if (!cfg) { const g = new THREE.Group(); scene.add(g); return g; }
-  let seed = 1234567;
-  const rand = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
-  const starGroup = new THREE.Group();
-  const SPECTRAL = [[0.62, 0.74, 1.0], [0.82, 0.89, 1.0], [1, 1, 1], [1, 0.96, 0.88], [1, 0.88, 0.68], [1, 0.74, 0.5], [1, 0.62, 0.42]];
-  const weights = [0.06, 0.18, 0.34, 0.22, 0.12, 0.06, 0.02];
-  const pickColour = () => {
-    let r = rand(), acc = 0;
-    for (let i = 0; i < SPECTRAL.length; i++) { acc += weights[i]; if (r <= acc) return SPECTRAL[i]; }
-    return SPECTRAL[2];
-  };
-  const addPoints = (count, genPos, size, opacity) => {
-    const pos = new Float32Array(count * 3), col = new Float32Array(count * 3);
-    for (let i = 0; i < count; i++) {
-      const p = genPos(i), c = pickColour(); const b = 0.35 + Math.pow(rand(), 2.4) * 0.65;
-      pos.set(p, i * 3); col.set([c[0] * b, c[1] * b, c[2] * b], i * 3);
-    }
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-    geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
-    const mat = new THREE.PointsMaterial({ size, sizeAttenuation: false, vertexColors: true, transparent: true, opacity, depthWrite: false });
-    const pts = new THREE.Points(geo, mat);
-    pts.frustumCulled = false;
-    starGroup.add(pts);
-  };
-  // Isotropic sphere r = 3000 (group follows camera)
-  addPoints(cfg.starCount, () => {
-    let x, y, z, l;
-    do { x = rand() * 2 - 1; y = rand() * 2 - 1; z = rand() * 2 - 1; l = x * x + y * y + z * z; } while (l > 1 || l < 0.01);
-    l = cfg.radius / Math.sqrt(l);
-    return [x * l, y * l, z * l];
-  }, 1.5, 0.95);
-  // Milky Way: concentrated near a tilted galactic plane
-  const normal = new THREE.Vector3(0.38, 1, -0.22).normalize();
-  const u = new THREE.Vector3().crossVectors(normal, new THREE.Vector3(1, 0, 0)).normalize();
-  const v = new THREE.Vector3().crossVectors(normal, u);
-  addPoints(cfg.milkyWayCount, () => {
-    const a = rand() * Math.PI * 2;
-    const lat = (rand() + rand() + rand() - 1.5) * 0.14; // gaussian-ish latitude
-    const dir = new THREE.Vector3()
-      .addScaledVector(u, Math.cos(a) * Math.cos(lat))
-      .addScaledVector(v, Math.sin(a) * Math.cos(lat))
-      .addScaledVector(normal, Math.sin(lat)).normalize();
-    const rr = cfg.radius * 0.97;
-    return [dir.x * rr, dir.y * rr, dir.z * rr];
-  }, 1.15, 0.5);
-  scene.add(starGroup);
-  return starGroup;
-}
-let starGroup = null; // created in boot(), once catalogue sky config is loaded
-
 /* ---------------- body nodes ---------------- */
 const nodes = new Map(); // id -> node
 const pickMeshes = [];
@@ -254,6 +199,20 @@ function buildBodyNode(body) {
     pickMeshes.push(mesh);
   }
 
+  // Non-Sun stars get a PSF glow sprite (scene-level, like the Sun's
+  // corona): at true scale a star disc is sub-pixel from any useful
+  // distance, but a star's image is a point source — the glow floors
+  // its angular size so the star stays visible without inventing size.
+  let glowSprite = null;
+  if (body.type === "Star" && body.id !== STAR_ID) {
+    const rgb = blackbodyColor(body.effectiveTempK);
+    glowSprite = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: createGlowTexture(rgb), transparent: true, opacity: 0.9,
+      blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false,
+    }));
+    scene.add(glowSprite);
+  }
+
   let cloudMesh = null;
   if (body.clouds) {
     cloudMesh = new THREE.Mesh(
@@ -308,7 +267,7 @@ function buildBodyNode(body) {
 
   scene.add(group);
   const node = {
-    body, group, tiltGroup, spinGroup, mesh, cloudMesh,
+    body, group, tiltGroup, spinGroup, mesh, cloudMesh, glowSprite,
     realPos: new THREE.Vector3(), realVel: new THREE.Vector3(),
     displayPos: new THREE.Vector3(), lastDisplayPos: new THREE.Vector3(),
     initialized: false, labelEl, orbitLine: null, moonOrbitLine: null,
@@ -316,6 +275,226 @@ function buildBodyNode(body) {
   };
   nodes.set(body.id, node);
   return node;
+}
+
+/* ---------------- streaming residency (PLAN §3) ----------------
+   The Solar System builds eagerly at boot. Distant systems start as
+   star points at their true catalogue positions (real stars, real
+   colours — NOT a decorative starfield) and are promoted to full
+   nodes on approach, on explicit travel (search/fly-to/select), or
+   when the camera reaches interstellar vantage where their labels
+   matter. Eviction back to points happens only near the Solar System
+   and never for the selected/fly target system (hysteresis between
+   the promote/evict conditions prevents thrash). Shell radii are
+   configuration here, not architecture (PLAN §6). */
+const RESIDENCY = {
+  buildRadiusAu: 20000,       // camera this close to a barycentre -> build
+  evictRadiusAu: 200000,      // camera farther than this -> evict (solar zoom only)
+  interstellarRadiusAu: 30000, // camera this far from origin -> build (labels)
+  sceneRadiusAu: 2000000,     // far-plane coverage for all system barycentres
+};
+const SYSTEM_BODIES = new Map(); // rootId -> bodies (topological order)
+const ROOT_OF = new Map(); // bodyId -> rootId
+const ROOT_POS3 = new Map(); // rootId -> THREE.Vector3 (three coords, AU)
+const builtSystems = new Set();
+const unbuiltPoints = new Map(); // rootId -> {points, starBodies}
+let SOLAR_ROOT = null;
+
+function renderable(body) {
+  // Compiler emits modelKind on every body: "unknown_orbit" bodies are
+  // catalogue-only (no sourced orbit yet). A "fixed" star has no
+  // elements/moonOrbit either — never infer from absent fields.
+  if (body.modelKind) return body.modelKind !== "unknown_orbit";
+  return !body.parentId || !!body.elements || !!body.moonOrbit || body.type === "Star" || body.type === "Barycentre";
+}
+function systemRootId(body) {
+  if (!body) return null;
+  if (ROOT_OF.has(body.id)) return ROOT_OF.get(body.id);
+  let cur = body, guard = 0;
+  while (cur.parentId && BODY_BY_ID[cur.parentId] && guard++ < 32) cur = BODY_BY_ID[cur.parentId];
+  ROOT_OF.set(body.id, cur.id);
+  return cur.id;
+}
+function rootPos3(rootId) {
+  if (ROOT_POS3.has(rootId)) return ROOT_POS3.get(rootId);
+  const root = BODY_BY_ID[rootId];
+  const v = root?.positionAu
+    ? new THREE.Vector3(root.positionAu[0], root.positionAu[2], -root.positionAu[1])
+    : new THREE.Vector3(0, 0, 0);
+  ROOT_POS3.set(rootId, v);
+  return v;
+}
+function starLuminosity(body) {
+  const T = body.effectiveTempK || 5778;
+  if (body.radiusKm) return Math.pow(body.radiusKm / 695700, 2) * Math.pow(T / 5778, 4);
+  if (body.massKg) return Math.pow(body.massKg / 1.9885e30, 3.5);
+  return 1;
+}
+function createUnbuiltPoints(rootId) {
+  const stars = (SYSTEM_BODIES.get(rootId) || []).filter((b) => b.type === "Star" && renderable(b));
+  if (!stars.length) return;
+  const pos = new Float32Array(stars.length * 3);
+  const col = new Float32Array(stars.length * 3);
+  stars.forEach((b, i) => {
+    const rgb = blackbodyColor(b.effectiveTempK);
+    const bright = clamp(0.45 * Math.pow(Math.max(starLuminosity(b), 1e-4), 0.12), 0.3, 1.6);
+    col.set([rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright], i * 3);
+  });
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({
+    size: 2.4, sizeAttenuation: false, vertexColors: true, transparent: true,
+    opacity: 0.95, depthWrite: false, toneMapped: false,
+  }));
+  pts.frustumCulled = false;
+  scene.add(pts);
+  unbuiltPoints.set(rootId, { points: pts, starBodies: stars });
+}
+const _upTmp = new THREE.Vector3();
+function updateUnbuiltPoints(jd) {
+  for (const [rootId, entry] of unbuiltPoints) {
+    if (builtSystems.has(rootId)) continue;
+    const base = rootPos3(rootId);
+    const attr = entry.points.geometry.getAttribute("position");
+    entry.starBodies.forEach((b, i) => {
+      _upTmp.copy(base);
+      if (b.moonOrbit?.kepler) { moonOffsetThree(b, jd, _tmpMoon2); _upTmp.add(_tmpMoon2); }
+      attr.setXYZ(i, _upTmp.x, _upTmp.y, _upTmp.z);
+    });
+    attr.needsUpdate = true;
+  }
+}
+const _tmpMoon2 = new THREE.Vector3();
+
+function initResidency() {
+  ROOT_OF.clear(); SYSTEM_BODIES.clear();
+  for (const body of BODY_ORDER) {
+    const root = systemRootId(body);
+    if (!SYSTEM_BODIES.has(root)) SYSTEM_BODIES.set(root, []);
+    SYSTEM_BODIES.get(root).push(body);
+  }
+  SOLAR_ROOT = STAR_ID ? systemRootId(BODY_BY_ID[STAR_ID]) : null;
+  if (SOLAR_ROOT) builtSystems.add(SOLAR_ROOT);
+  for (const rootId of SYSTEM_BODIES.keys()) {
+    if (rootId !== SOLAR_ROOT) createUnbuiltPoints(rootId);
+  }
+}
+function ensureSystemBuilt(rootId) {
+  if (!rootId || builtSystems.has(rootId)) return;
+  const bodies = SYSTEM_BODIES.get(rootId) || [];
+  for (const body of bodies) {
+    if (!renderable(body) || nodes.has(body.id)) continue;
+    buildBodyNode(body);
+  }
+  builtSystems.add(rootId);
+  const entry = unbuiltPoints.get(rootId);
+  if (entry) entry.points.visible = false;
+  buildMoonOrbitLines();
+  applyRadiusScale();
+  updatePositions(); // initialize displayPos so fly-to/selection work same-frame
+}
+function evictSystem(rootId) {
+  if (!rootId || rootId === SOLAR_ROOT || !builtSystems.has(rootId)) return;
+  if (state.selectedId && systemRootId(BODY_BY_ID[state.selectedId]) === rootId) return;
+  if (flyAnim && BODY_BY_ID[flyAnim.id] && systemRootId(BODY_BY_ID[flyAnim.id]) === rootId) return;
+  const bodies = SYSTEM_BODIES.get(rootId) || [];
+  const ids = new Set(bodies.map((b) => b.id));
+  for (const body of bodies) {
+    const node = nodes.get(body.id);
+    if (!node) continue;
+    scene.remove(node.group);
+    node.group.traverse((o) => {
+      if (o.geometry) o.geometry.dispose();
+      const mats = o.material ? (Array.isArray(o.material) ? o.material : [o.material]) : [];
+      for (const m of mats) { if (m.map) m.map.dispose(); m.dispose(); }
+    });
+    if (node.glowSprite) {
+      scene.remove(node.glowSprite);
+      if (node.glowSprite.material.map) node.glowSprite.material.map.dispose();
+      node.glowSprite.material.dispose();
+    }
+    if (node.moonOrbitLine) {
+      scene.remove(node.moonOrbitLine);
+      node.moonOrbitLine.geometry.dispose();
+      node.moonOrbitLine.material.dispose();
+    }
+    node.labelEl.remove();
+    nodes.delete(body.id);
+  }
+  for (let i = pickMeshes.length - 1; i >= 0; i--) {
+    if (ids.has(pickMeshes[i].userData.bodyId)) pickMeshes.splice(i, 1);
+  }
+  builtSystems.delete(rootId);
+  const entry = unbuiltPoints.get(rootId);
+  if (entry) entry.points.visible = true;
+}
+let residencyTimer = 0;
+function updateResidency(dt) {
+  residencyTimer += dt;
+  if (residencyTimer < 0.5) return;
+  residencyTimer = 0;
+  const camPos = camera.position;
+  const farFromOrigin = camPos.length();
+  const selectedRoot = state.selectedId && BODY_BY_ID[state.selectedId] ? systemRootId(BODY_BY_ID[state.selectedId]) : null;
+  for (const rootId of SYSTEM_BODIES.keys()) {
+    if (rootId === SOLAR_ROOT) continue;
+    const d = camPos.distanceTo(rootPos3(rootId));
+    if (!builtSystems.has(rootId)) {
+      if (d < RESIDENCY.buildRadiusAu || farFromOrigin > RESIDENCY.interstellarRadiusAu) ensureSystemBuilt(rootId);
+    } else if (d > RESIDENCY.evictRadiusAu && farFromOrigin < 1000 && rootId !== selectedRoot) {
+      evictSystem(rootId);
+    }
+  }
+}
+function updateStarGlows() {
+  for (const node of nodes.values()) {
+    if (!node.glowSprite || !node.initialized) continue;
+    node.glowSprite.position.copy(node.displayPos);
+    const dCam = camera.position.distanceTo(node.displayPos);
+    const s = Math.max((node.displayRadius || 0) * 11, dCam * 0.018);
+    node.glowSprite.scale.set(s, s, 1);
+  }
+}
+
+/* Galactic aggregate backdrop: smooth unresolved Milky Way glow (an
+   aggregate representation, no individual fake stars). Fades in only
+   at interstellar zoom; camera-following sky dome. */
+const galacticDome = (() => {
+  // Galactic north pole (RA 12h51m26s, Dec +27°07′) equatorial unit
+  // vector, rotated equatorial -> ecliptic -> three coords.
+  const ra = (12 + 51 / 60 + 26 / 3600) * 15 * DEG, dec = 27.128 * DEG;
+  const eq = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
+  const eps = 23.439281 * DEG;
+  const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps), eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { uOpacity: { value: 0 }, uNormal: { value: new THREE.Vector3(ecl[0], ecl[2], -ecl[1]) } },
+    vertexShader: `varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+    fragmentShader: `
+      uniform float uOpacity; uniform vec3 uNormal; varying vec3 vDir;
+      void main(){
+        float lat = abs(dot(normalize(vDir), uNormal));
+        float band = exp(-pow(lat / 0.17, 2.0));
+        float vary = 0.75 + 0.25 * sin(vDir.x * 23.0 + vDir.y * 11.0) * sin(vDir.z * 17.0 - vDir.y * 7.0);
+        vec3 col = mix(vec3(0.55,0.62,0.78), vec3(0.85,0.75,0.62), band);
+        gl_FragColor = vec4(col * band * vary * uOpacity, 1.0);
+      }`,
+    side: THREE.BackSide, transparent: true, depthWrite: false, depthTest: false,
+    blending: THREE.AdditiveBlending,
+  });
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 16), mat);
+  mesh.renderOrder = -10;
+  mesh.frustumCulled = false;
+  scene.add(mesh);
+  return mesh;
+})();
+function updateGalacticDome() {
+  galacticDome.position.copy(camera.position);
+  galacticDome.scale.setScalar(Math.max(camera.far * 0.45, 1));
+  const len = camera.position.length();
+  const t = clamp((Math.log10(Math.max(len, 1)) - Math.log10(5000)) / (Math.log10(80000) - Math.log10(5000)), 0, 1);
+  galacticDome.material.uniforms.uOpacity.value = t * 0.16;
+  galacticDome.visible = t > 0.001;
 }
 
 /* Sun corona sprites (world-space, rescaled with Sun blend) */
@@ -442,7 +621,7 @@ function updateOrbitLineTransforms() {
 function buildMoonOrbitLines() {
   for (const node of nodes.values()) {
     const { body } = node;
-    if (!body.moonOrbit) continue;
+    if (!body.moonOrbit || node.moonOrbitLine) continue;
     const pts = [];
     const mo = body.moonOrbit;
     if (mo.kepler) {
@@ -672,7 +851,7 @@ function updatePositions() {
     } else if (!body.elements && !body.moonOrbit) {
       // Fixed component (e.g. a star at its system barycentre): sits
       // exactly at its parent's position until a kepler_orbit model
-      // replaces the fixed model.
+      // replaces the fixed model. (moonOffsetThree must not see this.)
       const parent = nodes.get(body.parentId);
       if (!parent) continue;
       node.parentOffset.set(0, 0, 0);
@@ -682,13 +861,14 @@ function updatePositions() {
       // Keplerian component orbit relative to its parent (e.g. a star
       // relative to a system barycentre): parent position + Kepler offset.
       const parent = nodes.get(body.parentId);
+      if (!parent) continue; // parent not resident: skip (see moon branch)
       moonOffsetThree(body, jd, node.parentOffset);
       node.realPos.copy(parent.realPos).add(node.parentOffset);
       node.realVel.copy(parent.realVel);
     } else {
       // moon: parent heliocentric + geocentric offset (true km -> AU, linear)
       const parent = nodes.get(body.parentId);
-      if (!parent) continue; // parent not built yet (progressive boot)
+      if (!parent) continue; // parent not resident (unbuilt system / mid-boot): skip, never crash the frame
       moonOffsetThree(body, jd, node.parentOffset);
       node.realPos.copy(parent.realPos).add(node.parentOffset);
       node.realVel.copy(parent.realVel);
@@ -697,7 +877,7 @@ function updatePositions() {
     // display position
     if (body.parentId && body.parentId !== STAR_ID) {
       const parent = nodes.get(body.parentId);
-      if (!parent) continue; // parent not built yet (progressive boot)
+      if (!parent) continue; // parent not resident: no display position yet
       _newPos.copy(parent.displayPos).add(node.parentOffset);
     } else {
       displayTransformVec(node.realPos, _newPos);
@@ -718,6 +898,7 @@ function updatePositions() {
 
     if (node.moonOrbitLine) {
       const parent = nodes.get(body.parentId);
+      if (!parent) continue;
       node.moonOrbitLine.position.copy(parent.displayPos);
       if (!body.moonOrbit.kepler) node.moonOrbitLine.scale.setScalar(body.moonOrbit.distanceKm / AU_KM);
       node.moonOrbitLine.visible = state.showOrbits;
@@ -933,13 +1114,15 @@ function updateLiveInfo(body, force = false) {
     rows.push(["Velocity", `${fmtSig(velKmS, 4)} km/s`]);
   } else {
     const parent = nodes.get(body.parentId);
-    rows.push([`From ${parent.body.name}`, fmtDistKm(body.moonOrbit.distanceKm)]);
+    if (parent) rows.push([`From ${parent.body.name}`, fmtDistKm(body.moonOrbit.distanceKm)]);
     const orbVel = 2 * Math.PI * body.moonOrbit.distanceKm / (Math.abs(body.moonOrbit.periodDays) * 86400);
     rows.push(["Velocity", `${fmtSig(orbVel, 4)} km/s`]);
   }
   $("infoLive").innerHTML = statRows(rows);
 }
 function selectBody(id, opts = {}) {
+  const body0 = BODY_BY_ID[id];
+  if (body0) ensureSystemBuilt(systemRootId(body0)); // travel = residency promotion
   state.selectedId = id;
   const body = BODY_BY_ID[id];
   document.querySelectorAll(".body-label").forEach((el) => el.classList.remove("selected"));
@@ -961,6 +1144,8 @@ $("infoClose").addEventListener("click", () => { $("infoPanel").style.display = 
 /* ---------------- fly-to ---------------- */
 let flyAnim = null;
 function flyToBody(id) {
+  const targetBody = BODY_BY_ID[id];
+  if (targetBody) ensureSystemBuilt(systemRootId(targetBody));
   let node = nodes.get(id);
   if ((!node || !node.initialized) && BODY_BY_ID[id]?.parentId) {
     node = nodes.get(BODY_BY_ID[id].parentId); // catalogue-only body: fly to its parent
@@ -1433,7 +1618,9 @@ function animate() {
     reticle.scale.set(diameter, diameter, 1);
   } else reticle.visible = false;
 
-  starGroup.position.copy(camera.position);
+  updateResidency(dt);
+  updateUnbuiltPoints(state.jd);
+  updateStarGlows();
 
   // Dynamic clipping across AU <-> planet radii scales. The far plane
   // must also cover the world origin: after anchored zoom-outs (or at a
@@ -1441,11 +1628,12 @@ function animate() {
   // from target distance alone clips the Solar System out of existence.
   const targetDist = camera.position.distanceTo(controls.target);
   const near = clamp(targetDist * 1e-4, 1e-13, 0.5);
-  const far = Math.max(9000, targetDist * 30, camera.position.length() * 3 + 9000);
+  const far = Math.max(9000, targetDist * 30, camera.position.length() * 3 + 9000, RESIDENCY.sceneRadiusAu);
   if (Math.abs(camera.near - near) / near > 0.25 || Math.abs(camera.far - far) / far > 0.25) {
     camera.near = near; camera.far = far; camera.updateProjectionMatrix();
   }
 
+  updateGalacticDome();
   updateLabels();
 
   // Time readouts
@@ -1473,15 +1661,6 @@ window.addEventListener("resize", () => {
   if (ab) movePresetPill(ab);
 });
 
-function renderable(body) {
-  // Compiler emits modelKind on every body: "unknown_orbit" bodies are
-  // catalogue-only (no sourced orbit yet). A "fixed" star has neither
-  // elements nor moonOrbit — renderability must never be inferred from
-  // absent fields (that bug excluded every fixed star + froze frames).
-  if (body.modelKind) return body.modelKind !== "unknown_orbit";
-  return !body.parentId || !!body.elements || !!body.moonOrbit || body.type === "Star" || body.type === "Barycentre";
-}
-
 /* ---------------- boot ---------------- */
 async function boot() {
   // No loading screen: the render loop starts first and bodies appear
@@ -1495,7 +1674,6 @@ async function boot() {
   BODIES = cat.bodies;
   WASM_ORDER = cat.wasmOrder;
   BELT_CFG = cat.belts || null;
-  SKY_CFG = cat.sky || null;
   BODY_BY_ID = Object.fromEntries(BODIES.map((b) => [b.id, b]));
   // Topological order (parents before children) for hierarchical systems.
   BODY_ORDER = [...BODIES].sort((a, b) => {
@@ -1504,6 +1682,7 @@ async function boot() {
   });
   STAR_ID = (BODIES.find((b) => b.type === "Star" && !b.parentId) || BODIES.find((b) => b.type === "Star") || {}).id || null;
   if (STAR_ID) state.selectedId = STAR_ID;
+  initResidency(); // system grouping + unbuilt-system star points (true positions)
   applyStarLighting();
 
   // Inject catalogue elements into the WASM engine (its binary ships
@@ -1532,12 +1711,11 @@ async function boot() {
   requestAnimationFrame(syncPill);
   if (document.fonts?.ready) document.fonts.ready.then(syncPill);
 
-  starGroup = makeStars();
   animate();
 
   let done = 0, starSelected = false;
   // Primary star first: catalog order is alphabetical by system/body, so
-  // the Sun would otherwise appear hundreds of bodies into boot.
+  // the Sun would otherwise appear ~330 bodies into boot.
   const primaryStar = STAR_ID ? BODY_BY_ID[STAR_ID] : null;
   if (primaryStar && renderable(primaryStar)) {
     buildBodyNode(primaryStar);
@@ -1547,6 +1725,7 @@ async function boot() {
   }
   for (const body of BODIES) {
     if (!renderable(body)) continue; // catalogue-only: no sourced orbit yet
+    if (systemRootId(body) !== SOLAR_ROOT) continue; // distant systems: star points until promoted
     if (nodes.has(body.id)) continue; // primary star already built above
     buildBodyNode(body);
     applyRadiusScale(); // each body must enter at true size, not unit-sphere size
