@@ -37,7 +37,60 @@
   },
   "clouds": false,
   "description": "Found by mathematics (1846) from perturbations of Uranus before it was seen. The fastest winds in the Solar System reach 2,100 km/h; its moon Triton orbits backwards and is slowly spiralling in.",
-  "composition": "H₂/He envelope with methane absorption; water-ammonia 'ice' mantle; diamond-forming high-pressure interior ('ice giant')."
+  "composition": "H₂/He envelope with methane absorption; water-ammonia 'ice' mantle; diamond-forming high-pressure interior ('ice giant').",
+  "appearance": {
+   "kind": "bands",
+   "turbulence": 0.02,
+   "palette": [
+    [
+     0,
+     [
+      44,
+      64,
+      168
+     ]
+    ],
+    [
+     0.3,
+     [
+      62,
+      96,
+      206
+     ]
+    ],
+    [
+     0.5,
+     [
+      52,
+      82,
+      196
+     ]
+    ],
+    [
+     0.7,
+     [
+      72,
+      112,
+      216
+     ]
+    ],
+    [
+     1,
+     [
+      40,
+      58,
+      158
+     ]
+    ]
+   ],
+   "features": {
+    "darkSpot": {
+     "u": 0.42,
+     "v": 0.42
+    },
+    "streaks": 7
+   }
+  }
  },
  "properties": [
   {

@@ -33,7 +33,51 @@
   "rings": null,
   "clouds": false,
   "description": "The largest object in the asteroid belt and the only dwarf planet in the inner Solar System. Bright salt deposits in Occator crater betray briny water erupted from below the crust.",
-  "composition": "Rocky mantle with abundant water ice (~25% of mass); surface carbonates, phyllosilicates and salts."
+  "composition": "Rocky mantle with abundant water ice (~25% of mass); surface carbonates, phyllosilicates and salts.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      92,
+      86
+     ]
+    ],
+    [
+     0.55,
+     [
+      128,
+      122,
+      114
+     ]
+    ],
+    [
+     1,
+     [
+      158,
+      150,
+      140
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 500,
+     "maxR": 7,
+     "alpha": 0.45
+    },
+    "brightFacula": {
+     "u": 0.62,
+     "v": 0.42
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

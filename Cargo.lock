@@ -92,6 +92,8 @@ name = "sta-server"
 version = "1.0.0"
 dependencies = [
  "ephemeris",
+ "serde_json",
+ "sta-catalog",
 ]
 
 [[package]]

@@ -7,3 +7,5 @@ license = "MIT"
 
 [dependencies]
 ephemeris = { path = "../ephemeris" }
+sta-catalog = { path = "../catalog" }
+serde_json = "1"

@@ -185,6 +185,7 @@
       "kind": "jpl2000",
       "params": {
         "a": 1.00000261,
+        "barycentre": true,
         "e": 0.01671123,
         "i": -0.00001531,
         "l": 100.46457166,
@@ -2619,6 +2620,13 @@
       "sourceId": "obs-sun",
       "unit": "text",
       "value": "8 planets"
+    },
+    {
+      "entityId": "sun",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-sun",
+      "unit": "K",
+      "value": 5778.0
     },
     {
       "entityId": "uranus",

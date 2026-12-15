@@ -32,7 +32,42 @@
   "rings": null,
   "clouds": false,
   "description": "A captured Kuiper-belt dwarf planet in a backwards, tilted orbit. Nitrogen geysers driven by sunlight resurface it; Triton will cross Neptune's Roche limit in ~3.6 Gyr.",
-  "composition": "N₂-ice crust with CH₄/CO frosts; rocky mantle; thin N₂ atmosphere (~14 µbar)."
+  "composition": "N₂-ice crust with CH₄/CO frosts; rocky mantle; thin N₂ atmosphere (~14 µbar).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      176,
+      150,
+      132
+     ]
+    ],
+    [
+     0.55,
+     [
+      208,
+      188,
+      168
+     ]
+    ],
+    [
+     1,
+     [
+      236,
+      224,
+      208
+     ]
+    ]
+   ],
+   "features": {
+    "frostCap": {
+     "fromV": 0.62,
+     "factor": 0.86
+    }
+   }
+  }
  },
  "properties": [
   {

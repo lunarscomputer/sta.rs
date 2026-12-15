@@ -24,6 +24,25 @@
   ],
   "color": "#b8b2a8",
   "texture": "rhea",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [0, [104, 100, 94]],
+    [0.55, [142, 138, 130]],
+    [1, [188, 182, 172]]
+   ],
+   "features": {
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  },
   "atmosphere": null,
   "rings": null,
   "clouds": false,

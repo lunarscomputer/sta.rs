@@ -27,7 +27,55 @@
   "rings": null,
   "clouds": false,
   "description": "An irregularly shaped captured asteroid (or rubble pile) orbiting inside Mars' synchronous radius — it spirals inward and will be tidally disrupted in ~30–50 Myr.",
-  "composition": "Carbonaceous-chondrite-like rock and regolith; cratered, groove-covered surface."
+  "composition": "Carbonaceous-chondrite-like rock and regolith; cratered, groove-covered surface.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      96,
+      92
+     ]
+    ],
+    [
+     0.5,
+     [
+      142,
+      134,
+      128
+     ]
+    ],
+    [
+     0.85,
+     [
+      178,
+      170,
+      162
+     ]
+    ],
+    [
+     1,
+     [
+      205,
+      198,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 160,
+     "maxR": 5,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

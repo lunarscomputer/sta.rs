@@ -32,7 +32,55 @@
   "rings": null,
   "clouds": false,
   "description": "The most volcanically active body known: 400+ sulfur volcanoes resurface Io continuously, driven by tidal squeezing from Jupiter in the Laplace resonance with Europa and Ganymede.",
-  "composition": "Silicate crust coated in sulfur and SO₂ frost; eruptions of silicate lava and sulfur compounds."
+  "composition": "Silicate crust coated in sulfur and SO₂ frost; eruptions of silicate lava and sulfur compounds.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      150,
+      92,
+      24
+     ]
+    ],
+    [
+     0.3,
+     [
+      214,
+      160,
+      48
+     ]
+    ],
+    [
+     0.6,
+     [
+      242,
+      208,
+      92
+     ]
+    ],
+    [
+     0.85,
+     [
+      248,
+      232,
+      166
+     ]
+    ],
+    [
+     1,
+     [
+      252,
+      246,
+      210
+     ]
+    ]
+   ],
+   "features": {
+    "volcanoSpecks": 60
+   }
+  }
  },
  "properties": [
   {

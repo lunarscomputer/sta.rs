@@ -27,7 +27,55 @@
   "rings": null,
   "clouds": false,
   "description": "Half Pluto's diameter; the Pluto–Charon barycentre lies outside Pluto's surface — the pair form a true double system, common for Kuiper-belt binaries.",
-  "composition": "Water-ice bedrock with tholin-red polar cap (Mordor Macula) from escaped Pluto methane."
+  "composition": "Water-ice bedrock with tholin-red polar cap (Mordor Macula) from escaped Pluto methane.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      96,
+      92
+     ]
+    ],
+    [
+     0.5,
+     [
+      142,
+      134,
+      128
+     ]
+    ],
+    [
+     0.85,
+     [
+      178,
+      170,
+      162
+     ]
+    ],
+    [
+     1,
+     [
+      205,
+      198,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.4
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

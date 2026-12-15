@@ -29,7 +29,10 @@
   "rings": null,
   "clouds": false,
   "description": "G2V main-sequence star containing 99.86% of the Solar System's mass. Hydrogen fusion in its core fuses ~600 million tonnes/second, producing the Sun's luminosity of 3.828×10²⁶ W.",
-  "composition": "73% H, 25% He, 2% heavier elements by mass (photosphere); fully ionised plasma interior."
+  "composition": "73% H, 25% He, 2% heavier elements by mass (photosphere); fully ionised plasma interior.",
+  "appearance": {
+   "kind": "star"
+  }
  },
  "properties": [
   {
@@ -93,6 +96,13 @@
    "quantity": "moon_count",
    "value": "8 planets",
    "unit": "text",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "effective_temp_k",
+   "value": 5778.0,
+   "unit": "K",
    "sourceId": "obs-sun"
   }
  ],

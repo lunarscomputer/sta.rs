@@ -32,7 +32,39 @@
   "rings": null,
   "clouds": false,
   "description": "Geysers at its south-polar 'tiger stripes' spray salty water from a global subsurface ocean into Saturn's E ring — sampled directly by Cassini, which found hydrogen suggesting hydrothermal chemistry.",
-  "composition": "Porous water-ice/water interior; fresh ice shell; ocean rich in salts and silica nanoparticles."
+  "composition": "Porous water-ice/water interior; fresh ice shell; ocean rich in salts and silica nanoparticles.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      204,
+      218,
+      232
+     ]
+    ],
+    [
+     0.6,
+     [
+      228,
+      238,
+      248
+     ]
+    ],
+    [
+     1,
+     [
+      246,
+      250,
+      254
+     ]
+    ]
+   ],
+   "features": {
+    "tigerStripes": true
+   }
+  }
  },
  "properties": [
   {

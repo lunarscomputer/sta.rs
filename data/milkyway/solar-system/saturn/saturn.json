@@ -37,7 +37,61 @@
   },
   "clouds": false,
   "description": "Mean density lower than water — Saturn would float. Its rings span 280,000 km yet are locally only ~10 metres thick, made of >99.99% pure water ice; the Cassini Division marks a resonance with Mimas.",
-  "composition": "~96% H₂, ~3% He; ammonia-ice haze softening the banded clouds; metallic hydrogen interior generates the magnetic field."
+  "composition": "~96% H₂, ~3% He; ammonia-ice haze softening the banded clouds; metallic hydrogen interior generates the magnetic field.",
+  "appearance": {
+   "kind": "bands",
+   "turbulence": 0.012,
+   "palette": [
+    [
+     0,
+     [
+      190,
+      168,
+      128
+     ]
+    ],
+    [
+     0.25,
+     [
+      216,
+      196,
+      156
+     ]
+    ],
+    [
+     0.45,
+     [
+      228,
+      210,
+      170
+     ]
+    ],
+    [
+     0.55,
+     [
+      214,
+      192,
+      150
+     ]
+    ],
+    [
+     0.75,
+     [
+      222,
+      202,
+      164
+     ]
+    ],
+    [
+     1,
+     [
+      192,
+      172,
+      134
+     ]
+    ]
+   ]
+  }
  },
  "properties": [
   {

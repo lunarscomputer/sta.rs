@@ -37,7 +37,112 @@
   },
   "clouds": false,
   "description": "The Solar System's most massive planet — more than twice the mass of all others combined. The Great Red Spot is a storm larger than Earth that has raged for at least 350 years. Its magnetic field is the largest structure in the Solar System.",
-  "composition": "~90% H₂, ~10% He by number; ammonia clouds (white zones) over ammonium hydrosulfide (brown belts); metallic hydrogen mantle."
+  "composition": "~90% H₂, ~10% He by number; ammonia clouds (white zones) over ammonium hydrosulfide (brown belts); metallic hydrogen mantle.",
+  "appearance": {
+   "kind": "bands",
+   "turbulence": 0.035,
+   "palette": [
+    [
+     0,
+     [
+      168,
+      138,
+      108
+     ]
+    ],
+    [
+     0.18,
+     [
+      196,
+      168,
+      132
+     ]
+    ],
+    [
+     0.3,
+     [
+      226,
+      208,
+      182
+     ]
+    ],
+    [
+     0.38,
+     [
+      172,
+      120,
+      84
+     ]
+    ],
+    [
+     0.46,
+     [
+      232,
+      214,
+      190
+     ]
+    ],
+    [
+     0.52,
+     [
+      198,
+      148,
+      104
+     ]
+    ],
+    [
+     0.58,
+     [
+      236,
+      220,
+      196
+     ]
+    ],
+    [
+     0.66,
+     [
+      176,
+      124,
+      88
+     ]
+    ],
+    [
+     0.76,
+     [
+      210,
+      184,
+      150
+     ]
+    ],
+    [
+     0.88,
+     [
+      182,
+      152,
+      120
+     ]
+    ],
+    [
+     1,
+     [
+      160,
+      134,
+      110
+     ]
+    ]
+   ],
+   "features": {
+    "spot": {
+     "u": 0.71,
+     "v": 0.64,
+     "color": [
+      198,
+      96,
+      64
+     ]
+    }
+   }
+  }
  },
  "properties": [
   {

@@ -34,7 +34,77 @@
   "rings": null,
   "clouds": true,
   "description": "The only known world with liquid-water oceans, photosynthetic oxygen, and life. Its axial tilt of 23.44° drives the seasons; the Moon stabilises that tilt over geological time.",
-  "composition": "N₂ 78%, O₂ 21%, Ar ~1% atmosphere; crust of silicate rock; metallic Fe-Ni core driving the magnetosphere."
+  "composition": "N₂ 78%, O₂ 21%, Ar ~1% atmosphere; crust of silicate rock; metallic Fe-Ni core driving the magnetosphere.",
+  "appearance": {
+   "kind": "earthlike",
+   "seaLevel": 0.545,
+   "iceLat": 0.86,
+   "ocean": [
+    [
+     0,
+     [
+      8,
+      32,
+      86
+     ]
+    ],
+    [
+     0.55,
+     [
+      16,
+      62,
+      128
+     ]
+    ],
+    [
+     1,
+     [
+      38,
+      106,
+      168
+     ]
+    ]
+   ],
+   "land": [
+    [
+     0,
+     [
+      82,
+      122,
+      58
+     ]
+    ],
+    [
+     0.3,
+     [
+      118,
+      150,
+      72
+     ]
+    ],
+    [
+     0.7,
+     [
+      176,
+      158,
+      102
+     ]
+    ],
+    [
+     1,
+     [
+      198,
+      186,
+      146
+     ]
+    ]
+   ],
+   "realTexture": "./textures/earth_atmos_2048.jpg",
+   "material": {
+    "roughness": 0.72,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {
@@ -128,7 +198,8 @@
      "l": 35999.37244981,
      "varpi": 0.32327364,
      "omega": 0
-    }
+    },
+    "barycentre": true
    },
    "fittedFrom": [
     "obs-earth"

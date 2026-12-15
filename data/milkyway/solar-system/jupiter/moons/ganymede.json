@@ -32,7 +32,44 @@
   "rings": null,
   "clouds": false,
   "description": "The largest moon in the Solar System — bigger than Mercury — and the only moon with its own internally generated magnetic field. A subsurface ocean is sandwiched between ice layers.",
-  "composition": "Mixed rock-ice interior; grooved/terrain ice crust; thin O₂ exosphere."
+  "composition": "Mixed rock-ice interior; grooved/terrain ice crust; thin O₂ exosphere.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      98,
+      88
+     ]
+    ],
+    [
+     0.5,
+     [
+      140,
+      132,
+      118
+     ]
+    ],
+    [
+     1,
+     [
+      176,
+      168,
+      152
+     ]
+    ]
+   ],
+   "features": {
+    "speckles": true,
+    "craters": {
+     "count": 350,
+     "maxR": 7,
+     "alpha": 0.5
+    }
+   }
+  }
  },
  "properties": [
   {

@@ -189,7 +189,58 @@ fn handle(mut stream: TcpStream, web_root: PathBuf) {
     }
 }
 
+/// Load orbital elements from the canonical catalogue (the ephemeris
+/// engine ships no built-in table) and inject them into the engine.
+/// Fails fast: a server with wrong/empty ephemeris data is worse than
+/// no server. Set CATALOG_DIR to override the default source tree.
+fn load_elements_from_catalogue() {
+    let dir = std::env::var("CATALOG_DIR")
+        .unwrap_or_else(|_| "data/milkyway/solar-system".to_string());
+    let cat = match sta_catalog::load_source_dir(Path::new(&dir)) {
+        Ok(c) => c,
+        Err(es) => {
+            eprintln!("sta-server: cannot load catalogue from {dir}: {es:?}");
+            std::process::exit(1);
+        }
+    };
+    let errs = sta_catalog::validate(&cat);
+    if !errs.is_empty() {
+        eprintln!("sta-server: catalogue in {dir} is invalid:");
+        for e in &errs {
+            eprintln!("  - {e}");
+        }
+        std::process::exit(1);
+    }
+    let g = |v: &serde_json::Value, k: &str| v.get(k).and_then(|x| x.as_f64()).unwrap_or(0.0);
+    let mut list: Vec<ephemeris::Elements> = Vec::new();
+    for id in sta_catalog::RUST_WASM_ORDER {
+        let Some(m) = cat.models.iter().find(|m| m.entity_id == id && m.kind == "jpl2000") else {
+            continue;
+        };
+        let name: &'static str = Box::leak(
+            cat.entities
+                .iter()
+                .find(|e| e.id == id)
+                .map(|e| e.name.clone())
+                .unwrap_or_else(|| id.to_string())
+                .into_boxed_str(),
+        );
+        let rates = m.params.get("rates");
+        let gr = |k: &str| rates.and_then(|r| r.get(k)).and_then(|x| x.as_f64()).unwrap_or(0.0);
+        list.push(ephemeris::Elements {
+            name,
+            a: g(&m.params, "a"), e: g(&m.params, "e"), i_deg: g(&m.params, "i"),
+            l_deg: g(&m.params, "l"), varpi_deg: g(&m.params, "varpi"), omega_deg: g(&m.params, "omega"),
+            a_rate: gr("a"), e_rate: gr("e"), i_rate: gr("i"), l_rate: gr("l"),
+            varpi_rate: gr("varpi"), omega_rate: gr("omega"),
+        });
+    }
+    ephemeris::set_runtime_elements(&list);
+    println!("catalogue: loaded {} ephemeris bodies from {dir}", list.len());
+}
+
 fn main() {
+    load_elements_from_catalogue();
     let port: u16 = std::env::args()
         .nth(1)
         .and_then(|a| a.parse().ok())

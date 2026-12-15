@@ -14,47 +14,8 @@
 //! web/catalog-provenance.json. Exit 1 (all errors printed, nothing
 //! written) if the source is invalid.
 
-use std::path::{Path, PathBuf};
+use std::path::Path;
 use std::process::ExitCode;
-
-fn collect_json_files(dir: &Path, base: &Path, out: &mut Vec<PathBuf>) {
-    let mut entries: Vec<PathBuf> = match std::fs::read_dir(dir) {
-        Ok(rd) => rd.flatten().map(|e| e.path()).collect(),
-        Err(_) => return,
-    };
-    entries.sort();
-    for p in entries {
-        if p.is_dir() {
-            collect_json_files(&p, base, out);
-        } else if p.extension().map(|e| e == "json").unwrap_or(false) {
-            out.push(p);
-        }
-    }
-    let _ = base;
-}
-
-fn load_source_dir(dir: &Path) -> Result<sta_catalog::SourceCatalog, Vec<String>> {
-    let mut files = Vec::new();
-    collect_json_files(dir, dir, &mut files);
-    if files.is_empty() {
-        return Err(vec![format!("no .json body files found under {}", dir.display())]);
-    }
-    let mut slices = Vec::new();
-    for f in &files {
-        let text = std::fs::read_to_string(f)
-            .map_err(|e| vec![format!("cannot read {}: {e}", f.display())])?;
-        let slice: sta_catalog::BodyFile = serde_json::from_str(&text)
-            .map_err(|e| vec![format!("parse error in {}: {e}", f.display())])?;
-        let rel: Vec<String> = f
-            .strip_prefix(dir)
-            .unwrap_or(f)
-            .components()
-            .map(|c| c.as_os_str().to_string_lossy().into_owned())
-            .collect();
-        slices.push((rel, slice));
-    }
-    sta_catalog::merge_slices(slices)
-}
 
 fn main() -> ExitCode {
     let mut args = std::env::args().skip(1);
@@ -64,7 +25,7 @@ fn main() -> ExitCode {
     let source_path = Path::new(&source);
 
     let cat = if source_path.is_dir() {
-        match load_source_dir(source_path) {
+        match sta_catalog::load_source_dir(source_path) {
             Ok(c) => c,
             Err(es) => {
                 eprintln!("sta-catalog: {} error(s) loading {source}:", es.len());

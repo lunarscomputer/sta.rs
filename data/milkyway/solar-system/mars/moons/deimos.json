@@ -27,7 +27,55 @@
   "rings": null,
   "clouds": false,
   "description": "The smaller, smoother of Mars' two moons, drifting slowly outward. At 1:1 scale it is a ~12 km speck — invisible from system distance, exactly as in reality.",
-  "composition": "Dark, carbonaceous asteroid-like material with a thick regolith blanket."
+  "composition": "Dark, carbonaceous asteroid-like material with a thick regolith blanket.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      96,
+      92
+     ]
+    ],
+    [
+     0.5,
+     [
+      142,
+      134,
+      128
+     ]
+    ],
+    [
+     0.85,
+     [
+      178,
+      170,
+      162
+     ]
+    ],
+    [
+     1,
+     [
+      205,
+      198,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 160,
+     "maxR": 5,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

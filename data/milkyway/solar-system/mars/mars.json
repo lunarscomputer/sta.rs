@@ -33,7 +33,63 @@
   "rings": null,
   "clouds": false,
   "description": "Hosts Olympus Mons, the tallest known volcano (~21.9 km above datum), and Valles Marineris, a canyon system a fifth of the way around the planet. Its iron-oxide dust is the source of the red colour.",
-  "composition": "95.3% CO₂ atmosphere at ~0.6% of Earth's pressure; basaltic, iron-oxide-rich regolith; polar caps of CO₂ and H₂O ice."
+  "composition": "95.3% CO₂ atmosphere at ~0.6% of Earth's pressure; basaltic, iron-oxide-rich regolith; polar caps of CO₂ and H₂O ice.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      96,
+      48,
+      30
+     ]
+    ],
+    [
+     0.4,
+     [
+      150,
+      76,
+      44
+     ]
+    ],
+    [
+     0.7,
+     [
+      184,
+      104,
+      60
+     ]
+    ],
+    [
+     1,
+     [
+      212,
+      140,
+      92
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 260,
+     "maxR": 9,
+     "alpha": 0.35
+    },
+    "polarCaps": {
+     "lat": 0.9,
+     "color": [
+      244,
+      240,
+      236
+     ]
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

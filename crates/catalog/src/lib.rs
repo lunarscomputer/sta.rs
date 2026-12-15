@@ -30,6 +30,13 @@ pub struct SourceCatalog {
     pub entities: Vec<Entity>,
     pub properties: Vec<Property>,
     pub models: Vec<Model>,
+    /// Optional belt/population generation config (`_belts.json` in a
+    /// source directory, or a `belts` field in single-file mode).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub belts: Option<BeltsConfig>,
+    /// Optional sky-field config (`_sky.json`).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub sky: Option<SkyConfig>,
 }
 
 /// One published measurement record. Immutable once written.
@@ -73,6 +80,11 @@ pub struct Entity {
     pub rings: Option<Value>,
     #[serde(default)]
     pub clouds: bool,
+    /// Procedural appearance parameters consumed by the renderer's
+    /// generic texture/material generators: {kind, palette, features,
+    /// material, realTexture?, …}. Absent = derive from `color`.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub appearance: Option<Value>,
     #[serde(default)]
     pub description: String,
     #[serde(default)]
@@ -104,6 +116,43 @@ pub struct Model {
     pub timescale: String,
     pub params: Value,
     pub fitted_from: Vec<String>,
+}
+
+/// Belt/population generation parameters (statistical distributions,
+/// not individual records — see PLAN.md §3 shells / belts in README).
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct BeltSpec {
+    pub count: u32,
+    pub a_min: f64,
+    pub a_max: f64,
+    #[serde(default = "one")]
+    pub a_power: f64,
+    pub eccentricity_max: f64,
+    pub inclination_max_deg: f64,
+    #[serde(default)]
+    pub gaps: Vec<[f64; 2]>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rock_min_km: Option<f64>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rock_max_km: Option<f64>,
+}
+fn one() -> f64 { 1.0 }
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct BeltsConfig {
+    pub main_belt: BeltSpec,
+    pub kuiper_belt: BeltSpec,
+}
+
+/// Background sky-field generation parameters.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct SkyConfig {
+    pub star_count: u32,
+    pub milky_way_count: u32,
+    pub radius: f64,
 }
 
 /// One body's slice of the catalogue, as stored in its own JSON file
@@ -182,6 +231,8 @@ pub fn merge_slices(mut slices: Vec<(Vec<String>, BodyFile)>) -> Result<SourceCa
         entities: Vec::new(),
         properties: Vec::new(),
         models: Vec::new(),
+        belts: None,
+        sky: None,
     };
     for (rel, slice) in &slices {
         errs.extend(placement_errors(rel, &slice.entity));
@@ -212,6 +263,7 @@ fn expected_unit(quantity: &str) -> Option<&'static str> {
         "axial_tilt_deg" => "deg",
         "mean_temp" => "text",
         "moon_count" => "text",
+        "effective_temp_k" => "K",
         _ => return None,
     })
 }
@@ -241,6 +293,11 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
         by_id.insert(e.id.as_str(), e);
         if !KINDS.contains(&e.kind.as_str()) {
             errs.push(format!("entity '{}': unknown kind '{}'", e.id, e.kind));
+        }
+        if e.kind == "star"
+            && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "effective_temp_k")
+        {
+            errs.push(format!("entity '{}': star requires effective_temp_k property (colour is derived from it)", e.id));
         }
         if let Some(p) = &e.parent_id {
             if p == &e.id {
@@ -324,6 +381,37 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
         for req in ["radius_km", "mass_kg"] {
             if !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == req) {
                 errs.push(format!("entity '{}': missing required property {}", e.id, req));
+            }
+        }
+    }
+
+    // Appearance: known generator kind; stars must carry an effective
+    // temperature (their colour is derived from it, never hardcoded).
+    const APPEARANCE_KINDS: &[&str] = &["star", "bands", "earthlike", "surface"];
+    for e in &cat.entities {
+        if let Some(app) = &e.appearance {
+            match app.get("kind").and_then(Value::as_str) {
+                Some(k) if APPEARANCE_KINDS.contains(&k) => {
+                    if k == "star"
+                        && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "effective_temp_k")
+                    {
+                        errs.push(format!("entity '{}': appearance kind 'star' requires effective_temp_k property", e.id));
+                    }
+                }
+                other => errs.push(format!("entity '{}': appearance kind '{:?}' not in {:?}", e.id, other, APPEARANCE_KINDS)),
+            }
+        }
+    }
+
+    if let Some(b) = &cat.belts {
+        for (name, s) in [("mainBelt", &b.main_belt), ("kuiperBelt", &b.kuiper_belt)] {
+            if s.count == 0 || !(s.a_min > 0.0) || s.a_max <= s.a_min {
+                errs.push(format!("belts.{name}: invalid count/a range"));
+            }
+            for g in &s.gaps {
+                if !(g[0] > 0.0 && g[1] > g[0]) {
+                    errs.push(format!("belts.{name}: invalid gap {:?}", g));
+                }
             }
         }
     }
@@ -427,6 +515,96 @@ fn validate_model_params(m: &Model, errs: &mut Vec<String>) {
     }
 }
 
+/// Body order in the Rust ephemeris engine's runtime buffer
+/// (crates/ephemeris). The compiled catalogue's `wasmOrder` and the
+/// flat element arrays passed to WASM/native all follow this order —
+/// never catalogue order.
+pub const RUST_WASM_ORDER: [&str; 9] = [
+    "mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "neptune", "pluto",
+];
+
+/// Flattened jpl2000 element sets (a, e, i, l, ϖ, Ω, then rates) in
+/// `RUST_WASM_ORDER`, for injection into the ephemeris engine (WASM
+/// memory from JS, native table from the server). Missing bodies are
+/// skipped consistently everywhere this order is used.
+pub fn jpl2000_elements_flat(cat: &SourceCatalog) -> Vec<[f64; 12]> {
+    let mut out = Vec::new();
+    for id in RUST_WASM_ORDER {
+        let Some(m) = cat.models.iter().find(|m| m.entity_id == id && m.kind == "jpl2000") else {
+            continue;
+        };
+        let p = &m.params;
+        let r = p.get("rates");
+        let g = |v: &Value, k: &str| v.get(k).and_then(Value::as_f64).unwrap_or(0.0);
+        out.push([
+            g(p, "a"), g(p, "e"), g(p, "i"), g(p, "l"), g(p, "varpi"), g(p, "omega"),
+            r.map(|r| g(r, "a")).unwrap_or(0.0), r.map(|r| g(r, "e")).unwrap_or(0.0),
+            r.map(|r| g(r, "i")).unwrap_or(0.0), r.map(|r| g(r, "l")).unwrap_or(0.0),
+            r.map(|r| g(r, "varpi")).unwrap_or(0.0), r.map(|r| g(r, "omega")).unwrap_or(0.0),
+        ]);
+    }
+    out
+}
+
+/// Discover and merge a per-body JSON tree (see `BodyFile`): every
+/// `*.json` file under `dir`, except the special `_belts.json` /
+/// `_sky.json` config files at the root. Placement-checked, then
+/// returned as one catalogue (full `validate` is the caller's job).
+pub fn load_source_dir(dir: &std::path::Path) -> Result<SourceCatalog, Vec<String>> {
+    fn collect(dir: &std::path::Path, out: &mut Vec<std::path::PathBuf>) {
+        let mut entries: Vec<std::path::PathBuf> = match std::fs::read_dir(dir) {
+            Ok(rd) => rd.flatten().map(|e| e.path()).collect(),
+            Err(_) => return,
+        };
+        entries.sort();
+        for p in entries {
+            if p.is_dir() {
+                collect(&p, out);
+            } else if p.extension().map(|e| e == "json").unwrap_or(false) {
+                out.push(p);
+            }
+        }
+    }
+    let mut files = Vec::new();
+    collect(dir, &mut files);
+    if files.is_empty() {
+        return Err(vec![format!("no .json body files found under {}", dir.display())]);
+    }
+    let mut slices = Vec::new();
+    let mut belts: Option<BeltsConfig> = None;
+    let mut sky: Option<SkyConfig> = None;
+    for f in &files {
+        let text = match std::fs::read_to_string(f) {
+            Ok(t) => t,
+            Err(e) => return Err(vec![format!("cannot read {}: {e}", f.display())]),
+        };
+        let name = f.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
+        let rel: Vec<String> = f
+            .strip_prefix(dir)
+            .unwrap_or(f)
+            .components()
+            .map(|c| c.as_os_str().to_string_lossy().into_owned())
+            .collect();
+        if rel.len() == 1 && name == "_belts.json" {
+            belts = Some(serde_json::from_str(&text)
+                .map_err(|e| vec![format!("parse error in {}: {e}", f.display())])?);
+            continue;
+        }
+        if rel.len() == 1 && name == "_sky.json" {
+            sky = Some(serde_json::from_str(&text)
+                .map_err(|e| vec![format!("parse error in {}: {e}", f.display())])?);
+            continue;
+        }
+        let slice: BodyFile = serde_json::from_str(&text)
+            .map_err(|e| vec![format!("parse error in {}: {e}", f.display())])?;
+        slices.push((rel, slice));
+    }
+    let mut cat = merge_slices(slices)?;
+    cat.belts = belts;
+    cat.sky = sky;
+    Ok(cat)
+}
+
 fn display_type(kind: &str) -> &'static str {
     match kind {
         "star" => "Star",
@@ -491,6 +669,12 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
         if e.clouds {
             body.insert("clouds".into(), json!(true));
         }
+        if let Some(app) = &e.appearance {
+            body.insert("appearance".into(), app.clone());
+        }
+        if let Some(t) = prop(cat, &e.id, "effective_temp_k").and_then(Value::as_f64) {
+            body.insert("effectiveTempK".into(), json!(t));
+        }
         body.insert("aliases".into(), json!(e.aliases));
         body.insert("description".into(), json!(e.description));
         body.insert("composition".into(), json!(e.composition));
@@ -501,6 +685,9 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
                 el.insert("kind".into(), json!("jpl2000"));
                 for k in ["a", "e", "i", "l", "varpi", "omega", "rates"] {
                     el.insert(k.into(), model.params.get(k).cloned().unwrap_or(Value::Null));
+                }
+                if model.params.get("barycentre").and_then(Value::as_bool) == Some(true) {
+                    el.insert("barycentre".into(), json!(true));
                 }
                 body.insert("elements".into(), Value::Object(el));
                 jpl_ids.push(e.id.clone());
@@ -529,11 +716,8 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
     }
 
     // wasmOrder MUST match the Rust ephemeris buffer order
-    // (crates/ephemeris ELEMENTS: Mercury..Pluto), NOT catalogue order —
-    // directory-merged entities arrive in path order. Pin it explicitly.
-    const RUST_WASM_ORDER: [&str; 9] = [
-        "mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "neptune", "pluto",
-    ];
+    // (RUST_WASM_ORDER below), NOT catalogue order — directory-merged
+    // entities arrive in path order. Pin it explicitly.
     let wasm_order: Vec<String> = RUST_WASM_ORDER
         .iter()
         .filter(|id| jpl_ids.iter().any(|j| j == *id))
@@ -543,6 +727,8 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
     Ok(json!({
         "schemaVersion": 1,
         "wasmOrder": wasm_order,
+        "belts": &cat.belts,
+        "sky": &cat.sky,
         "bodies": bodies,
     }))
 }
@@ -580,7 +766,8 @@ mod tests {
       }],
       "properties": [
         {"entityId": "sun", "quantity": "radius_km", "value": 695700.0, "unit": "km", "sourceId": "obs-sun"},
-        {"entityId": "sun", "quantity": "mass_kg", "value": 1.9885e30, "unit": "kg", "sourceId": "obs-sun"}
+        {"entityId": "sun", "quantity": "mass_kg", "value": 1.9885e30, "unit": "kg", "sourceId": "obs-sun"},
+        {"entityId": "sun", "quantity": "effective_temp_k", "value": 5778.0, "unit": "K", "sourceId": "obs-sun"}
       ],
       "models": [{
         "entityId": "sun", "kind": "fixed", "epochJd": 2451545.0,
@@ -634,7 +821,7 @@ mod tests {
             id: id.into(), name: id.into(), kind: kind.into(),
             parent_id: parent.map(|s| s.to_string()), system_id: "solar-system".into(),
             aliases: vec![], color: "#ffffff".into(), texture: id.into(),
-            atmosphere: None, rings: None, clouds: false,
+            atmosphere: None, rings: None, clouds: false, appearance: None,
             description: String::new(), composition: String::new(),
         }
     }
@@ -683,6 +870,23 @@ mod tests {
         assert_eq!(cat.entities.len(), 2);
         assert_eq!(cat.entities[0].id, "jupiter");
         assert_eq!(cat.entities[1].id, "rhea");
+    }
+
+    #[test]
+    fn star_appearance_requires_effective_temp() {
+        let mut cat = minimal();
+        cat.entities[0].appearance = Some(json!({"kind": "star"}));
+        // Removing the temp property must fail for any star entity.
+        cat.properties.retain(|p| p.quantity != "effective_temp_k");
+        assert!(validate(&cat).iter().any(|e| e.contains("effective_temp_k")));
+        cat.properties.push(Property {
+            entity_id: "sun".into(), quantity: "effective_temp_k".into(),
+            value: json!(5778.0), unit: "K".into(), source_id: "obs-sun".into(),
+            uncertainty: None,
+        });
+        assert!(validate(&cat).is_empty(), "{:?}", validate(&cat));
+        let out = compile(&cat).expect("compiles");
+        assert_eq!(out["bodies"][0]["effectiveTempK"], 5778.0);
     }
 
     #[test]

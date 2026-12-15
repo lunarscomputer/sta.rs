@@ -33,7 +33,51 @@
   },
   "clouds": false,
   "description": "Spun up by a giant collision into a triaxial ellipsoid (a rugby ball ~2× longer than wide), Haumea has a ring discovered in 2017 and a family of collisional fragments — the first dwarf-planet family recognised.",
-  "composition": "Water ice and rock; a crystalline-ice surface unusually free of dark contaminants."
+  "composition": "Water ice and rock; a crystalline-ice surface unusually free of dark contaminants.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      96,
+      92
+     ]
+    ],
+    [
+     0.5,
+     [
+      142,
+      134,
+      128
+     ]
+    ],
+    [
+     0.85,
+     [
+      178,
+      170,
+      162
+     ]
+    ],
+    [
+     1,
+     [
+      205,
+      198,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.4
+    }
+   }
+  }
  },
  "properties": [
   {

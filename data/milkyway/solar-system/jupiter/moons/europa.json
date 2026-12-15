@@ -32,7 +32,39 @@
   "rings": null,
   "clouds": false,
   "description": "A smooth ice shell criss-crossed by reddish lineae hides a global salty ocean holding perhaps twice Earth's seawater volume — a prime habitat candidate, shielded from Jupiter's radiation by the ice.",
-  "composition": "Water-ice crust over a liquid ocean; silicate rocky mantle and possible iron core."
+  "composition": "Water-ice crust over a liquid ocean; silicate rocky mantle and possible iron core.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      196,
+      178,
+      156
+     ]
+    ],
+    [
+     0.5,
+     [
+      224,
+      212,
+      196
+     ]
+    ],
+    [
+     1,
+     [
+      240,
+      234,
+      222
+     ]
+    ]
+   ],
+   "features": {
+    "lineae": 90
+   }
+  }
  },
  "properties": [
   {

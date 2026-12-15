@@ -37,7 +37,37 @@
   },
   "clouds": false,
   "description": "Knocked onto its side (likely by an ancient giant impact), Uranus rolls around the Sun with its rings and moons orbiting over its poles. Methane gives it the pale cyan colour; it radiates almost no internal heat.",
-  "composition": "H₂/He envelope; methane haze; water-ammonia-methane 'ice' mantle over a rocky core ('ice giant')."
+  "composition": "H₂/He envelope; methane haze; water-ammonia-methane 'ice' mantle over a rocky core ('ice giant').",
+  "appearance": {
+   "kind": "bands",
+   "turbulence": 0.012,
+   "palette": [
+    [
+     0,
+     [
+      140,
+      216,
+      218
+     ]
+    ],
+    [
+     0.5,
+     [
+      160,
+      226,
+      228
+     ]
+    ],
+    [
+     1,
+     [
+      134,
+      212,
+      216
+     ]
+    ]
+   ]
+  }
  },
  "properties": [
   {

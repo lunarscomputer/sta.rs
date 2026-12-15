@@ -27,7 +27,44 @@
   "rings": null,
   "clouds": false,
   "description": "The most heavily cratered body in the Solar System: its dark, icy surface has sat essentially unchanged for ~4 billion years, a record of the early bombardment epoch.",
-  "composition": "Rock-ice mixture (~50/50); ice crust with dark non-ice veneer; possible subsurface ocean."
+  "composition": "Rock-ice mixture (~50/50); ice crust with dark non-ice veneer; possible subsurface ocean.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      72,
+      66,
+      60
+     ]
+    ],
+    [
+     0.5,
+     [
+      104,
+      98,
+      90
+     ]
+    ],
+    [
+     1,
+     [
+      138,
+      132,
+      114
+     ]
+    ]
+   ],
+   "features": {
+    "speckles": true,
+    "craters": {
+     "count": 800,
+     "maxR": 7,
+     "alpha": 0.5
+    }
+   }
+  }
  },
  "properties": [
   {

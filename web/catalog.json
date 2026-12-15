@@ -1,10 +1,93 @@
 {
+  "belts": {
+    "kuiperBelt": {
+      "aMax": 56.0,
+      "aMin": 30.0,
+      "aPower": 1.4,
+      "count": 2600,
+      "eccentricityMax": 0.38,
+      "gaps": [],
+      "inclinationMaxDeg": 18.0
+    },
+    "mainBelt": {
+      "aMax": 3.25,
+      "aMin": 2.2,
+      "aPower": 1.15,
+      "count": 4200,
+      "eccentricityMax": 0.32,
+      "gaps": [
+        [
+          2.47,
+          2.53
+        ],
+        [
+          2.8,
+          2.84
+        ],
+        [
+          2.93,
+          2.97
+        ],
+        [
+          3.24,
+          3.3
+        ]
+      ],
+      "inclinationMaxDeg": 13.5,
+      "rockMaxKm": 228.0,
+      "rockMinKm": 8.0
+    }
+  },
   "bodies": [
     {
       "aliases": [
         "1 ceres",
         "dwarf planet ceres"
       ],
+      "appearance": {
+        "features": {
+          "brightFacula": {
+            "u": 0.62,
+            "v": 0.42
+          },
+          "craters": {
+            "alpha": 0.45,
+            "count": 500,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              92,
+              86
+            ]
+          ],
+          [
+            0.55,
+            [
+              128,
+              122,
+              114
+            ]
+          ],
+          [
+            1,
+            [
+              158,
+              150,
+              140
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 16777215,
         "intensity": 0.05,
@@ -47,6 +130,76 @@
         "terra",
         "home"
       ],
+      "appearance": {
+        "iceLat": 0.86,
+        "kind": "earthlike",
+        "land": [
+          [
+            0,
+            [
+              82,
+              122,
+              58
+            ]
+          ],
+          [
+            0.3,
+            [
+              118,
+              150,
+              72
+            ]
+          ],
+          [
+            0.7,
+            [
+              176,
+              158,
+              102
+            ]
+          ],
+          [
+            1,
+            [
+              198,
+              186,
+              146
+            ]
+          ]
+        ],
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.72
+        },
+        "ocean": [
+          [
+            0,
+            [
+              8,
+              32,
+              86
+            ]
+          ],
+          [
+            0.55,
+            [
+              16,
+              62,
+              128
+            ]
+          ],
+          [
+            1,
+            [
+              38,
+              106,
+              168
+            ]
+          ]
+        ],
+        "realTexture": "./textures/earth_atmos_2048.jpg",
+        "seaLevel": 0.545
+      },
       "atmosphere": {
         "color": 5087231,
         "intensity": 0.85,
@@ -61,6 +214,7 @@
       "description": "The only known world with liquid-water oceans, photosynthetic oxygen, and life. Its axial tilt of 23.44° drives the seasons; the Moon stabilises that tilt over geological time.",
       "elements": {
         "a": 1.00000261,
+        "barycentre": true,
         "e": 0.01671123,
         "i": -0.00001531,
         "kind": "jpl2000",
@@ -97,6 +251,59 @@
         "luna",
         "earth moon"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.55,
+            "count": 700,
+            "maxR": 8
+          },
+          "maria": {
+            "alpha": 0.55,
+            "count": 14
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              120,
+              120,
+              124
+            ]
+          ],
+          [
+            0.25,
+            [
+              142,
+              142,
+              146
+            ]
+          ],
+          [
+            0.55,
+            [
+              168,
+              168,
+              170
+            ]
+          ],
+          [
+            1,
+            [
+              192,
+              192,
+              194
+            ]
+          ]
+        ],
+        "realTexture": "./textures/moon_1024.jpg"
+      },
       "atmosphere": null,
       "axialTiltDeg": 6.68,
       "color": "#cfcfcf",
@@ -130,6 +337,50 @@
         "eris dwarf",
         "2003 ub313"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.4,
+            "count": 300,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              104,
+              96,
+              92
+            ]
+          ],
+          [
+            0.5,
+            [
+              142,
+              134,
+              128
+            ]
+          ],
+          [
+            0.85,
+            [
+              178,
+              170,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              205,
+              198,
+              190
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#d8d8dc",
@@ -166,6 +417,50 @@
         "haumea dwarf",
         "2003 el61"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.4,
+            "count": 300,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              104,
+              96,
+              92
+            ]
+          ],
+          [
+            0.5,
+            [
+              142,
+              134,
+              128
+            ]
+          ],
+          [
+            0.85,
+            [
+              178,
+              170,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              205,
+              198,
+              190
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#d5dbe2",
@@ -206,6 +501,111 @@
       "aliases": [
         "jupiter planet"
       ],
+      "appearance": {
+        "features": {
+          "spot": {
+            "color": [
+              198,
+              96,
+              64
+            ],
+            "u": 0.71,
+            "v": 0.64
+          }
+        },
+        "kind": "bands",
+        "palette": [
+          [
+            0,
+            [
+              168,
+              138,
+              108
+            ]
+          ],
+          [
+            0.18,
+            [
+              196,
+              168,
+              132
+            ]
+          ],
+          [
+            0.3,
+            [
+              226,
+              208,
+              182
+            ]
+          ],
+          [
+            0.38,
+            [
+              172,
+              120,
+              84
+            ]
+          ],
+          [
+            0.46,
+            [
+              232,
+              214,
+              190
+            ]
+          ],
+          [
+            0.52,
+            [
+              198,
+              148,
+              104
+            ]
+          ],
+          [
+            0.58,
+            [
+              236,
+              220,
+              196
+            ]
+          ],
+          [
+            0.66,
+            [
+              176,
+              124,
+              88
+            ]
+          ],
+          [
+            0.76,
+            [
+              210,
+              184,
+              150
+            ]
+          ],
+          [
+            0.88,
+            [
+              182,
+              152,
+              120
+            ]
+          ],
+          [
+            1,
+            [
+              160,
+              134,
+              110
+            ]
+          ]
+        ],
+        "turbulence": 0.035
+      },
       "atmosphere": {
         "color": 14203274,
         "intensity": 0.25,
@@ -258,6 +658,43 @@
       "aliases": [
         "callisto jupiter moon"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.5,
+            "count": 800,
+            "maxR": 7
+          },
+          "speckles": true
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              72,
+              66,
+              60
+            ]
+          ],
+          [
+            0.5,
+            [
+              104,
+              98,
+              90
+            ]
+          ],
+          [
+            1,
+            [
+              138,
+              132,
+              114
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#8f8678",
@@ -290,6 +727,38 @@
       "aliases": [
         "europa jupiter moon"
       ],
+      "appearance": {
+        "features": {
+          "lineae": 90
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              196,
+              178,
+              156
+            ]
+          ],
+          [
+            0.5,
+            [
+              224,
+              212,
+              196
+            ]
+          ],
+          [
+            1,
+            [
+              240,
+              234,
+              222
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 16777215,
         "intensity": 0.08,
@@ -327,6 +796,43 @@
       "aliases": [
         "ganymede jupiter moon"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.5,
+            "count": 350,
+            "maxR": 7
+          },
+          "speckles": true
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              104,
+              98,
+              88
+            ]
+          ],
+          [
+            0.5,
+            [
+              140,
+              132,
+              118
+            ]
+          ],
+          [
+            1,
+            [
+              176,
+              168,
+              152
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 14209216,
         "intensity": 0.08,
@@ -364,6 +870,54 @@
       "aliases": [
         "io jupiter moon"
       ],
+      "appearance": {
+        "features": {
+          "volcanoSpecks": 60
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              150,
+              92,
+              24
+            ]
+          ],
+          [
+            0.3,
+            [
+              214,
+              160,
+              48
+            ]
+          ],
+          [
+            0.6,
+            [
+              242,
+              208,
+              92
+            ]
+          ],
+          [
+            0.85,
+            [
+              248,
+              232,
+              166
+            ]
+          ],
+          [
+            1,
+            [
+              252,
+              246,
+              210
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 15258234,
         "intensity": 0.15,
@@ -402,6 +956,50 @@
         "makemake dwarf",
         "2005 fy9"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.4,
+            "count": 300,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              104,
+              96,
+              92
+            ]
+          ],
+          [
+            0.5,
+            [
+              142,
+              134,
+              128
+            ]
+          ],
+          [
+            0.85,
+            [
+              178,
+              170,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              205,
+              198,
+              190
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#c9b3a0",
@@ -438,6 +1036,62 @@
         "red planet",
         "mars planet"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 260,
+            "maxR": 9
+          },
+          "polarCaps": {
+            "color": [
+              244,
+              240,
+              236
+            ],
+            "lat": 0.9
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              96,
+              48,
+              30
+            ]
+          ],
+          [
+            0.4,
+            [
+              150,
+              76,
+              44
+            ]
+          ],
+          [
+            0.7,
+            [
+              184,
+              104,
+              60
+            ]
+          ],
+          [
+            1,
+            [
+              212,
+              140,
+              92
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 14252879,
         "intensity": 0.35,
@@ -485,6 +1139,54 @@
       "aliases": [
         "deimos mars"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 160,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              104,
+              96,
+              92
+            ]
+          ],
+          [
+            0.5,
+            [
+              142,
+              134,
+              128
+            ]
+          ],
+          [
+            0.85,
+            [
+              178,
+              170,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              205,
+              198,
+              190
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#c0aa98",
@@ -517,6 +1219,54 @@
       "aliases": [
         "phobos mars"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 160,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              104,
+              96,
+              92
+            ]
+          ],
+          [
+            0.5,
+            [
+              142,
+              134,
+              128
+            ]
+          ],
+          [
+            0.85,
+            [
+              178,
+              170,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              205,
+              198,
+              190
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#b09a8a",
@@ -549,6 +1299,54 @@
       "aliases": [
         "mercury planet"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.55,
+            "count": 900,
+            "maxR": 8
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              92,
+              88,
+              84
+            ]
+          ],
+          [
+            0.4,
+            [
+              122,
+              116,
+              110
+            ]
+          ],
+          [
+            0.75,
+            [
+              150,
+              142,
+              134
+            ]
+          ],
+          [
+            1,
+            [
+              176,
+              168,
+              158
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 13616312,
         "intensity": 0.12,
@@ -596,6 +1394,41 @@
       "aliases": [
         "triton neptune moon"
       ],
+      "appearance": {
+        "features": {
+          "frostCap": {
+            "factor": 0.86,
+            "fromV": 0.62
+          }
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              176,
+              150,
+              132
+            ]
+          ],
+          [
+            0.55,
+            [
+              208,
+              188,
+              168
+            ]
+          ],
+          [
+            1,
+            [
+              236,
+              224,
+              208
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 15261912,
         "intensity": 0.15,
@@ -633,6 +1466,59 @@
       "aliases": [
         "neptune planet"
       ],
+      "appearance": {
+        "features": {
+          "darkSpot": {
+            "u": 0.42,
+            "v": 0.42
+          },
+          "streaks": 7
+        },
+        "kind": "bands",
+        "palette": [
+          [
+            0,
+            [
+              44,
+              64,
+              168
+            ]
+          ],
+          [
+            0.3,
+            [
+              62,
+              96,
+              206
+            ]
+          ],
+          [
+            0.5,
+            [
+              52,
+              82,
+              196
+            ]
+          ],
+          [
+            0.7,
+            [
+              72,
+              112,
+              216
+            ]
+          ],
+          [
+            1,
+            [
+              40,
+              58,
+              158
+            ]
+          ]
+        ],
+        "turbulence": 0.02
+      },
       "atmosphere": {
         "color": 6258175,
         "intensity": 0.45,
@@ -685,6 +1571,54 @@
       "aliases": [
         "charon pluto moon"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.4,
+            "count": 300,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              104,
+              96,
+              92
+            ]
+          ],
+          [
+            0.5,
+            [
+              142,
+              134,
+              128
+            ]
+          ],
+          [
+            0.85,
+            [
+              178,
+              170,
+              162
+            ]
+          ],
+          [
+            1,
+            [
+              205,
+              198,
+              190
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0,
       "color": "#b8a89a",
@@ -717,6 +1651,58 @@
       "aliases": [
         "pluto dwarf"
       ],
+      "appearance": {
+        "features": {
+          "heart": {
+            "color": [
+              246,
+              238,
+              222
+            ],
+            "u": 0.63,
+            "v": 0.44
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              108,
+              78,
+              58
+            ]
+          ],
+          [
+            0.4,
+            [
+              150,
+              116,
+              88
+            ]
+          ],
+          [
+            0.7,
+            [
+              184,
+              152,
+              118
+            ]
+          ],
+          [
+            1,
+            [
+              214,
+              188,
+              152
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 14271664,
         "intensity": 0.12,
@@ -764,6 +1750,38 @@
       "aliases": [
         "enceladus saturn moon"
       ],
+      "appearance": {
+        "features": {
+          "tigerStripes": true
+        },
+        "kind": "surface",
+        "palette": [
+          [
+            0,
+            [
+              204,
+              218,
+              232
+            ]
+          ],
+          [
+            0.6,
+            [
+              228,
+              238,
+              248
+            ]
+          ],
+          [
+            1,
+            [
+              246,
+              250,
+              254
+            ]
+          ]
+        ]
+      },
       "atmosphere": {
         "color": 13625087,
         "intensity": 0.2,
@@ -802,6 +1820,46 @@
         "rhea",
         "saturn v"
       ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.45,
+            "count": 350,
+            "maxR": 7
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.035,
+          "roughness": 0.95
+        },
+        "palette": [
+          [
+            0,
+            [
+              104,
+              100,
+              94
+            ]
+          ],
+          [
+            0.55,
+            [
+              142,
+              138,
+              130
+            ]
+          ],
+          [
+            1,
+            [
+              188,
+              182,
+              172
+            ]
+          ]
+        ]
+      },
       "atmosphere": null,
       "axialTiltDeg": 0.35,
       "color": "#b8b2a8",
@@ -834,6 +1892,40 @@
       "aliases": [
         "titan saturn moon"
       ],
+      "appearance": {
+        "equatorDarken": 0.15,
+        "features": {
+          "polarLakes": 9
+        },
+        "kind": "bands",
+        "palette": [
+          [
+            0,
+            [
+              168,
+              104,
+              32
+            ]
+          ],
+          [
+            0.5,
+            [
+              216,
+              146,
+              52
+            ]
+          ],
+          [
+            1,
+            [
+              236,
+              170,
+              80
+            ]
+          ]
+        ],
+        "turbulence": 0.015
+      },
       "atmosphere": {
         "color": 14719534,
         "intensity": 0.7,
@@ -871,6 +1963,60 @@
       "aliases": [
         "saturn planet"
       ],
+      "appearance": {
+        "kind": "bands",
+        "palette": [
+          [
+            0,
+            [
+              190,
+              168,
+              128
+            ]
+          ],
+          [
+            0.25,
+            [
+              216,
+              196,
+              156
+            ]
+          ],
+          [
+            0.45,
+            [
+              228,
+              210,
+              170
+            ]
+          ],
+          [
+            0.55,
+            [
+              214,
+              192,
+              150
+            ]
+          ],
+          [
+            0.75,
+            [
+              222,
+              202,
+              164
+            ]
+          ],
+          [
+            1,
+            [
+              192,
+              172,
+              134
+            ]
+          ]
+        ],
+        "turbulence": 0.012
+      },
       "atmosphere": {
         "color": 14731663,
         "intensity": 0.25,
@@ -925,12 +2071,16 @@
         "solar",
         "star"
       ],
+      "appearance": {
+        "kind": "star"
+      },
       "atmosphere": null,
       "axialTiltDeg": 7.25,
       "color": "#ffb84d",
       "composition": "73% H, 25% He, 2% heavier elements by mass (photosphere); fully ionised plasma interior.",
       "density": 1.408,
       "description": "G2V main-sequence star containing 99.86% of the Solar System's mass. Hydrogen fusion in its core fuses ~600 million tonnes/second, producing the Sun's luminosity of 3.828×10²⁶ W.",
+      "effectiveTempK": 5778.0,
       "gravity": 274,
       "id": "sun",
       "massKg": 1.9885e+30,
@@ -950,6 +2100,36 @@
       "aliases": [
         "uranus planet"
       ],
+      "appearance": {
+        "kind": "bands",
+        "palette": [
+          [
+            0,
+            [
+              140,
+              216,
+              218
+            ]
+          ],
+          [
+            0.5,
+            [
+              160,
+              226,
+              228
+            ]
+          ],
+          [
+            1,
+            [
+              134,
+              212,
+              216
+            ]
+          ]
+        ],
+        "turbulence": 0.012
+      },
       "atmosphere": {
         "color": 8378584,
         "intensity": 0.4,
@@ -1002,6 +2182,44 @@
       "aliases": [
         "venus planet"
       ],
+      "appearance": {
+        "kind": "bands",
+        "palette": [
+          [
+            0,
+            [
+              168,
+              116,
+              52
+            ]
+          ],
+          [
+            0.45,
+            [
+              214,
+              166,
+              88
+            ]
+          ],
+          [
+            0.75,
+            [
+              236,
+              196,
+              124
+            ]
+          ],
+          [
+            1,
+            [
+              246,
+              214,
+              154
+            ]
+          ]
+        ],
+        "turbulence": 0.08
+      },
       "atmosphere": {
         "color": 14264655,
         "intensity": 0.55,
@@ -1047,6 +2265,11 @@
     }
   ],
   "schemaVersion": 1,
+  "sky": {
+    "milkyWayCount": 6000,
+    "radius": 3000.0,
+    "starCount": 9000
+  },
   "wasmOrder": [
     "mercury",
     "venus",

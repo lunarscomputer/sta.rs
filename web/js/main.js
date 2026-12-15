@@ -13,8 +13,12 @@ const AU_KM = 149597870.7; // IAU exact definition of the AU, in km
 let BODIES = [];
 let BODY_BY_ID = {};
 let WASM_ORDER = [];
+let STAR_ID = null;
+let BELT_CFG = null;
+let SKY_CFG = null;
 import {
   createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture,
+  blackbodyColor, rgbCss,
 } from "./textures.js";
 import {
   loadRustEphemeris, rustEphemerisAvailable, computeEphemerisRust,
@@ -34,7 +38,7 @@ const state = {
   radiusExagg: 1,
   distMode: "linear", // target mode; distBlend animates linear->power
   distBlend: 0, // 0 = linear distances, 1 = power-compressed (Cinematic)
-  selectedId: "sun",
+  selectedId: null, // set from the catalogue's Star at boot
   follow: true,
   showOrbits: true,
   showLabels: true,
@@ -122,6 +126,8 @@ scene.add(ambient);
 
 /* Stars: bright-star sphere + concentrated Milky Way band. */
 function makeStars() {
+  const cfg = SKY_CFG;
+  if (!cfg) { const g = new THREE.Group(); scene.add(g); return g; }
   let seed = 1234567;
   const rand = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
   const starGroup = new THREE.Group();
@@ -147,29 +153,30 @@ function makeStars() {
     starGroup.add(pts);
   };
   // Isotropic sphere r = 3000 (group follows camera)
-  addPoints(9000, () => {
+  addPoints(cfg.starCount, () => {
     let x, y, z, l;
     do { x = rand() * 2 - 1; y = rand() * 2 - 1; z = rand() * 2 - 1; l = x * x + y * y + z * z; } while (l > 1 || l < 0.01);
-    l = 3000 / Math.sqrt(l);
+    l = cfg.radius / Math.sqrt(l);
     return [x * l, y * l, z * l];
   }, 1.5, 0.95);
   // Milky Way: concentrated near a tilted galactic plane
   const normal = new THREE.Vector3(0.38, 1, -0.22).normalize();
   const u = new THREE.Vector3().crossVectors(normal, new THREE.Vector3(1, 0, 0)).normalize();
   const v = new THREE.Vector3().crossVectors(normal, u);
-  addPoints(6000, () => {
+  addPoints(cfg.milkyWayCount, () => {
     const a = rand() * Math.PI * 2;
     const lat = (rand() + rand() + rand() - 1.5) * 0.14; // gaussian-ish latitude
     const dir = new THREE.Vector3()
       .addScaledVector(u, Math.cos(a) * Math.cos(lat))
       .addScaledVector(v, Math.sin(a) * Math.cos(lat))
       .addScaledVector(normal, Math.sin(lat)).normalize();
-    return [dir.x * 2900, dir.y * 2900, dir.z * 2900];
+    const rr = cfg.radius * 0.97;
+    return [dir.x * rr, dir.y * rr, dir.z * rr];
   }, 1.15, 0.5);
   scene.add(starGroup);
   return starGroup;
 }
-const starGroup = makeStars();
+let starGroup = null; // created in boot(), once catalogue sky config is loaded
 
 /* ---------------- body nodes ---------------- */
 const nodes = new Map(); // id -> node
@@ -193,8 +200,10 @@ const atmosphereFrag = `
   }`;
 
 function globeGeo(body) {
-  const major = ["sun", "jupiter", "saturn", "earth", "neptune", "uranus", "venus", "mars"].includes(body.id);
-  return new THREE.SphereGeometry(1, major ? 64 : 40, major ? 48 : 28);
+  // Tessellation from catalogue radius, not a per-body list.
+  const r = body.radiusKm || 0;
+  const [wSeg, hSeg] = r >= 20000 ? [64, 48] : r >= 2000 ? [48, 32] : [36, 24];
+  return new THREE.SphereGeometry(1, wSeg, hSeg);
 }
 
 function buildBodyNode(body) {
@@ -205,33 +214,32 @@ function buildBodyNode(body) {
   group.add(tiltGroup); tiltGroup.add(spinGroup);
 
   let material;
-  if (body.id === "sun") {
-    material = new THREE.MeshBasicMaterial({ map: createBodyTexture("sun"), toneMapped: false, side: THREE.DoubleSide });
+  const app = body.appearance || {};
+  const matCfg = app.material || {};
+  if (body.type === "Star") {
+    material = new THREE.MeshBasicMaterial({ map: createBodyTexture(body), toneMapped: false, side: THREE.DoubleSide });
   } else {
     let map = null;
-    try { map = createBodyTexture(body.id); } catch (e) { console.warn("texture failed", body.id, e); }
-    const rocky = ["mercury", "moon", "mars", "earth", "ceres", "pluto", "phobos", "deimos"].includes(body.id);
+    try { map = createBodyTexture(body); } catch (e) { console.warn("texture failed", body.id, e); }
+    const bump = matCfg.bumpScale ?? 0;
     material = new THREE.MeshStandardMaterial({
       map: map || undefined,
       color: map ? 0xffffff : new THREE.Color(body.color),
-      bumpMap: (map && rocky) ? map : undefined,
-      bumpScale: rocky ? 0.035 : 0,
-      roughness: body.id === "earth" ? 0.72 : rocky ? 0.95 : 0.82,
-      metalness: 0.02,
+      bumpMap: (map && bump) ? map : undefined,
+      bumpScale: bump,
+      roughness: matCfg.roughness ?? 0.85,
+      metalness: matCfg.metalness ?? 0.02,
       side: THREE.DoubleSide, // zoom is unlimited now: show the far side from inside, not a void
     });
-    // Real NASA-derived surface maps for Earth/Moon (vendored in
-    // web/textures/, from the three.js example set). The procedural
-    // map above shows until the photo texture loads, then swaps in.
-    const realTexURL = body.id === "earth" ? "./textures/earth_atmos_2048.jpg"
-      : body.id === "moon" ? "./textures/moon_1024.jpg" : null;
+    // Optional photo texture (catalogue appearance.realTexture). The
+    // procedural map above shows until it loads, then swaps in.
+    const realTexURL = app.realTexture || null;
     if (realTexURL) {
       new THREE.TextureLoader().load(realTexURL, (tex) => {
         tex.colorSpace = THREE.SRGBColorSpace;
         tex.anisotropy = 8;
         material.map = tex;
-        if (body.id === "moon") material.bumpMap = tex; // crater luminance relief
-        else material.bumpMap = null; // (colour map is not a heightfield)
+        material.bumpMap = (app.kind === "surface" && bump) ? tex : null;
         material.needsUpdate = true;
       }, undefined, (err) => console.warn("[sta.rs] photo texture failed, keeping procedural:", body.id, err));
     }
@@ -288,7 +296,8 @@ function buildBodyNode(body) {
   // Label
   const labelEl = document.createElement("div");
   labelEl.className = "body-label";
-  labelEl.innerHTML = `<span class="dot" style="background:${body.color}"></span>${body.name}`;
+  const labelColor = body.type === "Star" ? rgbCss(blackbodyColor(body.effectiveTempK)) : body.color;
+  labelEl.innerHTML = `<span class="dot" style="background:${labelColor}"></span>${body.name}`;
   labelEl.addEventListener("click", (ev) => { ev.stopPropagation(); selectBody(body.id, { fly: true, follow: true }); });
   labelLayer.appendChild(labelEl);
 
@@ -315,6 +324,19 @@ function makeSprite(scaleMul, opacity) {
 }
 const coronaOuter = makeSprite(1, 0.85);
 const coronaInner = makeSprite(1, 0.95);
+
+/** Tint the star light + corona from the star's catalogue temperature. */
+function applyStarLighting() {
+  const star = STAR_ID ? BODY_BY_ID[STAR_ID] : null;
+  if (!star) return;
+  const rgb = blackbodyColor(star.effectiveTempK);
+  sunLight.color.setRGB(rgb[0] / 255, rgb[1] / 255, rgb[2] / 255, THREE.SRGBColorSpace);
+  const tex = createGlowTexture(rgb);
+  coronaOuter.material.map = tex;
+  coronaInner.material.map = tex;
+  coronaOuter.material.needsUpdate = true;
+  coronaInner.material.needsUpdate = true;
+}
 
 /* Selection reticle: screen-facing sprite with a thin circle + ticks,
    so its line weight stays constant at every zoom (a world-space ring
@@ -366,7 +388,7 @@ function refreshOrbitLines() {
   for (const node of nodes.values()) {
     const { body } = node;
     if (node.orbitLine) { orbitGroup.remove(node.orbitLine); node.orbitLine.geometry.dispose(); node.orbitLine = null; }
-    if (!body.elements || body.parentId !== "sun") continue;
+    if (!body.elements || body.parentId !== STAR_ID) continue;
     const pts = orbitPoints(body, state.jd, 288);
     if (!pts) continue;
     // Raw (true-AU) points are kept so preset transitions can re-project
@@ -455,13 +477,13 @@ function smallBodyPos(el, jd, out) {
   out.set(x, z2, -y); // ecliptic -> three
   return out;
 }
-const BELT_GAPS = [[2.47, 2.53], [2.80, 2.84], [2.93, 2.97], [3.24, 3.30]]; // Kirkwood gaps (3:1, 5:2, 7:3, 2:1)
-function makeBeltParticles(count, generator, seedText) {
+// Belt gap ranges come from catalogue config (_belts.json), not code.
+function makeBeltParticles(count, generator, seedText, gaps = []) {
   const rand = seededRand(seedText);
   const els = [];
   while (els.length < count) {
     const el = generator(rand);
-    if (el && !BELT_GAPS.some(([lo, hi]) => el.a > lo && el.a < hi)) els.push(el);
+    if (el && !gaps.some(([lo, hi]) => el.a > lo && el.a < hi)) els.push(el);
   }
   return els;
 }
@@ -469,13 +491,16 @@ let asteroidMesh, asteroidPoints, kuiperPoints, beltEls, kuiperEls;
 const _dummy = new THREE.Object3D();
 const _sv = new THREE.Vector3();
 function buildBelts() {
-  const rand = seededRand("belt-meta");
-  beltEls = makeBeltParticles(4200, (r) => {
-    const a = 2.2 + Math.pow(r(), 1.15) * 1.05;
-    const e = Math.min(0.32, Math.abs(r() + r() - 1) * 0.32);
-    const inc = Math.abs(r() + r() + r() - 1.5) * 9 * DEG;
-    return { a, e, i: inc, varpi: r() * Math.PI * 2, omega: r() * Math.PI * 2, L0: r() * Math.PI * 2, sizeKm: 8 + Math.pow(r(), 3) * 220, spin: r() * 9, phase: r() * 9 };
-  }, "main-belt");
+  if (!BELT_CFG) return; // belts are catalogue config (data/.../_belts.json), not code constants
+  const mb = BELT_CFG.mainBelt;
+  const kb = BELT_CFG.kuiperBelt;
+  beltEls = makeBeltParticles(mb.count, (r) => {
+    const a = mb.aMin + Math.pow(r(), mb.aPower ?? 1) * (mb.aMax - mb.aMin);
+    const e = Math.min(mb.eccentricityMax, Math.abs(r() + r() - 1) * mb.eccentricityMax);
+    const inc = (Math.abs(r() + r() + r() - 1.5) / 1.5) * mb.inclinationMaxDeg * DEG;
+    return { a, e, i: inc, varpi: r() * Math.PI * 2, omega: r() * Math.PI * 2, L0: r() * Math.PI * 2,
+             sizeKm: (mb.rockMinKm ?? 8) + Math.pow(r(), 3) * ((mb.rockMaxKm ?? 228) - (mb.rockMinKm ?? 8)), spin: r() * 9, phase: r() * 9 };
+  }, "main-belt", mb.gaps || []);
   asteroidMesh = new THREE.InstancedMesh(
     new THREE.IcosahedronGeometry(1, 0),
     new THREE.MeshStandardMaterial({ color: 0x9a8d7c, roughness: 1, metalness: 0.05 }),
@@ -495,14 +520,13 @@ function buildBelts() {
     return pts;
   };
   asteroidPoints = mkPoints(beltEls, 0xc0b096, 1.6, 0.6);
-  void rand;
 
-  kuiperEls = makeBeltParticles(2600, (r) => {
-    const a = 30 + Math.pow(r(), 1.4) * 26;
-    const e = Math.min(0.38, r() * 0.38);
-    const inc = Math.abs(r() + r() - 1) * 18 * DEG;
+  kuiperEls = makeBeltParticles(kb.count, (r) => {
+    const a = kb.aMin + Math.pow(r(), kb.aPower ?? 1) * (kb.aMax - kb.aMin);
+    const e = Math.min(kb.eccentricityMax, r() * kb.eccentricityMax);
+    const inc = Math.abs(r() + r() - 1) * kb.inclinationMaxDeg * DEG;
     return { a, e, i: inc, varpi: r() * Math.PI * 2, omega: r() * Math.PI * 2, L0: r() * Math.PI * 2, sizeKm: 30 + r() * 200, spin: r() * 9, phase: r() * 9 };
-  }, "kuiper");
+  }, "kuiper", kb.gaps || []);
   kuiperPoints = mkPoints(kuiperEls, 0x9db8d8, 1.4, 0.45);
 }
 function updateBeltParticles(jd) {
@@ -550,23 +574,19 @@ function moonOffsetThree(body, jd, out) {
 }
 
 const _newPos = new THREE.Vector3();
+const _tmpMoon = new THREE.Vector3();
 function updatePositions() {
   const jd = state.jd;
   const rust = computeEphemerisRust(jd); // Float64Array(54) | null
-
-  // Earth-Moon barycentre correction needs Moon offset first
-  const moonBody = BODY_BY_ID.moon;
-  const moonOff = moonOffsetThree(moonBody, jd, new THREE.Vector3());
-  const embToEarth = moonBody.massKg / (BODY_BY_ID.earth.massKg + moonBody.massKg);
 
   for (const body of BODIES) {
     const node = nodes.get(body.id);
     if (!node) continue;
     node.jsState = null;
 
-    if (body.id === "sun") {
+    if (!body.parentId) {
       node.realPos.set(0, 0, 0); node.realVel.set(0, 0, 0);
-    } else if (body.parentId === "sun") {
+    } else if (body.parentId === STAR_ID) {
       const wi = WASM_ORDER.indexOf(body.id);
       if (rust && wi >= 0) {
         const o = wi * 6;
@@ -580,8 +600,18 @@ function updatePositions() {
           node.realVel.set(st.vel[0], st.vel[2], -st.vel[1]);
         }
       }
-      if (body.id === "earth") {
-        node.realPos.addScaledVector(moonOff, -embToEarth);
+      if (body.elements?.barycentre) {
+        // Element set describes a system barycentre (catalogue flag):
+        // offset to the primary's centre using all moon children.
+        const off = new THREE.Vector3();
+        let total = body.massKg;
+        for (const child of BODIES) {
+          if (child.parentId !== body.id || !child.moonOrbit) continue;
+          moonOffsetThree(child, jd, _tmpMoon);
+          off.addScaledVector(_tmpMoon, child.massKg);
+          total += child.massKg;
+        }
+        if (total > 0) node.realPos.addScaledVector(off, -1 / total);
       }
     } else {
       // moon: parent heliocentric + geocentric offset (true km -> AU, linear)
@@ -592,7 +622,7 @@ function updatePositions() {
     }
 
     // display position
-    if (body.parentId && body.parentId !== "sun") {
+    if (body.parentId && body.parentId !== STAR_ID) {
       const parent = nodes.get(body.parentId);
       _newPos.copy(parent.displayPos).add(node.parentOffset);
     } else {
@@ -622,7 +652,7 @@ function updatePositions() {
 
   // Sun-following bits (guard: during progressive boot the Sun may
   // not have been built yet while the render loop is already running)
-  const sunNode = nodes.get("sun");
+  const sunNode = nodes.get(STAR_ID);
   if (!sunNode) return;
   sunLight.position.copy(sunNode.displayPos);
   const sunR = sunNode.body.radiusKm / AU_KM * state.radiusExagg;
@@ -768,7 +798,7 @@ $("resetViewBtn").addEventListener("click", resetView);
 function resetView() {
   flyAnim = null;
   state.follow = true; syncFollowBtn();
-  selectBody("sun", { fly: false });
+  if (STAR_ID) selectBody(STAR_ID, { fly: false });
   const d = state.distMode === "linear" ? 66 : 18;
   camera.position.set(-d * 0.24, d * 0.38, d * 0.88);
   controls.target.set(0, 0, 0);
@@ -794,15 +824,15 @@ function populateInfo(body) {
   void panel.offsetWidth;
   panel.classList.add("switching");
   $("infoType").textContent = body.type;
-  const parent = body.parentId && body.parentId !== "sun" ? BODY_BY_ID[body.parentId] : null;
-  $("infoParent").textContent = parent ? `orbiting ${parent.name}` : (body.parentId === "sun" ? "orbiting the Sun" : "");
+  const parent = body.parentId && body.parentId !== STAR_ID ? BODY_BY_ID[body.parentId] : null;
+  $("infoParent").textContent = parent ? `orbiting ${parent.name}` : (body.parentId === STAR_ID ? `orbiting ${BODY_BY_ID[STAR_ID]?.name || ""}` : "");
   $("infoName").textContent = body.name;
 
   const elm = body.elements ? computeBodyState(body, state.jd)?.elements : null;
   $("infoStats").innerHTML = statRows([
     ["Radius", `${fmtInt(body.radiusKm)} km`],
     ["Mass", `${fmtSci(body.massKg)} kg`],
-    body.id === "sun" ? ["Surface", "5,778 K"] : ["Period", orbitalPeriodText(body, elm)],
+    body.type === "Star" ? ["Surface", body.effectiveTempK ? `${fmtInt(body.effectiveTempK)} K` : "—"] : ["Period", orbitalPeriodText(body, elm)],
   ]);
   $("infoLive").innerHTML = "";
   updateLiveInfo(body, true);
@@ -811,9 +841,9 @@ function updateLiveInfo(body, force = false) {
   const node = nodes.get(body.id);
   if (!node || !node.initialized) return;
   const rows = [];
-  if (body.id === "sun") {
-    rows.push(["Rotation", "25.38 days"]);
-  } else if (body.parentId === "sun" || !body.parentId) {
+  if (body.type === "Star") {
+    rows.push(["Rotation", `${fmtSig((body.rotationHours || 0) / 24, 4)} days`]);
+  } else if (body.parentId === STAR_ID || !body.parentId) {
     const distAU = node.realPos.length();
     const velKmS = node.realVel.length() * AU_KM / 86400;
     rows.push(["From Sun", `${fmtSig(distAU, 5)} AU`]);
@@ -1124,7 +1154,7 @@ const _camUp = new THREE.Vector3();
 function updateLabels() {
   const show = state.showLabels;
   // Sun screen position for de-overlap
-  const sunNode = nodes.get("sun");
+  const sunNode = nodes.get(STAR_ID);
   let sunSx = -1e9, sunSy = -1e9;
   if (sunNode) {
     _labelV.copy(sunNode.displayPos).project(camera);
@@ -1159,7 +1189,7 @@ function updateLabels() {
       visible = dParent < orbitR * 60 + (parent.displayRadius || 0) * 40;
     }
     // Hide inner labels crowded onto the Sun at system zoom
-    if (visible && body.id !== "sun" && body.id !== state.selectedId) {
+    if (visible && body.id !== STAR_ID && body.id !== state.selectedId) {
       if (Math.hypot(sx - sunSx, sy - sunSy) < 58) visible = false;
     }
     el.style.opacity = visible ? "1" : "0";
@@ -1261,21 +1291,28 @@ async function boot() {
   // every couple of bodies so startup never blocks for long.
   const tick = () => new Promise((r) => requestAnimationFrame(r));
 
-  try {
-    const resp = await fetch("./catalog.json");
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const cat = await resp.json();
-    BODIES = cat.bodies;
-    WASM_ORDER = cat.wasmOrder;
-  } catch (e) {
-    console.warn("[sta.rs] compiled catalogue unavailable, using legacy data.js:", e);
-    const legacy = await import("./data.js");
-    BODIES = legacy.BODIES;
-    WASM_ORDER = legacy.WASM_ORDER;
-  }
+  const resp = await fetch("./catalog.json");
+  if (!resp.ok) throw new Error(`catalogue HTTP ${resp.status} — run scripts/build.sh to compile data/ into web/catalog.json`);
+  const cat = await resp.json();
+  BODIES = cat.bodies;
+  WASM_ORDER = cat.wasmOrder;
+  BELT_CFG = cat.belts || null;
+  SKY_CFG = cat.sky || null;
   BODY_BY_ID = Object.fromEntries(BODIES.map((b) => [b.id, b]));
+  STAR_ID = (BODIES.find((b) => b.type === "Star") || {}).id || null;
+  if (STAR_ID) state.selectedId = STAR_ID;
+  applyStarLighting();
 
-  state.rustReady = await loadRustEphemeris("./ephemeris.wasm");
+  // Inject catalogue elements into the WASM engine (its binary ships
+  // no planetary table; wasmOrder defines the buffer order).
+  const elementsFlat = [];
+  for (const id of WASM_ORDER) {
+    const el = BODY_BY_ID[id]?.elements;
+    if (!el) continue;
+    elementsFlat.push(el.a, el.e, el.i, el.l, el.varpi, el.omega,
+      el.rates.a, el.rates.e, el.rates.i, el.rates.l, el.rates.varpi, el.rates.omega);
+  }
+  state.rustReady = await loadRustEphemeris("./ephemeris.wasm", elementsFlat);
   if (state.rustReady) {
     try {
       const sample = computeEphemerisRust(state.jd);
@@ -1292,6 +1329,7 @@ async function boot() {
   requestAnimationFrame(syncPill);
   if (document.fonts?.ready) document.fonts.ready.then(syncPill);
 
+  starGroup = makeStars();
   animate();
 
   let done = 0;
@@ -1299,7 +1337,7 @@ async function boot() {
     buildBodyNode(body);
     applyRadiusScale(); // each body must enter at true size, not unit-sphere size
     done++;
-    if (body.id === "sun") selectBody("sun", { follow: true });
+    if (body.type === "Star") selectBody(body.id, { follow: true });
     if (done % 2 === 0) await tick();
   }
   buildMoonOrbitLines();

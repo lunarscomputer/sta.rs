@@ -32,7 +32,45 @@
   "rings": null,
   "clouds": false,
   "description": "Hottest planet: a runaway greenhouse under 92 bar of CO₂ keeps the surface at 464 °C — hot enough to melt lead — on every continent-sized plain. It rotates backwards, slower than it orbits.",
-  "composition": "96.5% CO₂, 3.5% N₂; clouds of sulfuric acid droplets; surface basaltic rock under high-pressure atmosphere."
+  "composition": "96.5% CO₂, 3.5% N₂; clouds of sulfuric acid droplets; surface basaltic rock under high-pressure atmosphere.",
+  "appearance": {
+   "kind": "bands",
+   "turbulence": 0.08,
+   "palette": [
+    [
+     0,
+     [
+      168,
+      116,
+      52
+     ]
+    ],
+    [
+     0.45,
+     [
+      214,
+      166,
+      88
+     ]
+    ],
+    [
+     0.75,
+     [
+      236,
+      196,
+      124
+     ]
+    ],
+    [
+     1,
+     [
+      246,
+      214,
+      154
+     ]
+    ]
+   ]
+  }
  },
  "properties": [
   {

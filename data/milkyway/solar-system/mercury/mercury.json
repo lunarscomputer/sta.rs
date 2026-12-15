@@ -32,7 +32,55 @@
   "rings": null,
   "clouds": false,
   "description": "Smallest planet and closest to the Sun. Despite a meantemp near 167 °C its poles hold water ice in permanently shadowed craters. Its huge iron core (~85% of radius) generates a weak magnetic field.",
-  "composition": "Silicate mantle over a disproportionately large Fe-Ni core; exosphere of O, Na, H, He, K sputtered from the surface."
+  "composition": "Silicate mantle over a disproportionately large Fe-Ni core; exosphere of O, Na, H, He, K sputtered from the surface.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      92,
+      88,
+      84
+     ]
+    ],
+    [
+     0.4,
+     [
+      122,
+      116,
+      110
+     ]
+    ],
+    [
+     0.75,
+     [
+      150,
+      142,
+      134
+     ]
+    ],
+    [
+     1,
+     [
+      176,
+      168,
+      158
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 900,
+     "maxR": 8,
+     "alpha": 0.55
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

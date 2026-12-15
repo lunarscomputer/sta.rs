@@ -28,7 +28,51 @@
   "rings": null,
   "clouds": false,
   "description": "Its 2005 discovery forced the IAU's 2006 dwarf-planet definition, which reclassified Pluto. Eris is slightly more massive than Pluto and, near aphelion at ~97 AU, colder.",
-  "composition": "Methane-ice surface over rock-ice interior; the most massive known dwarf planet."
+  "composition": "Methane-ice surface over rock-ice interior; the most massive known dwarf planet.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      96,
+      92
+     ]
+    ],
+    [
+     0.5,
+     [
+      142,
+      134,
+      128
+     ]
+    ],
+    [
+     0.85,
+     [
+      178,
+      170,
+      162
+     ]
+    ],
+    [
+     1,
+     [
+      205,
+      198,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.4
+    }
+   }
+  }
  },
  "properties": [
   {

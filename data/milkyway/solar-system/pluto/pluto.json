@@ -32,7 +32,59 @@
   "rings": null,
   "clouds": false,
   "description": "A Kuiper-belt dwarf planet in a 3:2 resonance with Neptune protecting it from collision. New Horizons (2015) revealed nitrogen glaciers — including the heart-shaped Sputnik Planitia — and possible cryovolcanism.",
-  "composition": "N₂, CH₄ and CO ices over a rocky core; thin, hazy N₂ atmosphere that freezes out as Pluto recedes from the Sun."
+  "composition": "N₂, CH₄ and CO ices over a rocky core; thin, hazy N₂ atmosphere that freezes out as Pluto recedes from the Sun.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      108,
+      78,
+      58
+     ]
+    ],
+    [
+     0.4,
+     [
+      150,
+      116,
+      88
+     ]
+    ],
+    [
+     0.7,
+     [
+      184,
+      152,
+      118
+     ]
+    ],
+    [
+     1,
+     [
+      214,
+      188,
+      152
+     ]
+    ]
+   ],
+   "features": {
+    "heart": {
+     "u": 0.63,
+     "v": 0.44,
+     "color": [
+      246,
+      238,
+      222
+     ]
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

@@ -8,6 +8,12 @@
 //! solved by Newton-Raphson iteration, and the orbital-plane coordinates
 //! are rotated into the ecliptic J2000 frame.
 //!
+//! The element *values* are not compiled into this crate: callers inject
+//! them at runtime, in Mercury..Pluto order (index 2 = EM barycentre) —
+//! the browser writes them into WASM memory from the compiled catalogue,
+//! the native server loads them from the catalogue at startup. This
+//! module binary therefore contains no planetary data at all.
+//!
 //! Accuracy: Table 1 elements reproduce planet positions to within a few
 //! arc-minutes over 1800-2050 (better for the inner planets in the
 //! near term). This is an *approximate* ephemeris, not DE440 integration;
@@ -39,27 +45,46 @@ pub struct Elements {
     pub omega_rate: f64,
 }
 
-/// JPL Standish (1992) Table 1. Index 2 is the Earth-Moon barycentre.
-pub const ELEMENTS: [Elements; 9] = [
-    // Mercury
-    Elements { name: "Mercury", a: 0.387_099_27, e: 0.205_635_93, i_deg: 7.004_979_02, l_deg: 252.250_323_50, varpi_deg: 77.457_796_28, omega_deg: 48.330_765_93, a_rate: 0.000_000_37, e_rate: 0.000_019_06, i_rate: -0.005_947_49, l_rate: 149_472.674_111_75, varpi_rate: 0.160_476_89, omega_rate: -0.125_340_81 },
-    // Venus
-    Elements { name: "Venus", a: 0.723_335_66, e: 0.006_776_72, i_deg: 3.394_676_05, l_deg: 181.979_099_50, varpi_deg: 131.602_467_18, omega_deg: 76.679_842_55, a_rate: 0.000_003_90, e_rate: -0.000_041_07, i_rate: -0.000_788_90, l_rate: 58_517.815_387_29, varpi_rate: 0.002_683_29, omega_rate: -0.277_694_18 },
-    // Earth-Moon barycentre
-    Elements { name: "Earth", a: 1.000_002_61, e: 0.016_711_23, i_deg: -0.000_015_31, l_deg: 100.464_571_66, varpi_deg: 102.937_681_93, omega_deg: 0.0, a_rate: 0.000_005_62, e_rate: -0.000_043_92, i_rate: -0.012_946_68, l_rate: 35_999.372_449_81, varpi_rate: 0.323_273_64, omega_rate: 0.0 },
-    // Mars
-    Elements { name: "Mars", a: 1.523_710_34, e: 0.093_394_10, i_deg: 1.849_691_42, l_deg: -4.553_432_05, varpi_deg: -23.943_629_59, omega_deg: 49.559_538_91, a_rate: 0.000_018_47, e_rate: 0.000_078_82, i_rate: -0.008_131_31, l_rate: 19_140.302_684_99, varpi_rate: 0.444_410_88, omega_rate: -0.292_573_43 },
-    // Jupiter
-    Elements { name: "Jupiter", a: 5.202_887_00, e: 0.048_386_24, i_deg: 1.304_396_95, l_deg: 34.396_440_51, varpi_deg: 14.728_479_83, omega_deg: 100.473_909_09, a_rate: -0.000_116_07, e_rate: -0.000_132_53, i_rate: -0.001_837_14, l_rate: 3_034.746_127_75, varpi_rate: 0.212_526_68, omega_rate: 0.204_691_06 },
-    // Saturn
-    Elements { name: "Saturn", a: 9.536_675_94, e: 0.053_861_79, i_deg: 2.485_991_87, l_deg: 49.954_244_23, varpi_deg: 92.598_878_31, omega_deg: 113.662_424_48, a_rate: -0.001_250_60, e_rate: -0.000_509_91, i_rate: 0.001_936_09, l_rate: 1_222.493_622_01, varpi_rate: -0.418_972_16, omega_rate: -0.288_677_94 },
-    // Uranus
-    Elements { name: "Uranus", a: 19.189_164_64, e: 0.047_257_44, i_deg: 0.772_637_83, l_deg: 313.238_104_51, varpi_deg: 170.954_276_30, omega_deg: 74.016_925_03, a_rate: -0.001_961_76, e_rate: -0.000_043_97, i_rate: -0.002_429_39, l_rate: 428.482_027_85, varpi_rate: 0.408_052_81, omega_rate: 0.042_405_89 },
-    // Neptune
-    Elements { name: "Neptune", a: 30.069_922_76, e: 0.008_590_48, i_deg: 1.770_043_47, l_deg: -55.120_029_69, varpi_deg: 44.964_762_27, omega_deg: 131.784_225_74, a_rate: 0.000_262_91, e_rate: 0.000_051_05, i_rate: 0.000_353_72, l_rate: 218.459_453_25, varpi_rate: -0.322_414_64, omega_rate: -0.065_857_43 },
-    // Pluto (dwarf planet; Table 1 row)
-    Elements { name: "Pluto", a: 39.482_116_75, e: 0.248_827_30, i_deg: 17.140_012_06, l_deg: 238.929_038_33, varpi_deg: 224.068_916_29, omega_deg: 110.303_936_84, a_rate: -0.000_315_96, e_rate: 0.000_051_70, i_rate: -0.875_283_74, l_rate: 145.207_805_15, varpi_rate: -0.040_629_42, omega_rate: -0.011_834_82 },
-];
+/// Runtime element storage, injected by the caller (see module docs).
+/// Flat f64 layout per body (12): a, e, i, l, varpi, omega, then rates.
+const ZERO_ELEMENT: Elements = Elements {
+    name: "", a: 0.0, e: 0.0, i_deg: 0.0, l_deg: 0.0, varpi_deg: 0.0, omega_deg: 0.0,
+    a_rate: 0.0, e_rate: 0.0, i_rate: 0.0, l_rate: 0.0, varpi_rate: 0.0, omega_rate: 0.0,
+};
+static mut RUNTIME: [Elements; 9] = [ZERO_ELEMENT; 9];
+static mut RUNTIME_DATA: [f64; 108] = [0.0; 108];
+static mut RUNTIME_COUNT: usize = 0;
+
+/// Inject element sets (Mercury..Pluto order). Native callers (server,
+/// tests) use this; the browser writes `RUNTIME_DATA` via WASM memory
+/// and calls `set_element_count`.
+pub fn set_runtime_elements(list: &[Elements]) {
+    #[allow(static_mut_refs)]
+    unsafe {
+        let n = list.len().min(9);
+        RUNTIME_COUNT = n;
+        for (i, el) in list.iter().take(n).enumerate() {
+            RUNTIME[i] = *el;
+            let flat = [
+                el.a, el.e, el.i_deg, el.l_deg, el.varpi_deg, el.omega_deg,
+                el.a_rate, el.e_rate, el.i_rate, el.l_rate, el.varpi_rate, el.omega_rate,
+            ];
+            RUNTIME_DATA[i * 12..i * 12 + 12].copy_from_slice(&flat);
+        }
+    }
+}
+
+fn element_from_data(i: usize) -> Elements {
+    #[allow(static_mut_refs)]
+    unsafe {
+        let d = &RUNTIME_DATA[i * 12..i * 12 + 12];
+        Elements {
+            name: "", a: d[0], e: d[1], i_deg: d[2], l_deg: d[3], varpi_deg: d[4],
+            omega_deg: d[5], a_rate: d[6], e_rate: d[7], i_rate: d[8], l_rate: d[9],
+            varpi_rate: d[10], omega_rate: d[11],
+        }
+    }
+}
 
 const DEG2RAD: f64 = core::f64::consts::PI / 180.0;
 /// Gaussian gravitational constant, AU^(3/2)/day (GM_sun = k^2 in these units).
@@ -166,13 +191,18 @@ pub fn position_velocity(
     (pos, vel, true_anom)
 }
 
-/// All bodies at `jd`: (name, position AU, velocity AU/day) per entry.
-/// Order matches [`ELEMENTS`] (Mercury … Pluto; index 2 = EM barycentre).
+/// All injected bodies at `jd`: (name, position AU, velocity AU/day).
+/// Order is injection order (Mercury … Pluto; index 2 = EM barycentre
+/// when the full nine are injected). Empty until `set_runtime_elements`.
 pub fn all_bodies(jd: f64) -> [(&'static str, [f64; 3], [f64; 3]); 9] {
     let mut out = [("", [0.0; 3], [0.0; 3]); 9];
-    for (i, el) in ELEMENTS.iter().enumerate() {
-        let (p, v, _nu) = position_velocity(el, jd);
-        out[i] = (el.name, p, v);
+    #[allow(static_mut_refs)]
+    unsafe {
+        for i in 0..RUNTIME_COUNT.min(9) {
+            let el = RUNTIME[i];
+            let (p, v, _nu) = position_velocity(&el, jd);
+            out[i] = (el.name, p, v);
+        }
     }
     out
 }
@@ -189,10 +219,32 @@ pub extern "C" fn kepler_solve_wasm(mean_anomaly_rad: f64, ecc: f64) -> f64 {
     kepler_solve(mean_anomaly_rad, ecc)
 }
 
-/// Number of bodies in the ephemeris table.
+/// Number of injected bodies.
 #[no_mangle]
 pub extern "C" fn body_count() -> i32 {
-    ELEMENTS.len() as i32
+    #[allow(static_mut_refs)]
+    unsafe {
+        RUNTIME_COUNT as i32
+    }
+}
+
+/// Pointer to the flat injected-element buffer (9 × 12 f64). JS writes
+/// element sets here before calling `set_element_count`.
+#[no_mangle]
+pub extern "C" fn elements_ptr() -> *const f64 {
+    #[allow(static_mut_refs)]
+    unsafe {
+        RUNTIME_DATA.as_ptr()
+    }
+}
+
+/// Set how many leading element sets in the buffer are valid (max 9).
+#[no_mangle]
+pub extern "C" fn set_element_count(n: i32) {
+    #[allow(static_mut_refs)]
+    unsafe {
+        RUNTIME_COUNT = (n.max(0) as usize).min(9);
+    }
 }
 
 // Static result buffer read by JS via WASM linear memory.
@@ -206,8 +258,9 @@ static mut BUFFER: [f64; 54] = [0.0; 54];
 pub extern "C" fn compute_ephemeris(jd: f64) -> *const f64 {
     #[allow(static_mut_refs)]
     unsafe {
-        for (i, el) in ELEMENTS.iter().enumerate() {
-            let (p, v, _nu) = position_velocity(el, jd);
+        for i in 0..RUNTIME_COUNT.min(9) {
+            let el = element_from_data(i);
+            let (p, v, _nu) = position_velocity(&el, jd);
             BUFFER[i * 6] = p[0];
             BUFFER[i * 6 + 1] = p[1];
             BUFFER[i * 6 + 2] = p[2];
@@ -222,6 +275,10 @@ pub extern "C" fn compute_ephemeris(jd: f64) -> *const f64 {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    // Test fixtures only (the engine itself ships no element table).
+    const EARTH_EL: Elements = Elements { name: "Earth", a: 1.000_002_61, e: 0.016_711_23, i_deg: -0.000_015_31, l_deg: 100.464_571_66, varpi_deg: 102.937_681_93, omega_deg: 0.0, a_rate: 0.000_005_62, e_rate: -0.000_043_92, i_rate: -0.012_946_68, l_rate: 35_999.372_449_81, varpi_rate: 0.323_273_64, omega_rate: 0.0 };
+    const MERCURY_EL: Elements = Elements { name: "Mercury", a: 0.387_099_27, e: 0.205_635_93, i_deg: 7.004_979_02, l_deg: 252.250_323_50, varpi_deg: 77.457_796_28, omega_deg: 48.330_765_93, a_rate: 0.000_000_37, e_rate: 0.000_019_06, i_rate: -0.005_947_49, l_rate: 149_472.674_111_75, varpi_rate: 0.160_476_89, omega_rate: -0.125_340_81 };
 
     #[test]
     fn kepler_roundtrip() {
@@ -238,7 +295,7 @@ mod tests {
     fn earth_near_1au_at_j2000() {
         // EM barycentre distance from Sun at J2000 is ~0.983 AU
         // (early January, just past perihelion on ~Jan 3).
-        let (p, v, _nu) = position_velocity(&ELEMENTS[2], J2000);
+        let (p, v, _nu) = position_velocity(&EARTH_EL, J2000);
         let r = (p[0] * p[0] + p[1] * p[1] + p[2] * p[2]).sqrt();
         assert!((0.98..0.99).contains(&r), "r={r}");
         // Orbital speed ~29.8 km/s = 0.0172 AU/day.
@@ -250,12 +307,23 @@ mod tests {
     fn mercury_orbit_bounds() {
         // Over a full orbit sampled finely, Mercury's heliocentric
         // distance stays within [a(1-e), a(1+e)].
-        let (a, e) = (ELEMENTS[0].a, ELEMENTS[0].e);
+        let (a, e) = (MERCURY_EL.a, MERCURY_EL.e);
         for i in 0..200 {
             let jd = J2000 + (i as f64) * 0.5;
-            let (p, _, _) = position_velocity(&ELEMENTS[0], jd);
+            let (p, _, _) = position_velocity(&MERCURY_EL, jd);
             let r = (p[0] * p[0] + p[1] * p[1] + p[2] * p[2]).sqrt();
             assert!(r > a * (1.0 - e) - 1e-6 && r < a * (1.0 + e) + 1e-6, "r={r}");
         }
+    }
+
+    #[test]
+    fn runtime_injection_roundtrip() {
+        set_runtime_elements(&[EARTH_EL]);
+        assert_eq!(body_count(), 1);
+        let bodies = all_bodies(J2000);
+        assert_eq!(bodies[0].0, "Earth");
+        let p = bodies[0].1;
+        let r = (p[0] * p[0] + p[1] * p[1] + p[2] * p[2]).sqrt();
+        assert!((0.98..0.99).contains(&r), "r={r}");
     }
 }

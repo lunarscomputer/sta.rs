@@ -32,7 +32,41 @@
   "rings": null,
   "clouds": false,
   "description": "The only moon with a thick atmosphere (1.45 bar, mostly N₂). Methane cycles like Earth's water: clouds, rain, rivers and lakes/seas of liquid methane and ethane at −179 °C.",
-  "composition": "N₂ 95%, CH₄ ~5% atmosphere with organic haze; hydrocarbon lakes; water-ice bedrock crust."
+  "composition": "N₂ 95%, CH₄ ~5% atmosphere with organic haze; hydrocarbon lakes; water-ice bedrock crust.",
+  "appearance": {
+   "kind": "bands",
+   "turbulence": 0.015,
+   "equatorDarken": 0.15,
+   "palette": [
+    [
+     0,
+     [
+      168,
+      104,
+      32
+     ]
+    ],
+    [
+     0.5,
+     [
+      216,
+      146,
+      52
+     ]
+    ],
+    [
+     1,
+     [
+      236,
+      170,
+      80
+     ]
+    ]
+   ],
+   "features": {
+    "polarLakes": 9
+   }
+  }
  },
  "properties": [
   {

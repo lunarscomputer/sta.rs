@@ -29,7 +29,60 @@
   "rings": null,
   "clouds": false,
   "description": "Formed, on the leading hypothesis, from debris of a giant impact ~4.5 Gyr ago. It recedes ~3.8 cm/year by tidal angular-momentum transfer and raises Earth's ocean tides.",
-  "composition": "Silicate crust rich in anorthosite highlands and basaltic maria; trace exosphere (He, Ar, Na)."
+  "composition": "Silicate crust rich in anorthosite highlands and basaltic maria; trace exosphere (He, Ar, Na).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      120,
+      120,
+      124
+     ]
+    ],
+    [
+     0.25,
+     [
+      142,
+      142,
+      146
+     ]
+    ],
+    [
+     0.55,
+     [
+      168,
+      168,
+      170
+     ]
+    ],
+    [
+     1,
+     [
+      192,
+      192,
+      194
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 700,
+     "maxR": 8,
+     "alpha": 0.55
+    },
+    "maria": {
+     "count": 14,
+     "alpha": 0.55
+    }
+   },
+   "realTexture": "./textures/moon_1024.jpg",
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
  "properties": [
   {

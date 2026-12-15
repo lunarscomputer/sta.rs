@@ -127,7 +127,7 @@ let wasm = null;
  * `kepler_solve_wasm(m, e) -> E`; results are read from linear memory
  * as 9 bodies × (x, y, z, vx, vy, vz) f64 values.
  */
-export async function loadRustEphemeris(url = "./ephemeris.wasm") {
+export async function loadRustEphemeris(url = "./ephemeris.wasm", elementsFlat = null) {
   try {
     const resp = await fetch(url);
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -135,6 +135,13 @@ export async function loadRustEphemeris(url = "./ephemeris.wasm") {
     const { instance } = await WebAssembly.instantiate(bytes, {});
     if (typeof instance.exports.compute_ephemeris !== "function") {
       throw new Error("missing compute_ephemeris export");
+    }
+    // The WASM binary carries no element table: inject the catalogue's
+    // elements (wasmOrder sequence, 12 f64 per body) into its memory.
+    if (elementsFlat && elementsFlat.length && typeof instance.exports.elements_ptr === "function") {
+      const ptr = instance.exports.elements_ptr();
+      new Float64Array(instance.exports.memory.buffer, ptr, elementsFlat.length).set(elementsFlat);
+      instance.exports.set_element_count(elementsFlat.length / 12);
     }
     wasm = instance.exports;
     return true;
