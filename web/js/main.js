@@ -1251,10 +1251,13 @@ function animate() {
 
   starGroup.position.copy(camera.position);
 
-  // Dynamic clipping across AU <-> planet radii scales
+  // Dynamic clipping across AU <-> planet radii scales. The far plane
+  // must also cover the world origin: after anchored zoom-outs (or at a
+  // distant star) the target can be far from the origin, and sizing far
+  // from target distance alone clips the Solar System out of existence.
   const targetDist = camera.position.distanceTo(controls.target);
   const near = clamp(targetDist * 1e-4, 1e-13, 0.5);
-  const far = Math.max(9000, targetDist * 30);
+  const far = Math.max(9000, targetDist * 30, camera.position.length() * 3 + 9000);
   if (Math.abs(camera.near - near) / near > 0.25 || Math.abs(camera.far - far) / far > 0.25) {
     camera.near = near; camera.far = far; camera.updateProjectionMatrix();
   }
