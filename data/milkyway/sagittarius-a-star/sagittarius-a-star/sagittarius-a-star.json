@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-sagittarius-a-star",
+   "source": "wikipedia-sagittarius-a-star",
+   "sourceId": "Sagittarius A*",
+   "entityId": "sagittarius-a-star",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 26996 ly, mass 4.297e+06 solar masses; Schwarzschild radius 1.26901e+07 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "sagittarius-a-star",
+  "name": "Sagittarius A*",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "sagittarius-a-star",
+  "aliases": [
+   "Sgr A*"
+  ],
+  "color": "#ffb37a",
+  "texture": "sagittarius-a-star",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Supermassive black hole at the Galactic centre, imaged by the Event Horizon Telescope (2022); it anchors the Milky Way's rotation. Distance 26996 ly from the Sun (infobox value); mass 4.297e+06 solar masses; Schwarzschild radius 1.26901e+07 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "sagittarius-a-star",
+   "quantity": "radius_km",
+   "value": 12690115.2,
+   "unit": "km",
+   "sourceId": "obs-sagittarius-a-star"
+  },
+  {
+   "entityId": "sagittarius-a-star",
+   "quantity": "mass_kg",
+   "value": 8.5445845e+36,
+   "unit": "kg",
+   "sourceId": "obs-sagittarius-a-star"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "sagittarius-a-star",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -93313807.84648344,
+     -1037884043.20804,
+     -1352336014.1030245
+    ]
+   },
+   "fittedFrom": [
+    "obs-sagittarius-a-star"
+   ]
+  }
+ ]
+}

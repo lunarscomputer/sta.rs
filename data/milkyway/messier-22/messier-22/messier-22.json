@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-messier-22",
+   "source": "wikipedia-messier-22",
+   "sourceId": "Messier 22",
+   "entityId": "messier-22",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 10600 ly, radius ~50 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "messier-22",
+  "name": "Messier 22",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "messier-22",
+  "aliases": [
+   "M22",
+   "NGC 6656"
+  ],
+  "color": "#ffd9a0",
+  "texture": "messier-22",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Bright bulge globular; unusually elliptical with a diffuse envelope. Distance 10600 ly from the Sun (infobox value); radius ~50 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "messier-22",
+   "quantity": "radius_km",
+   "value": 473036523629040,
+   "unit": "km",
+   "sourceId": "obs-messier-22"
+  },
+  {
+   "entityId": "messier-22",
+   "quantity": "mass_kg",
+   "value": 5.76665e+35,
+   "unit": "kg",
+   "sourceId": "obs-messier-22"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "messier-22",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     96924938.16822001,
+     -447152683.5937021,
+     -489935117.27805924
+    ]
+   },
+   "fittedFrom": [
+    "obs-messier-22"
+   ]
+  }
+ ]
+}

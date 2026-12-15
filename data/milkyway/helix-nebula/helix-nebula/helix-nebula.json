@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-helix-nebula",
+   "source": "wikipedia-helix-nebula",
+   "sourceId": "Helix Nebula",
+   "entityId": "helix-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 650 ly, radius ~2.87 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "helix-nebula",
+  "name": "Helix Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "helix-nebula",
+  "aliases": [
+   "NGC 7293"
+  ],
+  "color": "#7fd0c0",
+  "texture": "helix-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Nearest large planetary nebula, the expelled envelope of a dying sun-like star. Distance 650 ly from the Sun (infobox value); radius ~2.87 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "helix-nebula",
+   "quantity": "radius_km",
+   "value": 27152296456307,
+   "unit": "km",
+   "sourceId": "obs-helix-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "helix-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     35470752.76950532,
+     -7723229.045508909,
+     -19285700.002307132
+    ]
+   },
+   "fittedFrom": [
+    "obs-helix-nebula"
+   ]
+  }
+ ]
+}

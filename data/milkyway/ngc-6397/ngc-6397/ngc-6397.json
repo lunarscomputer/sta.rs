@@ -1,0 +1,67 @@
+{
+ "observations": [
+  {
+   "id": "obs-ngc-6397",
+   "source": "wikipedia-ngc-6397",
+   "sourceId": "NGC 6397",
+   "entityId": "ngc-6397",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 7800 ly, radius ~36 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "ngc-6397",
+  "name": "NGC 6397",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "ngc-6397",
+  "aliases": [],
+  "color": "#ffd9a0",
+  "texture": "ngc-6397",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "One of the Galaxy's oldest clusters (collapsed core), metal-poor ancient halo object. Distance 7800 ly from the Sun (infobox value); radius ~36 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "ngc-6397",
+   "quantity": "radius_km",
+   "value": 340586297012909,
+   "unit": "km",
+   "sourceId": "obs-ngc-6397"
+  },
+  {
+   "entityId": "ngc-6397",
+   "quantity": "mass_kg",
+   "value": 2.26689e+35,
+   "unit": "kg",
+   "sourceId": "obs-ngc-6397"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ngc-6397",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -24576358.551347885,
+     -109060740.40465483,
+     -480444910.2314273
+    ]
+   },
+   "fittedFrom": [
+    "obs-ngc-6397"
+   ]
+  }
+ ]
+}

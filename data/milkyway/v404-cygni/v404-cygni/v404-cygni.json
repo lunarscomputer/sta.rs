@@ -1,0 +1,67 @@
+{
+ "observations": [
+  {
+   "id": "obs-v404-cygni",
+   "source": "wikipedia-v404-cygni",
+   "sourceId": "V404 Cygni",
+   "entityId": "v404-cygni",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 7795 ly, mass 9 solar masses; Schwarzschild radius 26.6 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "v404-cygni",
+  "name": "V404 Cygni",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "v404-cygni",
+  "aliases": [],
+  "color": "#ff9a3c",
+  "texture": "v404-cygni",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Recurrent X-ray nova/microquasar; distance 2.39 kpc in the infobox. Distance 7795 ly from the Sun (infobox value); mass 9 solar masses; Schwarzschild radius 26.6 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "v404-cygni",
+   "quantity": "radius_km",
+   "value": 26.6,
+   "unit": "km",
+   "sourceId": "obs-v404-cygni"
+  },
+  {
+   "entityId": "v404-cygni",
+   "quantity": "mass_kg",
+   "value": 1.78965e+31,
+   "unit": "kg",
+   "sourceId": "obs-v404-cygni"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "v404-cygni",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     240686337.99136207,
+     -413037625.57641447,
+     120348265.35555342
+    ]
+   },
+   "fittedFrom": [
+    "obs-v404-cygni"
+   ]
+  }
+ ]
+}

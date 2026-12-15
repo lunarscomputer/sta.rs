@@ -234,7 +234,7 @@ function buildBodyNode(body) {
   if (body.type === "Star" && body.id !== STAR_ID) {
     glowSprite = mkSprite(createGlowTexture(blackbodyColor(body.effectiveTempK)), 0.9);
   } else if (body.type === "Black hole") {
-    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.85);
+    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.5);
   } else if (body.type === "Comet") {
     glowSprite = mkSprite(createGlowTexture([190, 220, 255]), 0);
   } else if (body.type === "Nebula" || body.type === "Star cluster") {
@@ -383,14 +383,26 @@ function starLuminosity(body) {
   return 1;
 }
 function createUnbuiltPoints(rootId) {
-  const stars = (SYSTEM_BODIES.get(rootId) || []).filter((b) => b.type === "Star" && renderable(b));
+  // Glimmer points: stars by blackbody colour; landmarks (black holes,
+  // nebulae, clusters, dust) by catalogue colour at true position.
+  const stars = (SYSTEM_BODIES.get(rootId) || []).filter((b) => renderable(b) &&
+    (b.type === "Star" || ["Black hole", "Nebula", "Star cluster", "Dust cloud"].includes(b.type)));
   if (!stars.length) return;
   const pos = new Float32Array(stars.length * 3);
   const col = new Float32Array(stars.length * 3);
+  const hexRgb = (hex) => {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
+    return m ? [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4, 6), 16)] : [255, 255, 255];
+  };
   stars.forEach((b, i) => {
-    const rgb = blackbodyColor(b.effectiveTempK);
-    const bright = clamp(0.45 * Math.pow(Math.max(starLuminosity(b), 1e-4), 0.12), 0.3, 1.6);
-    col.set([rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright], i * 3);
+    if (b.type === "Star") {
+      const rgb = blackbodyColor(b.effectiveTempK);
+      const bright = clamp(0.45 * Math.pow(Math.max(starLuminosity(b), 1e-4), 0.12), 0.3, 1.6);
+      col.set([rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright], i * 3);
+    } else {
+      const rgb = hexRgb(b.color);
+      col.set([rgb[0] / 255, rgb[1] / 255, rgb[2] / 255], i * 3);
+    }
   });
   const geo = new THREE.BufferGeometry();
   geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
@@ -544,8 +556,14 @@ function updateStarGlows() {
     node.glowSprite.position.copy(node.displayPos);
     const dCam = camera.position.distanceTo(node.displayPos);
     if (t === "Nebula" || t === "Star cluster" || t === "Dust cloud") {
-      // Aggregate sprite at true physical size (radiusKm from catalogue).
-      const s = (node.displayRadius || 0) * 2.3;
+      // Aggregate sprite at true physical size (radiusKm from catalogue);
+      // factor >2 compensates the texture's soft faded edge.
+      const s = (node.displayRadius || 0) * 3.6;
+      node.glowSprite.scale.set(s, s, 1);
+    } else if (t === "Black hole") {
+      // Accretion glow: PSF floor from afar, capped angular size when
+      // close so it halos the disc instead of swallowing the screen.
+      const s = Math.min(Math.max((node.displayRadius || 0) * 4.5, dCam * 0.018), dCam * 0.35);
       node.glowSprite.scale.set(s, s, 1);
     } else {
       const s = Math.max((node.displayRadius || 0) * 11, dCam * 0.018);
@@ -1183,10 +1201,10 @@ function populateInfo(body) {
 
   const elm = body.elements ? computeBodyState(body, state.jd)?.elements : null;
   $("infoStats").innerHTML = statRows([
-    ["Radius", body.radiusKm ? `${fmtInt(body.radiusKm)} km` : "unknown"],
+    ["Radius", body.radiusKm ? (body.radiusKm >= 1e9 ? `${fmtSig(body.radiusKm / 9.4607304725808e12, 4)} ly` : `${fmtInt(body.radiusKm)} km`) : "unknown"],
     ["Mass", body.massKg ? `${fmtSci(body.massKg)} kg` : "unknown"],
     body.type === "Star" ? ["Surface", body.effectiveTempK ? `${fmtInt(body.effectiveTempK)} K` : "—"]
-      : ["Nebula", "Star cluster", "Dust cloud"].includes(body.type) ? null
+      : ["Nebula", "Star cluster", "Dust cloud", "Black hole"].includes(body.type) ? null
       : ["Period", orbitalPeriodText(body, elm)],
   ]);
   $("infoLive").innerHTML = "";

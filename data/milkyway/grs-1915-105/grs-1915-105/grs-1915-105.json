@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-grs-1915-105",
+   "source": "wikipedia-grs-1915-105",
+   "sourceId": "GRS 1915+105",
+   "entityId": "grs-1915-105",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 28000 ly, mass 12.4 solar masses; Schwarzschild radius 36.6 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "grs-1915-105",
+  "name": "GRS 1915+105",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "grs-1915-105",
+  "aliases": [
+   "V1487 Aquilae"
+  ],
+  "color": "#ff9a3c",
+  "texture": "grs-1915-105",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Microquasar famous for its decades-long outburst and quasi-periodic oscillations; distance still debated. Distance 28000 ly from the Sun (infobox value); mass 12.4 solar masses; Schwarzschild radius 36.6 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "grs-1915-105",
+   "quantity": "radius_km",
+   "value": 36.6,
+   "unit": "km",
+   "sourceId": "obs-grs-1915-105"
+  },
+  {
+   "entityId": "grs-1915-105",
+   "quantity": "mass_kg",
+   "value": 2.46574e+31,
+   "unit": "kg",
+   "sourceId": "obs-grs-1915-105"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "grs-1915-105",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     560222885.5316814,
+     -1643734715.3191473,
+     -346182939.3706097
+    ]
+   },
+   "fittedFrom": [
+    "obs-grs-1915-105"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-xte-j1118-480",
+   "source": "wikipedia-xte-j1118-480",
+   "sourceId": "XTE J1118+480",
+   "entityId": "xte-j1118-480",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5610 ly, mass 7.24 solar masses; Schwarzschild radius 21.4 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "xte-j1118-480",
+  "name": "XTE J1118+480",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "xte-j1118-480",
+  "aliases": [
+   "KV Ursae Majoris"
+  ],
+  "color": "#ff9a3c",
+  "texture": "xte-j1118-480",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Low-mass X-ray binary halo object; distance ~1.72 kpc from VLBI parallax. Distance 5610 ly from the Sun (infobox value); mass 7.24 solar masses; Schwarzschild radius 21.4 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "xte-j1118-480",
+   "quantity": "radius_km",
+   "value": 21.4,
+   "unit": "km",
+   "sourceId": "obs-xte-j1118-480"
+  },
+  {
+   "entityId": "xte-j1118-480",
+   "quantity": "mass_kg",
+   "value": 1.4396740000000001e+31,
+   "unit": "kg",
+   "sourceId": "obs-xte-j1118-480"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "xte-j1118-480",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -233288131.44925612,
+     -65440648.02392331,
+     259161630.60290253
+    ]
+   },
+   "fittedFrom": [
+    "obs-xte-j1118-480"
+   ]
+  }
+ ]
+}

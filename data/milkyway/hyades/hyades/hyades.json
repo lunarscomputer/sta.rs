@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-hyades",
+   "source": "wikipedia-hyades",
+   "sourceId": "Hyades",
+   "entityId": "hyades",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 153 ly, radius ~10 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "hyades",
+  "name": "Hyades",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "hyades",
+  "aliases": [
+   "Melotte 25",
+   "Caldwell 41"
+  ],
+  "color": "#ffd9a0",
+  "texture": "hyades",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Nearest open cluster; ~625 Myr old, V-shaped head of Taurus. Distance 153 ly from the Sun (infobox value); radius ~10 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "hyades",
+   "quantity": "radius_km",
+   "value": 94607304725808,
+   "unit": "km",
+   "sourceId": "obs-hyades"
+  },
+  {
+   "entityId": "hyades",
+   "quantity": "mass_kg",
+   "value": 7.954e+32,
+   "unit": "kg",
+   "sourceId": "obs-hyades"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "hyades",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     3627926.0506698596,
+     6823171.502847569,
+     5822819.74289816
+    ]
+   },
+   "fittedFrom": [
+    "obs-hyades"
+   ]
+  }
+ ]
+}

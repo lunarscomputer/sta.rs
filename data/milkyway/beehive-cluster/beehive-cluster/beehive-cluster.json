@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-beehive-cluster",
+   "source": "wikipedia-beehive-cluster",
+   "sourceId": "Beehive Cluster",
+   "entityId": "beehive-cluster",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 610 ly, radius ~11.42 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "beehive-cluster",
+  "name": "Beehive Cluster",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "beehive-cluster",
+  "aliases": [
+   "M44",
+   "Praesepe"
+  ],
+  "color": "#cfe0ff",
+  "texture": "beehive-cluster",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Large naked-eye open cluster (Praesepe) in Cancer, ~600 Myr old. Distance 610 ly from the Sun (infobox value); radius ~11.42 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "beehive-cluster",
+   "quantity": "radius_km",
+   "value": 108041541996873,
+   "unit": "km",
+   "sourceId": "obs-beehive-cluster"
+  },
+  {
+   "entityId": "beehive-cluster",
+   "quantity": "mass_kg",
+   "value": 1.093675e+33,
+   "unit": "kg",
+   "sourceId": "obs-beehive-cluster"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "beehive-cluster",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -23352323.644197784,
+     20199281.962464657,
+     23126766.2471437
+    ]
+   },
+   "fittedFrom": [
+    "obs-beehive-cluster"
+   ]
+  }
+ ]
+}

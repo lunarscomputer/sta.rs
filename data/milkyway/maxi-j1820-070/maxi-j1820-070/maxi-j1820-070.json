@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-maxi-j1820-070",
+   "source": "wikipedia-maxi-j1820-070",
+   "sourceId": "MAXI J1820+070",
+   "entityId": "maxi-j1820-070",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 9700 ly, mass 7.5 solar masses; Schwarzschild radius 22.1 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "maxi-j1820-070",
+  "name": "MAXI J1820+070",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "maxi-j1820-070",
+  "aliases": [
+   "ASASSN-18ey"
+  ],
+  "color": "#ff9a3c",
+  "texture": "maxi-j1820-070",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Bright 2018 X-ray transient/microquasar at ~2.96 kpc (mass range 5-10 solar masses in the infobox). Distance 9700 ly from the Sun (infobox value); mass 7.5 solar masses; Schwarzschild radius 22.1 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "maxi-j1820-070",
+   "quantity": "radius_km",
+   "value": 22.1,
+   "unit": "km",
+   "sourceId": "obs-maxi-j1820-070"
+  },
+  {
+   "entityId": "maxi-j1820-070",
+   "quantity": "mass_kg",
+   "value": 1.491375e+31,
+   "unit": "kg",
+   "sourceId": "obs-maxi-j1820-070"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "maxi-j1820-070",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     54012202.53641235,
+     -586716488.7242069,
+     -170743002.70938057
+    ]
+   },
+   "fittedFrom": [
+    "obs-maxi-j1820-070"
+   ]
+  }
+ ]
+}

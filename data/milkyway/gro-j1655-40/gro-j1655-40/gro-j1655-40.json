@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-gro-j1655-40",
+   "source": "wikipedia-gro-j1655-40",
+   "sourceId": "GRO J1655-40",
+   "entityId": "gro-j1655-40",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 10400 ly, mass 7.02 solar masses; Schwarzschild radius 20.7 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "gro-j1655-40",
+  "name": "GRO J1655-40",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "gro-j1655-40",
+  "aliases": [
+   "V1033 Scorpii"
+  ],
+  "color": "#ff9a3c",
+  "texture": "gro-j1655-40",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Microquasar with relativistic jets; black hole mass 7.02 solar masses. Distance 10400 ly from the Sun (infobox value); mass 7.02 solar masses; Schwarzschild radius 20.7 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "gro-j1655-40",
+   "quantity": "radius_km",
+   "value": 20.7,
+   "unit": "km",
+   "sourceId": "obs-gro-j1655-40"
+  },
+  {
+   "entityId": "gro-j1655-40",
+   "quantity": "mass_kg",
+   "value": 1.3959269999999999e+31,
+   "unit": "kg",
+   "sourceId": "obs-gro-j1655-40"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gro-j1655-40",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -143413978.09012496,
+     -276595797.1430319,
+     -579228762.2590373
+    ]
+   },
+   "fittedFrom": [
+    "obs-gro-j1655-40"
+   ]
+  }
+ ]
+}

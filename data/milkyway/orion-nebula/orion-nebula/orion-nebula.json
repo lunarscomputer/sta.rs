@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-orion-nebula",
+   "source": "wikipedia-orion-nebula",
+   "sourceId": "Orion Nebula",
+   "entityId": "orion-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1267 ly, radius ~13 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "orion-nebula",
+  "name": "Orion Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "orion-nebula",
+  "aliases": [
+   "M42",
+   "NGC 1976"
+  ],
+  "color": "#8fb7ff",
+  "texture": "orion-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Nearest large star-forming nebula; the Trapezium cluster ionizes it. Distance 1267 ly from the Sun (infobox value); radius ~13 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "orion-nebula",
+   "quantity": "radius_km",
+   "value": 122989496143550,
+   "unit": "km",
+   "sourceId": "obs-orion-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "orion-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     8587693.357706212,
+     75757033.7920478,
+     24644887.676767733
+    ]
+   },
+   "fittedFrom": [
+    "obs-orion-nebula"
+   ]
+  }
+ ]
+}

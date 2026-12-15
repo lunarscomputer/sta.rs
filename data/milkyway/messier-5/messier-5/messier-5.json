@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-messier-5",
+   "source": "wikipedia-messier-5",
+   "sourceId": "Messier 5",
+   "entityId": "messier-5",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 24500 ly, radius ~80 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "messier-5",
+  "name": "Messier 5",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "messier-5",
+  "aliases": [
+   "M5",
+   "NGC 5904"
+  ],
+  "color": "#ffd9a0",
+  "texture": "messier-5",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Massive halo globular, nearly as bright as M13. Distance 24500 ly from the Sun (infobox value); radius ~80 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "messier-5",
+   "quantity": "radius_km",
+   "value": 756858437806464,
+   "unit": "km",
+   "sourceId": "obs-messier-5"
+  },
+  {
+   "entityId": "messier-5",
+   "quantity": "mass_kg",
+   "value": 1.7041445e+36,
+   "unit": "kg",
+   "sourceId": "obs-messier-5"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "messier-5",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -1002747972.0551544,
+     -1104850181.4760814,
+     -417687368.68153465
+    ]
+   },
+   "fittedFrom": [
+    "obs-messier-5"
+   ]
+  }
+ ]
+}

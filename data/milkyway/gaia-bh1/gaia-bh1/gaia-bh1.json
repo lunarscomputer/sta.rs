@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-gaia-bh1",
+   "source": "wikipedia-gaia-bh1",
+   "sourceId": "Gaia BH1",
+   "entityId": "gaia-bh1",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1560 ly, mass 9.27 solar masses; Schwarzschild radius 27.4 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "gaia-bh1",
+  "name": "Gaia BH1",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "gaia-bh1",
+  "aliases": [
+   "Gaia DR3 4373465352415301632"
+  ],
+  "color": "#ff9a3c",
+  "texture": "gaia-bh1",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Nearest known black hole to the Sun (Gaia astrometry, 2022) with a Sun-like companion in a 185.6-day orbit. Distance 1560 ly from the Sun (infobox value); mass 9.27 solar masses; Schwarzschild radius 27.4 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "gaia-bh1",
+   "quantity": "radius_km",
+   "value": 27.4,
+   "unit": "km",
+   "sourceId": "obs-gaia-bh1"
+  },
+  {
+   "entityId": "gaia-bh1",
+   "quantity": "mass_kg",
+   "value": 1.8433394999999998e+31,
+   "unit": "kg",
+   "sourceId": "obs-gaia-bh1"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gaia-bh1",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -13437543.80610213,
+     -89269023.4749766,
+     -39793165.68036237
+    ]
+   },
+   "fittedFrom": [
+    "obs-gaia-bh1"
+   ]
+  }
+ ]
+}

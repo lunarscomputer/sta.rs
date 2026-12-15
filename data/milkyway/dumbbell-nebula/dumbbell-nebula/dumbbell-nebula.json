@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-dumbbell-nebula",
+   "source": "wikipedia-dumbbell-nebula",
+   "sourceId": "Dumbbell Nebula",
+   "entityId": "dumbbell-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1269 ly, radius ~1.44 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "dumbbell-nebula",
+  "name": "Dumbbell Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "dumbbell-nebula",
+  "aliases": [
+   "M27",
+   "NGC 6853"
+  ],
+  "color": "#8ad0ff",
+  "texture": "dumbbell-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "First planetary nebula catalogued (M27, 1764); distance 389 pc in the infobox. Distance 1269 ly from the Sun (infobox value); radius ~1.44 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "dumbbell-nebula",
+   "quantity": "radius_km",
+   "value": 13623451880516,
+   "unit": "km",
+   "sourceId": "obs-dumbbell-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "dumbbell-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     36902003.07073814,
+     -71205926.36415462,
+     2913843.364954658
+    ]
+   },
+   "fittedFrom": [
+    "obs-dumbbell-nebula"
+   ]
+  }
+ ]
+}

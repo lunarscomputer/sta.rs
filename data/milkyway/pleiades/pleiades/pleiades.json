@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-pleiades",
+   "source": "wikipedia-pleiades",
+   "sourceId": "Pleiades",
+   "entityId": "pleiades",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 444 ly, radius ~20.34 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "pleiades",
+  "name": "Pleiades",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "pleiades",
+  "aliases": [
+   "M45",
+   "Seven Sisters"
+  ],
+  "color": "#bcd4ff",
+  "texture": "pleiades",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Young open cluster (~100 Myr) with blue reflection nebulosity, 444 ly away. Distance 444 ly from the Sun (infobox value); radius ~20.34 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "pleiades",
+   "quantity": "radius_km",
+   "value": 192431257812293,
+   "unit": "km",
+   "sourceId": "obs-pleiades"
+  },
+  {
+   "entityId": "pleiades",
+   "quantity": "mass_kg",
+   "value": 1.5908e+33,
+   "unit": "kg",
+   "sourceId": "obs-pleiades"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pleiades",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     14079258.860090462,
+     15059227.83109231,
+     19063748.70653966
+    ]
+   },
+   "fittedFrom": [
+    "obs-pleiades"
+   ]
+  }
+ ]
+}

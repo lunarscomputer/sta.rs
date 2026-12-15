@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-ring-nebula",
+   "source": "wikipedia-ring-nebula",
+   "sourceId": "Ring Nebula",
+   "entityId": "ring-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2570 ly, radius ~0.5 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "ring-nebula",
+  "name": "Ring Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "ring-nebula",
+  "aliases": [
+   "M57",
+   "NGC 6720"
+  ],
+  "color": "#8fd8e8",
+  "texture": "ring-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Classic planetary nebula in Lyra, ~2,570 ly away. Distance 2570 ly from the Sun (infobox value); radius ~0.5 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "ring-nebula",
+   "quantity": "radius_km",
+   "value": 4730365236290,
+   "unit": "km",
+   "sourceId": "obs-ring-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ring-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     31570130.88156301,
+     -156856663.1238775,
+     28551262.295557417
+    ]
+   },
+   "fittedFrom": [
+    "obs-ring-nebula"
+   ]
+  }
+ ]
+}

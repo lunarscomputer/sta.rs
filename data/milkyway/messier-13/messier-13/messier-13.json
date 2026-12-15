@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-messier-13",
+   "source": "wikipedia-messier-13",
+   "sourceId": "Messier 13",
+   "entityId": "messier-13",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 24100 ly, radius ~84 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "messier-13",
+  "name": "Messier 13",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "messier-13",
+  "aliases": [
+   "M13",
+   "NGC 6205"
+  ],
+  "color": "#ffd9a0",
+  "texture": "messier-13",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Great Hercules Cluster, the finest northern globular cluster. Distance 24100 ly from the Sun (infobox value); radius ~84 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "messier-13",
+   "quantity": "radius_km",
+   "value": 794701359696787,
+   "unit": "km",
+   "sourceId": "obs-messier-13"
+  },
+  {
+   "entityId": "messier-13",
+   "quantity": "mass_kg",
+   "value": 1.1931e+36,
+   "unit": "kg",
+   "sourceId": "obs-messier-13"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "messier-13",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -410756814.4930186,
+     -1419902440.867249,
+     371573762.5573283
+    ]
+   },
+   "fittedFrom": [
+    "obs-messier-13"
+   ]
+  }
+ ]
+}

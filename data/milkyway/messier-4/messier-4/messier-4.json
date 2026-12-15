@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-messier-4",
+   "source": "wikipedia-messier-4",
+   "sourceId": "Messier 4",
+   "entityId": "messier-4",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 6033 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "messier-4",
+  "name": "Messier 4",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "messier-4",
+  "aliases": [
+   "M4",
+   "NGC 6121"
+  ],
+  "color": "#ffd9a0",
+  "texture": "messier-4",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Nearest globular cluster to Earth in the Scorpius direction. Distance 6033 ly from the Sun (infobox value); radius ~35 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "messier-4",
+   "quantity": "radius_km",
+   "value": 331125566540328,
+   "unit": "km",
+   "sourceId": "obs-messier-4"
+  },
+  {
+   "entityId": "messier-4",
+   "quantity": "mass_kg",
+   "value": 1.67034e+35,
+   "unit": "kg",
+   "sourceId": "obs-messier-4"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "messier-4",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -139409780.5067747,
+     -218115555.99167475,
+     -280282476.1235302
+    ]
+   },
+   "fittedFrom": [
+    "obs-messier-4"
+   ]
+  }
+ ]
+}

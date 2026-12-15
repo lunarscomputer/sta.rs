@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-omega-centauri",
+   "source": "wikipedia-omega-centauri",
+   "sourceId": "Omega Centauri",
+   "entityId": "omega-centauri",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 15800 ly, radius ~86 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "omega-centauri",
+  "name": "Omega Centauri",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "omega-centauri",
+  "aliases": [
+   "NGC 5139"
+  ],
+  "color": "#ffd9a0",
+  "texture": "omega-centauri",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Largest globular cluster in the Milky Way (~10 million stars); may be the stripped core of a dwarf galaxy. Distance 15800 ly from the Sun (infobox value); radius ~86 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "omega-centauri",
+   "quantity": "radius_km",
+   "value": 813622820641949,
+   "unit": "km",
+   "sourceId": "obs-omega-centauri"
+  },
+  {
+   "entityId": "omega-centauri",
+   "quantity": "mass_kg",
+   "value": 8.053425e+36,
+   "unit": "kg",
+   "sourceId": "obs-omega-centauri"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "omega-centauri",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -627474626.2787044,
+     63881117.43686384,
+     -774992553.3363949
+    ]
+   },
+   "fittedFrom": [
+    "obs-omega-centauri"
+   ]
+  }
+ ]
+}

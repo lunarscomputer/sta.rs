@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-ophiuchus-cloud-complex",
+   "source": "wikipedia-ophiuchus-cloud-complex",
+   "sourceId": "Ophiuchus Cloud Complex",
+   "entityId": "ophiuchus-cloud-complex",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 460 ly, radius ~22 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "ophiuchus-cloud-complex",
+  "name": "Ophiuchus Cloud Complex",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "ophiuchus-cloud-complex",
+  "aliases": [
+   "Rho Ophiuchi cloud complex"
+  ],
+  "color": "#5a4632",
+  "texture": "ophiuchus-cloud-complex",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Nearest star-forming cloud complex (ρ Ophiuchi), ~460 ly away. Distance 460 ly from the Sun (infobox value); radius ~22 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "ophiuchus-cloud-complex",
+   "quantity": "radius_km",
+   "value": 208136070396778,
+   "unit": "km",
+   "sourceId": "obs-ophiuchus-cloud-complex"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ophiuchus-cloud-complex",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -10329213.230952602,
+     -17546858.549903676,
+     -20777278.639221117
+    ]
+   },
+   "fittedFrom": [
+    "obs-ophiuchus-cloud-complex"
+   ]
+  }
+ ]
+}

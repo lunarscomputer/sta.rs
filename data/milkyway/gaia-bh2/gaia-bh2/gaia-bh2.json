@@ -1,0 +1,67 @@
+{
+ "observations": [
+  {
+   "id": "obs-gaia-bh2",
+   "source": "wikipedia-gaia-bh2",
+   "sourceId": "Gaia BH2",
+   "entityId": "gaia-bh2",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 3800 ly, mass 8.94 solar masses; Schwarzschild radius 26.4 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "gaia-bh2",
+  "name": "Gaia BH2",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "gaia-bh2",
+  "aliases": [],
+  "color": "#ff9a3c",
+  "texture": "gaia-bh2",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Dormant black hole with a red-giant companion (Gaia DR3, 2023). Distance 3800 ly from the Sun (infobox value); mass 8.94 solar masses; Schwarzschild radius 26.4 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "gaia-bh2",
+   "quantity": "radius_km",
+   "value": 26.4,
+   "unit": "km",
+   "sourceId": "obs-gaia-bh2"
+  },
+  {
+   "entityId": "gaia-bh2",
+   "quantity": "mass_kg",
+   "value": 1.7777189999999999e+31,
+   "unit": "kg",
+   "sourceId": "obs-gaia-bh2"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gaia-bh2",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -108954782.8873839,
+     29950317.24094172,
+     -212093513.10109863
+    ]
+   },
+   "fittedFrom": [
+    "obs-gaia-bh2"
+   ]
+  }
+ ]
+}

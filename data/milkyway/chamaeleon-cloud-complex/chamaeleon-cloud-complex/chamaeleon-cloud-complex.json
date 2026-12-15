@@ -1,0 +1,60 @@
+{
+ "observations": [
+  {
+   "id": "obs-chamaeleon-cloud-complex",
+   "source": "wikipedia-chamaeleon-cloud-complex",
+   "sourceId": "Chamaeleon Cloud Complex",
+   "entityId": "chamaeleon-cloud-complex",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 620 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "chamaeleon-cloud-complex",
+  "name": "Chamaeleon Cloud Complex",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "chamaeleon-cloud-complex",
+  "aliases": [],
+  "color": "#5a4632",
+  "texture": "chamaeleon-cloud-complex",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Southern molecular cloud complex associated with Scorpius–Centaurus, ~590–650 ly. Distance 620 ly from the Sun (infobox value); radius ~35 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "chamaeleon-cloud-complex",
+   "quantity": "radius_km",
+   "value": 331125566540328,
+   "unit": "km",
+   "sourceId": "obs-chamaeleon-cloud-complex"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "chamaeleon-cloud-complex",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -8150166.764103218,
+     15418963.09457911,
+     -35117128.6319998
+    ]
+   },
+   "fittedFrom": [
+    "obs-chamaeleon-cloud-complex"
+   ]
+  }
+ ]
+}

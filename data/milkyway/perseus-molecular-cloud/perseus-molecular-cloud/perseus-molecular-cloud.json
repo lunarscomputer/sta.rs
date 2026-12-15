@@ -1,0 +1,60 @@
+{
+ "observations": [
+  {
+   "id": "obs-perseus-molecular-cloud",
+   "source": "wikipedia-perseus-molecular-cloud",
+   "sourceId": "Perseus Molecular Cloud",
+   "entityId": "perseus-molecular-cloud",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1000 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "perseus-molecular-cloud",
+  "name": "Perseus Molecular Cloud",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "perseus-molecular-cloud",
+  "aliases": [],
+  "color": "#5a4632",
+  "texture": "perseus-molecular-cloud",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Dark cloud hosting IC 348 and NGC 1333 star-forming regions, ~300 pc away. Distance 1000 ly from the Sun (infobox value); radius ~35 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "perseus-molecular-cloud",
+   "quantity": "radius_km",
+   "value": 331125566540328,
+   "unit": "km",
+   "sourceId": "obs-perseus-molecular-cloud"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "perseus-molecular-cloud",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     31980760.682439823,
+     26979467.797126867,
+     47421230.417761356
+    ]
+   },
+   "fittedFrom": [
+    "obs-perseus-molecular-cloud"
+   ]
+  }
+ ]
+}

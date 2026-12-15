@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-lagoon-nebula",
+   "source": "wikipedia-lagoon-nebula",
+   "sourceId": "Lagoon Nebula",
+   "entityId": "lagoon-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 4100 ly, radius ~27 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "lagoon-nebula",
+  "name": "Lagoon Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "lagoon-nebula",
+  "aliases": [
+   "M8",
+   "NGC 6523"
+  ],
+  "color": "#ff8a7a",
+  "texture": "lagoon-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Giant H II region in Sagittarius with the Hourglass Nebula at its core. Distance 4100 ly from the Sun (infobox value); radius ~27 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "lagoon-nebula",
+   "quantity": "radius_km",
+   "value": 255439722759682,
+   "unit": "km",
+   "sourceId": "obs-lagoon-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lagoon-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     3726527.4483454893,
+     -174055383.3315288,
+     -192149210.82812524
+    ]
+   },
+   "fittedFrom": [
+    "obs-lagoon-nebula"
+   ]
+  }
+ ]
+}

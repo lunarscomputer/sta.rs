@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-a0620-00",
+   "source": "wikipedia-a0620-00",
+   "sourceId": "A0620-00",
+   "entityId": "a0620-00",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 4700 ly, mass 5.86 solar masses; Schwarzschild radius 17.3 km. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "a0620-00",
+  "name": "A0620-00",
+  "kind": "black_hole",
+  "parentId": null,
+  "systemId": "a0620-00",
+  "aliases": [
+   "V616 Monocerotis"
+  ],
+  "color": "#ff9a3c",
+  "texture": "a0620-00",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "blackhole"
+  },
+  "description": "Quiet black-hole X-ray binary with a K-type companion; among the first dynamically confirmed stellar black holes. Distance 4700 ly from the Sun (infobox value); mass 5.86 solar masses; Schwarzschild radius 17.3 km.",
+  "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility)."
+ },
+ "properties": [
+  {
+   "entityId": "a0620-00",
+   "quantity": "radius_km",
+   "value": 17.3,
+   "unit": "km",
+   "sourceId": "obs-a0620-00"
+  },
+  {
+   "entityId": "a0620-00",
+   "quantity": "mass_kg",
+   "value": 1.165261e+31,
+   "unit": "kg",
+   "sourceId": "obs-a0620-00"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "a0620-00",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -29446200.164354656,
+     272072744.5932408,
+     116003604.54430005
+    ]
+   },
+   "fittedFrom": [
+    "obs-a0620-00"
+   ]
+  }
+ ]
+}

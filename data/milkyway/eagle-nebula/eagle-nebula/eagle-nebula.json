@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-eagle-nebula",
+   "source": "wikipedia-eagle-nebula",
+   "sourceId": "Eagle Nebula",
+   "entityId": "eagle-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5700 ly, radius ~32 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "eagle-nebula",
+  "name": "Eagle Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "eagle-nebula",
+  "aliases": [
+   "M16",
+   "NGC 6611"
+  ],
+  "color": "#e8a0b8",
+  "texture": "eagle-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Star-forming nebula famous for the Pillars of Creation (Hubble, 1995). Distance 5700 ly from the Sun (infobox value); radius ~32 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "eagle-nebula",
+   "quantity": "radius_km",
+   "value": 302743375122586,
+   "unit": "km",
+   "sourceId": "obs-eagle-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "eagle-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     28612135.64673787,
+     -285954122.50479573,
+     -217607882.84946316
+    ]
+   },
+   "fittedFrom": [
+    "obs-eagle-nebula"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-double-cluster",
+   "source": "wikipedia-double-cluster",
+   "sourceId": "Double Cluster",
+   "entityId": "double-cluster",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 7550 ly, radius ~30 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "double-cluster",
+  "name": "Double Cluster",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "double-cluster",
+  "aliases": [
+   "NGC 869/884"
+  ],
+  "color": "#ffe8c0",
+  "texture": "double-cluster",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Pair of young open clusters (h/χ Persei) in the Perseus Arm, ~7,550 ly away. Distance 7550 ly from the Sun (infobox value); radius ~30 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "double-cluster",
+   "quantity": "radius_km",
+   "value": 283821914177424,
+   "unit": "km",
+   "sourceId": "obs-double-cluster"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "double-cluster",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     212255648.57549936,
+     -23167213.877290726,
+     427069721.2258054
+    ]
+   },
+   "fittedFrom": [
+    "obs-double-cluster"
+   ]
+  }
+ ]
+}

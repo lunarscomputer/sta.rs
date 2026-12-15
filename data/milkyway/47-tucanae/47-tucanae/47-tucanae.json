@@ -1,0 +1,69 @@
+{
+ "observations": [
+  {
+   "id": "obs-47-tucanae",
+   "source": "wikipedia-47-tucanae",
+   "sourceId": "47 Tucanae",
+   "entityId": "47-tucanae",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 14500 ly, radius ~60 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "47-tucanae",
+  "name": "47 Tucanae",
+  "kind": "star_cluster",
+  "parentId": null,
+  "systemId": "47-tucanae",
+  "aliases": [
+   "NGC 104"
+  ],
+  "color": "#ffd9a0",
+  "texture": "47-tucanae",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Second-brightest globular cluster; dense second core of stars. Distance 14500 ly from the Sun (infobox value); radius ~60 ly.",
+  "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here)."
+ },
+ "properties": [
+  {
+   "entityId": "47-tucanae",
+   "quantity": "radius_km",
+   "value": 567643828354848,
+   "unit": "km",
+   "sourceId": "obs-47-tucanae"
+  },
+  {
+   "entityId": "47-tucanae",
+   "quantity": "mass_kg",
+   "value": 1.39195e+36,
+   "unit": "kg",
+   "sourceId": "obs-47-tucanae"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "47-tucanae",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     280569831.4036021,
+     374227562.1031158,
+     -788742837.9323709
+    ]
+   },
+   "fittedFrom": [
+    "obs-47-tucanae"
+   ]
+  }
+ ]
+}

@@ -483,6 +483,40 @@
     },
     {
       "aliases": [
+        "NGC 104"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Second-brightest globular cluster; dense second core of stars. Distance 14500 ly from the Sun (infobox value); radius ~60 ly.",
+      "gravity": null,
+      "id": "47-tucanae",
+      "massKg": 1.39195e+36,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "47 Tucanae",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        280569831.4036021,
+        374227562.1031158,
+        -788742837.9323709
+      ],
+      "radiusKm": 567643828354848,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "47-tucanae",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
         "61 Cygni barycentre"
       ],
       "atmosphere": null,
@@ -719,6 +753,40 @@
       "rotationNote": "",
       "texture": "82-g-eridani",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "V616 Monocerotis"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Quiet black-hole X-ray binary with a K-type companion; among the first dynamically confirmed stellar black holes. Distance 4700 ly from the Sun (infobox value); mass 5.86 solar masses; Schwarzschild radius 17.3 km.",
+      "gravity": null,
+      "id": "a0620-00",
+      "massKg": 1.1652610000000002e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "A0620-00",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -29446200.164354656,
+        272072744.5932408,
+        116003604.54430003
+      ],
+      "radiusKm": 17.3,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "a0620-00",
+      "type": "Black hole"
     },
     {
       "aliases": [
@@ -1654,6 +1722,177 @@
     },
     {
       "aliases": [
+        "M44",
+        "Praesepe"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#cfe0ff",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Large naked-eye open cluster (Praesepe) in Cancer, ~600 Myr old. Distance 610 ly from the Sun (infobox value); radius ~11.42 ly.",
+      "gravity": null,
+      "id": "beehive-cluster",
+      "massKg": 1.093675e+33,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Beehive Cluster",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -23352323.644197784,
+        20199281.962464657,
+        23126766.2471437
+      ],
+      "radiusKm": 108041541996873,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "beehive-cluster",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "NGC 3372",
+        "Eta Carinae region"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a8a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "One of the largest diffuse nebulae; home to η Carinae, a luminous unstable giant. Distance 8500 ly from the Sun (infobox value); radius ~230 ly.",
+      "gravity": null,
+      "id": "carina-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Carina Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -255580934.19162995,
+        264367727.57044107,
+        -392106088.9232569
+      ],
+      "radiusKm": 2175968008693584,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "carina-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#5a4632",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Southern molecular cloud complex associated with Scorpius–Centaurus, ~590–650 ly. Distance 620 ly from the Sun (infobox value); radius ~35 ly.",
+      "gravity": null,
+      "id": "chamaeleon-cloud-complex",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Chamaeleon Cloud Complex",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -8150166.764103218,
+        15418963.09457911,
+        -35117128.6319998
+      ],
+      "radiusKm": 331125566540328,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "chamaeleon-cloud-complex",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
+        "M1",
+        "NGC 1952"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#a8d8ff",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Supernova remnant of SN 1054, powered by a pulsar; ejecta mass ~4.6 solar masses. Distance 6500 ly from the Sun (infobox value); radius ~5.5 ly.",
+      "gravity": null,
+      "id": "crab-nebula",
+      "massKg": 9.1471e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Crab Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        42264607.05528363,
+        286184807.2686353,
+        292041158.79350233
+      ],
+      "radiusKm": 52034017599194,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "crab-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
+        "Cyg X-1"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "First widely accepted stellar black hole: a ~15 solar-mass object accreting from a supergiant companion, ~7,300 ly away. Distance 7300 ly from the Sun (infobox value); mass 15.6 solar masses; Schwarzschild radius 46.1 km.",
+      "gravity": null,
+      "id": "cygnus-x-1",
+      "massKg": 3.1020600000000004e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Cygnus X-1",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        186276982.42732137,
+        -406825953.9543495,
+        113680947.608077
+      ],
+      "radiusKm": 46.1,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "cygnus-x-1",
+      "type": "Black hole"
+    },
+    {
+      "aliases": [
         "Delta Pavonis barycentre"
       ],
       "atmosphere": null,
@@ -1890,6 +2129,75 @@
     },
     {
       "aliases": [
+        "NGC 869/884"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffe8c0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Pair of young open clusters (h/χ Persei) in the Perseus Arm, ~7,550 ly away. Distance 7550 ly from the Sun (infobox value); radius ~30 ly.",
+      "gravity": null,
+      "id": "double-cluster",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Double Cluster",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        212255648.57549936,
+        -23167213.87729073,
+        427069721.2258054
+      ],
+      "radiusKm": 283821914177424,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "double-cluster",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "M27",
+        "NGC 6853"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8ad0ff",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "First planetary nebula catalogued (M27, 1764); distance 389 pc in the infobox. Distance 1269 ly from the Sun (infobox value); radius ~1.44 ly.",
+      "gravity": null,
+      "id": "dumbbell-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Dumbbell Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        36902003.07073814,
+        -71205926.36415462,
+        2913843.364954658
+      ],
+      "radiusKm": 13623451880516,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "dumbbell-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
         "DX Cancri (G 51-15) barycentre"
       ],
       "atmosphere": null,
@@ -1948,6 +2256,41 @@
       "rotationNote": "",
       "texture": "dx-cancri",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "M16",
+        "NGC 6611"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#e8a0b8",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Star-forming nebula famous for the Pillars of Creation (Hubble, 1995). Distance 5700 ly from the Sun (infobox value); radius ~32 ly.",
+      "gravity": null,
+      "id": "eagle-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Eagle Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        28612135.64673787,
+        -285954122.50479573,
+        -217607882.84946316
+      ],
+      "radiusKm": 302743375122586,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "eagle-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [
@@ -2548,6 +2891,104 @@
       "rotationNote": "",
       "texture": "ez-aquarii-c",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "Gaia DR3 4373465352415301632"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Nearest known black hole to the Sun (Gaia astrometry, 2022) with a Sun-like companion in a 185.6-day orbit. Distance 1560 ly from the Sun (infobox value); mass 9.27 solar masses; Schwarzschild radius 27.4 km.",
+      "gravity": null,
+      "id": "gaia-bh1",
+      "massKg": 1.8433395e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Gaia BH1",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -13437543.80610213,
+        -89269023.4749766,
+        -39793165.68036237
+      ],
+      "radiusKm": 27.4,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gaia-bh1",
+      "type": "Black hole"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Dormant black hole with a red-giant companion (Gaia DR3, 2023). Distance 3800 ly from the Sun (infobox value); mass 8.94 solar masses; Schwarzschild radius 26.4 km.",
+      "gravity": null,
+      "id": "gaia-bh2",
+      "massKg": 1.777719e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Gaia BH2",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -108954782.8873839,
+        29950317.24094172,
+        -212093513.10109863
+      ],
+      "radiusKm": 26.4,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gaia-bh2",
+      "type": "Black hole"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Most massive stellar black hole yet found in the Milky Way (33 solar masses, Gaia DR3 2024), from the metal-poor early Galaxy. Distance 1936 ly from the Sun (infobox value); mass 33.08 solar masses; Schwarzschild radius 97.7 km.",
+      "gravity": null,
+      "id": "gaia-bh3",
+      "massKg": 6.5779580000000005e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Gaia BH3",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        49673818.207770504,
+        -111055543.21644716,
+        -13763722.20604976
+      ],
+      "radiusKm": 97.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gaia-bh3",
+      "type": "Black hole"
     },
     {
       "aliases": [
@@ -5773,6 +6214,40 @@
     },
     {
       "aliases": [
+        "V1033 Scorpii"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Microquasar with relativistic jets; black hole mass 7.02 solar masses. Distance 10400 ly from the Sun (infobox value); mass 7.02 solar masses; Schwarzschild radius 20.7 km.",
+      "gravity": null,
+      "id": "gro-j1655-40",
+      "massKg": 1.395927e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "GRO J1655-40",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -143413978.09012496,
+        -276595797.1430319,
+        -579228762.2590373
+      ],
+      "radiusKm": 20.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gro-j1655-40",
+      "type": "Black hole"
+    },
+    {
+      "aliases": [
         "Groombridge 1618 (Gliese 380) barycentre"
       ],
       "atmosphere": null,
@@ -5925,6 +6400,74 @@
     },
     {
       "aliases": [
+        "V1487 Aquilae"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Microquasar famous for its decades-long outburst and quasi-periodic oscillations; distance still debated. Distance 28000 ly from the Sun (infobox value); mass 12.4 solar masses; Schwarzschild radius 36.6 km.",
+      "gravity": null,
+      "id": "grs-1915-105",
+      "massKg": 2.46574e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "GRS 1915+105",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        560222885.5316814,
+        -1643734715.319147,
+        -346182939.3706097
+      ],
+      "radiusKm": 36.6,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "grs-1915-105",
+      "type": "Black hole"
+    },
+    {
+      "aliases": [
+        "NGC 7293"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#7fd0c0",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Nearest large planetary nebula, the expelled envelope of a dying sun-like star. Distance 650 ly from the Sun (infobox value); radius ~2.87 ly.",
+      "gravity": null,
+      "id": "helix-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Helix Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        35470752.76950532,
+        -7723229.045508909,
+        -19285700.002307132
+      ],
+      "radiusKm": 27152296456307,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "helix-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
         "HR 7703 (279 G. Sagittarii, HD 191408, Gliese 783, IRAS 20079-3614) barycentre"
       ],
       "atmosphere": null,
@@ -6009,6 +6552,41 @@
       "rotationNote": "",
       "texture": "hr-7703-b",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "Melotte 25",
+        "Caldwell 41"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Nearest open cluster; ~625 Myr old, V-shaped head of Taurus. Distance 153 ly from the Sun (infobox value); radius ~10 ly.",
+      "gravity": null,
+      "id": "hyades",
+      "massKg": 7.954e+32,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Hyades",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        3627926.050669859,
+        6823171.502847569,
+        5822819.74289816
+      ],
+      "radiusKm": 94607304725808,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "hyades",
+      "type": "Star cluster"
     },
     {
       "aliases": [
@@ -6220,6 +6798,41 @@
       "rotationNote": "",
       "texture": "lacaille-8760",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "M8",
+        "NGC 6523"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff8a7a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Giant H II region in Sagittarius with the Hourglass Nebula at its core. Distance 4100 ly from the Sun (infobox value); radius ~27 ly.",
+      "gravity": null,
+      "id": "lagoon-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Lagoon Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        3726527.44834549,
+        -174055383.3315288,
+        -192149210.82812524
+      ],
+      "radiusKm": 255439722759682,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "lagoon-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [
@@ -6894,6 +7507,246 @@
     },
     {
       "aliases": [
+        "ASASSN-18ey"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Bright 2018 X-ray transient/microquasar at ~2.96 kpc (mass range 5-10 solar masses in the infobox). Distance 9700 ly from the Sun (infobox value); mass 7.5 solar masses; Schwarzschild radius 22.1 km.",
+      "gravity": null,
+      "id": "maxi-j1820-070",
+      "massKg": 1.4913750000000001e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "MAXI J1820+070",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        54012202.53641235,
+        -586716488.7242069,
+        -170743002.70938057
+      ],
+      "radiusKm": 22.1,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "maxi-j1820-070",
+      "type": "Black hole"
+    },
+    {
+      "aliases": [
+        "M13",
+        "NGC 6205"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Great Hercules Cluster, the finest northern globular cluster. Distance 24100 ly from the Sun (infobox value); radius ~84 ly.",
+      "gravity": null,
+      "id": "messier-13",
+      "massKg": 1.1931e+36,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Messier 13",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -410756814.4930186,
+        -1419902440.867249,
+        371573762.5573283
+      ],
+      "radiusKm": 794701359696787,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "messier-13",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "M22",
+        "NGC 6656"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Bright bulge globular; unusually elliptical with a diffuse envelope. Distance 10600 ly from the Sun (infobox value); radius ~50 ly.",
+      "gravity": null,
+      "id": "messier-22",
+      "massKg": 5.76665e+35,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Messier 22",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        96924938.16822,
+        -447152683.5937021,
+        -489935117.2780592
+      ],
+      "radiusKm": 473036523629040,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "messier-22",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "M4",
+        "NGC 6121"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Nearest globular cluster to Earth in the Scorpius direction. Distance 6033 ly from the Sun (infobox value); radius ~35 ly.",
+      "gravity": null,
+      "id": "messier-4",
+      "massKg": 1.67034e+35,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Messier 4",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -139409780.5067747,
+        -218115555.99167475,
+        -280282476.1235302
+      ],
+      "radiusKm": 331125566540328,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "messier-4",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "M5",
+        "NGC 5904"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Massive halo globular, nearly as bright as M13. Distance 24500 ly from the Sun (infobox value); radius ~80 ly.",
+      "gravity": null,
+      "id": "messier-5",
+      "massKg": 1.7041445e+36,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Messier 5",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -1002747972.0551544,
+        -1104850181.4760814,
+        -417687368.68153465
+      ],
+      "radiusKm": 756858437806464,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "messier-5",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "One of the Galaxy's oldest clusters (collapsed core), metal-poor ancient halo object. Distance 7800 ly from the Sun (infobox value); radius ~36 ly.",
+      "gravity": null,
+      "id": "ngc-6397",
+      "massKg": 2.26689e+35,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "NGC 6397",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -24576358.551347885,
+        -109060740.40465485,
+        -480444910.2314273
+      ],
+      "radiusKm": 340586297012909,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ngc-6397",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "NGC 5139"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffd9a0",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Largest globular cluster in the Milky Way (~10 million stars); may be the stripped core of a dwarf galaxy. Distance 15800 ly from the Sun (infobox value); radius ~86 ly.",
+      "gravity": null,
+      "id": "omega-centauri",
+      "massKg": 8.053425e+36,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Omega Centauri",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -627474626.2787044,
+        63881117.43686384,
+        -774992553.3363949
+      ],
+      "radiusKm": 813622820641949,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "omega-centauri",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
         "Omicron2 Eridani (40 Eridani, Gliese 166) barycentre"
       ],
       "atmosphere": null,
@@ -7011,6 +7864,142 @@
     },
     {
       "aliases": [
+        "Rho Ophiuchi cloud complex"
+      ],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#5a4632",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Nearest star-forming cloud complex (ρ Ophiuchi), ~460 ly away. Distance 460 ly from the Sun (infobox value); radius ~22 ly.",
+      "gravity": null,
+      "id": "ophiuchus-cloud-complex",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Ophiuchus Cloud Complex",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -10329213.230952602,
+        -17546858.549903676,
+        -20777278.639221117
+      ],
+      "radiusKm": 208136070396778,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ophiuchus-cloud-complex",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
+        "M42",
+        "NGC 1976"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8fb7ff",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Nearest large star-forming nebula; the Trapezium cluster ionizes it. Distance 1267 ly from the Sun (infobox value); radius ~13 ly.",
+      "gravity": null,
+      "id": "orion-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Orion Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        8587693.357706212,
+        75757033.7920478,
+        24644887.676767733
+      ],
+      "radiusKm": 122989496143550,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "orion-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#5a4632",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Dark cloud hosting IC 348 and NGC 1333 star-forming regions, ~300 pc away. Distance 1000 ly from the Sun (infobox value); radius ~35 ly.",
+      "gravity": null,
+      "id": "perseus-molecular-cloud",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Perseus Molecular Cloud",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        31980760.682439823,
+        26979467.797126867,
+        47421230.41776136
+      ],
+      "radiusKm": 331125566540328,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "perseus-molecular-cloud",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
+        "M45",
+        "Seven Sisters"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#bcd4ff",
+      "composition": "Bound stellar population (aggregate sprite; individual stars are not catalogued here).",
+      "density": null,
+      "description": "Young open cluster (~100 Myr) with blue reflection nebulosity, 444 ly away. Distance 444 ly from the Sun (infobox value); radius ~20.34 ly.",
+      "gravity": null,
+      "id": "pleiades",
+      "massKg": 1.5908e+33,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Pleiades",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        14079258.860090462,
+        15059227.83109231,
+        19063748.70653966
+      ],
+      "radiusKm": 192431257812293,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "pleiades",
+      "type": "Star cluster"
+    },
+    {
+      "aliases": [
         "Procyon (Alpha Canis Minoris) barycentre"
       ],
       "atmosphere": null,
@@ -7095,6 +8084,41 @@
       "rotationNote": "",
       "texture": "procyon-b",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "M57",
+        "NGC 6720"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8fd8e8",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Classic planetary nebula in Lyra, ~2,570 ly away. Distance 2570 ly from the Sun (infobox value); radius ~0.5 ly.",
+      "gravity": null,
+      "id": "ring-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Ring Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        31570130.88156301,
+        -156856663.1238775,
+        28551262.295557417
+      ],
+      "radiusKm": 4730365236290,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ring-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [
@@ -7504,6 +8528,40 @@
       "rotationNote": "",
       "texture": "ross-614-b",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "Sgr A*"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb37a",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Supermassive black hole at the Galactic centre, imaged by the Event Horizon Telescope (2022); it anchors the Milky Way's rotation. Distance 26996 ly from the Sun (infobox value); mass 4.297e+06 solar masses; Schwarzschild radius 1.26901e+07 km.",
+      "gravity": null,
+      "id": "sagittarius-a-star",
+      "massKg": 8.5445845e+36,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Sagittarius A*",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -93313807.84648344,
+        -1037884043.20804,
+        -1352336014.1030245
+      ],
+      "radiusKm": 12690115.2,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sagittarius-a-star",
+      "type": "Black hole"
     },
     {
       "aliases": [
@@ -45817,6 +46875,40 @@
     },
     {
       "aliases": [
+        "TMC-1"
+      ],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#5a4632",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Nearest large dark molecular cloud; dense cores forming low-mass stars. Distance 430 ly from the Sun (infobox value); radius ~20 ly.",
+      "gravity": null,
+      "id": "taurus-molecular-cloud",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Taurus Molecular Cloud",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        8268544.173860298,
+        16410203.70700248,
+        20045740.366733156
+      ],
+      "radiusKm": 189214609451616,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "taurus-molecular-cloud",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
         "Teegarden's Star b"
       ],
       "appearance": {
@@ -46217,6 +47309,38 @@
       "rotationNote": "",
       "texture": "ugps-j0722-0540-barycentre",
       "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Recurrent X-ray nova/microquasar; distance 2.39 kpc in the infobox. Distance 7795 ly from the Sun (infobox value); mass 9 solar masses; Schwarzschild radius 26.6 km.",
+      "gravity": null,
+      "id": "v404-cygni",
+      "massKg": 1.78965e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "V404 Cygni",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        240686337.9913621,
+        -413037625.57641447,
+        120348265.35555342
+      ],
+      "radiusKm": 26.6,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "v404-cygni",
+      "type": "Black hole"
     },
     {
       "aliases": [
@@ -47063,6 +48187,40 @@
       "rotationNote": "",
       "texture": "wolf-424-barycentre",
       "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "KV Ursae Majoris"
+      ],
+      "appearance": {
+        "kind": "blackhole"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a3c",
+      "composition": "Gravitational singularity (event horizon shown at its Schwarzschild radius; accretion glow is indicative, scaled for visibility).",
+      "density": null,
+      "description": "Low-mass X-ray binary halo object; distance ~1.72 kpc from VLBI parallax. Distance 5610 ly from the Sun (infobox value); mass 7.24 solar masses; Schwarzschild radius 21.4 km.",
+      "gravity": null,
+      "id": "xte-j1118-480",
+      "massKg": 1.439674e+31,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "XTE J1118+480",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -233288131.44925612,
+        -65440648.02392331,
+        259161630.60290253
+      ],
+      "radiusKm": 21.4,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "xte-j1118-480",
+      "type": "Black hole"
     },
     {
       "aliases": [
