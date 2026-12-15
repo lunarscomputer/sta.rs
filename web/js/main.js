@@ -1447,6 +1447,11 @@ function paintSearchActive() {
   });
 }
 function hideSearch() { searchResults.hidden = true; }
+function setSearchOpen(open) {
+  $("searchWrap").classList.toggle("open", open);
+  if (!open) { hideSearch(); searchClear.hidden = true; searchInput.blur(); }
+  else searchInput.focus();
+}
 function chooseSearch(idx) {
   const body = searchItems[idx];
   if (!body) return;
@@ -1454,19 +1459,25 @@ function chooseSearch(idx) {
   searchInput.value = body.name;
   searchClear.hidden = false;
   selectBody(body.id, { fly: true, follow: true });
-  searchInput.blur();
+  setSearchOpen(false);
 }
 searchInput.addEventListener("input", () => runSearch(searchInput.value));
-searchInput.addEventListener("focus", () => runSearch(searchInput.value));
+searchInput.addEventListener("focus", () => {
+  // Empty bar opens clean (Eyes): no dropdown until there is a query.
+  if (searchInput.value) runSearch(searchInput.value); else hideSearch();
+});
 searchInput.addEventListener("keydown", (e) => {
   if (e.key === "ArrowDown") { e.preventDefault(); searchActive = Math.min(searchItems.length - 1, searchActive + 1); paintSearchActive(); }
   else if (e.key === "ArrowUp") { e.preventDefault(); searchActive = Math.max(0, searchActive - 1); paintSearchActive(); }
   else if (e.key === "Enter") { e.preventDefault(); chooseSearch(Math.max(0, searchActive)); }
-  else if (e.key === "Escape") { hideSearch(); searchInput.blur(); }
+  else if (e.key === "Escape") { setSearchOpen(false); }
 });
-searchClear.addEventListener("click", () => { searchInput.value = ""; searchClear.hidden = true; runSearch(""); searchInput.focus(); });
+searchClear.addEventListener("click", () => {
+  if (searchInput.value) { searchInput.value = ""; searchClear.hidden = true; runSearch(""); searchInput.focus(); }
+  else setSearchOpen(false); // × on an empty bar closes search mode (Eyes)
+});
 document.addEventListener("click", (e) => {
-  if (!$("searchWrap").contains(e.target)) hideSearch();
+  if (!$("searchWrap").contains(e.target)) setSearchOpen(false);
 });
 
 /* ---------------- time controls ---------------- */
@@ -1566,7 +1577,7 @@ document.addEventListener("keydown", (e) => {
   const tag = (e.target.tagName || "").toLowerCase();
   if (tag === "input" || tag === "textarea" || tag === "select") return;
   if (e.code === "Space") { e.preventDefault(); setPlaying(!state.playing); }
-  else if (e.key === "/") { e.preventDefault(); searchInput.focus(); searchInput.select(); }
+  else if (e.key === "/") { e.preventDefault(); setSearchOpen(true); searchInput.select(); }
   else if (e.key === "-" || e.key === "_") { state.speedIndex = Math.max(0, state.speedIndex - 1); syncSpeedUI(); }
   else if (e.key === "=" || e.key === "+") { state.speedIndex = Math.min(SPEED_LEVELS.length - 1, state.speedIndex + 1); syncSpeedUI(); }
   else if (e.key === "Escape") { hideSearch(); }
@@ -1610,8 +1621,7 @@ $("tbFullscreen").addEventListener("click", () => {
   else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
 });
 $("searchToggle").addEventListener("click", () => {
-  const open = $("searchWrap").classList.toggle("open");
-  if (open) $("searchInput").focus();
+  setSearchOpen(!$("searchWrap").classList.contains("open"));
 });
 $("shareBtn").addEventListener("click", async () => {
   const url = location.href;
