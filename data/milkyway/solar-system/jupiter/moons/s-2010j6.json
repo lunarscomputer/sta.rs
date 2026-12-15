@@ -1,0 +1,126 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2010j6-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2010 J 6",
+   "entityId": "s-2010j6",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
+  }
+ ],
+ "entity": {
+  "id": "s-2010j6",
+  "name": "S/2010 J 6",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#7a7773",
+  "texture": "s-2010j6",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2010 J 6 is a moon of Jupiter. Semimajor axis 21489800 km, period 643.67 d, eccentricity 0.297, inclination 149.9°, mean diameter ≈ 2. Rendered with a simplified circular model in the ecliptic frame.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source table).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      76,
+      74,
+      71
+     ]
+    ],
+    [
+     0.5,
+     [
+      122,
+      119,
+      115
+     ]
+    ],
+    [
+     1,
+     [
+      151,
+      149,
+      146
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "s-2010j6",
+   "quantity": "radius_km",
+   "value": 1.0,
+   "unit": "km",
+   "sourceId": "obs-s-2010j6-wiki"
+  },
+  {
+   "entityId": "s-2010j6",
+   "quantity": "mass_kg",
+   "value": 4199999999999.9995,
+   "unit": "kg",
+   "sourceId": "obs-s-2010j6-wiki"
+  },
+  {
+   "entityId": "s-2010j6",
+   "quantity": "density_g_cm3",
+   "value": 1.003,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2010j6-wiki"
+  },
+  {
+   "entityId": "s-2010j6",
+   "quantity": "gravity_m_s2",
+   "value": 0.0003,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2010j6-wiki"
+  },
+  {
+   "entityId": "s-2010j6",
+   "quantity": "orbital_period_days",
+   "value": 643.67,
+   "unit": "d",
+   "sourceId": "obs-s-2010j6-wiki"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "s-2010j6",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 21489800.0,
+    "periodDays": 643.67,
+    "inclinationDeg": 149.9,
+    "phaseDeg": 341.0,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-s-2010j6-wiki"
+   ]
+  }
+ ]
+}

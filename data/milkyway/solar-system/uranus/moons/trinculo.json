@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Trinculo'. "
+  },
+  {
+   "id": "obs-trinculo-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Trinculo",
+   "entityId": "trinculo",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Trinculo is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Trinculo is a moon of Uranus. Semimajor axis 8502600 km, period 749.0 d, eccentricity 0.220, inclination 167.1° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      68,
+      66,
+      64
+     ]
+    ],
+    [
+     0.5,
+     [
+      110,
+      107,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      142,
+      140,
+      137
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "trinculo",
+   "quantity": "radius_km",
+   "value": 9.0,
+   "unit": "km",
+   "sourceId": "obs-trinculo-wiki"
+  },
+  {
+   "entityId": "trinculo",
+   "quantity": "mass_kg",
+   "value": 3100000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-trinculo-wiki"
+  },
+  {
+   "entityId": "trinculo",
+   "quantity": "density_g_cm3",
+   "value": 1.015,
+   "unit": "g/cm3",
+   "sourceId": "obs-trinculo-wiki"
+  },
+  {
+   "entityId": "trinculo",
+   "quantity": "gravity_m_s2",
+   "value": 0.0026,
+   "unit": "m/s2",
+   "sourceId": "obs-trinculo-wiki"
+  },
+  {
+   "entityId": "trinculo",
+   "quantity": "orbital_period_days",
+   "value": 749.0,
+   "unit": "d",
+   "sourceId": "obs-trinculo-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "trinculo",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 8502600.0,
+    "periodDays": 749.0,
+    "inclinationDeg": 167.1,
+    "phaseDeg": 295.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-trinculo"
+    "obs-trinculo-wiki"
    ]
   }
  ]

@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from neptune_moons.csv row 'Neso'. "
+  },
+  {
+   "id": "obs-neso-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Neso",
+   "entityId": "neso",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Neptune snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). Neptune table mass unit ambiguous in extraction — mass not ingested."
   }
  ],
  "entity": {
@@ -26,21 +37,81 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Neso is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Neso is a moon of Neptune. Semimajor axis 49897800 km, period 9794.705 d, eccentricity 0.455, inclination None° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the neptune moons table (snapshot tempdata/research/neptune_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      89,
+      87,
+      84
+     ]
+    ],
+    [
+     0.5,
+     [
+      144,
+      141,
+      136
+     ]
+    ],
+    [
+     1,
+     [
+      168,
+      166,
+      162
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "neso",
+   "quantity": "radius_km",
+   "value": 30.0,
+   "unit": "km",
+   "sourceId": "obs-neso-wiki"
+  },
+  {
+   "entityId": "neso",
+   "quantity": "orbital_period_days",
+   "value": 9794.705,
+   "unit": "d",
+   "sourceId": "obs-neso-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "neso",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 49897800.0,
+    "periodDays": 9794.705,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 25.3,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-neso"
+    "obs-neso-wiki"
    ]
   }
  ]

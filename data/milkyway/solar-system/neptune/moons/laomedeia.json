@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from neptune_moons.csv row 'Laomedeia'. "
+  },
+  {
+   "id": "obs-laomedeia-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Laomedeia",
+   "entityId": "laomedeia",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Neptune snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). Neptune table mass unit ambiguous in extraction — mass not ingested."
   }
  ],
  "entity": {
@@ -26,21 +37,81 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Laomedeia is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Laomedeia is a moon of Neptune. Semimajor axis 23499900 km, period 3171.33 d, eccentricity 0.419, inclination None° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the neptune moons table (snapshot tempdata/research/neptune_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      86,
+      84,
+      81
+     ]
+    ],
+    [
+     0.5,
+     [
+      138,
+      135,
+      131
+     ]
+    ],
+    [
+     1,
+     [
+      164,
+      161,
+      158
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "laomedeia",
+   "quantity": "radius_km",
+   "value": 20.0,
+   "unit": "km",
+   "sourceId": "obs-laomedeia-wiki"
+  },
+  {
+   "entityId": "laomedeia",
+   "quantity": "orbital_period_days",
+   "value": 3171.33,
+   "unit": "d",
+   "sourceId": "obs-laomedeia-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "laomedeia",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23499900.0,
+    "periodDays": 3171.33,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 44.0,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-laomedeia"
+    "obs-laomedeia-wiki"
    ]
   }
  ]

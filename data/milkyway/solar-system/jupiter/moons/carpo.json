@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Carpo'. "
+  },
+  {
+   "id": "obs-carpo-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Carpo§",
+   "entityId": "carpo",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Carpo is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Carpo§ is a moon of Jupiter. Semimajor axis 17039500 km, period 454.4 d, eccentricity 0.415, inclination 53.3° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      115,
+      113,
+      109
+     ]
+    ],
+    [
+     0.5,
+     [
+      186,
+      182,
+      176
+     ]
+    ],
+    [
+     1,
+     [
+      201,
+      198,
+      193
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "carpo",
+   "quantity": "radius_km",
+   "value": 1.5,
+   "unit": "km",
+   "sourceId": "obs-carpo-wiki"
+  },
+  {
+   "entityId": "carpo",
+   "quantity": "mass_kg",
+   "value": 14000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-carpo-wiki"
+  },
+  {
+   "entityId": "carpo",
+   "quantity": "density_g_cm3",
+   "value": 0.99,
+   "unit": "g/cm3",
+   "sourceId": "obs-carpo-wiki"
+  },
+  {
+   "entityId": "carpo",
+   "quantity": "gravity_m_s2",
+   "value": 0.0004,
+   "unit": "m/s2",
+   "sourceId": "obs-carpo-wiki"
+  },
+  {
+   "entityId": "carpo",
+   "quantity": "orbital_period_days",
+   "value": 454.4,
+   "unit": "d",
+   "sourceId": "obs-carpo-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "carpo",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 17039500.0,
+    "periodDays": 454.4,
+    "inclinationDeg": 53.3,
+    "phaseDeg": 309.0,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-carpo"
+    "obs-carpo-wiki"
    ]
   }
  ]

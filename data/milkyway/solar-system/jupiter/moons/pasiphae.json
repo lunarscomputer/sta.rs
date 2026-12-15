@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Pasiphae'. "
+  },
+  {
+   "id": "obs-pasiphae-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Pasiphae",
+   "entityId": "pasiphae",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -24,21 +35,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Pasiphae is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Pasiphae is a moon of Jupiter. Semimajor axis 23463200 km, period 734.42 d, eccentricity 0.412, inclination 148.3° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      91,
+      89,
+      86
+     ]
+    ],
+    [
+     0.5,
+     [
+      146,
+      143,
+      138
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      168,
+      164
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "pasiphae",
+   "quantity": "radius_km",
+   "value": 28.9,
+   "unit": "km",
+   "sourceId": "obs-pasiphae-wiki"
+  },
+  {
+   "entityId": "pasiphae",
+   "quantity": "mass_kg",
+   "value": 1e+17,
+   "unit": "kg",
+   "sourceId": "obs-pasiphae-wiki"
+  },
+  {
+   "entityId": "pasiphae",
+   "quantity": "density_g_cm3",
+   "value": 0.989,
+   "unit": "g/cm3",
+   "sourceId": "obs-pasiphae-wiki"
+  },
+  {
+   "entityId": "pasiphae",
+   "quantity": "gravity_m_s2",
+   "value": 0.008,
+   "unit": "m/s2",
+   "sourceId": "obs-pasiphae-wiki"
+  },
+  {
+   "entityId": "pasiphae",
+   "quantity": "orbital_period_days",
+   "value": 734.42,
+   "unit": "d",
+   "sourceId": "obs-pasiphae-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "pasiphae",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23463200.0,
+    "periodDays": 734.42,
+    "inclinationDeg": 148.3,
+    "phaseDeg": 2.8,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-pasiphae"
+    "obs-pasiphae-wiki"
    ]
   }
  ]

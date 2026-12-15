@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Desdemona'. "
+  },
+  {
+   "id": "obs-desdemona-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Desdemona",
+   "entityId": "desdemona",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,116 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Desdemona is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Desdemona is a moon of Uranus. Semimajor axis 62663 km, period 0.4736 d, eccentricity 0.007, inclination 3.1° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      116,
+      113,
+      110
+     ]
+    ],
+    [
+     0.5,
+     [
+      187,
+      183,
+      177
+     ]
+    ],
+    [
+     1,
+     [
+      202,
+      199,
+      194
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "desdemona",
+   "quantity": "radius_km",
+   "value": 32.15,
+   "unit": "km",
+   "sourceId": "obs-desdemona-wiki"
+  },
+  {
+   "entityId": "desdemona",
+   "quantity": "mass_kg",
+   "value": 1.4e+17,
+   "unit": "kg",
+   "sourceId": "obs-desdemona-wiki"
+  },
+  {
+   "entityId": "desdemona",
+   "quantity": "density_g_cm3",
+   "value": 1.006,
+   "unit": "g/cm3",
+   "sourceId": "obs-desdemona-wiki"
+  },
+  {
+   "entityId": "desdemona",
+   "quantity": "gravity_m_s2",
+   "value": 0.009,
+   "unit": "m/s2",
+   "sourceId": "obs-desdemona-wiki"
+  },
+  {
+   "entityId": "desdemona",
+   "quantity": "orbital_period_days",
+   "value": 0.4736,
+   "unit": "d",
+   "sourceId": "obs-desdemona-wiki"
+  },
+  {
+   "entityId": "desdemona",
+   "quantity": "rotation_hours",
+   "value": 11.37,
+   "unit": "h",
+   "sourceId": "obs-desdemona-wiki"
+  },
+  {
+   "entityId": "desdemona",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-desdemona-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "desdemona",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 62663.0,
+    "periodDays": 0.4736,
+    "inclinationDeg": 3.1,
+    "phaseDeg": 350.3,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-desdemona"
+    "obs-desdemona-wiki"
    ]
   }
  ]

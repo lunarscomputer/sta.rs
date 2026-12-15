@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'S/2003 J12'. Unnamed satellite; designation retained as catalogue identifier"
+  },
+  {
+   "id": "obs-s-2003-j12-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2003 J 12",
+   "entityId": "s-2003-j12",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "S/2003 J12 is a provisionally designated moon of Jupiter. No physical or orbital data in the source CSV; catalogue-only entry.",
-  "composition": "Not specified in source CSV."
+  "description": "S/2003 J 12 is a moon of Jupiter. Semimajor axis 20959300 km, period 619.96 d, eccentricity 0.235, inclination 150.0° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      77,
+      75,
+      73
+     ]
+    ],
+    [
+     0.5,
+     [
+      124,
+      121,
+      117
+     ]
+    ],
+    [
+     1,
+     [
+      153,
+      150,
+      147
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "s-2003-j12",
+   "quantity": "radius_km",
+   "value": 0.5,
+   "unit": "km",
+   "sourceId": "obs-s-2003-j12-wiki"
+  },
+  {
+   "entityId": "s-2003-j12",
+   "quantity": "mass_kg",
+   "value": 519999999999.99994,
+   "unit": "kg",
+   "sourceId": "obs-s-2003-j12-wiki"
+  },
+  {
+   "entityId": "s-2003-j12",
+   "quantity": "density_g_cm3",
+   "value": 0.993,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2003-j12-wiki"
+  },
+  {
+   "entityId": "s-2003-j12",
+   "quantity": "gravity_m_s2",
+   "value": 0.0001,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2003-j12-wiki"
+  },
+  {
+   "entityId": "s-2003-j12",
+   "quantity": "orbital_period_days",
+   "value": 619.96,
+   "unit": "d",
+   "sourceId": "obs-s-2003-j12-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "s-2003-j12",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 20959300.0,
+    "periodDays": 619.96,
+    "inclinationDeg": 150.0,
+    "phaseDeg": 247.7,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-s-2003-j12"
+    "obs-s-2003-j12-wiki"
    ]
   }
  ]

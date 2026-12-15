@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Ersa'. "
+  },
+  {
+   "id": "obs-ersa-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Ersa",
+   "entityId": "ersa",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Ersa is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Ersa is a moon of Jupiter. Semimajor axis 11399400 km, period 248.62 d, eccentricity 0.117, inclination 29.0° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      71,
+      69,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      115,
+      112,
+      109
+     ]
+    ],
+    [
+     1,
+     [
+      146,
+      143,
+      141
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "ersa",
+   "quantity": "radius_km",
+   "value": 1.5,
+   "unit": "km",
+   "sourceId": "obs-ersa-wiki"
+  },
+  {
+   "entityId": "ersa",
+   "quantity": "mass_kg",
+   "value": 14000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-ersa-wiki"
+  },
+  {
+   "entityId": "ersa",
+   "quantity": "density_g_cm3",
+   "value": 0.99,
+   "unit": "g/cm3",
+   "sourceId": "obs-ersa-wiki"
+  },
+  {
+   "entityId": "ersa",
+   "quantity": "gravity_m_s2",
+   "value": 0.0004,
+   "unit": "m/s2",
+   "sourceId": "obs-ersa-wiki"
+  },
+  {
+   "entityId": "ersa",
+   "quantity": "orbital_period_days",
+   "value": 248.62,
+   "unit": "d",
+   "sourceId": "obs-ersa-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "ersa",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 11399400.0,
+    "periodDays": 248.62,
+    "inclinationDeg": 29.0,
+    "phaseDeg": 343.8,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-ersa"
+    "obs-ersa-wiki"
    ]
   }
  ]

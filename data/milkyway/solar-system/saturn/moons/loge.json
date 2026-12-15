@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Loge' (2006). Named moon; blank fields are not reported here"
+  },
+  {
+   "id": "obs-loge-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Loge",
+   "entityId": "loge",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Saturn snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Loge (S/2006 S5) is a named moon of Saturn. The source CSV reports no orbital elements for this row (its size token is column-ambiguous and was not ingested as a measurement); catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Loge is a moon of Saturn. Semimajor axis 22919200 km, period 1295.52 d, eccentricity 0.191, inclination 168.1° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the saturn moons table (snapshot tempdata/research/saturn_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "loge",
+   "quantity": "radius_km",
+   "value": 2.5,
+   "unit": "km",
+   "sourceId": "obs-loge-wiki"
+  },
+  {
+   "entityId": "loge",
+   "quantity": "mass_kg",
+   "value": 110000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-loge-wiki"
+  },
+  {
+   "entityId": "loge",
+   "quantity": "density_g_cm3",
+   "value": 1.681,
+   "unit": "g/cm3",
+   "sourceId": "obs-loge-wiki"
+  },
+  {
+   "entityId": "loge",
+   "quantity": "gravity_m_s2",
+   "value": 0.0012,
+   "unit": "m/s2",
+   "sourceId": "obs-loge-wiki"
+  },
+  {
+   "entityId": "loge",
+   "quantity": "orbital_period_days",
+   "value": 1295.52,
+   "unit": "d",
+   "sourceId": "obs-loge-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "loge",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 22919200.0,
+    "periodDays": 1295.52,
+    "inclinationDeg": 168.1,
+    "phaseDeg": 108.1,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-loge"
+    "obs-loge-wiki"
    ]
   }
  ]

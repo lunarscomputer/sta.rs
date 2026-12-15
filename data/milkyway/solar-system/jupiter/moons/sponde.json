@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Sponde'. "
+  },
+  {
+   "id": "obs-sponde-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Sponde",
+   "entityId": "sponde",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Sponde is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Sponde is a moon of Jupiter. Semimajor axis 23538700 km, period 737.95 d, eccentricity 0.323, inclination 149.4° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      74,
+      73,
+      71
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      117,
+      114
+     ]
+    ],
+    [
+     1,
+     [
+      150,
+      147,
+      145
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "sponde",
+   "quantity": "radius_km",
+   "value": 1.0,
+   "unit": "km",
+   "sourceId": "obs-sponde-wiki"
+  },
+  {
+   "entityId": "sponde",
+   "quantity": "mass_kg",
+   "value": 4199999999999.9995,
+   "unit": "kg",
+   "sourceId": "obs-sponde-wiki"
+  },
+  {
+   "entityId": "sponde",
+   "quantity": "density_g_cm3",
+   "value": 1.003,
+   "unit": "g/cm3",
+   "sourceId": "obs-sponde-wiki"
+  },
+  {
+   "entityId": "sponde",
+   "quantity": "gravity_m_s2",
+   "value": 0.0003,
+   "unit": "m/s2",
+   "sourceId": "obs-sponde-wiki"
+  },
+  {
+   "entityId": "sponde",
+   "quantity": "orbital_period_days",
+   "value": 737.95,
+   "unit": "d",
+   "sourceId": "obs-sponde-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "sponde",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23538700.0,
+    "periodDays": 737.95,
+    "inclinationDeg": 149.4,
+    "phaseDeg": 95.3,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-sponde"
+    "obs-sponde-wiki"
    ]
   }
  ]

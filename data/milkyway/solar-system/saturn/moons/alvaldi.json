@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Alvaldi' (2004). Named moon; blank fields are not reported here"
+  },
+  {
+   "id": "obs-alvaldi-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Alvaldi",
+   "entityId": "alvaldi",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Saturn snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Alvaldi (S/2004 S35) is a named moon of Saturn. The source CSV reports no orbital elements for this row (its size token is column-ambiguous and was not ingested as a measurement); catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Alvaldi is a moon of Saturn. Semimajor axis 21993800 km, period 1217.8 d, eccentricity 0.238, inclination 177.4° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the saturn moons table (snapshot tempdata/research/saturn_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "alvaldi",
+   "quantity": "radius_km",
+   "value": 3.0,
+   "unit": "km",
+   "sourceId": "obs-alvaldi-wiki"
+  },
+  {
+   "entityId": "alvaldi",
+   "quantity": "mass_kg",
+   "value": 65000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-alvaldi-wiki"
+  },
+  {
+   "entityId": "alvaldi",
+   "quantity": "density_g_cm3",
+   "value": 0.575,
+   "unit": "g/cm3",
+   "sourceId": "obs-alvaldi-wiki"
+  },
+  {
+   "entityId": "alvaldi",
+   "quantity": "gravity_m_s2",
+   "value": 0.0005,
+   "unit": "m/s2",
+   "sourceId": "obs-alvaldi-wiki"
+  },
+  {
+   "entityId": "alvaldi",
+   "quantity": "orbital_period_days",
+   "value": 1217.8,
+   "unit": "d",
+   "sourceId": "obs-alvaldi-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "alvaldi",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 21993800.0,
+    "periodDays": 1217.8,
+    "inclinationDeg": 177.4,
+    "phaseDeg": 91.2,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-alvaldi"
+    "obs-alvaldi-wiki"
    ]
   }
  ]

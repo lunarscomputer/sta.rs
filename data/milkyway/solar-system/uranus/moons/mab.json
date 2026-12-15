@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Mab'. "
+  },
+  {
+   "id": "obs-mab-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Mab",
+   "entityId": "mab",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,116 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Mab is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Mab is a moon of Uranus. Semimajor axis 97737 km, period 0.9229 d, eccentricity 0.006, inclination 1.8° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      98,
+      95,
+      93
+     ]
+    ],
+    [
+     0.5,
+     [
+      158,
+      154,
+      150
+     ]
+    ],
+    [
+     1,
+     [
+      179,
+      176,
+      173
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "mab",
+   "quantity": "radius_km",
+   "value": 6.0,
+   "unit": "km",
+   "sourceId": "obs-mab-wiki"
+  },
+  {
+   "entityId": "mab",
+   "quantity": "mass_kg",
+   "value": 900000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-mab-wiki"
+  },
+  {
+   "entityId": "mab",
+   "quantity": "density_g_cm3",
+   "value": 0.995,
+   "unit": "g/cm3",
+   "sourceId": "obs-mab-wiki"
+  },
+  {
+   "entityId": "mab",
+   "quantity": "gravity_m_s2",
+   "value": 0.0017,
+   "unit": "m/s2",
+   "sourceId": "obs-mab-wiki"
+  },
+  {
+   "entityId": "mab",
+   "quantity": "orbital_period_days",
+   "value": 0.9229,
+   "unit": "d",
+   "sourceId": "obs-mab-wiki"
+  },
+  {
+   "entityId": "mab",
+   "quantity": "rotation_hours",
+   "value": 22.15,
+   "unit": "h",
+   "sourceId": "obs-mab-wiki"
+  },
+  {
+   "entityId": "mab",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-mab-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "mab",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 97737.0,
+    "periodDays": 0.9229,
+    "inclinationDeg": 1.8,
+    "phaseDeg": 225.3,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-mab"
+    "obs-mab-wiki"
    ]
   }
  ]

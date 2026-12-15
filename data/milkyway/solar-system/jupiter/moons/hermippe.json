@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Hermippe'. "
+  },
+  {
+   "id": "obs-hermippe-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Hermippe",
+   "entityId": "hermippe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Hermippe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Hermippe is a moon of Jupiter. Semimajor axis 21103600 km, period 626.38 d, eccentricity 0.220, inclination 150.2° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      101,
+      99,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      163,
+      159,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      183,
+      180,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "hermippe",
+   "quantity": "radius_km",
+   "value": 2.0,
+   "unit": "km",
+   "sourceId": "obs-hermippe-wiki"
+  },
+  {
+   "entityId": "hermippe",
+   "quantity": "mass_kg",
+   "value": 34000000000000.004,
+   "unit": "kg",
+   "sourceId": "obs-hermippe-wiki"
+  },
+  {
+   "entityId": "hermippe",
+   "quantity": "density_g_cm3",
+   "value": 1.015,
+   "unit": "g/cm3",
+   "sourceId": "obs-hermippe-wiki"
+  },
+  {
+   "entityId": "hermippe",
+   "quantity": "gravity_m_s2",
+   "value": 0.0006,
+   "unit": "m/s2",
+   "sourceId": "obs-hermippe-wiki"
+  },
+  {
+   "entityId": "hermippe",
+   "quantity": "orbital_period_days",
+   "value": 626.38,
+   "unit": "d",
+   "sourceId": "obs-hermippe-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "hermippe",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 21103600.0,
+    "periodDays": 626.38,
+    "inclinationDeg": 150.2,
+    "phaseDeg": 145.7,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-hermippe"
+    "obs-hermippe-wiki"
    ]
   }
  ]

@@ -16,11 +16,10 @@ elements, Newton–Raphson Kepler solver) compiled to WebAssembly and
 running in the page, and served natively by the same Rust engine behind
 a zero-dependency HTTP server. Rendering is Three.js with real or
 deterministic-procedural surfaces, a spring-driven UI in the Mirage
-typeface, unlimited inertial zoom, and a catalogue of 445 bodies
-(64 rendered — Sun, 8 planets, 5 dwarf planets, 50 moons incl. Saturn,
-Jupiter, Uranus and Neptune moons imported from CSVs; 381 further moons
-as catalogue-only entries pending sourced orbital elements) with live
-physical data.
+typeface, unlimited inertial zoom, and a catalogue of 471 bodies
+(Sun, 8 planets, 5 dwarf planets, and the complete known moon
+populations of Jupiter (115), Saturn (293), Uranus (29) and Neptune (16),
+plus the moons of Earth, Mars and Pluto) with live physical data.
 
 No loading screen: the scene starts rendering immediately and bodies
 materialise progressively as they are built.
@@ -75,7 +74,7 @@ The server (`crates/server`, standard library only) exposes:
 | Click a planet | Select + follow |
 | Double-click | Fly to body |
 | Click a label | Fly to body |
-| Search (top right, or press `/`) | Universal search over all 445 catalogue bodies; ↑↓ + Enter flies there |
+| Search (top right, or press `/`) | Universal search over all 471 catalogue bodies; ↑↓ + Enter flies there |
 | `Space` | Pause / resume time |
 | `+` / `−` | Simulation speed up / down |
 | Time bar | Play/pause, reverse, speed steps, jump to any date (UTC), “Now” |
@@ -122,18 +121,16 @@ returns to the system overview following the Sun.
   Database osculating elements at epoch JD 2461200.5, propagated by
   Kepler's third law. Rust tests cover the Kepler solver round-trip,
   Earth's distance/speed at J2000, and Mercury's orbital bounds.
-- **Bodies (64 rendered + 381 catalogue-only)** — Sun; Mercury–Neptune;
-  Ceres, Pluto, Eris, Haumea, Makemake; Moon, Phobos, Deimos, Io, Europa,
-  Ganymede, Callisto, Titan, Enceladus, Rhea, Triton, Charon, plus moons
-  imported from the `tempdata/*_moons.csv` files with full orbits: 21 Saturn
-  moons (Mimas … Daphnis), Jupiter's Amalthea, Metis, Adrastea, Thebe,
-  Uranus's Ariel, Umbriel, Titania, Oberon, Miranda, and Neptune's Nereid,
-  Naiad, Thalassa, Despina, Galatea, Larissa, Proteus, Hippocamp. A further
-  381 moons (Saturn/Jupiter/Uranus/Neptune irregulars and provisional
-  designations, incl. B-ring moonlet S/2009 S1) are catalogue-only
-  `unknown_orbit` entries — searchable and inspectable, not rendered until
-  sourced elements exist; the Saturn CSV's four ring-population rows are not
-  individual bodies and were not ingested. Each rendered body carries mean radius, mass,
+- **Bodies (471, all rendered)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris,
+  Haumea, Makemake; and the complete known moon populations: Earth 1, Mars 2,
+  Jupiter 115, Saturn 293 (incl. B-ring moonlet S/2009 S1 with a published
+  orbit), Uranus 29, Neptune 16, Pluto 1 (Charon). Populations were assembled
+  from the `tempdata/*_moons.csv` files checked and completed against current
+  JPL/Wikipedia moon lists (Dec 2026 counts: Jupiter 115, Saturn 293,
+  Uranus 29, Neptune 16 — zero missing, zero extra vs those lists); every
+  satellite has an individual JSON entity with observation provenance.
+  The Saturn CSV's four ring-population rows are not individual bodies and
+  were not ingested. Each rendered body carries mean radius, mass,
   density, surface gravity, sidereal rotation, orbital period, axial
   tilt, mean temperature, moon count, and a composition summary in the
   catalogue data (the panel shows the essentials: live distance and
@@ -314,9 +311,12 @@ schema crate, the bodies migrated to layered per-body JSON sources under
 `data/milkyway/solar-system/` (field-by-field identical to the legacy
 literals for the original 25, plus Rhea added as a drop-in file, and the
 Saturn/Jupiter/Uranus/Neptune CSV imports — 38 additional full-orbit moons
-rendered (Saturn 21, Jupiter 4, Uranus 5, Neptune 8), 381 catalogue-only
-entries with honest `unknown_orbit` models, existing moons checked against
-the CSVs and kept at their higher-precision values),
+rendered (Saturn 21, Jupiter 4, Uranus 5, Neptune 8), then completed against
+the Dec-2026 JPL/Wikipedia lists so every known satellite of the four giant
+planets is present and rendered (Jupiter 115, Saturn 293, Uranus 29,
+Neptune 16; catalogue-only `unknown_orbit` support remains for future
+partial records), existing moons checked against the CSVs and kept at
+their higher-precision values),
 deterministic compilation from the tree alone, the renderer consuming
 the compiled catalogue, and the Saturn gate (rings/tilt/Titan/ephemeris)
 reverified after the restructure. Next is the Phase 1.5 octree

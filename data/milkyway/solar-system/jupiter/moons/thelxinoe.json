@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Thelxinoe'. "
+  },
+  {
+   "id": "obs-thelxinoe-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Thelxinoe",
+   "entityId": "thelxinoe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Thelxinoe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Thelxinoe is a moon of Jupiter. Semimajor axis 20972300 km, period 620.55 d, eccentricity 0.229, inclination 150.7° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      115,
+      113,
+      109
+     ]
+    ],
+    [
+     0.5,
+     [
+      186,
+      182,
+      176
+     ]
+    ],
+    [
+     1,
+     [
+      201,
+      198,
+      193
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "thelxinoe",
+   "quantity": "radius_km",
+   "value": 1.0,
+   "unit": "km",
+   "sourceId": "obs-thelxinoe-wiki"
+  },
+  {
+   "entityId": "thelxinoe",
+   "quantity": "mass_kg",
+   "value": 4199999999999.9995,
+   "unit": "kg",
+   "sourceId": "obs-thelxinoe-wiki"
+  },
+  {
+   "entityId": "thelxinoe",
+   "quantity": "density_g_cm3",
+   "value": 1.003,
+   "unit": "g/cm3",
+   "sourceId": "obs-thelxinoe-wiki"
+  },
+  {
+   "entityId": "thelxinoe",
+   "quantity": "gravity_m_s2",
+   "value": 0.0003,
+   "unit": "m/s2",
+   "sourceId": "obs-thelxinoe-wiki"
+  },
+  {
+   "entityId": "thelxinoe",
+   "quantity": "orbital_period_days",
+   "value": 620.55,
+   "unit": "d",
+   "sourceId": "obs-thelxinoe-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "thelxinoe",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 20972300.0,
+    "periodDays": 620.55,
+    "inclinationDeg": 150.7,
+    "phaseDeg": 38.0,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-thelxinoe"
+    "obs-thelxinoe-wiki"
    ]
   }
  ]

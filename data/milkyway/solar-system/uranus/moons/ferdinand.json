@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Ferdinand'. "
+  },
+  {
+   "id": "obs-ferdinand-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Ferdinand",
+   "entityId": "ferdinand",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Ferdinand is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Ferdinand is a moon of Uranus. Semimajor axis 20421400 km, period 2788.0 d, eccentricity 0.395, inclination 169.2° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      102,
+      99
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      164,
+      159
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      184,
+      180
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "ferdinand",
+   "quantity": "radius_km",
+   "value": 10.5,
+   "unit": "km",
+   "sourceId": "obs-ferdinand-wiki"
+  },
+  {
+   "entityId": "ferdinand",
+   "quantity": "mass_kg",
+   "value": 4800000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-ferdinand-wiki"
+  },
+  {
+   "entityId": "ferdinand",
+   "quantity": "density_g_cm3",
+   "value": 0.99,
+   "unit": "g/cm3",
+   "sourceId": "obs-ferdinand-wiki"
+  },
+  {
+   "entityId": "ferdinand",
+   "quantity": "gravity_m_s2",
+   "value": 0.0029,
+   "unit": "m/s2",
+   "sourceId": "obs-ferdinand-wiki"
+  },
+  {
+   "entityId": "ferdinand",
+   "quantity": "orbital_period_days",
+   "value": 2788.0,
+   "unit": "d",
+   "sourceId": "obs-ferdinand-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "ferdinand",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 20421400.0,
+    "periodDays": 2788.0,
+    "inclinationDeg": 169.2,
+    "phaseDeg": 178.8,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-ferdinand"
+    "obs-ferdinand-wiki"
    ]
   }
  ]

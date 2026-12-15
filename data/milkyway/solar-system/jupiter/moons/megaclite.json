@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Megaclite'. "
+  },
+  {
+   "id": "obs-megaclite-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Megaclite",
+   "entityId": "megaclite",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Megaclite is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Megaclite is a moon of Jupiter. Semimajor axis 23640100 km, period 742.77 d, eccentricity 0.421, inclination 149.9° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      92,
+      91,
+      87
+     ]
+    ],
+    [
+     0.5,
+     [
+      149,
+      146,
+      141
+     ]
+    ],
+    [
+     1,
+     [
+      172,
+      170,
+      166
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "megaclite",
+   "quantity": "radius_km",
+   "value": 3.0,
+   "unit": "km",
+   "sourceId": "obs-megaclite-wiki"
+  },
+  {
+   "entityId": "megaclite",
+   "quantity": "mass_kg",
+   "value": 110000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-megaclite-wiki"
+  },
+  {
+   "entityId": "megaclite",
+   "quantity": "density_g_cm3",
+   "value": 0.973,
+   "unit": "g/cm3",
+   "sourceId": "obs-megaclite-wiki"
+  },
+  {
+   "entityId": "megaclite",
+   "quantity": "gravity_m_s2",
+   "value": 0.0008,
+   "unit": "m/s2",
+   "sourceId": "obs-megaclite-wiki"
+  },
+  {
+   "entityId": "megaclite",
+   "quantity": "orbital_period_days",
+   "value": 742.77,
+   "unit": "d",
+   "sourceId": "obs-megaclite-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "megaclite",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23640100.0,
+    "periodDays": 742.77,
+    "inclinationDeg": 149.9,
+    "phaseDeg": 10.6,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-megaclite"
+    "obs-megaclite-wiki"
    ]
   }
  ]

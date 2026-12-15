@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Euanthe'. "
+  },
+  {
+   "id": "obs-euanthe-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Euanthe",
+   "entityId": "euanthe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Euanthe is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Euanthe is a moon of Jupiter. Semimajor axis 20822900 km, period 613.93 d, eccentricity 0.243, inclination 148.1° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      71,
+      69,
+      68
+     ]
+    ],
+    [
+     0.5,
+     [
+      115,
+      112,
+      109
+     ]
+    ],
+    [
+     1,
+     [
+      146,
+      143,
+      141
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "euanthe",
+   "quantity": "radius_km",
+   "value": 1.5,
+   "unit": "km",
+   "sourceId": "obs-euanthe-wiki"
+  },
+  {
+   "entityId": "euanthe",
+   "quantity": "mass_kg",
+   "value": 14000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-euanthe-wiki"
+  },
+  {
+   "entityId": "euanthe",
+   "quantity": "density_g_cm3",
+   "value": 0.99,
+   "unit": "g/cm3",
+   "sourceId": "obs-euanthe-wiki"
+  },
+  {
+   "entityId": "euanthe",
+   "quantity": "gravity_m_s2",
+   "value": 0.0004,
+   "unit": "m/s2",
+   "sourceId": "obs-euanthe-wiki"
+  },
+  {
+   "entityId": "euanthe",
+   "quantity": "orbital_period_days",
+   "value": 613.93,
+   "unit": "d",
+   "sourceId": "obs-euanthe-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "euanthe",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 20822900.0,
+    "periodDays": 613.93,
+    "inclinationDeg": 148.1,
+    "phaseDeg": 335.9,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-euanthe"
+    "obs-euanthe-wiki"
    ]
   }
  ]

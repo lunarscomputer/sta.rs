@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from neptune_moons.csv row 'S/2021 N1'. Unnamed satellite; provisional designation"
+  },
+  {
+   "id": "obs-s-2021-n1-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2021 N 1",
+   "entityId": "s-2021-n1",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Neptune snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). Neptune table mass unit ambiguous in extraction — mass not ingested."
   }
  ],
  "entity": {
@@ -26,21 +37,81 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "S/2021 N1 is a provisionally designated moon of Neptune. No physical or orbital data in the source CSV; catalogue-only entry.",
-  "composition": "Not specified in source CSV."
+  "description": "S/2021 N 1 is a moon of Neptune. Semimajor axis 50700200 km, period 10036.651 d, eccentricity 0.503, inclination None° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the neptune moons table (snapshot tempdata/research/neptune_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      113,
+      110,
+      107
+     ]
+    ],
+    [
+     0.5,
+     [
+      182,
+      178,
+      172
+     ]
+    ],
+    [
+     1,
+     [
+      198,
+      195,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "s-2021-n1",
+   "quantity": "radius_km",
+   "value": 12.5,
+   "unit": "km",
+   "sourceId": "obs-s-2021-n1-wiki"
+  },
+  {
+   "entityId": "s-2021-n1",
+   "quantity": "orbital_period_days",
+   "value": 10036.651,
+   "unit": "d",
+   "sourceId": "obs-s-2021-n1-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "s-2021-n1",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 50700200.0,
+    "periodDays": 10036.651,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 13.6,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-s-2021-n1"
+    "obs-s-2021-n1-wiki"
    ]
   }
  ]

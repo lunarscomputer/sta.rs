@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'S/2023 U1'. Unnamed satellite; provisional designation"
+  },
+  {
+   "id": "obs-s-2023-u1-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2023 U 1",
+   "entityId": "s-2023-u1",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "S/2023 U1 is a provisionally designated moon of Uranus. No physical or orbital data in the source CSV; catalogue-only entry.",
-  "composition": "Not specified in source CSV."
+  "description": "S/2023 U 1 is a moon of Uranus. Semimajor axis 7976600 km, period 681.0 d, eccentricity 0.250, inclination 143.9° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      100,
+      98,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      162,
+      158,
+      153
+     ]
+    ],
+    [
+     1,
+     [
+      182,
+      179,
+      175
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "s-2023-u1",
+   "quantity": "radius_km",
+   "value": 4.0,
+   "unit": "km",
+   "sourceId": "obs-s-2023-u1-wiki"
+  },
+  {
+   "entityId": "s-2023-u1",
+   "quantity": "mass_kg",
+   "value": 270000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-s-2023-u1-wiki"
+  },
+  {
+   "entityId": "s-2023-u1",
+   "quantity": "density_g_cm3",
+   "value": 1.007,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2023-u1-wiki"
+  },
+  {
+   "entityId": "s-2023-u1",
+   "quantity": "gravity_m_s2",
+   "value": 0.0011,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2023-u1-wiki"
+  },
+  {
+   "entityId": "s-2023-u1",
+   "quantity": "orbital_period_days",
+   "value": 681.0,
+   "unit": "d",
+   "sourceId": "obs-s-2023-u1-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "s-2023-u1",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 7976600.0,
+    "periodDays": 681.0,
+    "inclinationDeg": 143.9,
+    "phaseDeg": 228.0,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-s-2023-u1"
+    "obs-s-2023-u1-wiki"
    ]
   }
  ]

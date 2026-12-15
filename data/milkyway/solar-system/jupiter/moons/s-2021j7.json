@@ -1,0 +1,126 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2021j7-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2021 J 7",
+   "entityId": "s-2021j7",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
+  }
+ ],
+ "entity": {
+  "id": "s-2021j7",
+  "name": "S/2021 J 7",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#928f8a",
+  "texture": "s-2021j7",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2021 J 7 is a moon of Jupiter. Semimajor axis 23305900 km, period 727.01 d, eccentricity 0.253, inclination 149.4°, mean diameter ≈ 1. Rendered with a simplified circular model in the ecliptic frame.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source table).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      91,
+      89,
+      86
+     ]
+    ],
+    [
+     0.5,
+     [
+      146,
+      143,
+      138
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      168,
+      164
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "s-2021j7",
+   "quantity": "radius_km",
+   "value": 0.5,
+   "unit": "km",
+   "sourceId": "obs-s-2021j7-wiki"
+  },
+  {
+   "entityId": "s-2021j7",
+   "quantity": "mass_kg",
+   "value": 519999999999.99994,
+   "unit": "kg",
+   "sourceId": "obs-s-2021j7-wiki"
+  },
+  {
+   "entityId": "s-2021j7",
+   "quantity": "density_g_cm3",
+   "value": 0.993,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2021j7-wiki"
+  },
+  {
+   "entityId": "s-2021j7",
+   "quantity": "gravity_m_s2",
+   "value": 0.0001,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2021j7-wiki"
+  },
+  {
+   "entityId": "s-2021j7",
+   "quantity": "orbital_period_days",
+   "value": 727.01,
+   "unit": "d",
+   "sourceId": "obs-s-2021j7-wiki"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "s-2021j7",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 23305900.0,
+    "periodDays": 727.01,
+    "inclinationDeg": 149.4,
+    "phaseDeg": 139.1,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-s-2021j7-wiki"
+   ]
+  }
+ ]
+}

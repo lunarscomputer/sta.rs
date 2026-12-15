@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Cupid'. "
+  },
+  {
+   "id": "obs-cupid-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Cupid",
+   "entityId": "cupid",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,116 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Cupid is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Cupid is a moon of Uranus. Semimajor axis 74396 km, period 0.6125 d, eccentricity 0.007, inclination 2.0° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      105,
+      103,
+      100
+     ]
+    ],
+    [
+     0.5,
+     [
+      170,
+      166,
+      161
+     ]
+    ],
+    [
+     1,
+     [
+      189,
+      186,
+      182
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "cupid",
+   "quantity": "radius_km",
+   "value": 8.9,
+   "unit": "km",
+   "sourceId": "obs-cupid-wiki"
+  },
+  {
+   "entityId": "cupid",
+   "quantity": "mass_kg",
+   "value": 3000000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-cupid-wiki"
+  },
+  {
+   "entityId": "cupid",
+   "quantity": "density_g_cm3",
+   "value": 1.016,
+   "unit": "g/cm3",
+   "sourceId": "obs-cupid-wiki"
+  },
+  {
+   "entityId": "cupid",
+   "quantity": "gravity_m_s2",
+   "value": 0.0025,
+   "unit": "m/s2",
+   "sourceId": "obs-cupid-wiki"
+  },
+  {
+   "entityId": "cupid",
+   "quantity": "orbital_period_days",
+   "value": 0.6125,
+   "unit": "d",
+   "sourceId": "obs-cupid-wiki"
+  },
+  {
+   "entityId": "cupid",
+   "quantity": "rotation_hours",
+   "value": 14.7,
+   "unit": "h",
+   "sourceId": "obs-cupid-wiki"
+  },
+  {
+   "entityId": "cupid",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-cupid-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "cupid",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 74396.0,
+    "periodDays": 0.6125,
+    "inclinationDeg": 2.0,
+    "phaseDeg": 133.0,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-cupid"
+    "obs-cupid-wiki"
    ]
   }
  ]

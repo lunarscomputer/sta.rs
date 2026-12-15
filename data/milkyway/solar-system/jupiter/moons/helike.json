@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Helike'. "
+  },
+  {
+   "id": "obs-helike-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Helike",
+   "entityId": "helike",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Helike is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Helike is a moon of Jupiter. Semimajor axis 20911400 km, period 617.86 d, eccentricity 0.155, inclination 154.4° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      77,
+      75,
+      73
+     ]
+    ],
+    [
+     0.5,
+     [
+      124,
+      121,
+      117
+     ]
+    ],
+    [
+     1,
+     [
+      153,
+      150,
+      147
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "helike",
+   "quantity": "radius_km",
+   "value": 2.0,
+   "unit": "km",
+   "sourceId": "obs-helike-wiki"
+  },
+  {
+   "entityId": "helike",
+   "quantity": "mass_kg",
+   "value": 34000000000000.004,
+   "unit": "kg",
+   "sourceId": "obs-helike-wiki"
+  },
+  {
+   "entityId": "helike",
+   "quantity": "density_g_cm3",
+   "value": 1.015,
+   "unit": "g/cm3",
+   "sourceId": "obs-helike-wiki"
+  },
+  {
+   "entityId": "helike",
+   "quantity": "gravity_m_s2",
+   "value": 0.0006,
+   "unit": "m/s2",
+   "sourceId": "obs-helike-wiki"
+  },
+  {
+   "entityId": "helike",
+   "quantity": "orbital_period_days",
+   "value": 617.86,
+   "unit": "d",
+   "sourceId": "obs-helike-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "helike",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 20911400.0,
+    "periodDays": 617.86,
+    "inclinationDeg": 154.4,
+    "phaseDeg": 336.3,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-helike"
+    "obs-helike-wiki"
    ]
   }
  ]

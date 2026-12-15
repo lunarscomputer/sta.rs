@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'S/2004 S40' (2004 S40). Provisional designation; physical/orbital fields intentionally blank unless separately sourced"
+  },
+  {
+   "id": "obs-s-2004-s40-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2004 S 40",
+   "entityId": "s-2004-s40",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Saturn snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "S/2004 S40 is a provisionally designated moon of Saturn. No physical or orbital data in the source CSV; catalogue-only entry.",
-  "composition": "Not specified in source CSV."
+  "description": "S/2004 S 40 is a moon of Saturn. Semimajor axis 16075600 km, period 761.0 d, eccentricity 0.297, inclination 169.2° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the saturn moons table (snapshot tempdata/research/saturn_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "s-2004-s40",
+   "quantity": "radius_km",
+   "value": 2.0,
+   "unit": "km",
+   "sourceId": "obs-s-2004-s40-wiki"
+  },
+  {
+   "entityId": "s-2004-s40",
+   "quantity": "mass_kg",
+   "value": 34000000000000.004,
+   "unit": "kg",
+   "sourceId": "obs-s-2004-s40-wiki"
+  },
+  {
+   "entityId": "s-2004-s40",
+   "quantity": "density_g_cm3",
+   "value": 1.015,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2004-s40-wiki"
+  },
+  {
+   "entityId": "s-2004-s40",
+   "quantity": "gravity_m_s2",
+   "value": 0.0006,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2004-s40-wiki"
+  },
+  {
+   "entityId": "s-2004-s40",
+   "quantity": "orbital_period_days",
+   "value": 761.0,
+   "unit": "d",
+   "sourceId": "obs-s-2004-s40-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "s-2004-s40",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 16075600.0,
+    "periodDays": 761.0,
+    "inclinationDeg": 169.2,
+    "phaseDeg": 109.0,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-s-2004-s40"
+    "obs-s-2004-s40-wiki"
    ]
   }
  ]

@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Herse'. "
+  },
+  {
+   "id": "obs-herse-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Herse",
+   "entityId": "herse",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Herse is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Herse is a moon of Jupiter. Semimajor axis 23146700 km, period 719.63 d, eccentricity 0.258, inclination 164.4° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      111,
+      108,
+      105
+     ]
+    ],
+    [
+     0.5,
+     [
+      179,
+      175,
+      170
+     ]
+    ],
+    [
+     1,
+     [
+      196,
+      193,
+      189
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "herse",
+   "quantity": "radius_km",
+   "value": 1.0,
+   "unit": "km",
+   "sourceId": "obs-herse-wiki"
+  },
+  {
+   "entityId": "herse",
+   "quantity": "mass_kg",
+   "value": 4199999999999.9995,
+   "unit": "kg",
+   "sourceId": "obs-herse-wiki"
+  },
+  {
+   "entityId": "herse",
+   "quantity": "density_g_cm3",
+   "value": 1.003,
+   "unit": "g/cm3",
+   "sourceId": "obs-herse-wiki"
+  },
+  {
+   "entityId": "herse",
+   "quantity": "gravity_m_s2",
+   "value": 0.0003,
+   "unit": "m/s2",
+   "sourceId": "obs-herse-wiki"
+  },
+  {
+   "entityId": "herse",
+   "quantity": "orbital_period_days",
+   "value": 719.63,
+   "unit": "d",
+   "sourceId": "obs-herse-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "herse",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23146700.0,
+    "periodDays": 719.63,
+    "inclinationDeg": 164.4,
+    "phaseDeg": 351.4,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-herse"
+    "obs-herse-wiki"
    ]
   }
  ]

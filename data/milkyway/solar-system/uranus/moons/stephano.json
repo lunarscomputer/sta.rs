@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Stephano'. "
+  },
+  {
+   "id": "obs-stephano-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Stephano",
+   "entityId": "stephano",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Stephano is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Stephano is a moon of Uranus. Semimajor axis 7951400 km, period 677.0 d, eccentricity 0.235, inclination 143.6° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      91,
+      89,
+      86
+     ]
+    ],
+    [
+     0.5,
+     [
+      146,
+      143,
+      138
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      168,
+      164
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "stephano",
+   "quantity": "radius_km",
+   "value": 16.0,
+   "unit": "km",
+   "sourceId": "obs-stephano-wiki"
+  },
+  {
+   "entityId": "stephano",
+   "quantity": "mass_kg",
+   "value": 1.7e+16,
+   "unit": "kg",
+   "sourceId": "obs-stephano-wiki"
+  },
+  {
+   "entityId": "stephano",
+   "quantity": "density_g_cm3",
+   "value": 0.991,
+   "unit": "g/cm3",
+   "sourceId": "obs-stephano-wiki"
+  },
+  {
+   "entityId": "stephano",
+   "quantity": "gravity_m_s2",
+   "value": 0.0044,
+   "unit": "m/s2",
+   "sourceId": "obs-stephano-wiki"
+  },
+  {
+   "entityId": "stephano",
+   "quantity": "orbital_period_days",
+   "value": 677.0,
+   "unit": "d",
+   "sourceId": "obs-stephano-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "stephano",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 7951400.0,
+    "periodDays": 677.0,
+    "inclinationDeg": 143.6,
+    "phaseDeg": 159.4,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-stephano"
+    "obs-stephano-wiki"
    ]
   }
  ]

@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'S/2004 S36' (2004 S36). Provisional designation; physical/orbital fields intentionally blank unless separately sourced"
+  },
+  {
+   "id": "obs-s-2004-s36-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2004 S 36",
+   "entityId": "s-2004-s36",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Saturn snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "S/2004 S36 is a provisionally designated moon of Saturn. No physical or orbital data in the source CSV; catalogue-only entry.",
-  "composition": "Not specified in source CSV."
+  "description": "S/2004 S 36 is a moon of Saturn. Semimajor axis 23390800 km, period 1335.8 d, eccentricity 0.625, inclination 153.3° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the saturn moons table (snapshot tempdata/research/saturn_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "s-2004-s36",
+   "quantity": "radius_km",
+   "value": 2.0,
+   "unit": "km",
+   "sourceId": "obs-s-2004-s36-wiki"
+  },
+  {
+   "entityId": "s-2004-s36",
+   "quantity": "mass_kg",
+   "value": 34000000000000.004,
+   "unit": "kg",
+   "sourceId": "obs-s-2004-s36-wiki"
+  },
+  {
+   "entityId": "s-2004-s36",
+   "quantity": "density_g_cm3",
+   "value": 1.015,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2004-s36-wiki"
+  },
+  {
+   "entityId": "s-2004-s36",
+   "quantity": "gravity_m_s2",
+   "value": 0.0006,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2004-s36-wiki"
+  },
+  {
+   "entityId": "s-2004-s36",
+   "quantity": "orbital_period_days",
+   "value": 1335.8,
+   "unit": "d",
+   "sourceId": "obs-s-2004-s36-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "s-2004-s36",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23390800.0,
+    "periodDays": 1335.8,
+    "inclinationDeg": 153.3,
+    "phaseDeg": 177.9,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-s-2004-s36"
+    "obs-s-2004-s36-wiki"
    ]
   }
  ]

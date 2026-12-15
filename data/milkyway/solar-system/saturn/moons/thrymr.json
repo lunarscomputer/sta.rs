@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from saturn_moons_and_ring_moonlets.csv row 'Thrymr' (2000). Named moon; blank fields are not reported here"
+  },
+  {
+   "id": "obs-thrymr-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Thrymr",
+   "entityId": "thrymr",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Saturn snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Thrymr (S/2000 S7) is a named moon of Saturn. The source CSV reports no orbital elements for this row (its size token is column-ambiguous and was not ingested as a measurement); catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Thrymr is a moon of Saturn. Semimajor axis 20330500 km, period 1082.23 d, eccentricity 0.467, inclination 175.0° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the saturn moons table (snapshot tempdata/research/saturn_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      104,
+      100,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      168,
+      162,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      187,
+      182,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "thrymr",
+   "quantity": "radius_km",
+   "value": 4.0,
+   "unit": "km",
+   "sourceId": "obs-thrymr-wiki"
+  },
+  {
+   "entityId": "thrymr",
+   "quantity": "mass_kg",
+   "value": 380000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-thrymr-wiki"
+  },
+  {
+   "entityId": "thrymr",
+   "quantity": "density_g_cm3",
+   "value": 1.417,
+   "unit": "g/cm3",
+   "sourceId": "obs-thrymr-wiki"
+  },
+  {
+   "entityId": "thrymr",
+   "quantity": "gravity_m_s2",
+   "value": 0.0016,
+   "unit": "m/s2",
+   "sourceId": "obs-thrymr-wiki"
+  },
+  {
+   "entityId": "thrymr",
+   "quantity": "orbital_period_days",
+   "value": 1082.23,
+   "unit": "d",
+   "sourceId": "obs-thrymr-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "thrymr",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 20330500.0,
+    "periodDays": 1082.23,
+    "inclinationDeg": 175.0,
+    "phaseDeg": 112.7,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-thrymr"
+    "obs-thrymr-wiki"
    ]
   }
  ]

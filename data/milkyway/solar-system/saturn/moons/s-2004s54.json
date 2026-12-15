@@ -1,0 +1,126 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2004s54-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2004 S 54",
+   "entityId": "s-2004s54",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Saturn snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
+  }
+ ],
+ "entity": {
+  "id": "s-2004s54",
+  "name": "S/2004 S 54",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#8e8b86",
+  "texture": "s-2004s54",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2004 S 54 is a moon of Saturn. Semimajor axis 11277500 km, period 447.14 d, eccentricity 0.373, inclination 48.1°, mean diameter ≈ 4. Rendered with a simplified circular model in the ecliptic frame.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source table).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      88,
+      86,
+      83
+     ]
+    ],
+    [
+     0.5,
+     [
+      142,
+      139,
+      134
+     ]
+    ],
+    [
+     1,
+     [
+      167,
+      165,
+      161
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "s-2004s54",
+   "quantity": "radius_km",
+   "value": 2.0,
+   "unit": "km",
+   "sourceId": "obs-s-2004s54-wiki"
+  },
+  {
+   "entityId": "s-2004s54",
+   "quantity": "mass_kg",
+   "value": 34000000000000.004,
+   "unit": "kg",
+   "sourceId": "obs-s-2004s54-wiki"
+  },
+  {
+   "entityId": "s-2004s54",
+   "quantity": "density_g_cm3",
+   "value": 1.015,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2004s54-wiki"
+  },
+  {
+   "entityId": "s-2004s54",
+   "quantity": "gravity_m_s2",
+   "value": 0.0006,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2004s54-wiki"
+  },
+  {
+   "entityId": "s-2004s54",
+   "quantity": "orbital_period_days",
+   "value": 447.14,
+   "unit": "d",
+   "sourceId": "obs-s-2004s54-wiki"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "s-2004s54",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 11277500.0,
+    "periodDays": 447.14,
+    "inclinationDeg": 48.1,
+    "phaseDeg": 19.0,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-s-2004s54-wiki"
+   ]
+  }
+ ]
+}

@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Kalyke'. "
+  },
+  {
+   "id": "obs-kalyke-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Kalyke",
+   "entityId": "kalyke",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Kalyke is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Kalyke is a moon of Jupiter. Semimajor axis 23298000 km, period 726.7 d, eccentricity 0.261, inclination 164.7° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      100,
+      98,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      162,
+      158,
+      153
+     ]
+    ],
+    [
+     1,
+     [
+      182,
+      179,
+      175
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "kalyke",
+   "quantity": "radius_km",
+   "value": 3.45,
+   "unit": "km",
+   "sourceId": "obs-kalyke-wiki"
+  },
+  {
+   "entityId": "kalyke",
+   "quantity": "mass_kg",
+   "value": 170000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-kalyke-wiki"
+  },
+  {
+   "entityId": "kalyke",
+   "quantity": "density_g_cm3",
+   "value": 0.988,
+   "unit": "g/cm3",
+   "sourceId": "obs-kalyke-wiki"
+  },
+  {
+   "entityId": "kalyke",
+   "quantity": "gravity_m_s2",
+   "value": 0.001,
+   "unit": "m/s2",
+   "sourceId": "obs-kalyke-wiki"
+  },
+  {
+   "entityId": "kalyke",
+   "quantity": "orbital_period_days",
+   "value": 726.7,
+   "unit": "d",
+   "sourceId": "obs-kalyke-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "kalyke",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 23298000.0,
+    "periodDays": 726.7,
+    "inclinationDeg": 164.7,
+    "phaseDeg": 155.1,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-kalyke"
+    "obs-kalyke-wiki"
    ]
   }
  ]

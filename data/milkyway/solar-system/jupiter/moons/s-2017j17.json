@@ -1,0 +1,126 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2017j17-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2017 J 17",
+   "entityId": "s-2017j17",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
+  }
+ ],
+ "entity": {
+  "id": "s-2017j17",
+  "name": "S/2017 J 17",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#6e6b68",
+  "texture": "s-2017j17",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2017 J 17 is a moon of Jupiter. Semimajor axis 11776100 km, period 261.07 d, eccentricity 0.164, inclination 29.0°, mean diameter ≈ 1. Rendered with a simplified circular model in the ecliptic frame.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source table).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      68,
+      66,
+      64
+     ]
+    ],
+    [
+     0.5,
+     [
+      110,
+      107,
+      104
+     ]
+    ],
+    [
+     1,
+     [
+      142,
+      140,
+      137
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "s-2017j17",
+   "quantity": "radius_km",
+   "value": 0.5,
+   "unit": "km",
+   "sourceId": "obs-s-2017j17-wiki"
+  },
+  {
+   "entityId": "s-2017j17",
+   "quantity": "mass_kg",
+   "value": 519999999999.99994,
+   "unit": "kg",
+   "sourceId": "obs-s-2017j17-wiki"
+  },
+  {
+   "entityId": "s-2017j17",
+   "quantity": "density_g_cm3",
+   "value": 0.993,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2017j17-wiki"
+  },
+  {
+   "entityId": "s-2017j17",
+   "quantity": "gravity_m_s2",
+   "value": 0.0001,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2017j17-wiki"
+  },
+  {
+   "entityId": "s-2017j17",
+   "quantity": "orbital_period_days",
+   "value": 261.07,
+   "unit": "d",
+   "sourceId": "obs-s-2017j17-wiki"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "s-2017j17",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 11776100.0,
+    "periodDays": 261.07,
+    "inclinationDeg": 29.0,
+    "phaseDeg": 123.2,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-s-2017j17-wiki"
+   ]
+  }
+ ]
+}

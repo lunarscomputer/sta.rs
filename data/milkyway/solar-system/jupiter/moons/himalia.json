@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Himalia'. "
+  },
+  {
+   "id": "obs-himalia-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Himalia",
+   "entityId": "himalia",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -24,21 +35,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Himalia is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Himalia is a moon of Jupiter. Semimajor axis 11439000 km, period 249.91 d, eccentricity 0.160, inclination 28.4° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      101,
+      99,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      163,
+      159,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      183,
+      180,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "himalia",
+   "quantity": "radius_km",
+   "value": 69.8,
+   "unit": "km",
+   "sourceId": "obs-himalia-wiki"
+  },
+  {
+   "entityId": "himalia",
+   "quantity": "mass_kg",
+   "value": 4.2e+18,
+   "unit": "kg",
+   "sourceId": "obs-himalia-wiki"
+  },
+  {
+   "entityId": "himalia",
+   "quantity": "density_g_cm3",
+   "value": 2.948,
+   "unit": "g/cm3",
+   "sourceId": "obs-himalia-wiki"
+  },
+  {
+   "entityId": "himalia",
+   "quantity": "gravity_m_s2",
+   "value": 0.0575,
+   "unit": "m/s2",
+   "sourceId": "obs-himalia-wiki"
+  },
+  {
+   "entityId": "himalia",
+   "quantity": "orbital_period_days",
+   "value": 249.91,
+   "unit": "d",
+   "sourceId": "obs-himalia-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "himalia",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 11439000.0,
+    "periodDays": 249.91,
+    "inclinationDeg": 28.4,
+    "phaseDeg": 213.5,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-himalia"
+    "obs-himalia-wiki"
    ]
   }
  ]

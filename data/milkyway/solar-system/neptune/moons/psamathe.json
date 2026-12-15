@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from neptune_moons.csv row 'Psamathe'. "
+  },
+  {
+   "id": "obs-psamathe-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Psamathe",
+   "entityId": "psamathe",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Neptune snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). Neptune table mass unit ambiguous in extraction — mass not ingested."
   }
  ],
  "entity": {
@@ -26,21 +37,81 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Psamathe is a named moon of Neptune. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Psamathe is a moon of Neptune. Semimajor axis 47646600 km, period 9149.514 d, eccentricity 0.413, inclination None° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the neptune moons table (snapshot tempdata/research/neptune_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      76,
+      74,
+      71
+     ]
+    ],
+    [
+     0.5,
+     [
+      122,
+      119,
+      115
+     ]
+    ],
+    [
+     1,
+     [
+      151,
+      149,
+      146
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "psamathe",
+   "quantity": "radius_km",
+   "value": 19.0,
+   "unit": "km",
+   "sourceId": "obs-psamathe-wiki"
+  },
+  {
+   "entityId": "psamathe",
+   "quantity": "orbital_period_days",
+   "value": 9149.514,
+   "unit": "d",
+   "sourceId": "obs-psamathe-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "psamathe",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 47646600.0,
+    "periodDays": 9149.514,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 325.3,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-psamathe"
+    "obs-psamathe-wiki"
    ]
   }
  ]

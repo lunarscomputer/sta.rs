@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from jupiter_moons.csv row 'Eurydome'. "
+  },
+  {
+   "id": "obs-eurydome-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Eurydome",
+   "entityId": "eurydome",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,102 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Eurydome is a named moon of Jupiter. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Eurydome is a moon of Jupiter. Semimajor axis 22894500 km, period 707.86 d, eccentricity 0.287, inclination 148.9° (table values; rendered with a simplified circular model in the ecliptic frame). Upgraded from catalogue-only using the jupiter moons table (snapshot tempdata/research/jupiter_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      75,
+      73,
+      71
+     ]
+    ],
+    [
+     0.5,
+     [
+      121,
+      118,
+      114
+     ]
+    ],
+    [
+     1,
+     [
+      150,
+      148,
+      145
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "eurydome",
+   "quantity": "radius_km",
+   "value": 1.5,
+   "unit": "km",
+   "sourceId": "obs-eurydome-wiki"
+  },
+  {
+   "entityId": "eurydome",
+   "quantity": "mass_kg",
+   "value": 14000000000000.0,
+   "unit": "kg",
+   "sourceId": "obs-eurydome-wiki"
+  },
+  {
+   "entityId": "eurydome",
+   "quantity": "density_g_cm3",
+   "value": 0.99,
+   "unit": "g/cm3",
+   "sourceId": "obs-eurydome-wiki"
+  },
+  {
+   "entityId": "eurydome",
+   "quantity": "gravity_m_s2",
+   "value": 0.0004,
+   "unit": "m/s2",
+   "sourceId": "obs-eurydome-wiki"
+  },
+  {
+   "entityId": "eurydome",
+   "quantity": "orbital_period_days",
+   "value": 707.86,
+   "unit": "d",
+   "sourceId": "obs-eurydome-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "eurydome",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 22894500.0,
+    "periodDays": 707.86,
+    "inclinationDeg": 148.9,
+    "phaseDeg": 303.6,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
    },
    "fittedFrom": [
-    "obs-eurydome"
+    "obs-eurydome-wiki"
    ]
   }
  ]

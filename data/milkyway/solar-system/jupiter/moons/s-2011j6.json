@@ -1,0 +1,126 @@
+{
+ "observations": [
+  {
+   "id": "obs-s-2011j6-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "S/2011 J 6",
+   "entityId": "s-2011j6",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Jupiter snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
+  }
+ ],
+ "entity": {
+  "id": "s-2011j6",
+  "name": "S/2011 J 6",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [],
+  "color": "#7c7975",
+  "texture": "s-2011j6",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "S/2011 J 6 is a moon of Jupiter. Semimajor axis 23238700 km, period 723.93 d, eccentricity 0.261, inclination 164.9°, mean diameter ≈ 1. Rendered with a simplified circular model in the ecliptic frame.",
+  "composition": "Icy/rocky composition typical of this planet's moons (specific composition not in source table).",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      77,
+      75,
+      73
+     ]
+    ],
+    [
+     0.5,
+     [
+      124,
+      121,
+      117
+     ]
+    ],
+    [
+     1,
+     [
+      153,
+      150,
+      147
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
+ },
+ "properties": [
+  {
+   "entityId": "s-2011j6",
+   "quantity": "radius_km",
+   "value": 0.5,
+   "unit": "km",
+   "sourceId": "obs-s-2011j6-wiki"
+  },
+  {
+   "entityId": "s-2011j6",
+   "quantity": "mass_kg",
+   "value": 519999999999.99994,
+   "unit": "kg",
+   "sourceId": "obs-s-2011j6-wiki"
+  },
+  {
+   "entityId": "s-2011j6",
+   "quantity": "density_g_cm3",
+   "value": 0.993,
+   "unit": "g/cm3",
+   "sourceId": "obs-s-2011j6-wiki"
+  },
+  {
+   "entityId": "s-2011j6",
+   "quantity": "gravity_m_s2",
+   "value": 0.0001,
+   "unit": "m/s2",
+   "sourceId": "obs-s-2011j6-wiki"
+  },
+  {
+   "entityId": "s-2011j6",
+   "quantity": "orbital_period_days",
+   "value": 723.93,
+   "unit": "d",
+   "sourceId": "obs-s-2011j6-wiki"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "s-2011j6",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 23238700.0,
+    "periodDays": 723.93,
+    "inclinationDeg": 164.9,
+    "phaseDeg": 131.2,
+    "epochJd": 2451545.0,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-s-2011j6-wiki"
+   ]
+  }
+ ]
+}

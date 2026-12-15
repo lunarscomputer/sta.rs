@@ -10,6 +10,17 @@
    "timescale": "TT",
    "frame": "planetocentric ecliptic (simplified circular model)",
    "note": "Imported from uranus_moons.csv row 'Puck'. "
+  },
+  {
+   "id": "obs-puck-wiki",
+   "source": "wikipedia-list-of-moons",
+   "sourceId": "Puck",
+   "entityId": "puck",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric (table frame; rendered as simplified circular model)",
+   "note": "Orbital/physical values from https://en.wikipedia.org/wiki/List_of_moons_of_Uranus snapshot in tempdata/research/ (accessed 2026-12-15; table ultimately sourced from JPL/MPC). "
   }
  ],
  "entity": {
@@ -26,21 +37,116 @@
   "atmosphere": null,
   "rings": null,
   "clouds": false,
-  "description": "Puck is a named moon of Uranus. The source CSV reports no orbital elements for this row; catalogue-only entry pending sourced elements.",
-  "composition": "Not specified in source CSV."
+  "description": "Puck is a moon of Uranus. Semimajor axis 86004 km, period 0.76183 d, eccentricity 0.0001, inclination 0.327° (table values; rendered with a simplified circular model in the equatorial frame). Upgraded from catalogue-only using the uranus moons table (snapshot tempdata/research/uranus_wiki.json).",
+  "composition": "Not specified in source CSV.",
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      101,
+      99,
+      95
+     ]
+    ],
+    [
+     0.5,
+     [
+      163,
+      159,
+      154
+     ]
+    ],
+    [
+     1,
+     [
+      183,
+      180,
+      176
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 300,
+     "maxR": 7,
+     "alpha": 0.45
+    }
+   },
+   "material": {
+    "roughness": 0.95,
+    "bumpScale": 0.035
+   }
+  }
  },
- "properties": [],
+ "properties": [
+  {
+   "entityId": "puck",
+   "quantity": "radius_km",
+   "value": 81.0,
+   "unit": "km",
+   "sourceId": "obs-puck-wiki"
+  },
+  {
+   "entityId": "puck",
+   "quantity": "mass_kg",
+   "value": 2.2e+18,
+   "unit": "kg",
+   "sourceId": "obs-puck-wiki"
+  },
+  {
+   "entityId": "puck",
+   "quantity": "density_g_cm3",
+   "value": 0.988,
+   "unit": "g/cm3",
+   "sourceId": "obs-puck-wiki"
+  },
+  {
+   "entityId": "puck",
+   "quantity": "gravity_m_s2",
+   "value": 0.0224,
+   "unit": "m/s2",
+   "sourceId": "obs-puck-wiki"
+  },
+  {
+   "entityId": "puck",
+   "quantity": "orbital_period_days",
+   "value": 0.76183,
+   "unit": "d",
+   "sourceId": "obs-puck-wiki"
+  },
+  {
+   "entityId": "puck",
+   "quantity": "rotation_hours",
+   "value": 18.28,
+   "unit": "h",
+   "sourceId": "obs-puck-wiki"
+  },
+  {
+   "entityId": "puck",
+   "quantity": "rotation_note",
+   "value": "Tidally locked (synchronous)",
+   "unit": "text",
+   "sourceId": "obs-puck-wiki"
+  }
+ ],
  "models": [
   {
    "entityId": "puck",
-   "kind": "unknown_orbit",
+   "kind": "circular_orbit",
    "epochJd": 2451545.0,
    "timescale": "TT",
    "params": {
-    "reason": "orbital elements not reported in source CSV"
+    "distanceKm": 86004.0,
+    "periodDays": 0.76183,
+    "inclinationDeg": 0.327,
+    "phaseDeg": 258.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
    },
    "fittedFrom": [
-    "obs-puck"
+    "obs-puck-wiki"
    ]
   }
  ]
