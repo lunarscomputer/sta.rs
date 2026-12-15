@@ -10,7 +10,7 @@
 //!     deterministic path order, validated, and compiled;
 //!   - a single legacy SourceCatalog JSON file.
 //!
-//! Defaults: data/milkyway/solar-system, web/catalog.json,
+//! Defaults: data/milkyway, web/catalog.json,
 //! web/catalog-provenance.json. Exit 1 (all errors printed, nothing
 //! written) if the source is invalid.
 
@@ -19,7 +19,7 @@ use std::process::ExitCode;
 
 fn main() -> ExitCode {
     let mut args = std::env::args().skip(1);
-    let source = args.next().unwrap_or_else(|| "data/milkyway/solar-system".into());
+    let source = args.next().unwrap_or_else(|| "data/milkyway".into());
     let out_path = args.next().unwrap_or_else(|| "web/catalog.json".into());
     let prov_path = args.next().unwrap_or_else(|| "web/catalog-provenance.json".into());
     let source_path = Path::new(&source);

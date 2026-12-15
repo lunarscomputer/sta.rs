@@ -16,13 +16,14 @@ let WASM_ORDER = [];
 let STAR_ID = null;
 let BELT_CFG = null;
 let SKY_CFG = null;
+let BODY_ORDER = []; // topological (parents before children), set at boot
 import {
   createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture,
   blackbodyColor, rgbCss,
 } from "./textures.js";
 import {
   loadRustEphemeris, rustEphemerisAvailable, computeEphemerisRust,
-  computeBodyState, orbitPoints, julianDateFromUnix, unixFromJulianDate, J2000,
+  computeBodyState, stateFromElements, orbitPoints, julianDateFromUnix, unixFromJulianDate, J2000,
 } from "./ephemeris.js";
 
 const DEG = Math.PI / 180;
@@ -216,7 +217,9 @@ function buildBodyNode(body) {
   let material;
   const app = body.appearance || {};
   const matCfg = app.material || {};
-  if (body.type === "Star") {
+  if (body.type === "Barycentre") {
+    material = null; // invisible anchor point: group only, no mesh
+  } else if (body.type === "Star") {
     material = new THREE.MeshBasicMaterial({ map: createBodyTexture(body), toneMapped: false, side: THREE.DoubleSide });
   } else {
     let map = null;
@@ -244,10 +247,12 @@ function buildBodyNode(body) {
       }, undefined, (err) => console.warn("[sta.rs] photo texture failed, keeping procedural:", body.id, err));
     }
   }
-  const mesh = new THREE.Mesh(globeGeo(body), material);
-  mesh.userData.bodyId = body.id;
-  spinGroup.add(mesh);
-  pickMeshes.push(mesh);
+  const mesh = material ? new THREE.Mesh(globeGeo(body), material) : null;
+  if (mesh) {
+    mesh.userData.bodyId = body.id;
+    spinGroup.add(mesh);
+    pickMeshes.push(mesh);
+  }
 
   let cloudMesh = null;
   if (body.clouds) {
@@ -440,7 +445,13 @@ function buildMoonOrbitLines() {
     if (!body.moonOrbit) continue;
     const pts = [];
     const mo = body.moonOrbit;
-    if (mo.frame === "equatorial") {
+    if (mo.kepler) {
+      const tmp = new THREE.Vector3();
+      for (let i = 0; i < 128; i++) {
+        keplerPosAtM(body, (i / 128) * Math.PI * 2, tmp);
+        pts.push(tmp.x, tmp.y, tmp.z);
+      }
+    } else if (mo.frame === "equatorial") {
       const T = ((BODY_BY_ID[body.parentId]?.axialTiltDeg) || 0) * DEG;
       const ci = Math.cos(mo.inclinationDeg * DEG), si = Math.sin(mo.inclinationDeg * DEG);
       for (let i = 0; i < 128; i++) {
@@ -456,7 +467,7 @@ function buildMoonOrbitLines() {
     const line = new THREE.LineLoop(geo, new THREE.LineBasicMaterial({
       color: new THREE.Color(body.color), transparent: true, opacity: 0.4, depthWrite: false,
     }));
-    if (mo.frame !== "equatorial") line.rotation.x = mo.inclinationDeg * DEG;
+    if (!mo.kepler && mo.frame !== "equatorial") line.rotation.x = mo.inclinationDeg * DEG;
     line.frustumCulled = false;
     scene.add(line);
     node.moonOrbitLine = line;
@@ -575,8 +586,29 @@ function updateBeltParticles(jd) {
 }
 
 /* ---------------- ephemeris update ---------------- */
+function keplerPosAtM(body, meanAnomRad, out) {
+  const mo = body.moonOrbit, k = mo.kepler;
+  const elm = {
+    a: k.aKm / AU_KM, e: k.e, i: k.iDeg * DEG,
+    l: k.varpiDeg * DEG + meanAnomRad, varpi: k.varpiDeg * DEG, omega: k.omegaNodeDeg * DEG,
+  };
+  const st = stateFromElements(elm);
+  const [x, y, z] = st.pos;
+  if (mo.frame === "equatorial") {
+    const T = ((BODY_BY_ID[body.parentId]?.axialTiltDeg) || 0) * DEG;
+    out.set(Math.cos(T) * x - Math.sin(T) * z, Math.sin(T) * x + Math.cos(T) * z, -y);
+  } else {
+    out.set(x, z, -y);
+  }
+  return out;
+}
+
 function moonOffsetThree(body, jd, out) {
   const mo = body.moonOrbit;
+  if (mo.kepler) {
+    const Mdeg = mo.kepler.meanAnomalyDeg + 360 * ((jd - mo.kepler.epochJd) / (mo.periodDays || 365.25));
+    return keplerPosAtM(body, Mdeg * DEG, out);
+  }
   const ang = (mo.phaseDeg + 360 * (jd - mo.epochJD) / mo.periodDays) * DEG;
   const r = mo.distanceKm / AU_KM;
   const ci = Math.cos(mo.inclinationDeg * DEG), si = Math.sin(mo.inclinationDeg * DEG);
@@ -599,7 +631,7 @@ function updatePositions() {
   const jd = state.jd;
   const rust = computeEphemerisRust(jd); // Float64Array(54) | null
 
-  for (const body of BODIES) {
+  for (const body of (BODY_ORDER.length ? BODY_ORDER : BODIES)) {
     const node = nodes.get(body.id);
     if (!node) continue;
     node.jsState = null;
@@ -634,6 +666,13 @@ function updatePositions() {
         }
         if (total > 0) node.realPos.addScaledVector(off, -1 / total);
       }
+    } else if (body.moonOrbit?.kepler) {
+      // Keplerian component orbit relative to its parent (e.g. a star
+      // relative to a system barycentre): parent position + Kepler offset.
+      const parent = nodes.get(body.parentId);
+      moonOffsetThree(body, jd, node.parentOffset);
+      node.realPos.copy(parent.realPos).add(node.parentOffset);
+      node.realVel.copy(parent.realVel);
     } else {
       // moon: parent heliocentric + geocentric offset (true km -> AU, linear)
       const parent = nodes.get(body.parentId);
@@ -666,7 +705,7 @@ function updatePositions() {
     if (node.moonOrbitLine) {
       const parent = nodes.get(body.parentId);
       node.moonOrbitLine.position.copy(parent.displayPos);
-      node.moonOrbitLine.scale.setScalar(body.moonOrbit.distanceKm / AU_KM);
+      if (!body.moonOrbit.kepler) node.moonOrbitLine.scale.setScalar(body.moonOrbit.distanceKm / AU_KM);
       node.moonOrbitLine.visible = state.showOrbits;
     }
   }
@@ -868,6 +907,10 @@ function updateLiveInfo(body, force = false) {
   }
   const rows = [];
   if (body.type === "Star") {
+    if (body.parentId) {
+      const p = nodes.get(body.parentId);
+      if (p) rows.push([`From ${p.body.name}`, fmtDistKm(node.realPos.distanceTo(p.realPos) * AU_KM)]);
+    }
     rows.push(["Rotation", `${fmtSig((body.rotationHours || 0) / 24, 4)} days`]);
   } else if (body.parentId === STAR_ID || !body.parentId) {
     const distAU = node.realPos.length();
@@ -1278,6 +1321,7 @@ function updateLabels() {
     const el = node.labelEl;
     if (!show || !node.initialized) { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
     const body = node.body;
+    if (body.type === "Barycentre") { el.style.opacity = "0"; el.style.pointerEvents = "none"; continue; }
     // Anchor above the limb so labels don't sit on a close-up planet face
     _labelV.copy(node.displayPos);
     const rDisp = node.displayRadius || 0;
@@ -1428,6 +1472,11 @@ async function boot() {
   BELT_CFG = cat.belts || null;
   SKY_CFG = cat.sky || null;
   BODY_BY_ID = Object.fromEntries(BODIES.map((b) => [b.id, b]));
+  // Topological order (parents before children) for hierarchical systems.
+  BODY_ORDER = [...BODIES].sort((a, b) => {
+    const depth = (x) => { let d = 0, c = x; while (c.parentId && BODY_BY_ID[c.parentId] && d++ < 20) c = BODY_BY_ID[c.parentId]; return d; };
+    return depth(a) - depth(b);
+  });
   STAR_ID = (BODIES.find((b) => b.type === "Star") || {}).id || null;
   if (STAR_ID) state.selectedId = STAR_ID;
   applyStarLighting();

@@ -172,7 +172,7 @@ pub struct BodyFile {
 /// `jupiter/jupiter.json` or `jupiter/moons/ganymede.json`) agrees with
 /// the entity it contains: folder name == file stem == entity id, and
 /// the parent implied by the path matches `parentId`.
-pub fn placement_errors(rel_components: &[String], entity: &Entity) -> Vec<String> {
+pub fn placement_errors(rel_components: &[String], entity: &Entity, root_ids: &std::collections::HashSet<String>) -> Vec<String> {
     let mut errs = Vec::new();
     let mut err = |m: String| errs.push(m);
     let file = rel_components.last().map(|s| s.as_str()).unwrap_or("");
@@ -180,9 +180,18 @@ pub fn placement_errors(rel_components: &[String], entity: &Entity) -> Vec<Strin
     if stem != entity.id {
         err(format!("placement: file stem '{stem}' != entity id '{}'", entity.id));
     }
+    // Collection folder expected for a child of this kind.
+    let collection_for = |kind: &str| match kind {
+        "moon" => "moons",
+        "star" => "stars",
+        "barycentre" => "barycentres",
+        "planet" | "dwarf_planet" => "planets",
+        _ => "moons",
+    };
     match rel_components.len() {
         2 => {
-            // <body>/<body>.json — top-level body of the system.
+            // <body>/<body>.json — a direct child of the system root
+            // (the root itself has parentId null; its children name it).
             if rel_components[0] != entity.id {
                 err(format!("placement: folder '{}' != entity id '{}'", rel_components[0], entity.id));
             }
@@ -191,26 +200,27 @@ pub fn placement_errors(rel_components: &[String], entity: &Entity) -> Vec<Strin
             }
             match entity.parent_id.as_deref() {
                 None => {
-                    if entity.kind != "star" {
-                        err(format!("placement: '{}' has no parentId but is not a star", entity.id));
+                    if entity.kind != "star" && entity.kind != "barycentre" {
+                        err(format!("placement: '{}' has no parentId but is not a star/barycentre", entity.id));
                     }
                 }
-                Some("sun") => {}
-                Some(p) => err(format!("placement: top-level '{}' parentId '{p}' != 'sun'", entity.id)),
+                Some(p) if root_ids.contains(p) => {}
+                Some(p) => err(format!("placement: top-level '{}' parentId '{p}' is not a system root", entity.id)),
             }
         }
         3 => {
-            // <parent>/moons/<moon>.json
-            if rel_components[1] != "moons" {
-                err(format!("placement: '{}' must be under a moons/ folder", rel_components.join("/")));
-            }
-            if entity.kind != "moon" {
-                err(format!("placement: non-moon '{}' under moons/ folder", entity.id));
+            // <parent>/<collection>/<child>.json
+            let expect_collection = collection_for(&entity.kind);
+            if rel_components[1] != expect_collection {
+                err(format!(
+                    "placement: '{}' must be under a {}/ folder (found '{}')",
+                    rel_components.join("/"), expect_collection, rel_components[1]
+                ));
             }
             match entity.parent_id.as_deref() {
                 Some(p) if p == rel_components[0] => {}
                 other => err(format!(
-                    "placement: moon '{}' parentId '{:?}' != folder parent '{}'",
+                    "placement: '{}' parentId '{:?}' != folder parent '{}'",
                     entity.id, other, rel_components[0]
                 )),
             }
@@ -234,8 +244,15 @@ pub fn merge_slices(mut slices: Vec<(Vec<String>, BodyFile)>) -> Result<SourceCa
         belts: None,
         sky: None,
     };
+    // System roots: depth-2 entities with no parent (their ids are the
+    // only legal depth-2 parents — sun, system barycentres, …).
+    let root_ids: std::collections::HashSet<String> = slices
+        .iter()
+        .filter(|(rel, s)| rel.len() == 2 && s.entity.parent_id.is_none())
+        .map(|(_, s)| s.entity.id.clone())
+        .collect();
     for (rel, slice) in &slices {
-        errs.extend(placement_errors(rel, &slice.entity));
+        errs.extend(placement_errors(rel, &slice.entity, &root_ids));
         cat.observations.extend(slice.observations.iter().cloned());
         cat.entities.push(slice.entity.clone());
         cat.properties.extend(slice.properties.iter().cloned());
@@ -248,8 +265,8 @@ pub fn merge_slices(mut slices: Vec<(Vec<String>, BodyFile)>) -> Result<SourceCa
     }
 }
 
-const KINDS: &[&str] = &["star", "planet", "dwarf_planet", "moon", "minor_body"];
-const MODEL_KINDS: &[&str] = &["fixed", "jpl2000", "osculating", "circular_orbit", "unknown_orbit"];
+const KINDS: &[&str] = &["star", "planet", "dwarf_planet", "moon", "minor_body", "barycentre"];
+const MODEL_KINDS: &[&str] = &["fixed", "fixed_offset", "jpl2000", "osculating", "circular_orbit", "kepler_orbit", "unknown_orbit"];
 
 fn expected_unit(quantity: &str) -> Option<&'static str> {
     Some(match quantity {
@@ -385,12 +402,12 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
         if model_kind == Some("unknown_orbit") {
             continue;
         }
-        if matches!(e.kind.as_str(), "star" | "planet" | "dwarf_planet")
+        if matches!(e.kind.as_str(), "planet" | "dwarf_planet")
             && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "radius_km")
         {
             errs.push(format!("entity '{}': missing required property radius_km", e.id));
         }
-        if matches!(e.kind.as_str(), "star" | "planet" | "dwarf_planet")
+        if matches!(e.kind.as_str(), "planet" | "dwarf_planet")
             && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "mass_kg")
         {
             errs.push(format!("entity '{}': missing required property mass_kg", e.id));
@@ -529,6 +546,37 @@ fn validate_model_params(m: &Model, errs: &mut Vec<String>) {
                 }
             }
         }
+        "kepler_orbit" => {
+            // Eccentric Keplerian orbit relative to the parent body
+            // (e.g. a stellar component relative to a system barycentre).
+            for k in ["aKm", "e", "iDeg", "omegaNodeDeg", "varpiDeg", "meanAnomalyDeg", "epochJd", "periodDays"] {
+                match num(&m.params, k) {
+                    Some(v) if finite(v) => {}
+                    _ => bad(&format!("kepler_orbit param '{}' missing/non-finite", k)),
+                }
+            }
+            if let Some(a) = num(&m.params, "aKm") {
+                if a <= 0.0 { bad("kepler_orbit aKm must be > 0"); }
+            }
+            if let Some(e) = num(&m.params, "e") {
+                if !(0.0..1.0).contains(&e) { bad("kepler_orbit e must be in [0,1)"); }
+            }
+            if let Some(p) = num(&m.params, "periodDays") {
+                if p <= 0.0 { bad("kepler_orbit periodDays must be > 0"); }
+            }
+            if let Some(fr) = m.params.get("frame") {
+                match fr.as_str() {
+                    Some("ecliptic") | Some("equatorial") => {}
+                    _ => bad("kepler_orbit frame must be 'ecliptic' or 'equatorial'"),
+                }
+            }
+        }
+        "fixed_offset" => {
+            match m.params.get("positionAu").and_then(Value::as_array) {
+                Some(arr) if arr.len() == 3 && arr.iter().all(|v| v.as_f64().map(finite).unwrap_or(false)) => {}
+                _ => bad("fixed_offset params.positionAu must be [x,y,z] finite numbers (AU, ecliptic)"),
+            }
+        }
         // Catalogue-only: no sourced elements yet; params carry only a reason.
         "unknown_orbit" => {}
         _ => {}
@@ -570,7 +618,64 @@ pub fn jpl2000_elements_flat(cat: &SourceCatalog) -> Vec<[f64; 12]> {
 /// `*.json` file under `dir`, except the special `_belts.json` /
 /// `_sky.json` config files at the root. Placement-checked, then
 /// returned as one catalogue (full `validate` is the caller's job).
+/// If `dir` contains immediate subdirectories with JSON files, each is
+/// treated as a separate system (e.g. `data/milkyway/solar-system/…`,
+/// `data/milkyway/test-binary/…`) and the catalogues are merged —
+/// placement roots are resolved per system.
 pub fn load_source_dir(dir: &std::path::Path) -> Result<SourceCatalog, Vec<String>> {
+    fn count_json(dir: &std::path::Path) -> usize {
+        let mut n = 0;
+        if let Ok(rd) = std::fs::read_dir(dir) {
+            for e in rd.flatten() {
+                let p = e.path();
+                if p.is_dir() {
+                    n += count_json(&p);
+                } else if p.extension().map(|x| x == "json").unwrap_or(false) {
+                    n += 1;
+                }
+            }
+        }
+        n
+    }
+    let mut systems: Vec<std::path::PathBuf> = Vec::new();
+    if let Ok(rd) = std::fs::read_dir(dir) {
+        for e in rd.flatten() {
+            let p = e.path();
+            if p.is_dir() && count_json(&p) > 0 {
+                systems.push(p);
+            }
+        }
+    }
+    systems.sort();
+    if systems.is_empty() {
+        return load_one_system(dir);
+    }
+    let mut merged = SourceCatalog {
+        schema_version: 1,
+        observations: Vec::new(),
+        entities: Vec::new(),
+        properties: Vec::new(),
+        models: Vec::new(),
+        belts: None,
+        sky: None,
+    };
+    for sysdir in &systems {
+        let c = load_one_system(sysdir)?;
+        merged.observations.extend(c.observations);
+        merged.entities.extend(c.entities);
+        merged.properties.extend(c.properties);
+        merged.models.extend(c.models);
+        if merged.belts.is_none() {
+            merged.belts = c.belts;
+        }
+        if merged.sky.is_none() {
+            merged.sky = c.sky;
+        }
+    }
+    Ok(merged)
+}
+
+fn load_one_system(dir: &std::path::Path) -> Result<SourceCatalog, Vec<String>> {
     fn collect(dir: &std::path::Path, out: &mut Vec<std::path::PathBuf>) {
         let mut entries: Vec<std::path::PathBuf> = match std::fs::read_dir(dir) {
             Ok(rd) => rd.flatten().map(|e| e.path()).collect(),
@@ -631,6 +736,7 @@ fn display_type(kind: &str) -> &'static str {
         "planet" => "Planet",
         "dwarf_planet" => "Dwarf planet",
         "moon" => "Moon",
+        "barycentre" => "Barycentre",
         _ => "Minor body",
     }
 }
@@ -719,6 +825,34 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
                     el.insert(k.into(), model.params.get(k).cloned().unwrap_or(Value::Null));
                 }
                 body.insert("elements".into(), Value::Object(el));
+            }
+            "kepler_orbit" => {
+                let p = &model.params;
+                let mut mo = json!({
+                    "distanceKm": num(p, "aKm").unwrap_or(0.0),
+                    "periodDays": num(p, "periodDays").unwrap_or(0.0),
+                    "inclinationDeg": num(p, "iDeg").unwrap_or(0.0),
+                    "phaseDeg": 0.0,
+                    "epochJD": num(p, "epochJd").unwrap_or(2451545.0),
+                    "kepler": {
+                        "aKm": num(p, "aKm").unwrap_or(0.0),
+                        "e": num(p, "e").unwrap_or(0.0),
+                        "iDeg": num(p, "iDeg").unwrap_or(0.0),
+                        "omegaNodeDeg": num(p, "omegaNodeDeg").unwrap_or(0.0),
+                        "varpiDeg": num(p, "varpiDeg").unwrap_or(0.0),
+                        "meanAnomalyDeg": num(p, "meanAnomalyDeg").unwrap_or(0.0),
+                        "epochJd": num(p, "epochJd").unwrap_or(2451545.0),
+                    },
+                });
+                if let Some(fr) = p.get("frame").and_then(Value::as_str) {
+                    mo["frame"] = json!(fr);
+                }
+                body.insert("moonOrbit".into(), mo);
+            }
+            "fixed_offset" => {
+                if let Some(arr) = model.params.get("positionAu") {
+                    body.insert("positionAu".into(), arr.clone());
+                }
             }
             "circular_orbit" => {
                 let p = &model.params;
@@ -852,28 +986,39 @@ mod tests {
 
     #[test]
     fn placement_planet_and_moon_ok() {
+        let roots: std::collections::HashSet<String> = ["sun".into()].into_iter().collect();
         let jupiter = entity("jupiter", "planet", Some("sun"));
-        assert!(placement_errors(&["jupiter".into(), "jupiter.json".into()], &jupiter).is_empty());
+        assert!(placement_errors(&["jupiter".into(), "jupiter.json".into()], &jupiter, &roots).is_empty());
         let ganymede = entity("ganymede", "moon", Some("jupiter"));
         assert!(placement_errors(
-            &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede).is_empty());
+            &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede, &roots).is_empty());
         let sun = entity("sun", "star", None);
-        assert!(placement_errors(&["sun".into(), "sun.json".into()], &sun).is_empty());
+        assert!(placement_errors(&["sun".into(), "sun.json".into()], &sun, &roots).is_empty());
+        // Binary-system shapes: root barycentre, star child, inner barycentre.
+        let broots: std::collections::HashSet<String> = ["testbinary-barycentre".into()].into_iter().collect();
+        let bary = entity("testbinary-barycentre", "barycentre", None);
+        assert!(placement_errors(&["testbinary-barycentre".into(), "testbinary-barycentre.json".into()], &bary, &broots).is_empty());
+        let alpha = entity("testbinary-alpha", "star", Some("testbinary-barycentre"));
+        assert!(placement_errors(&["testbinary-alpha".into(), "testbinary-alpha.json".into()], &alpha, &broots).is_empty());
+        let beta = entity("testbinary-beta", "star", Some("testbinary-inner"));
+        assert!(placement_errors(
+            &["testbinary-inner".into(), "stars".into(), "testbinary-beta.json".into()], &beta, &broots).is_empty());
     }
 
     #[test]
     fn placement_mismatches_rejected() {
+        let empty: std::collections::HashSet<String> = Default::default();
         // Moon filed under the wrong parent folder.
         let ganymede = entity("ganymede", "moon", Some("saturn"));
         assert!(!placement_errors(
-            &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede).is_empty());
+            &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede, &empty).is_empty());
         // File stem disagrees with entity id.
         let io = entity("io", "moon", Some("jupiter"));
         assert!(!placement_errors(
-            &["jupiter".into(), "moons".into(), "europa.json".into()], &io).is_empty());
+            &["jupiter".into(), "moons".into(), "europa.json".into()], &io, &empty).is_empty());
         // Moon at top level.
         let moon = entity("moon", "moon", Some("earth"));
-        assert!(!placement_errors(&["moon".into(), "moon.json".into()], &moon).is_empty());
+        assert!(!placement_errors(&["moon".into(), "moon.json".into()], &moon, &empty).is_empty());
     }
 
     #[test]
@@ -886,12 +1031,17 @@ mod tests {
             observations: vec![], entity: entity("rhea", "moon", Some("jupiter")),
             properties: vec![], models: vec![],
         };
+        let sun = BodyFile {
+            observations: vec![], entity: entity("sun", "star", None),
+            properties: vec![], models: vec![],
+        };
         let cat = merge_slices(vec![
             (vec!["jupiter".into(), "moons".into(), "rhea.json".into()], rhea),
+            (vec!["sun".into(), "sun.json".into()], sun),
             (vec!["jupiter".into(), "jupiter.json".into()], jupiter),
         ]).expect("merge ok");
-        // Path order puts the planet before its moons regardless of input order.
-        assert_eq!(cat.entities.len(), 2);
+        // Path order puts planets before their moons regardless of input order.
+        assert_eq!(cat.entities.len(), 3);
         assert_eq!(cat.entities[0].id, "jupiter");
         assert_eq!(cat.entities[1].id, "rhea");
     }

@@ -195,7 +195,7 @@ fn handle(mut stream: TcpStream, web_root: PathBuf) {
 /// no server. Set CATALOG_DIR to override the default source tree.
 fn load_elements_from_catalogue() {
     let dir = std::env::var("CATALOG_DIR")
-        .unwrap_or_else(|_| "data/milkyway/solar-system".to_string());
+        .unwrap_or_else(|_| "data/milkyway".to_string());
     let cat = match sta_catalog::load_source_dir(Path::new(&dir)) {
         Ok(c) => c,
         Err(es) => {
