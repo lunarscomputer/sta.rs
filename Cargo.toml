@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/ephemeris", "crates/server"]
+members = ["crates/ephemeris", "crates/server", "crates/catalog"]
 
 [profile.release]
 opt-level = 3

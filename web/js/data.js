@@ -1,3 +1,10 @@
+// LEGACY FALLBACK — the canonical catalogue now lives in
+// catalog/sources/solar-system.json (observations/entities/properties/
+// models), validated and compiled to web/catalog.json by the Rust
+// sta-catalog crate. This file is only imported if the compiled
+// catalogue cannot be fetched (e.g. file://). Do not edit bodies here;
+// edit the source JSON and recompile (scripts/build.sh does it).
+//
 // Scientific catalogue — NASA NSSDC / IAU nominal constants / JPL SSD.
 //
 // Positions for the major planets come from the Rust/WASM ephemeris

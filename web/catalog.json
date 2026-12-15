@@ -1,0 +1,1028 @@
+{
+  "bodies": [
+    {
+      "aliases": [
+        "sol",
+        "solar",
+        "star"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 7.25,
+      "color": "#ffb84d",
+      "composition": "73% H, 25% He, 2% heavier elements by mass (photosphere); fully ionised plasma interior.",
+      "density": 1.408,
+      "description": "G2V main-sequence star containing 99.86% of the Solar System's mass. Hydrogen fusion in its core fuses ~600 million tonnes/second, producing the Sun's luminosity of 3.828×10²⁶ W.",
+      "gravity": 274,
+      "id": "sun",
+      "massKg": 1.9885e+30,
+      "meanTemp": "5,505 °C surface · 15.7M °C core",
+      "moons": "8 planets",
+      "name": "Sun",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "radiusKm": 695700,
+      "rings": null,
+      "rotationHours": 609.12,
+      "rotationNote": "25.38 d sidereal (equator)",
+      "texture": "sun",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "mercury planet"
+      ],
+      "atmosphere": {
+        "color": 13616312,
+        "intensity": 0.12,
+        "power": 3,
+        "shell": 1.06
+      },
+      "axialTiltDeg": 0.03,
+      "color": "#b8a89a",
+      "composition": "Silicate mantle over a disproportionately large Fe-Ni core; exosphere of O, Na, H, He, K sputtered from the surface.",
+      "density": 5.427,
+      "description": "Smallest planet and closest to the Sun. Despite a meantemp near 167 °C its poles hold water ice in permanently shadowed craters. Its huge iron core (~85% of radius) generates a weak magnetic field.",
+      "elements": {
+        "a": 0.38709927,
+        "e": 0.20563593,
+        "i": 7.00497902,
+        "kind": "jpl2000",
+        "l": 252.2503235,
+        "omega": 48.33076593,
+        "rates": {
+          "a": 3.7e-7,
+          "e": 0.00001906,
+          "i": -0.00594749,
+          "l": 149472.67411175,
+          "omega": -0.12534081,
+          "varpi": 0.16047689
+        },
+        "varpi": 77.45779628
+      },
+      "gravity": 3.7,
+      "id": "mercury",
+      "massKg": 3.301e+23,
+      "meanTemp": "167 °C day / −173 °C night",
+      "moons": "0",
+      "name": "Mercury",
+      "orbitalPeriodDays": 87.969,
+      "parentId": "sun",
+      "radiusKm": 2439.7,
+      "rings": null,
+      "rotationHours": 1407.6,
+      "rotationNote": "58.65 d sidereal · 3:2 spin-orbit resonance",
+      "texture": "mercury",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "venus planet"
+      ],
+      "atmosphere": {
+        "color": 14264655,
+        "intensity": 0.55,
+        "power": 2.4,
+        "shell": 1.08
+      },
+      "axialTiltDeg": 177.4,
+      "color": "#e8c07a",
+      "composition": "96.5% CO₂, 3.5% N₂; clouds of sulfuric acid droplets; surface basaltic rock under high-pressure atmosphere.",
+      "density": 5.243,
+      "description": "Hottest planet: a runaway greenhouse under 92 bar of CO₂ keeps the surface at 464 °C — hot enough to melt lead — on every continent-sized plain. It rotates backwards, slower than it orbits.",
+      "elements": {
+        "a": 0.72333566,
+        "e": 0.00677672,
+        "i": 3.39467605,
+        "kind": "jpl2000",
+        "l": 181.9790995,
+        "omega": 76.67984255,
+        "rates": {
+          "a": 3.9e-6,
+          "e": -0.00004107,
+          "i": -0.0007889,
+          "l": 58517.81538729,
+          "omega": -0.27769418,
+          "varpi": 0.00268329
+        },
+        "varpi": 131.60246718
+      },
+      "gravity": 8.87,
+      "id": "venus",
+      "massKg": 4.867e+24,
+      "meanTemp": "464 °C (uniform)",
+      "moons": "0",
+      "name": "Venus",
+      "orbitalPeriodDays": 224.701,
+      "parentId": "sun",
+      "radiusKm": 6051.8,
+      "rings": null,
+      "rotationHours": -2802,
+      "rotationNote": "243.02 d — retrograde (solar day 117 d)",
+      "texture": "venus",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "earth planet",
+        "terra",
+        "home"
+      ],
+      "atmosphere": {
+        "color": 5087231,
+        "intensity": 0.85,
+        "power": 3.2,
+        "shell": 1.18
+      },
+      "axialTiltDeg": 23.44,
+      "clouds": true,
+      "color": "#5ea8ff",
+      "composition": "N₂ 78%, O₂ 21%, Ar ~1% atmosphere; crust of silicate rock; metallic Fe-Ni core driving the magnetosphere.",
+      "density": 5.514,
+      "description": "The only known world with liquid-water oceans, photosynthetic oxygen, and life. Its axial tilt of 23.44° drives the seasons; the Moon stabilises that tilt over geological time.",
+      "elements": {
+        "a": 1.00000261,
+        "e": 0.01671123,
+        "i": -0.00001531,
+        "kind": "jpl2000",
+        "l": 100.46457166,
+        "omega": 0,
+        "rates": {
+          "a": 5.62e-6,
+          "e": -0.00004392,
+          "i": -0.01294668,
+          "l": 35999.37244981,
+          "omega": 0,
+          "varpi": 0.32327364
+        },
+        "varpi": 102.93768193
+      },
+      "gravity": 9.81,
+      "id": "earth",
+      "massKg": 5.972e+24,
+      "meanTemp": "15 °C (global mean)",
+      "moons": "1 (the Moon)",
+      "name": "Earth",
+      "orbitalPeriodDays": 365.256,
+      "parentId": "sun",
+      "radiusKm": 6371,
+      "rings": null,
+      "rotationHours": 23.934,
+      "rotationNote": "23.934 h sidereal",
+      "texture": "earth",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "moon",
+        "luna",
+        "earth moon"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 6.68,
+      "color": "#cfcfcf",
+      "composition": "Silicate crust rich in anorthosite highlands and basaltic maria; trace exosphere (He, Ar, Na).",
+      "density": 3.344,
+      "description": "Formed, on the leading hypothesis, from debris of a giant impact ~4.5 Gyr ago. It recedes ~3.8 cm/year by tidal angular-momentum transfer and raises Earth's ocean tides.",
+      "gravity": 1.62,
+      "id": "moon",
+      "massKg": 7.348e+22,
+      "meanTemp": "−20 °C mean (127 °C / −173 °C extremes)",
+      "moonOrbit": {
+        "distanceKm": 384400.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 5.145,
+        "periodDays": 27.321661,
+        "phaseDeg": 218.0
+      },
+      "moons": "0",
+      "name": "Moon",
+      "orbitalPeriodDays": 27.321661,
+      "parentId": "earth",
+      "radiusKm": 1737.4,
+      "rings": null,
+      "rotationHours": 655.7,
+      "rotationNote": "27.32 d — tidally locked to Earth",
+      "texture": "moon",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "red planet",
+        "mars planet"
+      ],
+      "atmosphere": {
+        "color": 14252879,
+        "intensity": 0.35,
+        "power": 3.5,
+        "shell": 1.07
+      },
+      "axialTiltDeg": 25.19,
+      "color": "#ff7a4d",
+      "composition": "95.3% CO₂ atmosphere at ~0.6% of Earth's pressure; basaltic, iron-oxide-rich regolith; polar caps of CO₂ and H₂O ice.",
+      "density": 3.934,
+      "description": "Hosts Olympus Mons, the tallest known volcano (~21.9 km above datum), and Valles Marineris, a canyon system a fifth of the way around the planet. Its iron-oxide dust is the source of the red colour.",
+      "elements": {
+        "a": 1.52371034,
+        "e": 0.0933941,
+        "i": 1.84969142,
+        "kind": "jpl2000",
+        "l": -4.55343205,
+        "omega": 49.55953891,
+        "rates": {
+          "a": 0.00001847,
+          "e": 0.00007882,
+          "i": -0.00813131,
+          "l": 19140.30268499,
+          "omega": -0.29257343,
+          "varpi": 0.44441088
+        },
+        "varpi": -23.94362959
+      },
+      "gravity": 3.71,
+      "id": "mars",
+      "massKg": 6.417e+23,
+      "meanTemp": "−63 °C mean",
+      "moons": "2 (Phobos, Deimos)",
+      "name": "Mars",
+      "orbitalPeriodDays": 686.98,
+      "parentId": "sun",
+      "radiusKm": 3389.5,
+      "rings": null,
+      "rotationHours": 24.623,
+      "rotationNote": "24.623 h sidereal",
+      "texture": "mars",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "phobos mars"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#b09a8a",
+      "composition": "Carbonaceous-chondrite-like rock and regolith; cratered, groove-covered surface.",
+      "density": 1.876,
+      "description": "An irregularly shaped captured asteroid (or rubble pile) orbiting inside Mars' synchronous radius — it spirals inward and will be tidally disrupted in ~30–50 Myr.",
+      "gravity": 0.0057,
+      "id": "phobos",
+      "massKg": 10650000000000000,
+      "meanTemp": "−40 °C",
+      "moonOrbit": {
+        "distanceKm": 9376.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 1.09,
+        "periodDays": 0.3187,
+        "phaseDeg": 40.0
+      },
+      "moons": "0",
+      "name": "Phobos",
+      "orbitalPeriodDays": 0.3187,
+      "parentId": "mars",
+      "radiusKm": 11.27,
+      "rings": null,
+      "rotationHours": 7.66,
+      "rotationNote": "Tidally locked",
+      "texture": "rock",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "deimos mars"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#c0aa98",
+      "composition": "Dark, carbonaceous asteroid-like material with a thick regolith blanket.",
+      "density": 1.471,
+      "description": "The smaller, smoother of Mars' two moons, drifting slowly outward. At 1:1 scale it is a ~12 km speck — invisible from system distance, exactly as in reality.",
+      "gravity": 0.003,
+      "id": "deimos",
+      "massKg": 1476000000000000,
+      "meanTemp": "−40 °C",
+      "moonOrbit": {
+        "distanceKm": 23463.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 1.79,
+        "periodDays": 1.263,
+        "phaseDeg": 200.0
+      },
+      "moons": "0",
+      "name": "Deimos",
+      "orbitalPeriodDays": 1.263,
+      "parentId": "mars",
+      "radiusKm": 6.2,
+      "rings": null,
+      "rotationHours": 30.3,
+      "rotationNote": "Tidally locked",
+      "texture": "rock",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "1 ceres",
+        "dwarf planet ceres"
+      ],
+      "atmosphere": {
+        "color": 16777215,
+        "intensity": 0.05,
+        "power": 4,
+        "shell": 1.03
+      },
+      "axialTiltDeg": 4,
+      "color": "#a8a29a",
+      "composition": "Rocky mantle with abundant water ice (~25% of mass); surface carbonates, phyllosilicates and salts.",
+      "density": 2.162,
+      "description": "The largest object in the asteroid belt and the only dwarf planet in the inner Solar System. Bright salt deposits in Occator crater betray briny water erupted from below the crust.",
+      "elements": {
+        "a": 2.76555,
+        "e": 0.079692,
+        "epochJD": 2461200.5,
+        "i": 10.58803,
+        "kind": "osculating",
+        "ma": 274.41935,
+        "om": 80.24863,
+        "w": 73.29421
+      },
+      "gravity": 0.27,
+      "id": "ceres",
+      "massKg": 9.383e+20,
+      "meanTemp": "−105 °C",
+      "moons": "0",
+      "name": "Ceres",
+      "orbitalPeriodDays": 1679.6,
+      "parentId": "sun",
+      "radiusKm": 469.7,
+      "rings": null,
+      "rotationHours": 9.074,
+      "rotationNote": "9.07 h",
+      "texture": "ceres",
+      "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "jupiter planet"
+      ],
+      "atmosphere": {
+        "color": 14203274,
+        "intensity": 0.25,
+        "power": 3,
+        "shell": 1.05
+      },
+      "axialTiltDeg": 3.13,
+      "color": "#d9b48a",
+      "composition": "~90% H₂, ~10% He by number; ammonia clouds (white zones) over ammonium hydrosulfide (brown belts); metallic hydrogen mantle.",
+      "density": 1.326,
+      "description": "The Solar System's most massive planet — more than twice the mass of all others combined. The Great Red Spot is a storm larger than Earth that has raged for at least 350 years. Its magnetic field is the largest structure in the Solar System.",
+      "elements": {
+        "a": 5.202887,
+        "e": 0.04838624,
+        "i": 1.30439695,
+        "kind": "jpl2000",
+        "l": 34.39644051,
+        "omega": 100.47390909,
+        "rates": {
+          "a": -0.00011607,
+          "e": -0.00013253,
+          "i": -0.00183714,
+          "l": 3034.74612775,
+          "omega": 0.20469106,
+          "varpi": 0.21252668
+        },
+        "varpi": 14.72847983
+      },
+      "gravity": 24.79,
+      "id": "jupiter",
+      "massKg": 1.898e+27,
+      "meanTemp": "−108 °C (1 bar level)",
+      "moons": "95 recognised",
+      "name": "Jupiter",
+      "orbitalPeriodDays": 4332.59,
+      "parentId": "sun",
+      "radiusKm": 69911,
+      "rings": {
+        "inner": 1.29,
+        "kind": "jupiter",
+        "opacity": 0.35,
+        "outer": 1.81
+      },
+      "rotationHours": 9.925,
+      "rotationNote": "9.925 h (System III)",
+      "texture": "jupiter",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "io jupiter moon"
+      ],
+      "atmosphere": {
+        "color": 15258234,
+        "intensity": 0.15,
+        "power": 4,
+        "shell": 1.04
+      },
+      "axialTiltDeg": 0,
+      "color": "#f2d24b",
+      "composition": "Silicate crust coated in sulfur and SO₂ frost; eruptions of silicate lava and sulfur compounds.",
+      "density": 3.528,
+      "description": "The most volcanically active body known: 400+ sulfur volcanoes resurface Io continuously, driven by tidal squeezing from Jupiter in the Laplace resonance with Europa and Ganymede.",
+      "gravity": 1.796,
+      "id": "io",
+      "massKg": 8.932e+22,
+      "meanTemp": "−130 °C (volcanoes >1,200 °C at vents)",
+      "moonOrbit": {
+        "distanceKm": 421700.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.05,
+        "periodDays": 1.769138,
+        "phaseDeg": 0.0
+      },
+      "moons": "0",
+      "name": "Io",
+      "orbitalPeriodDays": 1.769,
+      "parentId": "jupiter",
+      "radiusKm": 1821.6,
+      "rings": null,
+      "rotationHours": 42.46,
+      "rotationNote": "Tidally locked",
+      "texture": "io",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "europa jupiter moon"
+      ],
+      "atmosphere": {
+        "color": 16777215,
+        "intensity": 0.08,
+        "power": 4.5,
+        "shell": 1.03
+      },
+      "axialTiltDeg": 0,
+      "color": "#d9c9b8",
+      "composition": "Water-ice crust over a liquid ocean; silicate rocky mantle and possible iron core.",
+      "density": 3.014,
+      "description": "A smooth ice shell criss-crossed by reddish lineae hides a global salty ocean holding perhaps twice Earth's seawater volume — a prime habitat candidate, shielded from Jupiter's radiation by the ice.",
+      "gravity": 1.315,
+      "id": "europa",
+      "massKg": 4.8e+22,
+      "meanTemp": "−160 °C",
+      "moonOrbit": {
+        "distanceKm": 670900.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.471,
+        "periodDays": 3.551181,
+        "phaseDeg": 90.0
+      },
+      "moons": "0",
+      "name": "Europa",
+      "orbitalPeriodDays": 3.551,
+      "parentId": "jupiter",
+      "radiusKm": 1560.8,
+      "rings": null,
+      "rotationHours": 85.2,
+      "rotationNote": "Tidally locked",
+      "texture": "europa",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "ganymede jupiter moon"
+      ],
+      "atmosphere": {
+        "color": 14209216,
+        "intensity": 0.08,
+        "power": 4.5,
+        "shell": 1.03
+      },
+      "axialTiltDeg": 0,
+      "color": "#a99e8f",
+      "composition": "Mixed rock-ice interior; grooved/terrain ice crust; thin O₂ exosphere.",
+      "density": 1.936,
+      "description": "The largest moon in the Solar System — bigger than Mercury — and the only moon with its own internally generated magnetic field. A subsurface ocean is sandwiched between ice layers.",
+      "gravity": 1.428,
+      "id": "ganymede",
+      "massKg": 1.482e+23,
+      "meanTemp": "−163 °C",
+      "moonOrbit": {
+        "distanceKm": 1070400.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.204,
+        "periodDays": 7.154553,
+        "phaseDeg": 180.0
+      },
+      "moons": "0",
+      "name": "Ganymede",
+      "orbitalPeriodDays": 7.155,
+      "parentId": "jupiter",
+      "radiusKm": 2634.1,
+      "rings": null,
+      "rotationHours": 171.7,
+      "rotationNote": "Tidally locked",
+      "texture": "ganymede",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "callisto jupiter moon"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#8f8678",
+      "composition": "Rock-ice mixture (~50/50); ice crust with dark non-ice veneer; possible subsurface ocean.",
+      "density": 1.834,
+      "description": "The most heavily cratered body in the Solar System: its dark, icy surface has sat essentially unchanged for ~4 billion years, a record of the early bombardment epoch.",
+      "gravity": 1.236,
+      "id": "callisto",
+      "massKg": 1.076e+23,
+      "meanTemp": "−139 °C",
+      "moonOrbit": {
+        "distanceKm": 1882700.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.192,
+        "periodDays": 16.689018,
+        "phaseDeg": 270.0
+      },
+      "moons": "0",
+      "name": "Callisto",
+      "orbitalPeriodDays": 16.689,
+      "parentId": "jupiter",
+      "radiusKm": 2410.3,
+      "rings": null,
+      "rotationHours": 400.5,
+      "rotationNote": "Tidally locked",
+      "texture": "callisto",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "saturn planet"
+      ],
+      "atmosphere": {
+        "color": 14731663,
+        "intensity": 0.25,
+        "power": 3,
+        "shell": 1.05
+      },
+      "axialTiltDeg": 26.73,
+      "color": "#e6cf9e",
+      "composition": "~96% H₂, ~3% He; ammonia-ice haze softening the banded clouds; metallic hydrogen interior generates the magnetic field.",
+      "density": 0.687,
+      "description": "Mean density lower than water — Saturn would float. Its rings span 280,000 km yet are locally only ~10 metres thick, made of >99.99% pure water ice; the Cassini Division marks a resonance with Mimas.",
+      "elements": {
+        "a": 9.53667594,
+        "e": 0.05386179,
+        "i": 2.48599187,
+        "kind": "jpl2000",
+        "l": 49.95424423,
+        "omega": 113.66242448,
+        "rates": {
+          "a": -0.0012506,
+          "e": -0.00050991,
+          "i": 0.00193609,
+          "l": 1222.49362201,
+          "omega": -0.28867794,
+          "varpi": -0.41897216
+        },
+        "varpi": 92.59887831
+      },
+      "gravity": 10.44,
+      "id": "saturn",
+      "massKg": 5.683e+27,
+      "meanTemp": "−139 °C",
+      "moons": "146 recognised",
+      "name": "Saturn",
+      "orbitalPeriodDays": 10759.22,
+      "parentId": "sun",
+      "radiusKm": 58232,
+      "rings": {
+        "inner": 1.239,
+        "kind": "saturn",
+        "opacity": 1,
+        "outer": 2.267
+      },
+      "rotationHours": 10.656,
+      "rotationNote": "10.656 h (interior rotation)",
+      "texture": "saturn",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "titan saturn moon"
+      ],
+      "atmosphere": {
+        "color": 14719534,
+        "intensity": 0.7,
+        "power": 2.2,
+        "shell": 1.09
+      },
+      "axialTiltDeg": 0,
+      "color": "#e8a83e",
+      "composition": "N₂ 95%, CH₄ ~5% atmosphere with organic haze; hydrocarbon lakes; water-ice bedrock crust.",
+      "density": 1.88,
+      "description": "The only moon with a thick atmosphere (1.45 bar, mostly N₂). Methane cycles like Earth's water: clouds, rain, rivers and lakes/seas of liquid methane and ethane at −179 °C.",
+      "gravity": 1.352,
+      "id": "titan",
+      "massKg": 1.345e+23,
+      "meanTemp": "−179 °C",
+      "moonOrbit": {
+        "distanceKm": 1221870.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.33,
+        "periodDays": 15.945421,
+        "phaseDeg": 120.0
+      },
+      "moons": "0",
+      "name": "Titan",
+      "orbitalPeriodDays": 15.945,
+      "parentId": "saturn",
+      "radiusKm": 2574.7,
+      "rings": null,
+      "rotationHours": 382.7,
+      "rotationNote": "Tidally locked",
+      "texture": "titan",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "enceladus saturn moon"
+      ],
+      "atmosphere": {
+        "color": 13625087,
+        "intensity": 0.2,
+        "power": 4,
+        "shell": 1.05
+      },
+      "axialTiltDeg": 0,
+      "color": "#eef4ff",
+      "composition": "Porous water-ice/water interior; fresh ice shell; ocean rich in salts and silica nanoparticles.",
+      "density": 1.609,
+      "description": "Geysers at its south-polar 'tiger stripes' spray salty water from a global subsurface ocean into Saturn's E ring — sampled directly by Cassini, which found hydrogen suggesting hydrothermal chemistry.",
+      "gravity": 0.113,
+      "id": "enceladus",
+      "massKg": 1.08e+20,
+      "meanTemp": "−198 °C (tiger-stripes ~−93 °C)",
+      "moonOrbit": {
+        "distanceKm": 237948.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.009,
+        "periodDays": 1.370218,
+        "phaseDeg": 30.0
+      },
+      "moons": "0",
+      "name": "Enceladus",
+      "orbitalPeriodDays": 1.37,
+      "parentId": "saturn",
+      "radiusKm": 252.1,
+      "rings": null,
+      "rotationHours": 32.9,
+      "rotationNote": "Tidally locked",
+      "texture": "enceladus",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "uranus planet"
+      ],
+      "atmosphere": {
+        "color": 8378584,
+        "intensity": 0.4,
+        "power": 2.8,
+        "shell": 1.06
+      },
+      "axialTiltDeg": 97.77,
+      "color": "#8fe3e0",
+      "composition": "H₂/He envelope; methane haze; water-ammonia-methane 'ice' mantle over a rocky core ('ice giant').",
+      "density": 1.27,
+      "description": "Knocked onto its side (likely by an ancient giant impact), Uranus rolls around the Sun with its rings and moons orbiting over its poles. Methane gives it the pale cyan colour; it radiates almost no internal heat.",
+      "elements": {
+        "a": 19.18916464,
+        "e": 0.04725744,
+        "i": 0.77263783,
+        "kind": "jpl2000",
+        "l": 313.23810451,
+        "omega": 74.01692503,
+        "rates": {
+          "a": -0.00196176,
+          "e": -0.00004397,
+          "i": -0.00242939,
+          "l": 428.48202785,
+          "omega": 0.04240589,
+          "varpi": 0.40805281
+        },
+        "varpi": 170.9542763
+      },
+      "gravity": 8.69,
+      "id": "uranus",
+      "massKg": 8.681e+25,
+      "meanTemp": "−195 °C (coldest measured atmosphere)",
+      "moons": "28 recognised",
+      "name": "Uranus",
+      "orbitalPeriodDays": 30688.5,
+      "parentId": "sun",
+      "radiusKm": 25362,
+      "rings": {
+        "inner": 1.55,
+        "kind": "uranus",
+        "opacity": 0.55,
+        "outer": 1.95
+      },
+      "rotationHours": -17.24,
+      "rotationNote": "17.24 h — retrograde, axis tilted 97.8°",
+      "texture": "uranus",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "neptune planet"
+      ],
+      "atmosphere": {
+        "color": 6258175,
+        "intensity": 0.45,
+        "power": 2.8,
+        "shell": 1.06
+      },
+      "axialTiltDeg": 28.32,
+      "color": "#5f7dff",
+      "composition": "H₂/He envelope with methane absorption; water-ammonia 'ice' mantle; diamond-forming high-pressure interior ('ice giant').",
+      "density": 1.638,
+      "description": "Found by mathematics (1846) from perturbations of Uranus before it was seen. The fastest winds in the Solar System reach 2,100 km/h; its moon Triton orbits backwards and is slowly spiralling in.",
+      "elements": {
+        "a": 30.06992276,
+        "e": 0.00859048,
+        "i": 1.77004347,
+        "kind": "jpl2000",
+        "l": -55.12002969,
+        "omega": 131.78422574,
+        "rates": {
+          "a": 0.00026291,
+          "e": 0.00005105,
+          "i": 0.00035372,
+          "l": 218.45945325,
+          "omega": -0.06585743,
+          "varpi": -0.32241464
+        },
+        "varpi": 44.96476227
+      },
+      "gravity": 11.15,
+      "id": "neptune",
+      "massKg": 1.024e+26,
+      "meanTemp": "−201 °C",
+      "moons": "16 recognised",
+      "name": "Neptune",
+      "orbitalPeriodDays": 60182,
+      "parentId": "sun",
+      "radiusKm": 24622,
+      "rings": {
+        "inner": 1.65,
+        "kind": "neptune",
+        "opacity": 0.3,
+        "outer": 2.5
+      },
+      "rotationHours": 16.11,
+      "rotationNote": "16.11 h",
+      "texture": "neptune",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "triton neptune moon"
+      ],
+      "atmosphere": {
+        "color": 15261912,
+        "intensity": 0.15,
+        "power": 4,
+        "shell": 1.04
+      },
+      "axialTiltDeg": 0,
+      "color": "#e8d8cc",
+      "composition": "N₂-ice crust with CH₄/CO frosts; rocky mantle; thin N₂ atmosphere (~14 µbar).",
+      "density": 2.061,
+      "description": "A captured Kuiper-belt dwarf planet in a backwards, tilted orbit. Nitrogen geysers driven by sunlight resurface it; Triton will cross Neptune's Roche limit in ~3.6 Gyr.",
+      "gravity": 0.779,
+      "id": "triton",
+      "massKg": 2.139e+23,
+      "meanTemp": "−235 °C (coldest measured)",
+      "moonOrbit": {
+        "distanceKm": 354760.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 23.4,
+        "periodDays": -5.876853,
+        "phaseDeg": 300.0
+      },
+      "moons": "0",
+      "name": "Triton",
+      "orbitalPeriodDays": -5.877,
+      "parentId": "neptune",
+      "radiusKm": 1353.4,
+      "rings": null,
+      "rotationHours": 141.3,
+      "rotationNote": "Tidally locked; retrograde orbit",
+      "texture": "triton",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "pluto dwarf"
+      ],
+      "atmosphere": {
+        "color": 14271664,
+        "intensity": 0.12,
+        "power": 4,
+        "shell": 1.05
+      },
+      "axialTiltDeg": 122.5,
+      "color": "#d9bfa6",
+      "composition": "N₂, CH₄ and CO ices over a rocky core; thin, hazy N₂ atmosphere that freezes out as Pluto recedes from the Sun.",
+      "density": 1.854,
+      "description": "A Kuiper-belt dwarf planet in a 3:2 resonance with Neptune protecting it from collision. New Horizons (2015) revealed nitrogen glaciers — including the heart-shaped Sputnik Planitia — and possible cryovolcanism.",
+      "elements": {
+        "a": 39.48211675,
+        "e": 0.2488273,
+        "i": 17.14001206,
+        "kind": "jpl2000",
+        "l": 238.92903833,
+        "omega": 110.30393684,
+        "rates": {
+          "a": -0.00031596,
+          "e": 0.0000517,
+          "i": -0.87528374,
+          "l": 145.20780515,
+          "omega": -0.01183482,
+          "varpi": -0.04062942
+        },
+        "varpi": 224.06891629
+      },
+      "gravity": 0.62,
+      "id": "pluto",
+      "massKg": 1.303e+22,
+      "meanTemp": "−229 °C",
+      "moons": "5",
+      "name": "Pluto",
+      "orbitalPeriodDays": 90560,
+      "parentId": "sun",
+      "radiusKm": 1188.3,
+      "rings": null,
+      "rotationHours": -153.3,
+      "rotationNote": "6.39 d — retrograde, tidally locked with Charon",
+      "texture": "pluto",
+      "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "charon pluto moon"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#b8a89a",
+      "composition": "Water-ice bedrock with tholin-red polar cap (Mordor Macula) from escaped Pluto methane.",
+      "density": 1.701,
+      "description": "Half Pluto's diameter; the Pluto–Charon barycentre lies outside Pluto's surface — the pair form a true double system, common for Kuiper-belt binaries.",
+      "gravity": 0.288,
+      "id": "charon",
+      "massKg": 1.586e+21,
+      "meanTemp": "−220 °C",
+      "moonOrbit": {
+        "distanceKm": 19591.0,
+        "epochJD": 2451545.0,
+        "inclinationDeg": 0.0,
+        "periodDays": 6.38723,
+        "phaseDeg": 77.0
+      },
+      "moons": "0",
+      "name": "Charon",
+      "orbitalPeriodDays": 6.387,
+      "parentId": "pluto",
+      "radiusKm": 606,
+      "rings": null,
+      "rotationHours": 153.3,
+      "rotationNote": "Tidally locked with Pluto (double system)",
+      "texture": "pluto",
+      "type": "Moon"
+    },
+    {
+      "aliases": [
+        "eris dwarf",
+        "2003 ub313"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#d8d8dc",
+      "composition": "Methane-ice surface over rock-ice interior; the most massive known dwarf planet.",
+      "density": 2.52,
+      "description": "Its 2005 discovery forced the IAU's 2006 dwarf-planet definition, which reclassified Pluto. Eris is slightly more massive than Pluto and, near aphelion at ~97 AU, colder.",
+      "elements": {
+        "a": 67.93395,
+        "e": 0.438239,
+        "epochJD": 2461200.5,
+        "i": 43.92583,
+        "kind": "osculating",
+        "ma": 211.77443,
+        "om": 36.00477,
+        "w": 150.79492
+      },
+      "gravity": 0.82,
+      "id": "eris",
+      "massKg": 1.647e+22,
+      "meanTemp": "−231 °C",
+      "moons": "1 (Dysnomia)",
+      "name": "Eris",
+      "orbitalPeriodDays": 204000,
+      "parentId": "sun",
+      "radiusKm": 1163,
+      "rings": null,
+      "rotationHours": 25.9,
+      "rotationNote": "~25.9 h",
+      "texture": "rock",
+      "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "haumea dwarf",
+        "2003 el61"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#d5dbe2",
+      "composition": "Water ice and rock; a crystalline-ice surface unusually free of dark contaminants.",
+      "density": 1.885,
+      "description": "Spun up by a giant collision into a triaxial ellipsoid (a rugby ball ~2× longer than wide), Haumea has a ring discovered in 2017 and a family of collisional fragments — the first dwarf-planet family recognised.",
+      "elements": {
+        "a": 43.06029,
+        "e": 0.194443,
+        "epochJD": 2461200.5,
+        "i": 28.20847,
+        "kind": "osculating",
+        "ma": 223.21041,
+        "om": 121.78606,
+        "w": 240.69055
+      },
+      "gravity": 0.63,
+      "id": "haumea",
+      "massKg": 4.006e+21,
+      "meanTemp": "−241 °C",
+      "moons": "2 (Hiʻiaka, Namaka)",
+      "name": "Haumea",
+      "orbitalPeriodDays": 103200,
+      "parentId": "sun",
+      "radiusKm": 816,
+      "rings": {
+        "inner": 2.6,
+        "kind": "uranus",
+        "opacity": 0.4,
+        "outer": 2.85
+      },
+      "rotationHours": 3.9,
+      "rotationNote": "3.92 h — one of the fastest spins known",
+      "texture": "rock",
+      "type": "Dwarf planet"
+    },
+    {
+      "aliases": [
+        "makemake dwarf",
+        "2005 fy9"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": 0,
+      "color": "#c9b3a0",
+      "composition": "CH₄/N₂/C₂H₆ ices with tholins over an ice-rock interior.",
+      "density": 1.4,
+      "description": "Reddish from methane-ice irradiation products (tholins). Occultations show no significant atmosphere today — unlike Pluto at similar distance, its volatiles are largely frozen out.",
+      "elements": {
+        "a": 45.57093,
+        "e": 0.158889,
+        "epochJD": 2461200.5,
+        "i": 29.02786,
+        "kind": "osculating",
+        "ma": 169.938,
+        "om": 79.29483,
+        "w": 297.09227
+      },
+      "gravity": 0.5,
+      "id": "makemake",
+      "massKg": 3.1e+21,
+      "meanTemp": "−239 °C",
+      "moons": "1 (MK2)",
+      "name": "Makemake",
+      "orbitalPeriodDays": 112300,
+      "parentId": "sun",
+      "radiusKm": 715,
+      "rings": null,
+      "rotationHours": 22.5,
+      "rotationNote": "~22.5 h",
+      "texture": "rock",
+      "type": "Dwarf planet"
+    }
+  ],
+  "schemaVersion": 1,
+  "wasmOrder": [
+    "mercury",
+    "venus",
+    "earth",
+    "mars",
+    "jupiter",
+    "saturn",
+    "uranus",
+    "neptune",
+    "pluto"
+  ]
+}
