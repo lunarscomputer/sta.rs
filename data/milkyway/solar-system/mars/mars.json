@@ -1,0 +1,137 @@
+{
+ "observations": [
+  {
+   "id": "obs-mars",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "mars",
+   "entityId": "mars",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "mars",
+  "name": "Mars",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "red planet",
+   "mars planet"
+  ],
+  "color": "#ff7a4d",
+  "texture": "mars",
+  "atmosphere": {
+   "color": 14252879,
+   "power": 3.5,
+   "intensity": 0.35,
+   "shell": 1.07
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "Hosts Olympus Mons, the tallest known volcano (~21.9 km above datum), and Valles Marineris, a canyon system a fifth of the way around the planet. Its iron-oxide dust is the source of the red colour.",
+  "composition": "95.3% CO₂ atmosphere at ~0.6% of Earth's pressure; basaltic, iron-oxide-rich regolith; polar caps of CO₂ and H₂O ice."
+ },
+ "properties": [
+  {
+   "entityId": "mars",
+   "quantity": "radius_km",
+   "value": 3389.5,
+   "unit": "km",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "mass_kg",
+   "value": 6.417e+23,
+   "unit": "kg",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "density_g_cm3",
+   "value": 3.934,
+   "unit": "g/cm3",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "gravity_m_s2",
+   "value": 3.71,
+   "unit": "m/s2",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "rotation_hours",
+   "value": 24.623,
+   "unit": "h",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "rotation_note",
+   "value": "24.623 h sidereal",
+   "unit": "text",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "orbital_period_days",
+   "value": 686.98,
+   "unit": "d",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "axial_tilt_deg",
+   "value": 25.19,
+   "unit": "deg",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "mean_temp",
+   "value": "−63 °C mean",
+   "unit": "text",
+   "sourceId": "obs-mars"
+  },
+  {
+   "entityId": "mars",
+   "quantity": "moon_count",
+   "value": "2 (Phobos, Deimos)",
+   "unit": "text",
+   "sourceId": "obs-mars"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "mars",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 1.52371034,
+    "e": 0.0933941,
+    "i": 1.84969142,
+    "l": -4.55343205,
+    "varpi": -23.94362959,
+    "omega": 49.55953891,
+    "rates": {
+     "a": 1.847e-05,
+     "e": 7.882e-05,
+     "i": -0.00813131,
+     "l": 19140.30268499,
+     "varpi": 0.44441088,
+     "omega": -0.29257343
+    }
+   },
+   "fittedFrom": [
+    "obs-mars"
+   ]
+  }
+ ]
+}

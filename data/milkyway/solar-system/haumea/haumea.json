@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-haumea",
+   "source": "jpl-sbdb",
+   "sourceId": "136108",
+   "entityId": "haumea",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2461200.5",
+   "timescale": "TDB",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Osculating orbital elements from the JPL Small-Body Database at the stated epoch; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "haumea",
+  "name": "Haumea",
+  "kind": "dwarf_planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "haumea dwarf",
+   "2003 el61"
+  ],
+  "color": "#d5dbe2",
+  "texture": "rock",
+  "atmosphere": null,
+  "rings": {
+   "inner": 2.6,
+   "outer": 2.85,
+   "kind": "uranus",
+   "opacity": 0.4
+  },
+  "clouds": false,
+  "description": "Spun up by a giant collision into a triaxial ellipsoid (a rugby ball ~2× longer than wide), Haumea has a ring discovered in 2017 and a family of collisional fragments — the first dwarf-planet family recognised.",
+  "composition": "Water ice and rock; a crystalline-ice surface unusually free of dark contaminants."
+ },
+ "properties": [
+  {
+   "entityId": "haumea",
+   "quantity": "radius_km",
+   "value": 816,
+   "unit": "km",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "mass_kg",
+   "value": 4.006e+21,
+   "unit": "kg",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "density_g_cm3",
+   "value": 1.885,
+   "unit": "g/cm3",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "gravity_m_s2",
+   "value": 0.63,
+   "unit": "m/s2",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "rotation_hours",
+   "value": 3.9,
+   "unit": "h",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "rotation_note",
+   "value": "3.92 h — one of the fastest spins known",
+   "unit": "text",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "orbital_period_days",
+   "value": 103200,
+   "unit": "d",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "mean_temp",
+   "value": "−241 °C",
+   "unit": "text",
+   "sourceId": "obs-haumea"
+  },
+  {
+   "entityId": "haumea",
+   "quantity": "moon_count",
+   "value": "2 (Hiʻiaka, Namaka)",
+   "unit": "text",
+   "sourceId": "obs-haumea"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "haumea",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TDB",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 43.06029,
+    "e": 0.194443,
+    "i": 28.20847,
+    "om": 121.78606,
+    "w": 240.69055,
+    "ma": 223.21041
+   },
+   "fittedFrom": [
+    "obs-haumea"
+   ]
+  }
+ ]
+}

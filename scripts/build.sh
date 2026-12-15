@@ -8,7 +8,7 @@ export PATH="$HOME/.cargo/bin:$PATH"
 command -v cargo >/dev/null || { echo "error: cargo not found — install Rust: https://rustup.rs"; exit 1; }
 
 echo "▸ Catalogue (validate + compile)"
-cargo run --quiet --release -p sta-catalog -- catalog/sources/solar-system.json web/catalog.json web/catalog-provenance.json
+cargo run --quiet --release -p sta-catalog -- data/milkyway/solar-system web/catalog.json web/catalog-provenance.json
 
 echo "▸ Rust ephemeris → WebAssembly"
 rustup target add wasm32-unknown-unknown >/dev/null 2>&1 || true

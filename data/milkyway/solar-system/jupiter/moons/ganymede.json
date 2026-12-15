@@ -1,0 +1,127 @@
+{
+ "observations": [
+  {
+   "id": "obs-ganymede",
+   "source": "nasa-nssdc",
+   "sourceId": "ganymede",
+   "entityId": "ganymede",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "ganymede",
+  "name": "Ganymede",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "ganymede jupiter moon"
+  ],
+  "color": "#a99e8f",
+  "texture": "ganymede",
+  "atmosphere": {
+   "color": 14209216,
+   "power": 4.5,
+   "intensity": 0.08,
+   "shell": 1.03
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "The largest moon in the Solar System — bigger than Mercury — and the only moon with its own internally generated magnetic field. A subsurface ocean is sandwiched between ice layers.",
+  "composition": "Mixed rock-ice interior; grooved/terrain ice crust; thin O₂ exosphere."
+ },
+ "properties": [
+  {
+   "entityId": "ganymede",
+   "quantity": "radius_km",
+   "value": 2634.1,
+   "unit": "km",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "mass_kg",
+   "value": 1.482e+23,
+   "unit": "kg",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "density_g_cm3",
+   "value": 1.936,
+   "unit": "g/cm3",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "gravity_m_s2",
+   "value": 1.428,
+   "unit": "m/s2",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "rotation_hours",
+   "value": 171.7,
+   "unit": "h",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "rotation_note",
+   "value": "Tidally locked",
+   "unit": "text",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "orbital_period_days",
+   "value": 7.155,
+   "unit": "d",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "mean_temp",
+   "value": "−163 °C",
+   "unit": "text",
+   "sourceId": "obs-ganymede"
+  },
+  {
+   "entityId": "ganymede",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-ganymede"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ganymede",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 1070400,
+    "periodDays": 7.154553,
+    "inclinationDeg": 0.204,
+    "phaseDeg": 180,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-ganymede"
+   ]
+  }
+ ]
+}

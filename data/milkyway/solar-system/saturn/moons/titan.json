@@ -1,0 +1,127 @@
+{
+ "observations": [
+  {
+   "id": "obs-titan",
+   "source": "nasa-nssdc",
+   "sourceId": "titan",
+   "entityId": "titan",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "titan",
+  "name": "Titan",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "titan saturn moon"
+  ],
+  "color": "#e8a83e",
+  "texture": "titan",
+  "atmosphere": {
+   "color": 14719534,
+   "power": 2.2,
+   "intensity": 0.7,
+   "shell": 1.09
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "The only moon with a thick atmosphere (1.45 bar, mostly N₂). Methane cycles like Earth's water: clouds, rain, rivers and lakes/seas of liquid methane and ethane at −179 °C.",
+  "composition": "N₂ 95%, CH₄ ~5% atmosphere with organic haze; hydrocarbon lakes; water-ice bedrock crust."
+ },
+ "properties": [
+  {
+   "entityId": "titan",
+   "quantity": "radius_km",
+   "value": 2574.7,
+   "unit": "km",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "mass_kg",
+   "value": 1.345e+23,
+   "unit": "kg",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "density_g_cm3",
+   "value": 1.88,
+   "unit": "g/cm3",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "gravity_m_s2",
+   "value": 1.352,
+   "unit": "m/s2",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "rotation_hours",
+   "value": 382.7,
+   "unit": "h",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "rotation_note",
+   "value": "Tidally locked",
+   "unit": "text",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "orbital_period_days",
+   "value": 15.945,
+   "unit": "d",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "mean_temp",
+   "value": "−179 °C",
+   "unit": "text",
+   "sourceId": "obs-titan"
+  },
+  {
+   "entityId": "titan",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-titan"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "titan",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 1221870,
+    "periodDays": 15.945421,
+    "inclinationDeg": 0.33,
+    "phaseDeg": 120,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-titan"
+   ]
+  }
+ ]
+}

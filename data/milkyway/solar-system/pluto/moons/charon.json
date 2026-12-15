@@ -1,0 +1,122 @@
+{
+ "observations": [
+  {
+   "id": "obs-charon",
+   "source": "nasa-nssdc",
+   "sourceId": "charon",
+   "entityId": "charon",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "charon",
+  "name": "Charon",
+  "kind": "moon",
+  "parentId": "pluto",
+  "systemId": "solar-system",
+  "aliases": [
+   "charon pluto moon"
+  ],
+  "color": "#b8a89a",
+  "texture": "pluto",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Half Pluto's diameter; the Pluto–Charon barycentre lies outside Pluto's surface — the pair form a true double system, common for Kuiper-belt binaries.",
+  "composition": "Water-ice bedrock with tholin-red polar cap (Mordor Macula) from escaped Pluto methane."
+ },
+ "properties": [
+  {
+   "entityId": "charon",
+   "quantity": "radius_km",
+   "value": 606,
+   "unit": "km",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "mass_kg",
+   "value": 1.586e+21,
+   "unit": "kg",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "density_g_cm3",
+   "value": 1.701,
+   "unit": "g/cm3",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "gravity_m_s2",
+   "value": 0.288,
+   "unit": "m/s2",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "rotation_hours",
+   "value": 153.3,
+   "unit": "h",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "rotation_note",
+   "value": "Tidally locked with Pluto (double system)",
+   "unit": "text",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "orbital_period_days",
+   "value": 6.387,
+   "unit": "d",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "mean_temp",
+   "value": "−220 °C",
+   "unit": "text",
+   "sourceId": "obs-charon"
+  },
+  {
+   "entityId": "charon",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-charon"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "charon",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 19591,
+    "periodDays": 6.38723,
+    "inclinationDeg": 0,
+    "phaseDeg": 77,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-charon"
+   ]
+  }
+ ]
+}

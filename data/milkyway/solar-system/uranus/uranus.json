@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-uranus",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "uranus",
+   "entityId": "uranus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "uranus",
+  "name": "Uranus",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "uranus planet"
+  ],
+  "color": "#8fe3e0",
+  "texture": "uranus",
+  "atmosphere": {
+   "color": 8378584,
+   "power": 2.8,
+   "intensity": 0.4,
+   "shell": 1.06
+  },
+  "rings": {
+   "inner": 1.55,
+   "outer": 1.95,
+   "kind": "uranus",
+   "opacity": 0.55
+  },
+  "clouds": false,
+  "description": "Knocked onto its side (likely by an ancient giant impact), Uranus rolls around the Sun with its rings and moons orbiting over its poles. Methane gives it the pale cyan colour; it radiates almost no internal heat.",
+  "composition": "H₂/He envelope; methane haze; water-ammonia-methane 'ice' mantle over a rocky core ('ice giant')."
+ },
+ "properties": [
+  {
+   "entityId": "uranus",
+   "quantity": "radius_km",
+   "value": 25362,
+   "unit": "km",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "mass_kg",
+   "value": 8.681e+25,
+   "unit": "kg",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "density_g_cm3",
+   "value": 1.27,
+   "unit": "g/cm3",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "gravity_m_s2",
+   "value": 8.69,
+   "unit": "m/s2",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "rotation_hours",
+   "value": -17.24,
+   "unit": "h",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "rotation_note",
+   "value": "17.24 h — retrograde, axis tilted 97.8°",
+   "unit": "text",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "orbital_period_days",
+   "value": 30688.5,
+   "unit": "d",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "axial_tilt_deg",
+   "value": 97.77,
+   "unit": "deg",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "mean_temp",
+   "value": "−195 °C (coldest measured atmosphere)",
+   "unit": "text",
+   "sourceId": "obs-uranus"
+  },
+  {
+   "entityId": "uranus",
+   "quantity": "moon_count",
+   "value": "28 recognised",
+   "unit": "text",
+   "sourceId": "obs-uranus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "uranus",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 19.18916464,
+    "e": 0.04725744,
+    "i": 0.77263783,
+    "l": 313.23810451,
+    "varpi": 170.9542763,
+    "omega": 74.01692503,
+    "rates": {
+     "a": -0.00196176,
+     "e": -4.397e-05,
+     "i": -0.00242939,
+     "l": 428.48202785,
+     "varpi": 0.40805281,
+     "omega": 0.04240589
+    }
+   },
+   "fittedFrom": [
+    "obs-uranus"
+   ]
+  }
+ ]
+}

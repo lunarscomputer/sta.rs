@@ -1,0 +1,127 @@
+{
+ "observations": [
+  {
+   "id": "obs-europa",
+   "source": "nasa-nssdc",
+   "sourceId": "europa",
+   "entityId": "europa",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "europa",
+  "name": "Europa",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "europa jupiter moon"
+  ],
+  "color": "#d9c9b8",
+  "texture": "europa",
+  "atmosphere": {
+   "color": 16777215,
+   "power": 4.5,
+   "intensity": 0.08,
+   "shell": 1.03
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "A smooth ice shell criss-crossed by reddish lineae hides a global salty ocean holding perhaps twice Earth's seawater volume — a prime habitat candidate, shielded from Jupiter's radiation by the ice.",
+  "composition": "Water-ice crust over a liquid ocean; silicate rocky mantle and possible iron core."
+ },
+ "properties": [
+  {
+   "entityId": "europa",
+   "quantity": "radius_km",
+   "value": 1560.8,
+   "unit": "km",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "mass_kg",
+   "value": 4.8e+22,
+   "unit": "kg",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "density_g_cm3",
+   "value": 3.014,
+   "unit": "g/cm3",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "gravity_m_s2",
+   "value": 1.315,
+   "unit": "m/s2",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "rotation_hours",
+   "value": 85.2,
+   "unit": "h",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "rotation_note",
+   "value": "Tidally locked",
+   "unit": "text",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "orbital_period_days",
+   "value": 3.551,
+   "unit": "d",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "mean_temp",
+   "value": "−160 °C",
+   "unit": "text",
+   "sourceId": "obs-europa"
+  },
+  {
+   "entityId": "europa",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-europa"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "europa",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 670900,
+    "periodDays": 3.551181,
+    "inclinationDeg": 0.471,
+    "phaseDeg": 90,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-europa"
+   ]
+  }
+ ]
+}

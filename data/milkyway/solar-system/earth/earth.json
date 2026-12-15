@@ -1,0 +1,138 @@
+{
+ "observations": [
+  {
+   "id": "obs-earth",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "earth",
+   "entityId": "earth",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "earth",
+  "name": "Earth",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "earth planet",
+   "terra",
+   "home"
+  ],
+  "color": "#5ea8ff",
+  "texture": "earth",
+  "atmosphere": {
+   "color": 5087231,
+   "power": 3.2,
+   "intensity": 0.85,
+   "shell": 1.18
+  },
+  "rings": null,
+  "clouds": true,
+  "description": "The only known world with liquid-water oceans, photosynthetic oxygen, and life. Its axial tilt of 23.44° drives the seasons; the Moon stabilises that tilt over geological time.",
+  "composition": "N₂ 78%, O₂ 21%, Ar ~1% atmosphere; crust of silicate rock; metallic Fe-Ni core driving the magnetosphere."
+ },
+ "properties": [
+  {
+   "entityId": "earth",
+   "quantity": "radius_km",
+   "value": 6371,
+   "unit": "km",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "mass_kg",
+   "value": 5.972e+24,
+   "unit": "kg",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "density_g_cm3",
+   "value": 5.514,
+   "unit": "g/cm3",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "gravity_m_s2",
+   "value": 9.81,
+   "unit": "m/s2",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "rotation_hours",
+   "value": 23.934,
+   "unit": "h",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "rotation_note",
+   "value": "23.934 h sidereal",
+   "unit": "text",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "orbital_period_days",
+   "value": 365.256,
+   "unit": "d",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "axial_tilt_deg",
+   "value": 23.44,
+   "unit": "deg",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "mean_temp",
+   "value": "15 °C (global mean)",
+   "unit": "text",
+   "sourceId": "obs-earth"
+  },
+  {
+   "entityId": "earth",
+   "quantity": "moon_count",
+   "value": "1 (the Moon)",
+   "unit": "text",
+   "sourceId": "obs-earth"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "earth",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 1.00000261,
+    "e": 0.01671123,
+    "i": -1.531e-05,
+    "l": 100.46457166,
+    "varpi": 102.93768193,
+    "omega": 0,
+    "rates": {
+     "a": 5.62e-06,
+     "e": -4.392e-05,
+     "i": -0.01294668,
+     "l": 35999.37244981,
+     "varpi": 0.32327364,
+     "omega": 0
+    }
+   },
+   "fittedFrom": [
+    "obs-earth"
+   ]
+  }
+ ]
+}

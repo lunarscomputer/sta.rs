@@ -1,0 +1,136 @@
+{
+ "observations": [
+  {
+   "id": "obs-pluto",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "pluto",
+   "entityId": "pluto",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "pluto",
+  "name": "Pluto",
+  "kind": "dwarf_planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "pluto dwarf"
+  ],
+  "color": "#d9bfa6",
+  "texture": "pluto",
+  "atmosphere": {
+   "color": 14271664,
+   "power": 4,
+   "intensity": 0.12,
+   "shell": 1.05
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "A Kuiper-belt dwarf planet in a 3:2 resonance with Neptune protecting it from collision. New Horizons (2015) revealed nitrogen glaciers — including the heart-shaped Sputnik Planitia — and possible cryovolcanism.",
+  "composition": "N₂, CH₄ and CO ices over a rocky core; thin, hazy N₂ atmosphere that freezes out as Pluto recedes from the Sun."
+ },
+ "properties": [
+  {
+   "entityId": "pluto",
+   "quantity": "radius_km",
+   "value": 1188.3,
+   "unit": "km",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "mass_kg",
+   "value": 1.303e+22,
+   "unit": "kg",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "density_g_cm3",
+   "value": 1.854,
+   "unit": "g/cm3",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "gravity_m_s2",
+   "value": 0.62,
+   "unit": "m/s2",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "rotation_hours",
+   "value": -153.3,
+   "unit": "h",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "rotation_note",
+   "value": "6.39 d — retrograde, tidally locked with Charon",
+   "unit": "text",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "orbital_period_days",
+   "value": 90560,
+   "unit": "d",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "axial_tilt_deg",
+   "value": 122.5,
+   "unit": "deg",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "mean_temp",
+   "value": "−229 °C",
+   "unit": "text",
+   "sourceId": "obs-pluto"
+  },
+  {
+   "entityId": "pluto",
+   "quantity": "moon_count",
+   "value": "5",
+   "unit": "text",
+   "sourceId": "obs-pluto"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pluto",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 39.48211675,
+    "e": 0.2488273,
+    "i": 17.14001206,
+    "l": 238.92903833,
+    "varpi": 224.06891629,
+    "omega": 110.30393684,
+    "rates": {
+     "a": -0.00031596,
+     "e": 5.17e-05,
+     "i": -0.87528374,
+     "l": 145.20780515,
+     "varpi": -0.04062942,
+     "omega": -0.01183482
+    }
+   },
+   "fittedFrom": [
+    "obs-pluto"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-neptune",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "neptune",
+   "entityId": "neptune",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "neptune",
+  "name": "Neptune",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "neptune planet"
+  ],
+  "color": "#5f7dff",
+  "texture": "neptune",
+  "atmosphere": {
+   "color": 6258175,
+   "power": 2.8,
+   "intensity": 0.45,
+   "shell": 1.06
+  },
+  "rings": {
+   "inner": 1.65,
+   "outer": 2.5,
+   "kind": "neptune",
+   "opacity": 0.3
+  },
+  "clouds": false,
+  "description": "Found by mathematics (1846) from perturbations of Uranus before it was seen. The fastest winds in the Solar System reach 2,100 km/h; its moon Triton orbits backwards and is slowly spiralling in.",
+  "composition": "H₂/He envelope with methane absorption; water-ammonia 'ice' mantle; diamond-forming high-pressure interior ('ice giant')."
+ },
+ "properties": [
+  {
+   "entityId": "neptune",
+   "quantity": "radius_km",
+   "value": 24622,
+   "unit": "km",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "mass_kg",
+   "value": 1.024e+26,
+   "unit": "kg",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "density_g_cm3",
+   "value": 1.638,
+   "unit": "g/cm3",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "gravity_m_s2",
+   "value": 11.15,
+   "unit": "m/s2",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "rotation_hours",
+   "value": 16.11,
+   "unit": "h",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "rotation_note",
+   "value": "16.11 h",
+   "unit": "text",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "orbital_period_days",
+   "value": 60182,
+   "unit": "d",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "axial_tilt_deg",
+   "value": 28.32,
+   "unit": "deg",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "mean_temp",
+   "value": "−201 °C",
+   "unit": "text",
+   "sourceId": "obs-neptune"
+  },
+  {
+   "entityId": "neptune",
+   "quantity": "moon_count",
+   "value": "16 recognised",
+   "unit": "text",
+   "sourceId": "obs-neptune"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "neptune",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 30.06992276,
+    "e": 0.00859048,
+    "i": 1.77004347,
+    "l": -55.12002969,
+    "varpi": 44.96476227,
+    "omega": 131.78422574,
+    "rates": {
+     "a": 0.00026291,
+     "e": 5.105e-05,
+     "i": 0.00035372,
+     "l": 218.45945325,
+     "varpi": -0.32241464,
+     "omega": -0.06585743
+    }
+   },
+   "fittedFrom": [
+    "obs-neptune"
+   ]
+  }
+ ]
+}

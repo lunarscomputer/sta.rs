@@ -1,0 +1,127 @@
+{
+ "observations": [
+  {
+   "id": "obs-io",
+   "source": "nasa-nssdc",
+   "sourceId": "io",
+   "entityId": "io",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "io",
+  "name": "Io",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "io jupiter moon"
+  ],
+  "color": "#f2d24b",
+  "texture": "io",
+  "atmosphere": {
+   "color": 15258234,
+   "power": 4,
+   "intensity": 0.15,
+   "shell": 1.04
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "The most volcanically active body known: 400+ sulfur volcanoes resurface Io continuously, driven by tidal squeezing from Jupiter in the Laplace resonance with Europa and Ganymede.",
+  "composition": "Silicate crust coated in sulfur and SO₂ frost; eruptions of silicate lava and sulfur compounds."
+ },
+ "properties": [
+  {
+   "entityId": "io",
+   "quantity": "radius_km",
+   "value": 1821.6,
+   "unit": "km",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "mass_kg",
+   "value": 8.932e+22,
+   "unit": "kg",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "density_g_cm3",
+   "value": 3.528,
+   "unit": "g/cm3",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "gravity_m_s2",
+   "value": 1.796,
+   "unit": "m/s2",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "rotation_hours",
+   "value": 42.46,
+   "unit": "h",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "rotation_note",
+   "value": "Tidally locked",
+   "unit": "text",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "orbital_period_days",
+   "value": 1.769,
+   "unit": "d",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "mean_temp",
+   "value": "−130 °C (volcanoes >1,200 °C at vents)",
+   "unit": "text",
+   "sourceId": "obs-io"
+  },
+  {
+   "entityId": "io",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-io"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "io",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 421700,
+    "periodDays": 1.769138,
+    "inclinationDeg": 0.05,
+    "phaseDeg": 0,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-io"
+   ]
+  }
+ ]
+}

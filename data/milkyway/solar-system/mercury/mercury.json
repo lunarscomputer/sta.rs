@@ -1,0 +1,136 @@
+{
+ "observations": [
+  {
+   "id": "obs-mercury",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "mercury",
+   "entityId": "mercury",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "mercury",
+  "name": "Mercury",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "mercury planet"
+  ],
+  "color": "#b8a89a",
+  "texture": "mercury",
+  "atmosphere": {
+   "color": 13616312,
+   "power": 3,
+   "intensity": 0.12,
+   "shell": 1.06
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "Smallest planet and closest to the Sun. Despite a meantemp near 167 °C its poles hold water ice in permanently shadowed craters. Its huge iron core (~85% of radius) generates a weak magnetic field.",
+  "composition": "Silicate mantle over a disproportionately large Fe-Ni core; exosphere of O, Na, H, He, K sputtered from the surface."
+ },
+ "properties": [
+  {
+   "entityId": "mercury",
+   "quantity": "radius_km",
+   "value": 2439.7,
+   "unit": "km",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "mass_kg",
+   "value": 3.301e+23,
+   "unit": "kg",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "density_g_cm3",
+   "value": 5.427,
+   "unit": "g/cm3",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "gravity_m_s2",
+   "value": 3.7,
+   "unit": "m/s2",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "rotation_hours",
+   "value": 1407.6,
+   "unit": "h",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "rotation_note",
+   "value": "58.65 d sidereal · 3:2 spin-orbit resonance",
+   "unit": "text",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "orbital_period_days",
+   "value": 87.969,
+   "unit": "d",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "axial_tilt_deg",
+   "value": 0.03,
+   "unit": "deg",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "mean_temp",
+   "value": "167 °C day / −173 °C night",
+   "unit": "text",
+   "sourceId": "obs-mercury"
+  },
+  {
+   "entityId": "mercury",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-mercury"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "mercury",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 0.38709927,
+    "e": 0.20563593,
+    "i": 7.00497902,
+    "l": 252.2503235,
+    "varpi": 77.45779628,
+    "omega": 48.33076593,
+    "rates": {
+     "a": 3.7e-07,
+     "e": 1.906e-05,
+     "i": -0.00594749,
+     "l": 149472.67411175,
+     "varpi": 0.16047689,
+     "omega": -0.12534081
+    }
+   },
+   "fittedFrom": [
+    "obs-mercury"
+   ]
+  }
+ ]
+}

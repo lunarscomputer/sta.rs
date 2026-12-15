@@ -106,6 +106,97 @@ pub struct Model {
     pub fitted_from: Vec<String>,
 }
 
+/// One body's slice of the catalogue, as stored in its own JSON file
+/// under `data/milkyway/<system>/…`. The directory layout mirrors the
+/// physical hierarchy; `validate_placement` checks the two agree.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct BodyFile {
+    pub observations: Vec<Observation>,
+    pub entity: Entity,
+    #[serde(default)]
+    pub properties: Vec<Property>,
+    pub models: Vec<Model>,
+}
+
+/// Check that a body file's path (relative to its system root, e.g.
+/// `jupiter/jupiter.json` or `jupiter/moons/ganymede.json`) agrees with
+/// the entity it contains: folder name == file stem == entity id, and
+/// the parent implied by the path matches `parentId`.
+pub fn placement_errors(rel_components: &[String], entity: &Entity) -> Vec<String> {
+    let mut errs = Vec::new();
+    let mut err = |m: String| errs.push(m);
+    let file = rel_components.last().map(|s| s.as_str()).unwrap_or("");
+    let stem = file.strip_suffix(".json").unwrap_or(file);
+    if stem != entity.id {
+        err(format!("placement: file stem '{stem}' != entity id '{}'", entity.id));
+    }
+    match rel_components.len() {
+        2 => {
+            // <body>/<body>.json — top-level body of the system.
+            if rel_components[0] != entity.id {
+                err(format!("placement: folder '{}' != entity id '{}'", rel_components[0], entity.id));
+            }
+            if entity.kind == "moon" {
+                err(format!("placement: moon '{}' must live under its parent's moons/ folder", entity.id));
+            }
+            match entity.parent_id.as_deref() {
+                None => {
+                    if entity.kind != "star" {
+                        err(format!("placement: '{}' has no parentId but is not a star", entity.id));
+                    }
+                }
+                Some("sun") => {}
+                Some(p) => err(format!("placement: top-level '{}' parentId '{p}' != 'sun'", entity.id)),
+            }
+        }
+        3 => {
+            // <parent>/moons/<moon>.json
+            if rel_components[1] != "moons" {
+                err(format!("placement: '{}' must be under a moons/ folder", rel_components.join("/")));
+            }
+            if entity.kind != "moon" {
+                err(format!("placement: non-moon '{}' under moons/ folder", entity.id));
+            }
+            match entity.parent_id.as_deref() {
+                Some(p) if p == rel_components[0] => {}
+                other => err(format!(
+                    "placement: moon '{}' parentId '{:?}' != folder parent '{}'",
+                    entity.id, other, rel_components[0]
+                )),
+            }
+        }
+        _ => err(format!("placement: unsupported depth {} for '{}'", rel_components.len(), rel_components.join("/"))),
+    }
+    errs
+}
+
+/// Merge per-body slices (in deterministic path order) into one catalogue,
+/// enforcing placement rules. Does not run full `validate` — callers do.
+pub fn merge_slices(mut slices: Vec<(Vec<String>, BodyFile)>) -> Result<SourceCatalog, Vec<String>> {
+    slices.sort_by(|a, b| a.0.cmp(&b.0));
+    let mut errs = Vec::new();
+    let mut cat = SourceCatalog {
+        schema_version: 1,
+        observations: Vec::new(),
+        entities: Vec::new(),
+        properties: Vec::new(),
+        models: Vec::new(),
+    };
+    for (rel, slice) in &slices {
+        errs.extend(placement_errors(rel, &slice.entity));
+        cat.observations.extend(slice.observations.iter().cloned());
+        cat.entities.push(slice.entity.clone());
+        cat.properties.extend(slice.properties.iter().cloned());
+        cat.models.extend(slice.models.iter().cloned());
+    }
+    if errs.is_empty() {
+        Ok(cat)
+    } else {
+        Err(errs)
+    }
+}
+
 const KINDS: &[&str] = &["star", "planet", "dwarf_planet", "moon", "minor_body"];
 const MODEL_KINDS: &[&str] = &["fixed", "jpl2000", "osculating", "circular_orbit"];
 
@@ -364,7 +455,7 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
     }
     let models: HashMap<&str, &Model> = cat.models.iter().map(|m| (m.entity_id.as_str(), m)).collect();
     let mut bodies: Vec<Value> = Vec::new();
-    let mut wasm_order: Vec<String> = Vec::new();
+    let mut jpl_ids: Vec<String> = Vec::new();
 
     for e in &cat.entities {
         let model = models[e.id.as_str()];
@@ -412,7 +503,7 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
                     el.insert(k.into(), model.params.get(k).cloned().unwrap_or(Value::Null));
                 }
                 body.insert("elements".into(), Value::Object(el));
-                wasm_order.push(e.id.clone());
+                jpl_ids.push(e.id.clone());
             }
             "osculating" => {
                 let mut el = Map::new();
@@ -436,6 +527,18 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
         }
         bodies.push(Value::Object(body));
     }
+
+    // wasmOrder MUST match the Rust ephemeris buffer order
+    // (crates/ephemeris ELEMENTS: Mercury..Pluto), NOT catalogue order —
+    // directory-merged entities arrive in path order. Pin it explicitly.
+    const RUST_WASM_ORDER: [&str; 9] = [
+        "mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "neptune", "pluto",
+    ];
+    let wasm_order: Vec<String> = RUST_WASM_ORDER
+        .iter()
+        .filter(|id| jpl_ids.iter().any(|j| j == *id))
+        .map(|s| s.to_string())
+        .collect();
 
     Ok(json!({
         "schemaVersion": 1,
@@ -524,6 +627,62 @@ mod tests {
             "rates": {"a":0.0,"e":0.0,"i":0.0,"l":36000.0,"varpi":0.0,"omega":0.0}
         });
         assert!(validate(&cat).iter().any(|e| e.contains("e must be in [0,1)")));
+    }
+
+    fn entity(id: &str, kind: &str, parent: Option<&str>) -> Entity {
+        Entity {
+            id: id.into(), name: id.into(), kind: kind.into(),
+            parent_id: parent.map(|s| s.to_string()), system_id: "solar-system".into(),
+            aliases: vec![], color: "#ffffff".into(), texture: id.into(),
+            atmosphere: None, rings: None, clouds: false,
+            description: String::new(), composition: String::new(),
+        }
+    }
+
+    #[test]
+    fn placement_planet_and_moon_ok() {
+        let jupiter = entity("jupiter", "planet", Some("sun"));
+        assert!(placement_errors(&["jupiter".into(), "jupiter.json".into()], &jupiter).is_empty());
+        let ganymede = entity("ganymede", "moon", Some("jupiter"));
+        assert!(placement_errors(
+            &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede).is_empty());
+        let sun = entity("sun", "star", None);
+        assert!(placement_errors(&["sun".into(), "sun.json".into()], &sun).is_empty());
+    }
+
+    #[test]
+    fn placement_mismatches_rejected() {
+        // Moon filed under the wrong parent folder.
+        let ganymede = entity("ganymede", "moon", Some("saturn"));
+        assert!(!placement_errors(
+            &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede).is_empty());
+        // File stem disagrees with entity id.
+        let io = entity("io", "moon", Some("jupiter"));
+        assert!(!placement_errors(
+            &["jupiter".into(), "moons".into(), "europa.json".into()], &io).is_empty());
+        // Moon at top level.
+        let moon = entity("moon", "moon", Some("earth"));
+        assert!(!placement_errors(&["moon".into(), "moon.json".into()], &moon).is_empty());
+    }
+
+    #[test]
+    fn merge_slices_orders_and_merges() {
+        let jupiter = BodyFile {
+            observations: vec![], entity: entity("jupiter", "planet", Some("sun")),
+            properties: vec![], models: vec![],
+        };
+        let rhea = BodyFile {
+            observations: vec![], entity: entity("rhea", "moon", Some("jupiter")),
+            properties: vec![], models: vec![],
+        };
+        let cat = merge_slices(vec![
+            (vec!["jupiter".into(), "moons".into(), "rhea.json".into()], rhea),
+            (vec!["jupiter".into(), "jupiter.json".into()], jupiter),
+        ]).expect("merge ok");
+        // Path order puts the planet before its moons regardless of input order.
+        assert_eq!(cat.entities.len(), 2);
+        assert_eq!(cat.entities[0].id, "jupiter");
+        assert_eq!(cat.entities[1].id, "rhea");
     }
 
     #[test]

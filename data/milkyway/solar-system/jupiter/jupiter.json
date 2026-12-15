@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-jupiter",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "jupiter",
+   "entityId": "jupiter",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "jupiter",
+  "name": "Jupiter",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "jupiter planet"
+  ],
+  "color": "#d9b48a",
+  "texture": "jupiter",
+  "atmosphere": {
+   "color": 14203274,
+   "power": 3,
+   "intensity": 0.25,
+   "shell": 1.05
+  },
+  "rings": {
+   "inner": 1.29,
+   "outer": 1.81,
+   "kind": "jupiter",
+   "opacity": 0.35
+  },
+  "clouds": false,
+  "description": "The Solar System's most massive planet — more than twice the mass of all others combined. The Great Red Spot is a storm larger than Earth that has raged for at least 350 years. Its magnetic field is the largest structure in the Solar System.",
+  "composition": "~90% H₂, ~10% He by number; ammonia clouds (white zones) over ammonium hydrosulfide (brown belts); metallic hydrogen mantle."
+ },
+ "properties": [
+  {
+   "entityId": "jupiter",
+   "quantity": "radius_km",
+   "value": 69911,
+   "unit": "km",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "mass_kg",
+   "value": 1.898e+27,
+   "unit": "kg",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "density_g_cm3",
+   "value": 1.326,
+   "unit": "g/cm3",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "gravity_m_s2",
+   "value": 24.79,
+   "unit": "m/s2",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "rotation_hours",
+   "value": 9.925,
+   "unit": "h",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "rotation_note",
+   "value": "9.925 h (System III)",
+   "unit": "text",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "orbital_period_days",
+   "value": 4332.59,
+   "unit": "d",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "axial_tilt_deg",
+   "value": 3.13,
+   "unit": "deg",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "mean_temp",
+   "value": "−108 °C (1 bar level)",
+   "unit": "text",
+   "sourceId": "obs-jupiter"
+  },
+  {
+   "entityId": "jupiter",
+   "quantity": "moon_count",
+   "value": "95 recognised",
+   "unit": "text",
+   "sourceId": "obs-jupiter"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "jupiter",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 5.202887,
+    "e": 0.04838624,
+    "i": 1.30439695,
+    "l": 34.39644051,
+    "varpi": 14.72847983,
+    "omega": 100.47390909,
+    "rates": {
+     "a": -0.00011607,
+     "e": -0.00013253,
+     "i": -0.00183714,
+     "l": 3034.74612775,
+     "varpi": 0.21252668,
+     "omega": 0.20469106
+    }
+   },
+   "fittedFrom": [
+    "obs-jupiter"
+   ]
+  }
+ ]
+}

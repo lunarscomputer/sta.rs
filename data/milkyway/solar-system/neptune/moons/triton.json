@@ -1,0 +1,127 @@
+{
+ "observations": [
+  {
+   "id": "obs-triton",
+   "source": "nasa-nssdc",
+   "sourceId": "triton",
+   "entityId": "triton",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "triton",
+  "name": "Triton",
+  "kind": "moon",
+  "parentId": "neptune",
+  "systemId": "solar-system",
+  "aliases": [
+   "triton neptune moon"
+  ],
+  "color": "#e8d8cc",
+  "texture": "triton",
+  "atmosphere": {
+   "color": 15261912,
+   "power": 4,
+   "intensity": 0.15,
+   "shell": 1.04
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "A captured Kuiper-belt dwarf planet in a backwards, tilted orbit. Nitrogen geysers driven by sunlight resurface it; Triton will cross Neptune's Roche limit in ~3.6 Gyr.",
+  "composition": "N₂-ice crust with CH₄/CO frosts; rocky mantle; thin N₂ atmosphere (~14 µbar)."
+ },
+ "properties": [
+  {
+   "entityId": "triton",
+   "quantity": "radius_km",
+   "value": 1353.4,
+   "unit": "km",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "mass_kg",
+   "value": 2.139e+23,
+   "unit": "kg",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "density_g_cm3",
+   "value": 2.061,
+   "unit": "g/cm3",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "gravity_m_s2",
+   "value": 0.779,
+   "unit": "m/s2",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "rotation_hours",
+   "value": 141.3,
+   "unit": "h",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "rotation_note",
+   "value": "Tidally locked; retrograde orbit",
+   "unit": "text",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "orbital_period_days",
+   "value": -5.877,
+   "unit": "d",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "mean_temp",
+   "value": "−235 °C (coldest measured)",
+   "unit": "text",
+   "sourceId": "obs-triton"
+  },
+  {
+   "entityId": "triton",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-triton"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "triton",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 354760,
+    "periodDays": -5.876853,
+    "inclinationDeg": 23.4,
+    "phaseDeg": 300,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-triton"
+   ]
+  }
+ ]
+}

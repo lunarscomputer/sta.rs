@@ -1,0 +1,130 @@
+{
+ "observations": [
+  {
+   "id": "obs-ceres",
+   "source": "jpl-sbdb",
+   "sourceId": "2000001",
+   "entityId": "ceres",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2461200.5",
+   "timescale": "TDB",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Osculating orbital elements from the JPL Small-Body Database at the stated epoch; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "ceres",
+  "name": "Ceres",
+  "kind": "dwarf_planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "1 ceres",
+   "dwarf planet ceres"
+  ],
+  "color": "#a8a29a",
+  "texture": "ceres",
+  "atmosphere": {
+   "color": 16777215,
+   "power": 4,
+   "intensity": 0.05,
+   "shell": 1.03
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "The largest object in the asteroid belt and the only dwarf planet in the inner Solar System. Bright salt deposits in Occator crater betray briny water erupted from below the crust.",
+  "composition": "Rocky mantle with abundant water ice (~25% of mass); surface carbonates, phyllosilicates and salts."
+ },
+ "properties": [
+  {
+   "entityId": "ceres",
+   "quantity": "radius_km",
+   "value": 469.7,
+   "unit": "km",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "mass_kg",
+   "value": 938300000000000000000,
+   "unit": "kg",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "density_g_cm3",
+   "value": 2.162,
+   "unit": "g/cm3",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "gravity_m_s2",
+   "value": 0.27,
+   "unit": "m/s2",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "rotation_hours",
+   "value": 9.074,
+   "unit": "h",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "rotation_note",
+   "value": "9.07 h",
+   "unit": "text",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "orbital_period_days",
+   "value": 1679.6,
+   "unit": "d",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "axial_tilt_deg",
+   "value": 4,
+   "unit": "deg",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "mean_temp",
+   "value": "−105 °C",
+   "unit": "text",
+   "sourceId": "obs-ceres"
+  },
+  {
+   "entityId": "ceres",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-ceres"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ceres",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TDB",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 2.76555,
+    "e": 0.079692,
+    "i": 10.58803,
+    "om": 80.24863,
+    "w": 73.29421,
+    "ma": 274.41935
+   },
+   "fittedFrom": [
+    "obs-ceres"
+   ]
+  }
+ ]
+}

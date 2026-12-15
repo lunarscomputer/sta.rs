@@ -1,0 +1,141 @@
+{
+ "observations": [
+  {
+   "id": "obs-saturn",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "saturn",
+   "entityId": "saturn",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "saturn",
+  "name": "Saturn",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "saturn planet"
+  ],
+  "color": "#e6cf9e",
+  "texture": "saturn",
+  "atmosphere": {
+   "color": 14731663,
+   "power": 3,
+   "intensity": 0.25,
+   "shell": 1.05
+  },
+  "rings": {
+   "inner": 1.239,
+   "outer": 2.267,
+   "kind": "saturn",
+   "opacity": 1
+  },
+  "clouds": false,
+  "description": "Mean density lower than water — Saturn would float. Its rings span 280,000 km yet are locally only ~10 metres thick, made of >99.99% pure water ice; the Cassini Division marks a resonance with Mimas.",
+  "composition": "~96% H₂, ~3% He; ammonia-ice haze softening the banded clouds; metallic hydrogen interior generates the magnetic field."
+ },
+ "properties": [
+  {
+   "entityId": "saturn",
+   "quantity": "radius_km",
+   "value": 58232,
+   "unit": "km",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "mass_kg",
+   "value": 5.683e+27,
+   "unit": "kg",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "density_g_cm3",
+   "value": 0.687,
+   "unit": "g/cm3",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "gravity_m_s2",
+   "value": 10.44,
+   "unit": "m/s2",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "rotation_hours",
+   "value": 10.656,
+   "unit": "h",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "rotation_note",
+   "value": "10.656 h (interior rotation)",
+   "unit": "text",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "orbital_period_days",
+   "value": 10759.22,
+   "unit": "d",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "axial_tilt_deg",
+   "value": 26.73,
+   "unit": "deg",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "mean_temp",
+   "value": "−139 °C",
+   "unit": "text",
+   "sourceId": "obs-saturn"
+  },
+  {
+   "entityId": "saturn",
+   "quantity": "moon_count",
+   "value": "146 recognised",
+   "unit": "text",
+   "sourceId": "obs-saturn"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "saturn",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 9.53667594,
+    "e": 0.05386179,
+    "i": 2.48599187,
+    "l": 49.95424423,
+    "varpi": 92.59887831,
+    "omega": 113.66242448,
+    "rates": {
+     "a": -0.0012506,
+     "e": -0.00050991,
+     "i": 0.00193609,
+     "l": 1222.49362201,
+     "varpi": -0.41897216,
+     "omega": -0.28867794
+    }
+   },
+   "fittedFrom": [
+    "obs-saturn"
+   ]
+  }
+ ]
+}

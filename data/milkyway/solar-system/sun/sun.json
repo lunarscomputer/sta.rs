@@ -1,0 +1,111 @@
+{
+ "observations": [
+  {
+   "id": "obs-sun",
+   "source": "iau-nominal",
+   "sourceId": "sun",
+   "entityId": "sun",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric (origin)",
+   "note": "IAU nominal solar radius; constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "sun",
+  "name": "Sun",
+  "kind": "star",
+  "parentId": null,
+  "systemId": "solar-system",
+  "aliases": [
+   "sol",
+   "solar",
+   "star"
+  ],
+  "color": "#ffb84d",
+  "texture": "sun",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "G2V main-sequence star containing 99.86% of the Solar System's mass. Hydrogen fusion in its core fuses ~600 million tonnes/second, producing the Sun's luminosity of 3.828×10²⁶ W.",
+  "composition": "73% H, 25% He, 2% heavier elements by mass (photosphere); fully ionised plasma interior."
+ },
+ "properties": [
+  {
+   "entityId": "sun",
+   "quantity": "radius_km",
+   "value": 695700,
+   "unit": "km",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "mass_kg",
+   "value": 1.9885e+30,
+   "unit": "kg",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "density_g_cm3",
+   "value": 1.408,
+   "unit": "g/cm3",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "gravity_m_s2",
+   "value": 274,
+   "unit": "m/s2",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "rotation_hours",
+   "value": 609.12,
+   "unit": "h",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "rotation_note",
+   "value": "25.38 d sidereal (equator)",
+   "unit": "text",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "axial_tilt_deg",
+   "value": 7.25,
+   "unit": "deg",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "mean_temp",
+   "value": "5,505 °C surface · 15.7M °C core",
+   "unit": "text",
+   "sourceId": "obs-sun"
+  },
+  {
+   "entityId": "sun",
+   "quantity": "moon_count",
+   "value": "8 planets",
+   "unit": "text",
+   "sourceId": "obs-sun"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "sun",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-sun"
+   ]
+  }
+ ]
+}

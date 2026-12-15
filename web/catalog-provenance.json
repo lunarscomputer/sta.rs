@@ -1,21 +1,9 @@
 {
   "entities": [
     {
-      "id": "sun",
-      "kind": "star",
-      "name": "Sun",
-      "parentId": null
-    },
-    {
-      "id": "mercury",
-      "kind": "planet",
-      "name": "Mercury",
-      "parentId": "sun"
-    },
-    {
-      "id": "venus",
-      "kind": "planet",
-      "name": "Venus",
+      "id": "ceres",
+      "kind": "dwarf_planet",
+      "name": "Ceres",
       "parentId": "sun"
     },
     {
@@ -31,27 +19,15 @@
       "parentId": "earth"
     },
     {
-      "id": "mars",
-      "kind": "planet",
-      "name": "Mars",
+      "id": "eris",
+      "kind": "dwarf_planet",
+      "name": "Eris",
       "parentId": "sun"
     },
     {
-      "id": "phobos",
-      "kind": "moon",
-      "name": "Phobos",
-      "parentId": "mars"
-    },
-    {
-      "id": "deimos",
-      "kind": "moon",
-      "name": "Deimos",
-      "parentId": "mars"
-    },
-    {
-      "id": "ceres",
+      "id": "haumea",
       "kind": "dwarf_planet",
-      "name": "Ceres",
+      "name": "Haumea",
       "parentId": "sun"
     },
     {
@@ -61,9 +37,9 @@
       "parentId": "sun"
     },
     {
-      "id": "io",
+      "id": "callisto",
       "kind": "moon",
-      "name": "Io",
+      "name": "Callisto",
       "parentId": "jupiter"
     },
     {
@@ -79,39 +55,39 @@
       "parentId": "jupiter"
     },
     {
-      "id": "callisto",
+      "id": "io",
       "kind": "moon",
-      "name": "Callisto",
+      "name": "Io",
       "parentId": "jupiter"
     },
     {
-      "id": "saturn",
-      "kind": "planet",
-      "name": "Saturn",
+      "id": "makemake",
+      "kind": "dwarf_planet",
+      "name": "Makemake",
       "parentId": "sun"
     },
     {
-      "id": "titan",
-      "kind": "moon",
-      "name": "Titan",
-      "parentId": "saturn"
-    },
-    {
-      "id": "enceladus",
-      "kind": "moon",
-      "name": "Enceladus",
-      "parentId": "saturn"
-    },
-    {
-      "id": "uranus",
+      "id": "mars",
       "kind": "planet",
-      "name": "Uranus",
+      "name": "Mars",
       "parentId": "sun"
     },
     {
-      "id": "neptune",
+      "id": "deimos",
+      "kind": "moon",
+      "name": "Deimos",
+      "parentId": "mars"
+    },
+    {
+      "id": "phobos",
+      "kind": "moon",
+      "name": "Phobos",
+      "parentId": "mars"
+    },
+    {
+      "id": "mercury",
       "kind": "planet",
-      "name": "Neptune",
+      "name": "Mercury",
       "parentId": "sun"
     },
     {
@@ -121,9 +97,9 @@
       "parentId": "neptune"
     },
     {
-      "id": "pluto",
-      "kind": "dwarf_planet",
-      "name": "Pluto",
+      "id": "neptune",
+      "kind": "planet",
+      "name": "Neptune",
       "parentId": "sun"
     },
     {
@@ -133,84 +109,72 @@
       "parentId": "pluto"
     },
     {
-      "id": "eris",
+      "id": "pluto",
       "kind": "dwarf_planet",
-      "name": "Eris",
+      "name": "Pluto",
       "parentId": "sun"
     },
     {
-      "id": "haumea",
-      "kind": "dwarf_planet",
-      "name": "Haumea",
+      "id": "enceladus",
+      "kind": "moon",
+      "name": "Enceladus",
+      "parentId": "saturn"
+    },
+    {
+      "id": "rhea",
+      "kind": "moon",
+      "name": "Rhea",
+      "parentId": "saturn"
+    },
+    {
+      "id": "titan",
+      "kind": "moon",
+      "name": "Titan",
+      "parentId": "saturn"
+    },
+    {
+      "id": "saturn",
+      "kind": "planet",
+      "name": "Saturn",
       "parentId": "sun"
     },
     {
-      "id": "makemake",
-      "kind": "dwarf_planet",
-      "name": "Makemake",
+      "id": "sun",
+      "kind": "star",
+      "name": "Sun",
+      "parentId": null
+    },
+    {
+      "id": "uranus",
+      "kind": "planet",
+      "name": "Uranus",
+      "parentId": "sun"
+    },
+    {
+      "id": "venus",
+      "kind": "planet",
+      "name": "Venus",
       "parentId": "sun"
     }
   ],
   "models": [
     {
-      "entityId": "sun",
-      "epochJd": 2451545.0,
+      "entityId": "ceres",
+      "epochJd": 2461200.5,
       "fittedFrom": [
-        "obs-sun"
+        "obs-ceres"
       ],
-      "kind": "fixed",
-      "params": {},
-      "timescale": "TT"
-    },
-    {
-      "entityId": "mercury",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-mercury"
-      ],
-      "kind": "jpl2000",
+      "kind": "osculating",
       "params": {
-        "a": 0.38709927,
-        "e": 0.20563593,
-        "i": 7.00497902,
-        "l": 252.2503235,
-        "omega": 48.33076593,
-        "rates": {
-          "a": 3.7e-7,
-          "e": 0.00001906,
-          "i": -0.00594749,
-          "l": 149472.67411175,
-          "omega": -0.12534081,
-          "varpi": 0.16047689
-        },
-        "varpi": 77.45779628
+        "a": 2.76555,
+        "e": 0.079692,
+        "epochJD": 2461200.5,
+        "i": 10.58803,
+        "ma": 274.41935,
+        "om": 80.24863,
+        "w": 73.29421
       },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "venus",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-venus"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 0.72333566,
-        "e": 0.00677672,
-        "i": 3.39467605,
-        "l": 181.9790995,
-        "omega": 76.67984255,
-        "rates": {
-          "a": 3.9e-6,
-          "e": -0.00004107,
-          "i": -0.0007889,
-          "l": 58517.81538729,
-          "omega": -0.27769418,
-          "varpi": 0.00268329
-        },
-        "varpi": 131.60246718
-      },
-      "timescale": "TT"
+      "timescale": "TDB"
     },
     {
       "entityId": "earth",
@@ -254,334 +218,6 @@
       "timescale": "TT"
     },
     {
-      "entityId": "mars",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-mars"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 1.52371034,
-        "e": 0.0933941,
-        "i": 1.84969142,
-        "l": -4.55343205,
-        "omega": 49.55953891,
-        "rates": {
-          "a": 0.00001847,
-          "e": 0.00007882,
-          "i": -0.00813131,
-          "l": 19140.30268499,
-          "omega": -0.29257343,
-          "varpi": 0.44441088
-        },
-        "varpi": -23.94362959
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "phobos",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-phobos"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 9376,
-        "epochJd": 2451545,
-        "inclinationDeg": 1.09,
-        "periodDays": 0.3187,
-        "phaseDeg": 40
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "deimos",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-deimos"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 23463,
-        "epochJd": 2451545,
-        "inclinationDeg": 1.79,
-        "periodDays": 1.263,
-        "phaseDeg": 200
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "ceres",
-      "epochJd": 2461200.5,
-      "fittedFrom": [
-        "obs-ceres"
-      ],
-      "kind": "osculating",
-      "params": {
-        "a": 2.76555,
-        "e": 0.079692,
-        "epochJD": 2461200.5,
-        "i": 10.58803,
-        "ma": 274.41935,
-        "om": 80.24863,
-        "w": 73.29421
-      },
-      "timescale": "TDB"
-    },
-    {
-      "entityId": "jupiter",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-jupiter"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 5.202887,
-        "e": 0.04838624,
-        "i": 1.30439695,
-        "l": 34.39644051,
-        "omega": 100.47390909,
-        "rates": {
-          "a": -0.00011607,
-          "e": -0.00013253,
-          "i": -0.00183714,
-          "l": 3034.74612775,
-          "omega": 0.20469106,
-          "varpi": 0.21252668
-        },
-        "varpi": 14.72847983
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "io",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-io"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 421700,
-        "epochJd": 2451545,
-        "inclinationDeg": 0.05,
-        "periodDays": 1.769138,
-        "phaseDeg": 0
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "europa",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-europa"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 670900,
-        "epochJd": 2451545,
-        "inclinationDeg": 0.471,
-        "periodDays": 3.551181,
-        "phaseDeg": 90
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "ganymede",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-ganymede"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 1070400,
-        "epochJd": 2451545,
-        "inclinationDeg": 0.204,
-        "periodDays": 7.154553,
-        "phaseDeg": 180
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "callisto",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-callisto"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 1882700,
-        "epochJd": 2451545,
-        "inclinationDeg": 0.192,
-        "periodDays": 16.689018,
-        "phaseDeg": 270
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "saturn",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-saturn"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 9.53667594,
-        "e": 0.05386179,
-        "i": 2.48599187,
-        "l": 49.95424423,
-        "omega": 113.66242448,
-        "rates": {
-          "a": -0.0012506,
-          "e": -0.00050991,
-          "i": 0.00193609,
-          "l": 1222.49362201,
-          "omega": -0.28867794,
-          "varpi": -0.41897216
-        },
-        "varpi": 92.59887831
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "titan",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-titan"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 1221870,
-        "epochJd": 2451545,
-        "inclinationDeg": 0.33,
-        "periodDays": 15.945421,
-        "phaseDeg": 120
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "enceladus",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-enceladus"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 237948,
-        "epochJd": 2451545,
-        "inclinationDeg": 0.009,
-        "periodDays": 1.370218,
-        "phaseDeg": 30
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "uranus",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-uranus"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 19.18916464,
-        "e": 0.04725744,
-        "i": 0.77263783,
-        "l": 313.23810451,
-        "omega": 74.01692503,
-        "rates": {
-          "a": -0.00196176,
-          "e": -0.00004397,
-          "i": -0.00242939,
-          "l": 428.48202785,
-          "omega": 0.04240589,
-          "varpi": 0.40805281
-        },
-        "varpi": 170.9542763
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "neptune",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-neptune"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 30.06992276,
-        "e": 0.00859048,
-        "i": 1.77004347,
-        "l": -55.12002969,
-        "omega": 131.78422574,
-        "rates": {
-          "a": 0.00026291,
-          "e": 0.00005105,
-          "i": 0.00035372,
-          "l": 218.45945325,
-          "omega": -0.06585743,
-          "varpi": -0.32241464
-        },
-        "varpi": 44.96476227
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "triton",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-triton"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 354760,
-        "epochJd": 2451545,
-        "inclinationDeg": 23.4,
-        "periodDays": -5.876853,
-        "phaseDeg": 300
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "pluto",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-pluto"
-      ],
-      "kind": "jpl2000",
-      "params": {
-        "a": 39.48211675,
-        "e": 0.2488273,
-        "i": 17.14001206,
-        "l": 238.92903833,
-        "omega": 110.30393684,
-        "rates": {
-          "a": -0.00031596,
-          "e": 0.0000517,
-          "i": -0.87528374,
-          "l": 145.20780515,
-          "omega": -0.01183482,
-          "varpi": -0.04062942
-        },
-        "varpi": 224.06891629
-      },
-      "timescale": "TT"
-    },
-    {
-      "entityId": "charon",
-      "epochJd": 2451545.0,
-      "fittedFrom": [
-        "obs-charon"
-      ],
-      "kind": "circular_orbit",
-      "params": {
-        "distanceKm": 19591,
-        "epochJd": 2451545,
-        "inclinationDeg": 0,
-        "periodDays": 6.38723,
-        "phaseDeg": 77
-      },
-      "timescale": "TT"
-    },
-    {
       "entityId": "eris",
       "epochJd": 2461200.5,
       "fittedFrom": [
@@ -618,6 +254,95 @@
       "timescale": "TDB"
     },
     {
+      "entityId": "jupiter",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-jupiter"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 5.202887,
+        "e": 0.04838624,
+        "i": 1.30439695,
+        "l": 34.39644051,
+        "omega": 100.47390909,
+        "rates": {
+          "a": -0.00011607,
+          "e": -0.00013253,
+          "i": -0.00183714,
+          "l": 3034.74612775,
+          "omega": 0.20469106,
+          "varpi": 0.21252668
+        },
+        "varpi": 14.72847983
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "callisto",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-callisto"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 1882700,
+        "epochJd": 2451545,
+        "inclinationDeg": 0.192,
+        "periodDays": 16.689018,
+        "phaseDeg": 270
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "europa",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-europa"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 670900,
+        "epochJd": 2451545,
+        "inclinationDeg": 0.471,
+        "periodDays": 3.551181,
+        "phaseDeg": 90
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ganymede",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ganymede"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 1070400,
+        "epochJd": 2451545,
+        "inclinationDeg": 0.204,
+        "periodDays": 7.154553,
+        "phaseDeg": 180
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "io",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-io"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 421700,
+        "epochJd": 2451545,
+        "inclinationDeg": 0.05,
+        "periodDays": 1.769138,
+        "phaseDeg": 0
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "makemake",
       "epochJd": 2461200.5,
       "fittedFrom": [
@@ -634,41 +359,316 @@
         "w": 297.09227
       },
       "timescale": "TDB"
-    }
-  ],
-  "observations": [
+    },
     {
-      "entityId": "sun",
+      "entityId": "mars",
       "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "barycentric (origin)",
-      "id": "obs-sun",
-      "note": "IAU nominal solar radius; constants from NASA NSSDC.",
-      "source": "iau-nominal",
-      "sourceId": "sun",
+      "fittedFrom": [
+        "obs-mars"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 1.52371034,
+        "e": 0.0933941,
+        "i": 1.84969142,
+        "l": -4.55343205,
+        "omega": 49.55953891,
+        "rates": {
+          "a": 0.00001847,
+          "e": 0.00007882,
+          "i": -0.00813131,
+          "l": 19140.30268499,
+          "omega": -0.29257343,
+          "varpi": 0.44441088
+        },
+        "varpi": -23.94362959
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "deimos",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-deimos"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 23463,
+        "epochJd": 2451545,
+        "inclinationDeg": 1.79,
+        "periodDays": 1.263,
+        "phaseDeg": 200
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "phobos",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-phobos"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 9376,
+        "epochJd": 2451545,
+        "inclinationDeg": 1.09,
+        "periodDays": 0.3187,
+        "phaseDeg": 40
+      },
       "timescale": "TT"
     },
     {
       "entityId": "mercury",
       "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-mercury",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "mercury",
+      "fittedFrom": [
+        "obs-mercury"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 0.38709927,
+        "e": 0.20563593,
+        "i": 7.00497902,
+        "l": 252.2503235,
+        "omega": 48.33076593,
+        "rates": {
+          "a": 3.7e-7,
+          "e": 0.00001906,
+          "i": -0.00594749,
+          "l": 149472.67411175,
+          "omega": -0.12534081,
+          "varpi": 0.16047689
+        },
+        "varpi": 77.45779628
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "triton",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-triton"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 354760,
+        "epochJd": 2451545,
+        "inclinationDeg": 23.4,
+        "periodDays": -5.876853,
+        "phaseDeg": 300
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "neptune",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-neptune"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 30.06992276,
+        "e": 0.00859048,
+        "i": 1.77004347,
+        "l": -55.12002969,
+        "omega": 131.78422574,
+        "rates": {
+          "a": 0.00026291,
+          "e": 0.00005105,
+          "i": 0.00035372,
+          "l": 218.45945325,
+          "omega": -0.06585743,
+          "varpi": -0.32241464
+        },
+        "varpi": 44.96476227
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "charon",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-charon"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 19591,
+        "epochJd": 2451545,
+        "inclinationDeg": 0,
+        "periodDays": 6.38723,
+        "phaseDeg": 77
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pluto",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pluto"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 39.48211675,
+        "e": 0.2488273,
+        "i": 17.14001206,
+        "l": 238.92903833,
+        "omega": 110.30393684,
+        "rates": {
+          "a": -0.00031596,
+          "e": 0.0000517,
+          "i": -0.87528374,
+          "l": 145.20780515,
+          "omega": -0.01183482,
+          "varpi": -0.04062942
+        },
+        "varpi": 224.06891629
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "enceladus",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-enceladus"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 237948,
+        "epochJd": 2451545,
+        "inclinationDeg": 0.009,
+        "periodDays": 1.370218,
+        "phaseDeg": 30
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "rhea",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-rhea"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 527040.0,
+        "epochJd": 2451545.0,
+        "inclinationDeg": 0.35,
+        "periodDays": 4.5182,
+        "phaseDeg": 200.0
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "titan",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-titan"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 1221870,
+        "epochJd": 2451545,
+        "inclinationDeg": 0.33,
+        "periodDays": 15.945421,
+        "phaseDeg": 120
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "saturn",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-saturn"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 9.53667594,
+        "e": 0.05386179,
+        "i": 2.48599187,
+        "l": 49.95424423,
+        "omega": 113.66242448,
+        "rates": {
+          "a": -0.0012506,
+          "e": -0.00050991,
+          "i": 0.00193609,
+          "l": 1222.49362201,
+          "omega": -0.28867794,
+          "varpi": -0.41897216
+        },
+        "varpi": 92.59887831
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sun",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sun"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "uranus",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-uranus"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 19.18916464,
+        "e": 0.04725744,
+        "i": 0.77263783,
+        "l": 313.23810451,
+        "omega": 74.01692503,
+        "rates": {
+          "a": -0.00196176,
+          "e": -0.00004397,
+          "i": -0.00242939,
+          "l": 428.48202785,
+          "omega": 0.04240589,
+          "varpi": 0.40805281
+        },
+        "varpi": 170.9542763
+      },
       "timescale": "TT"
     },
     {
       "entityId": "venus",
       "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-venus",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "venus",
+      "fittedFrom": [
+        "obs-venus"
+      ],
+      "kind": "jpl2000",
+      "params": {
+        "a": 0.72333566,
+        "e": 0.00677672,
+        "i": 3.39467605,
+        "l": 181.9790995,
+        "omega": 76.67984255,
+        "rates": {
+          "a": 3.9e-6,
+          "e": -0.00004107,
+          "i": -0.0007889,
+          "l": 58517.81538729,
+          "omega": -0.27769418,
+          "varpi": 0.00268329
+        },
+        "varpi": 131.60246718
+      },
       "timescale": "TT"
+    }
+  ],
+  "observations": [
+    {
+      "entityId": "ceres",
+      "epochJd": 2461200.5,
+      "epochLabel": "JD 2461200.5",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-ceres",
+      "note": "Osculating orbital elements from the JPL Small-Body Database at the stated epoch; physical constants from NASA NSSDC.",
+      "source": "jpl-sbdb",
+      "sourceId": "2000001",
+      "timescale": "TDB"
     },
     {
       "entityId": "earth",
@@ -690,193 +690,6 @@
       "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
       "source": "nasa-nssdc",
       "sourceId": "moon",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "mars",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-mars",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "mars",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "phobos",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-phobos",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "phobos",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "deimos",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-deimos",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "deimos",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "ceres",
-      "epochJd": 2461200.5,
-      "epochLabel": "JD 2461200.5",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-ceres",
-      "note": "Osculating orbital elements from the JPL Small-Body Database at the stated epoch; physical constants from NASA NSSDC.",
-      "source": "jpl-sbdb",
-      "sourceId": "2000001",
-      "timescale": "TDB"
-    },
-    {
-      "entityId": "jupiter",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-jupiter",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "jupiter",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "io",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-io",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "io",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "europa",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-europa",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "europa",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "ganymede",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-ganymede",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "ganymede",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "callisto",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-callisto",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "callisto",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "saturn",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-saturn",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "saturn",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "titan",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-titan",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "titan",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "enceladus",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-enceladus",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "enceladus",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "uranus",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-uranus",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "uranus",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "neptune",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-neptune",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "neptune",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "triton",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-triton",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "triton",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "pluto",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "heliocentric ecliptic J2000",
-      "id": "obs-pluto",
-      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
-      "source": "jpl-keplerian-table1",
-      "sourceId": "pluto",
-      "timescale": "TT"
-    },
-    {
-      "entityId": "charon",
-      "epochJd": 2451545.0,
-      "epochLabel": "J2000.0",
-      "frame": "planetocentric ecliptic (simplified circular model)",
-      "id": "obs-charon",
-      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
-      "source": "nasa-nssdc",
-      "sourceId": "charon",
       "timescale": "TT"
     },
     {
@@ -902,6 +715,61 @@
       "timescale": "TDB"
     },
     {
+      "entityId": "jupiter",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-jupiter",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "jupiter",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "callisto",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-callisto",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "callisto",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "europa",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-europa",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "europa",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ganymede",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-ganymede",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "ganymede",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "io",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-io",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "io",
+      "timescale": "TT"
+    },
+    {
       "entityId": "makemake",
       "epochJd": 2461200.5,
       "epochLabel": "JD 2461200.5",
@@ -911,209 +779,241 @@
       "source": "jpl-sbdb",
       "sourceId": "136472",
       "timescale": "TDB"
+    },
+    {
+      "entityId": "mars",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-mars",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "mars",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "deimos",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-deimos",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "deimos",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "phobos",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-phobos",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "phobos",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "mercury",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-mercury",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "mercury",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "triton",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-triton",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "triton",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "neptune",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-neptune",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "neptune",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "charon",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-charon",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "charon",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pluto",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-pluto",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "pluto",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "enceladus",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-enceladus",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "enceladus",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "rhea",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-rhea",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "rhea",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "titan",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-titan",
+      "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance.",
+      "source": "nasa-nssdc",
+      "sourceId": "titan",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "saturn",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-saturn",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "saturn",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sun",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric (origin)",
+      "id": "obs-sun",
+      "note": "IAU nominal solar radius; constants from NASA NSSDC.",
+      "source": "iau-nominal",
+      "sourceId": "sun",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "uranus",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-uranus",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "uranus",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "venus",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "heliocentric ecliptic J2000",
+      "id": "obs-venus",
+      "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC.",
+      "source": "jpl-keplerian-table1",
+      "sourceId": "venus",
+      "timescale": "TT"
     }
   ],
   "properties": [
     {
-      "entityId": "sun",
+      "entityId": "ceres",
       "quantity": "radius_km",
-      "sourceId": "obs-sun",
+      "sourceId": "obs-ceres",
       "unit": "km",
-      "value": 695700
+      "value": 469.7
     },
     {
-      "entityId": "sun",
+      "entityId": "ceres",
       "quantity": "mass_kg",
-      "sourceId": "obs-sun",
+      "sourceId": "obs-ceres",
       "unit": "kg",
-      "value": 1.9885e+30
+      "value": 9.383e+20
     },
     {
-      "entityId": "sun",
+      "entityId": "ceres",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-sun",
+      "sourceId": "obs-ceres",
       "unit": "g/cm3",
-      "value": 1.408
+      "value": 2.162
     },
     {
-      "entityId": "sun",
+      "entityId": "ceres",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-sun",
+      "sourceId": "obs-ceres",
       "unit": "m/s2",
-      "value": 274
+      "value": 0.27
     },
     {
-      "entityId": "sun",
+      "entityId": "ceres",
       "quantity": "rotation_hours",
-      "sourceId": "obs-sun",
+      "sourceId": "obs-ceres",
       "unit": "h",
-      "value": 609.12
+      "value": 9.074
     },
     {
-      "entityId": "sun",
+      "entityId": "ceres",
       "quantity": "rotation_note",
-      "sourceId": "obs-sun",
+      "sourceId": "obs-ceres",
       "unit": "text",
-      "value": "25.38 d sidereal (equator)"
+      "value": "9.07 h"
     },
     {
-      "entityId": "sun",
-      "quantity": "axial_tilt_deg",
-      "sourceId": "obs-sun",
-      "unit": "deg",
-      "value": 7.25
-    },
-    {
-      "entityId": "sun",
-      "quantity": "mean_temp",
-      "sourceId": "obs-sun",
-      "unit": "text",
-      "value": "5,505 °C surface · 15.7M °C core"
-    },
-    {
-      "entityId": "sun",
-      "quantity": "moon_count",
-      "sourceId": "obs-sun",
-      "unit": "text",
-      "value": "8 planets"
-    },
-    {
-      "entityId": "mercury",
-      "quantity": "radius_km",
-      "sourceId": "obs-mercury",
-      "unit": "km",
-      "value": 2439.7
-    },
-    {
-      "entityId": "mercury",
-      "quantity": "mass_kg",
-      "sourceId": "obs-mercury",
-      "unit": "kg",
-      "value": 3.301e+23
-    },
-    {
-      "entityId": "mercury",
-      "quantity": "density_g_cm3",
-      "sourceId": "obs-mercury",
-      "unit": "g/cm3",
-      "value": 5.427
-    },
-    {
-      "entityId": "mercury",
-      "quantity": "gravity_m_s2",
-      "sourceId": "obs-mercury",
-      "unit": "m/s2",
-      "value": 3.7
-    },
-    {
-      "entityId": "mercury",
-      "quantity": "rotation_hours",
-      "sourceId": "obs-mercury",
-      "unit": "h",
-      "value": 1407.6
-    },
-    {
-      "entityId": "mercury",
-      "quantity": "rotation_note",
-      "sourceId": "obs-mercury",
-      "unit": "text",
-      "value": "58.65 d sidereal · 3:2 spin-orbit resonance"
-    },
-    {
-      "entityId": "mercury",
+      "entityId": "ceres",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-mercury",
+      "sourceId": "obs-ceres",
       "unit": "d",
-      "value": 87.969
+      "value": 1679.6
     },
     {
-      "entityId": "mercury",
+      "entityId": "ceres",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-mercury",
+      "sourceId": "obs-ceres",
       "unit": "deg",
-      "value": 0.03
+      "value": 4
     },
     {
-      "entityId": "mercury",
+      "entityId": "ceres",
       "quantity": "mean_temp",
-      "sourceId": "obs-mercury",
+      "sourceId": "obs-ceres",
       "unit": "text",
-      "value": "167 °C day / −173 °C night"
+      "value": "−105 °C"
     },
     {
-      "entityId": "mercury",
+      "entityId": "ceres",
       "quantity": "moon_count",
-      "sourceId": "obs-mercury",
-      "unit": "text",
-      "value": "0"
-    },
-    {
-      "entityId": "venus",
-      "quantity": "radius_km",
-      "sourceId": "obs-venus",
-      "unit": "km",
-      "value": 6051.8
-    },
-    {
-      "entityId": "venus",
-      "quantity": "mass_kg",
-      "sourceId": "obs-venus",
-      "unit": "kg",
-      "value": 4.867e+24
-    },
-    {
-      "entityId": "venus",
-      "quantity": "density_g_cm3",
-      "sourceId": "obs-venus",
-      "unit": "g/cm3",
-      "value": 5.243
-    },
-    {
-      "entityId": "venus",
-      "quantity": "gravity_m_s2",
-      "sourceId": "obs-venus",
-      "unit": "m/s2",
-      "value": 8.87
-    },
-    {
-      "entityId": "venus",
-      "quantity": "rotation_hours",
-      "sourceId": "obs-venus",
-      "unit": "h",
-      "value": -2802
-    },
-    {
-      "entityId": "venus",
-      "quantity": "rotation_note",
-      "sourceId": "obs-venus",
-      "unit": "text",
-      "value": "243.02 d — retrograde (solar day 117 d)"
-    },
-    {
-      "entityId": "venus",
-      "quantity": "orbital_period_days",
-      "sourceId": "obs-venus",
-      "unit": "d",
-      "value": 224.701
-    },
-    {
-      "entityId": "venus",
-      "quantity": "axial_tilt_deg",
-      "sourceId": "obs-venus",
-      "unit": "deg",
-      "value": 177.4
-    },
-    {
-      "entityId": "venus",
-      "quantity": "mean_temp",
-      "sourceId": "obs-venus",
-      "unit": "text",
-      "value": "464 °C (uniform)"
-    },
-    {
-      "entityId": "venus",
-      "quantity": "moon_count",
-      "sourceId": "obs-venus",
+      "sourceId": "obs-ceres",
       "unit": "text",
       "value": "0"
     },
@@ -1258,284 +1158,144 @@
       "value": "0"
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "radius_km",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "km",
-      "value": 3389.5
+      "value": 1163
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "mass_kg",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "kg",
-      "value": 6.417e+23
+      "value": 1.647e+22
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "g/cm3",
-      "value": 3.934
+      "value": 2.52
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "m/s2",
-      "value": 3.71
+      "value": 0.82
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "rotation_hours",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "h",
-      "value": 24.623
+      "value": 25.9
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "rotation_note",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "text",
-      "value": "24.623 h sidereal"
+      "value": "~25.9 h"
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-mars",
+      "sourceId": "obs-eris",
       "unit": "d",
-      "value": 686.98
+      "value": 204000
     },
     {
-      "entityId": "mars",
+      "entityId": "eris",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-mars",
-      "unit": "deg",
-      "value": 25.19
-    },
-    {
-      "entityId": "mars",
-      "quantity": "mean_temp",
-      "sourceId": "obs-mars",
-      "unit": "text",
-      "value": "−63 °C mean"
-    },
-    {
-      "entityId": "mars",
-      "quantity": "moon_count",
-      "sourceId": "obs-mars",
-      "unit": "text",
-      "value": "2 (Phobos, Deimos)"
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "radius_km",
-      "sourceId": "obs-phobos",
-      "unit": "km",
-      "value": 11.27
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "mass_kg",
-      "sourceId": "obs-phobos",
-      "unit": "kg",
-      "value": 10650000000000000
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "density_g_cm3",
-      "sourceId": "obs-phobos",
-      "unit": "g/cm3",
-      "value": 1.876
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "gravity_m_s2",
-      "sourceId": "obs-phobos",
-      "unit": "m/s2",
-      "value": 0.0057
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "rotation_hours",
-      "sourceId": "obs-phobos",
-      "unit": "h",
-      "value": 7.66
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "rotation_note",
-      "sourceId": "obs-phobos",
-      "unit": "text",
-      "value": "Tidally locked"
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "orbital_period_days",
-      "sourceId": "obs-phobos",
-      "unit": "d",
-      "value": 0.3187
-    },
-    {
-      "entityId": "phobos",
-      "quantity": "axial_tilt_deg",
-      "sourceId": "obs-phobos",
+      "sourceId": "obs-eris",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "phobos",
+      "entityId": "eris",
       "quantity": "mean_temp",
-      "sourceId": "obs-phobos",
+      "sourceId": "obs-eris",
       "unit": "text",
-      "value": "−40 °C"
+      "value": "−231 °C"
     },
     {
-      "entityId": "phobos",
+      "entityId": "eris",
       "quantity": "moon_count",
-      "sourceId": "obs-phobos",
+      "sourceId": "obs-eris",
       "unit": "text",
-      "value": "0"
+      "value": "1 (Dysnomia)"
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "radius_km",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "km",
-      "value": 6.2
+      "value": 816
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "mass_kg",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "kg",
-      "value": 1476000000000000
+      "value": 4.006e+21
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "g/cm3",
-      "value": 1.471
+      "value": 1.885
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "m/s2",
-      "value": 0.003
+      "value": 0.63
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "rotation_hours",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "h",
-      "value": 30.3
+      "value": 3.9
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "rotation_note",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "text",
-      "value": "Tidally locked"
+      "value": "3.92 h — one of the fastest spins known"
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "d",
-      "value": 1.263
+      "value": 103200
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "mean_temp",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "text",
-      "value": "−40 °C"
+      "value": "−241 °C"
     },
     {
-      "entityId": "deimos",
+      "entityId": "haumea",
       "quantity": "moon_count",
-      "sourceId": "obs-deimos",
+      "sourceId": "obs-haumea",
       "unit": "text",
-      "value": "0"
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "radius_km",
-      "sourceId": "obs-ceres",
-      "unit": "km",
-      "value": 469.7
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "mass_kg",
-      "sourceId": "obs-ceres",
-      "unit": "kg",
-      "value": 9.383e+20
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "density_g_cm3",
-      "sourceId": "obs-ceres",
-      "unit": "g/cm3",
-      "value": 2.162
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "gravity_m_s2",
-      "sourceId": "obs-ceres",
-      "unit": "m/s2",
-      "value": 0.27
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "rotation_hours",
-      "sourceId": "obs-ceres",
-      "unit": "h",
-      "value": 9.074
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "rotation_note",
-      "sourceId": "obs-ceres",
-      "unit": "text",
-      "value": "9.07 h"
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "orbital_period_days",
-      "sourceId": "obs-ceres",
-      "unit": "d",
-      "value": 1679.6
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "axial_tilt_deg",
-      "sourceId": "obs-ceres",
-      "unit": "deg",
-      "value": 4
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "mean_temp",
-      "sourceId": "obs-ceres",
-      "unit": "text",
-      "value": "−105 °C"
-    },
-    {
-      "entityId": "ceres",
-      "quantity": "moon_count",
-      "sourceId": "obs-ceres",
-      "unit": "text",
-      "value": "0"
+      "value": "2 (Hiʻiaka, Namaka)"
     },
     {
       "entityId": "jupiter",
@@ -1608,72 +1368,72 @@
       "value": "95 recognised"
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "radius_km",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "km",
-      "value": 1821.6
+      "value": 2410.3
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "mass_kg",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "kg",
-      "value": 8.932e+22
+      "value": 1.076e+23
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "g/cm3",
-      "value": 3.528
+      "value": 1.834
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "m/s2",
-      "value": 1.796
+      "value": 1.236
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "rotation_hours",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "h",
-      "value": 42.46
+      "value": 400.5
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "rotation_note",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "text",
       "value": "Tidally locked"
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "d",
-      "value": 1.769
+      "value": 16.689
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "mean_temp",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "text",
-      "value": "−130 °C (volcanoes >1,200 °C at vents)"
+      "value": "−139 °C"
     },
     {
-      "entityId": "io",
+      "entityId": "callisto",
       "quantity": "moon_count",
-      "sourceId": "obs-io",
+      "sourceId": "obs-callisto",
       "unit": "text",
       "value": "0"
     },
@@ -1818,354 +1578,494 @@
       "value": "0"
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "radius_km",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "km",
-      "value": 2410.3
+      "value": 1821.6
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "mass_kg",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "kg",
-      "value": 1.076e+23
+      "value": 8.932e+22
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "g/cm3",
-      "value": 1.834
+      "value": 3.528
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "m/s2",
-      "value": 1.236
+      "value": 1.796
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "rotation_hours",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "h",
-      "value": 400.5
+      "value": 42.46
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "rotation_note",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "text",
       "value": "Tidally locked"
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "d",
-      "value": 16.689
+      "value": 1.769
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "mean_temp",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "text",
-      "value": "−139 °C"
+      "value": "−130 °C (volcanoes >1,200 °C at vents)"
     },
     {
-      "entityId": "callisto",
+      "entityId": "io",
       "quantity": "moon_count",
-      "sourceId": "obs-callisto",
+      "sourceId": "obs-io",
       "unit": "text",
       "value": "0"
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "radius_km",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "km",
-      "value": 58232
+      "value": 715
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "mass_kg",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "kg",
-      "value": 5.683e+27
+      "value": 3.1e+21
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "g/cm3",
-      "value": 0.687
+      "value": 1.4
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "m/s2",
-      "value": 10.44
+      "value": 0.5
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "rotation_hours",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "h",
-      "value": 10.656
+      "value": 22.5
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "rotation_note",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "text",
-      "value": "10.656 h (interior rotation)"
+      "value": "~22.5 h"
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "d",
-      "value": 10759.22
+      "value": 112300
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "deg",
-      "value": 26.73
+      "value": 0
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "mean_temp",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "text",
-      "value": "−139 °C"
+      "value": "−239 °C"
     },
     {
-      "entityId": "saturn",
+      "entityId": "makemake",
       "quantity": "moon_count",
-      "sourceId": "obs-saturn",
+      "sourceId": "obs-makemake",
       "unit": "text",
-      "value": "146 recognised"
+      "value": "1 (MK2)"
     },
     {
-      "entityId": "titan",
+      "entityId": "mars",
       "quantity": "radius_km",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-mars",
       "unit": "km",
-      "value": 2574.7
+      "value": 3389.5
     },
     {
-      "entityId": "titan",
+      "entityId": "mars",
       "quantity": "mass_kg",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-mars",
       "unit": "kg",
-      "value": 1.345e+23
+      "value": 6.417e+23
     },
     {
-      "entityId": "titan",
+      "entityId": "mars",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-mars",
       "unit": "g/cm3",
-      "value": 1.88
+      "value": 3.934
     },
     {
-      "entityId": "titan",
+      "entityId": "mars",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-mars",
       "unit": "m/s2",
-      "value": 1.352
+      "value": 3.71
     },
     {
-      "entityId": "titan",
+      "entityId": "mars",
       "quantity": "rotation_hours",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-mars",
       "unit": "h",
-      "value": 382.7
+      "value": 24.623
     },
     {
-      "entityId": "titan",
+      "entityId": "mars",
       "quantity": "rotation_note",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-mars",
+      "unit": "text",
+      "value": "24.623 h sidereal"
+    },
+    {
+      "entityId": "mars",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-mars",
+      "unit": "d",
+      "value": 686.98
+    },
+    {
+      "entityId": "mars",
+      "quantity": "axial_tilt_deg",
+      "sourceId": "obs-mars",
+      "unit": "deg",
+      "value": 25.19
+    },
+    {
+      "entityId": "mars",
+      "quantity": "mean_temp",
+      "sourceId": "obs-mars",
+      "unit": "text",
+      "value": "−63 °C mean"
+    },
+    {
+      "entityId": "mars",
+      "quantity": "moon_count",
+      "sourceId": "obs-mars",
+      "unit": "text",
+      "value": "2 (Phobos, Deimos)"
+    },
+    {
+      "entityId": "deimos",
+      "quantity": "radius_km",
+      "sourceId": "obs-deimos",
+      "unit": "km",
+      "value": 6.2
+    },
+    {
+      "entityId": "deimos",
+      "quantity": "mass_kg",
+      "sourceId": "obs-deimos",
+      "unit": "kg",
+      "value": 1476000000000000
+    },
+    {
+      "entityId": "deimos",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-deimos",
+      "unit": "g/cm3",
+      "value": 1.471
+    },
+    {
+      "entityId": "deimos",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-deimos",
+      "unit": "m/s2",
+      "value": 0.003
+    },
+    {
+      "entityId": "deimos",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-deimos",
+      "unit": "h",
+      "value": 30.3
+    },
+    {
+      "entityId": "deimos",
+      "quantity": "rotation_note",
+      "sourceId": "obs-deimos",
       "unit": "text",
       "value": "Tidally locked"
     },
     {
-      "entityId": "titan",
+      "entityId": "deimos",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-deimos",
       "unit": "d",
-      "value": 15.945
+      "value": 1.263
     },
     {
-      "entityId": "titan",
+      "entityId": "deimos",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-deimos",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "titan",
+      "entityId": "deimos",
       "quantity": "mean_temp",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-deimos",
       "unit": "text",
-      "value": "−179 °C"
+      "value": "−40 °C"
     },
     {
-      "entityId": "titan",
+      "entityId": "deimos",
       "quantity": "moon_count",
-      "sourceId": "obs-titan",
+      "sourceId": "obs-deimos",
       "unit": "text",
       "value": "0"
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "radius_km",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "km",
-      "value": 252.1
+      "value": 11.27
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "mass_kg",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "kg",
-      "value": 1.08e+20
+      "value": 10650000000000000
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "g/cm3",
-      "value": 1.609
+      "value": 1.876
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "m/s2",
-      "value": 0.113
+      "value": 0.0057
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "rotation_hours",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "h",
-      "value": 32.9
+      "value": 7.66
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "rotation_note",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "text",
       "value": "Tidally locked"
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "d",
-      "value": 1.37
+      "value": 0.3187
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "mean_temp",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "text",
-      "value": "−198 °C (tiger-stripes ~−93 °C)"
+      "value": "−40 °C"
     },
     {
-      "entityId": "enceladus",
+      "entityId": "phobos",
       "quantity": "moon_count",
-      "sourceId": "obs-enceladus",
+      "sourceId": "obs-phobos",
       "unit": "text",
       "value": "0"
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "radius_km",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "km",
-      "value": 25362
+      "value": 2439.7
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "mass_kg",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "kg",
-      "value": 8.681e+25
+      "value": 3.301e+23
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "g/cm3",
-      "value": 1.27
+      "value": 5.427
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "m/s2",
-      "value": 8.69
+      "value": 3.7
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "rotation_hours",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "h",
-      "value": -17.24
+      "value": 1407.6
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "rotation_note",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "text",
-      "value": "17.24 h — retrograde, axis tilted 97.8°"
+      "value": "58.65 d sidereal · 3:2 spin-orbit resonance"
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "d",
-      "value": 30688.5
+      "value": 87.969
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "deg",
-      "value": 97.77
+      "value": 0.03
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "mean_temp",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "text",
-      "value": "−195 °C (coldest measured atmosphere)"
+      "value": "167 °C day / −173 °C night"
     },
     {
-      "entityId": "uranus",
+      "entityId": "mercury",
       "quantity": "moon_count",
-      "sourceId": "obs-uranus",
+      "sourceId": "obs-mercury",
       "unit": "text",
-      "value": "28 recognised"
+      "value": "0"
+    },
+    {
+      "entityId": "triton",
+      "quantity": "radius_km",
+      "sourceId": "obs-triton",
+      "unit": "km",
+      "value": 1353.4
+    },
+    {
+      "entityId": "triton",
+      "quantity": "mass_kg",
+      "sourceId": "obs-triton",
+      "unit": "kg",
+      "value": 2.139e+23
+    },
+    {
+      "entityId": "triton",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-triton",
+      "unit": "g/cm3",
+      "value": 2.061
+    },
+    {
+      "entityId": "triton",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-triton",
+      "unit": "m/s2",
+      "value": 0.779
+    },
+    {
+      "entityId": "triton",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-triton",
+      "unit": "h",
+      "value": 141.3
+    },
+    {
+      "entityId": "triton",
+      "quantity": "rotation_note",
+      "sourceId": "obs-triton",
+      "unit": "text",
+      "value": "Tidally locked; retrograde orbit"
+    },
+    {
+      "entityId": "triton",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-triton",
+      "unit": "d",
+      "value": -5.877
+    },
+    {
+      "entityId": "triton",
+      "quantity": "axial_tilt_deg",
+      "sourceId": "obs-triton",
+      "unit": "deg",
+      "value": 0
+    },
+    {
+      "entityId": "triton",
+      "quantity": "mean_temp",
+      "sourceId": "obs-triton",
+      "unit": "text",
+      "value": "−235 °C (coldest measured)"
+    },
+    {
+      "entityId": "triton",
+      "quantity": "moon_count",
+      "sourceId": "obs-triton",
+      "unit": "text",
+      "value": "0"
     },
     {
       "entityId": "neptune",
@@ -2238,72 +2138,72 @@
       "value": "16 recognised"
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "radius_km",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "km",
-      "value": 1353.4
+      "value": 606
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "mass_kg",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "kg",
-      "value": 2.139e+23
+      "value": 1.586e+21
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "g/cm3",
-      "value": 2.061
+      "value": 1.701
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "m/s2",
-      "value": 0.779
+      "value": 0.288
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "rotation_hours",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "h",
-      "value": 141.3
+      "value": 153.3
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "rotation_note",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "text",
-      "value": "Tidally locked; retrograde orbit"
+      "value": "Tidally locked with Pluto (double system)"
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "d",
-      "value": -5.877
+      "value": 6.387
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "mean_temp",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "text",
-      "value": "−235 °C (coldest measured)"
+      "value": "−220 °C"
     },
     {
-      "entityId": "triton",
+      "entityId": "charon",
       "quantity": "moon_count",
-      "sourceId": "obs-triton",
+      "sourceId": "obs-charon",
       "unit": "text",
       "value": "0"
     },
@@ -2378,284 +2278,487 @@
       "value": "5"
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "radius_km",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "km",
-      "value": 606
+      "value": 252.1
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "mass_kg",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "kg",
-      "value": 1.586e+21
+      "value": 1.08e+20
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "g/cm3",
-      "value": 1.701
+      "value": 1.609
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "m/s2",
-      "value": 0.288
+      "value": 0.113
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "rotation_hours",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "h",
-      "value": 153.3
+      "value": 32.9
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "rotation_note",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "text",
-      "value": "Tidally locked with Pluto (double system)"
+      "value": "Tidally locked"
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "d",
-      "value": 6.387
+      "value": 1.37
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "mean_temp",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "text",
-      "value": "−220 °C"
+      "value": "−198 °C (tiger-stripes ~−93 °C)"
     },
     {
-      "entityId": "charon",
+      "entityId": "enceladus",
       "quantity": "moon_count",
-      "sourceId": "obs-charon",
+      "sourceId": "obs-enceladus",
       "unit": "text",
       "value": "0"
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "radius_km",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "km",
-      "value": 1163
+      "value": 764.3
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "mass_kg",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "kg",
-      "value": 1.647e+22
+      "value": 2.306e+21
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "g/cm3",
-      "value": 2.52
+      "value": 1.236
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "m/s2",
-      "value": 0.82
+      "value": 0.264
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "rotation_hours",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "h",
-      "value": 25.9
+      "value": 108.4
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "rotation_note",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "text",
-      "value": "~25.9 h"
+      "value": "4.518 d — tidally locked"
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
       "unit": "d",
-      "value": 204000
+      "value": 4.5182
     },
     {
-      "entityId": "eris",
+      "entityId": "rhea",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-rhea",
+      "unit": "deg",
+      "value": 0.35
+    },
+    {
+      "entityId": "rhea",
+      "quantity": "mean_temp",
+      "sourceId": "obs-rhea",
+      "unit": "text",
+      "value": "−174 °C"
+    },
+    {
+      "entityId": "rhea",
+      "quantity": "moon_count",
+      "sourceId": "obs-rhea",
+      "unit": "text",
+      "value": "0"
+    },
+    {
+      "entityId": "titan",
+      "quantity": "radius_km",
+      "sourceId": "obs-titan",
+      "unit": "km",
+      "value": 2574.7
+    },
+    {
+      "entityId": "titan",
+      "quantity": "mass_kg",
+      "sourceId": "obs-titan",
+      "unit": "kg",
+      "value": 1.345e+23
+    },
+    {
+      "entityId": "titan",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-titan",
+      "unit": "g/cm3",
+      "value": 1.88
+    },
+    {
+      "entityId": "titan",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-titan",
+      "unit": "m/s2",
+      "value": 1.352
+    },
+    {
+      "entityId": "titan",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-titan",
+      "unit": "h",
+      "value": 382.7
+    },
+    {
+      "entityId": "titan",
+      "quantity": "rotation_note",
+      "sourceId": "obs-titan",
+      "unit": "text",
+      "value": "Tidally locked"
+    },
+    {
+      "entityId": "titan",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-titan",
+      "unit": "d",
+      "value": 15.945
+    },
+    {
+      "entityId": "titan",
+      "quantity": "axial_tilt_deg",
+      "sourceId": "obs-titan",
       "unit": "deg",
       "value": 0
     },
     {
-      "entityId": "eris",
+      "entityId": "titan",
       "quantity": "mean_temp",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-titan",
       "unit": "text",
-      "value": "−231 °C"
+      "value": "−179 °C"
     },
     {
-      "entityId": "eris",
+      "entityId": "titan",
       "quantity": "moon_count",
-      "sourceId": "obs-eris",
+      "sourceId": "obs-titan",
       "unit": "text",
-      "value": "1 (Dysnomia)"
+      "value": "0"
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "radius_km",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "km",
-      "value": 816
+      "value": 58232
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "mass_kg",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "kg",
-      "value": 4.006e+21
+      "value": 5.683e+27
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "g/cm3",
-      "value": 1.885
+      "value": 0.687
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "m/s2",
-      "value": 0.63
+      "value": 10.44
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "rotation_hours",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "h",
-      "value": 3.9
+      "value": 10.656
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "rotation_note",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "text",
-      "value": "3.92 h — one of the fastest spins known"
+      "value": "10.656 h (interior rotation)"
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "orbital_period_days",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "d",
-      "value": 103200
+      "value": 10759.22
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "deg",
-      "value": 0
+      "value": 26.73
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "mean_temp",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "text",
-      "value": "−241 °C"
+      "value": "−139 °C"
     },
     {
-      "entityId": "haumea",
+      "entityId": "saturn",
       "quantity": "moon_count",
-      "sourceId": "obs-haumea",
+      "sourceId": "obs-saturn",
       "unit": "text",
-      "value": "2 (Hiʻiaka, Namaka)"
+      "value": "146 recognised"
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "radius_km",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "km",
-      "value": 715
+      "value": 695700
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "mass_kg",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "kg",
-      "value": 3.1e+21
+      "value": 1.9885e+30
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "density_g_cm3",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "g/cm3",
-      "value": 1.4
+      "value": 1.408
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "gravity_m_s2",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "m/s2",
-      "value": 0.5
+      "value": 274
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "rotation_hours",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "h",
-      "value": 22.5
+      "value": 609.12
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "rotation_note",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "text",
-      "value": "~22.5 h"
+      "value": "25.38 d sidereal (equator)"
     },
     {
-      "entityId": "makemake",
-      "quantity": "orbital_period_days",
-      "sourceId": "obs-makemake",
-      "unit": "d",
-      "value": 112300
-    },
-    {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "axial_tilt_deg",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "deg",
-      "value": 0
+      "value": 7.25
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "mean_temp",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "text",
-      "value": "−239 °C"
+      "value": "5,505 °C surface · 15.7M °C core"
     },
     {
-      "entityId": "makemake",
+      "entityId": "sun",
       "quantity": "moon_count",
-      "sourceId": "obs-makemake",
+      "sourceId": "obs-sun",
       "unit": "text",
-      "value": "1 (MK2)"
+      "value": "8 planets"
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "radius_km",
+      "sourceId": "obs-uranus",
+      "unit": "km",
+      "value": 25362
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "mass_kg",
+      "sourceId": "obs-uranus",
+      "unit": "kg",
+      "value": 8.681e+25
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-uranus",
+      "unit": "g/cm3",
+      "value": 1.27
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-uranus",
+      "unit": "m/s2",
+      "value": 8.69
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-uranus",
+      "unit": "h",
+      "value": -17.24
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "rotation_note",
+      "sourceId": "obs-uranus",
+      "unit": "text",
+      "value": "17.24 h — retrograde, axis tilted 97.8°"
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-uranus",
+      "unit": "d",
+      "value": 30688.5
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "axial_tilt_deg",
+      "sourceId": "obs-uranus",
+      "unit": "deg",
+      "value": 97.77
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "mean_temp",
+      "sourceId": "obs-uranus",
+      "unit": "text",
+      "value": "−195 °C (coldest measured atmosphere)"
+    },
+    {
+      "entityId": "uranus",
+      "quantity": "moon_count",
+      "sourceId": "obs-uranus",
+      "unit": "text",
+      "value": "28 recognised"
+    },
+    {
+      "entityId": "venus",
+      "quantity": "radius_km",
+      "sourceId": "obs-venus",
+      "unit": "km",
+      "value": 6051.8
+    },
+    {
+      "entityId": "venus",
+      "quantity": "mass_kg",
+      "sourceId": "obs-venus",
+      "unit": "kg",
+      "value": 4.867e+24
+    },
+    {
+      "entityId": "venus",
+      "quantity": "density_g_cm3",
+      "sourceId": "obs-venus",
+      "unit": "g/cm3",
+      "value": 5.243
+    },
+    {
+      "entityId": "venus",
+      "quantity": "gravity_m_s2",
+      "sourceId": "obs-venus",
+      "unit": "m/s2",
+      "value": 8.87
+    },
+    {
+      "entityId": "venus",
+      "quantity": "rotation_hours",
+      "sourceId": "obs-venus",
+      "unit": "h",
+      "value": -2802
+    },
+    {
+      "entityId": "venus",
+      "quantity": "rotation_note",
+      "sourceId": "obs-venus",
+      "unit": "text",
+      "value": "243.02 d — retrograde (solar day 117 d)"
+    },
+    {
+      "entityId": "venus",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-venus",
+      "unit": "d",
+      "value": 224.701
+    },
+    {
+      "entityId": "venus",
+      "quantity": "axial_tilt_deg",
+      "sourceId": "obs-venus",
+      "unit": "deg",
+      "value": 177.4
+    },
+    {
+      "entityId": "venus",
+      "quantity": "mean_temp",
+      "sourceId": "obs-venus",
+      "unit": "text",
+      "value": "464 °C (uniform)"
+    },
+    {
+      "entityId": "venus",
+      "quantity": "moon_count",
+      "sourceId": "obs-venus",
+      "unit": "text",
+      "value": "0"
     }
   ],
   "schemaVersion": 1

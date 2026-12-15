@@ -1,0 +1,136 @@
+{
+ "observations": [
+  {
+   "id": "obs-venus",
+   "source": "jpl-keplerian-table1",
+   "sourceId": "venus",
+   "entityId": "venus",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Standish (1992) Table 1 elements at J2000 with rates per Julian century; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "venus",
+  "name": "Venus",
+  "kind": "planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "venus planet"
+  ],
+  "color": "#e8c07a",
+  "texture": "venus",
+  "atmosphere": {
+   "color": 14264655,
+   "power": 2.4,
+   "intensity": 0.55,
+   "shell": 1.08
+  },
+  "rings": null,
+  "clouds": false,
+  "description": "Hottest planet: a runaway greenhouse under 92 bar of CO₂ keeps the surface at 464 °C — hot enough to melt lead — on every continent-sized plain. It rotates backwards, slower than it orbits.",
+  "composition": "96.5% CO₂, 3.5% N₂; clouds of sulfuric acid droplets; surface basaltic rock under high-pressure atmosphere."
+ },
+ "properties": [
+  {
+   "entityId": "venus",
+   "quantity": "radius_km",
+   "value": 6051.8,
+   "unit": "km",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "mass_kg",
+   "value": 4.867e+24,
+   "unit": "kg",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "density_g_cm3",
+   "value": 5.243,
+   "unit": "g/cm3",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "gravity_m_s2",
+   "value": 8.87,
+   "unit": "m/s2",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "rotation_hours",
+   "value": -2802,
+   "unit": "h",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "rotation_note",
+   "value": "243.02 d — retrograde (solar day 117 d)",
+   "unit": "text",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "orbital_period_days",
+   "value": 224.701,
+   "unit": "d",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "axial_tilt_deg",
+   "value": 177.4,
+   "unit": "deg",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "mean_temp",
+   "value": "464 °C (uniform)",
+   "unit": "text",
+   "sourceId": "obs-venus"
+  },
+  {
+   "entityId": "venus",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-venus"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "venus",
+   "kind": "jpl2000",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "a": 0.72333566,
+    "e": 0.00677672,
+    "i": 3.39467605,
+    "l": 181.9790995,
+    "varpi": 131.60246718,
+    "omega": 76.67984255,
+    "rates": {
+     "a": 3.9e-06,
+     "e": -4.107e-05,
+     "i": -0.0007889,
+     "l": 58517.81538729,
+     "varpi": 0.00268329,
+     "omega": -0.27769418
+    }
+   },
+   "fittedFrom": [
+    "obs-venus"
+   ]
+  }
+ ]
+}

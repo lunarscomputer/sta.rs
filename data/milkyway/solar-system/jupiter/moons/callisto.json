@@ -1,0 +1,122 @@
+{
+ "observations": [
+  {
+   "id": "obs-callisto",
+   "source": "nasa-nssdc",
+   "sourceId": "callisto",
+   "entityId": "callisto",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "callisto",
+  "name": "Callisto",
+  "kind": "moon",
+  "parentId": "jupiter",
+  "systemId": "solar-system",
+  "aliases": [
+   "callisto jupiter moon"
+  ],
+  "color": "#8f8678",
+  "texture": "callisto",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "The most heavily cratered body in the Solar System: its dark, icy surface has sat essentially unchanged for ~4 billion years, a record of the early bombardment epoch.",
+  "composition": "Rock-ice mixture (~50/50); ice crust with dark non-ice veneer; possible subsurface ocean."
+ },
+ "properties": [
+  {
+   "entityId": "callisto",
+   "quantity": "radius_km",
+   "value": 2410.3,
+   "unit": "km",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "mass_kg",
+   "value": 1.076e+23,
+   "unit": "kg",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "density_g_cm3",
+   "value": 1.834,
+   "unit": "g/cm3",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "gravity_m_s2",
+   "value": 1.236,
+   "unit": "m/s2",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "rotation_hours",
+   "value": 400.5,
+   "unit": "h",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "rotation_note",
+   "value": "Tidally locked",
+   "unit": "text",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "orbital_period_days",
+   "value": 16.689,
+   "unit": "d",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "mean_temp",
+   "value": "−139 °C",
+   "unit": "text",
+   "sourceId": "obs-callisto"
+  },
+  {
+   "entityId": "callisto",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-callisto"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "callisto",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 1882700,
+    "periodDays": 16.689018,
+    "inclinationDeg": 0.192,
+    "phaseDeg": 270,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-callisto"
+   ]
+  }
+ ]
+}

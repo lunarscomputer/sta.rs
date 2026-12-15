@@ -1,0 +1,122 @@
+{
+ "observations": [
+  {
+   "id": "obs-deimos",
+   "source": "nasa-nssdc",
+   "sourceId": "deimos",
+   "entityId": "deimos",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "deimos",
+  "name": "Deimos",
+  "kind": "moon",
+  "parentId": "mars",
+  "systemId": "solar-system",
+  "aliases": [
+   "deimos mars"
+  ],
+  "color": "#c0aa98",
+  "texture": "rock",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "The smaller, smoother of Mars' two moons, drifting slowly outward. At 1:1 scale it is a ~12 km speck — invisible from system distance, exactly as in reality.",
+  "composition": "Dark, carbonaceous asteroid-like material with a thick regolith blanket."
+ },
+ "properties": [
+  {
+   "entityId": "deimos",
+   "quantity": "radius_km",
+   "value": 6.2,
+   "unit": "km",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "mass_kg",
+   "value": 1476000000000000,
+   "unit": "kg",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "density_g_cm3",
+   "value": 1.471,
+   "unit": "g/cm3",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "gravity_m_s2",
+   "value": 0.003,
+   "unit": "m/s2",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "rotation_hours",
+   "value": 30.3,
+   "unit": "h",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "rotation_note",
+   "value": "Tidally locked",
+   "unit": "text",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "orbital_period_days",
+   "value": 1.263,
+   "unit": "d",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "mean_temp",
+   "value": "−40 °C",
+   "unit": "text",
+   "sourceId": "obs-deimos"
+  },
+  {
+   "entityId": "deimos",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-deimos"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "deimos",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 23463,
+    "periodDays": 1.263,
+    "inclinationDeg": 1.79,
+    "phaseDeg": 200,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-deimos"
+   ]
+  }
+ ]
+}

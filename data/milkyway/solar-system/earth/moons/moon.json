@@ -1,0 +1,124 @@
+{
+ "observations": [
+  {
+   "id": "obs-moon",
+   "source": "nasa-nssdc",
+   "sourceId": "moon",
+   "entityId": "moon",
+   "epochJd": 2451545,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "moon",
+  "name": "Moon",
+  "kind": "moon",
+  "parentId": "earth",
+  "systemId": "solar-system",
+  "aliases": [
+   "moon",
+   "luna",
+   "earth moon"
+  ],
+  "color": "#cfcfcf",
+  "texture": "moon",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Formed, on the leading hypothesis, from debris of a giant impact ~4.5 Gyr ago. It recedes ~3.8 cm/year by tidal angular-momentum transfer and raises Earth's ocean tides.",
+  "composition": "Silicate crust rich in anorthosite highlands and basaltic maria; trace exosphere (He, Ar, Na)."
+ },
+ "properties": [
+  {
+   "entityId": "moon",
+   "quantity": "radius_km",
+   "value": 1737.4,
+   "unit": "km",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "mass_kg",
+   "value": 7.348e+22,
+   "unit": "kg",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "density_g_cm3",
+   "value": 3.344,
+   "unit": "g/cm3",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "gravity_m_s2",
+   "value": 1.62,
+   "unit": "m/s2",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "rotation_hours",
+   "value": 655.7,
+   "unit": "h",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "rotation_note",
+   "value": "27.32 d — tidally locked to Earth",
+   "unit": "text",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "orbital_period_days",
+   "value": 27.321661,
+   "unit": "d",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "axial_tilt_deg",
+   "value": 6.68,
+   "unit": "deg",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "mean_temp",
+   "value": "−20 °C mean (127 °C / −173 °C extremes)",
+   "unit": "text",
+   "sourceId": "obs-moon"
+  },
+  {
+   "entityId": "moon",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-moon"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "moon",
+   "kind": "circular_orbit",
+   "epochJd": 2451545,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 384400,
+    "periodDays": 27.321661,
+    "inclinationDeg": 5.145,
+    "phaseDeg": 218,
+    "epochJd": 2451545
+   },
+   "fittedFrom": [
+    "obs-moon"
+   ]
+  }
+ ]
+}

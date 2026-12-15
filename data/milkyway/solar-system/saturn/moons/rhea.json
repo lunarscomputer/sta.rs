@@ -1,0 +1,123 @@
+{
+ "observations": [
+  {
+   "id": "obs-rhea",
+   "source": "nasa-nssdc",
+   "sourceId": "rhea",
+   "entityId": "rhea",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Physical constants from NASA NSSDC; satellite orbit is a simplified circular model with true period/distance."
+  }
+ ],
+ "entity": {
+  "id": "rhea",
+  "name": "Rhea",
+  "kind": "moon",
+  "parentId": "saturn",
+  "systemId": "solar-system",
+  "aliases": [
+   "rhea",
+   "saturn v"
+  ],
+  "color": "#b8b2a8",
+  "texture": "rhea",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "The second-largest moon of Saturn, a bright icy body whose surface is heavily cratered and warmer-looking than neighbouring moons because of its lower albedo ice. Rhea orbits inside the diffuse debris ring discovered in deposits on its trailing hemisphere, source material traced toward Pallene and the E-ring.",
+  "composition": "Water ice (~80%) with a rocky core (~20-30% by mass); thin exosphere of O2 and CO2 detected by Cassini."
+ },
+ "properties": [
+  {
+   "entityId": "rhea",
+   "quantity": "radius_km",
+   "value": 764.3,
+   "unit": "km",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "mass_kg",
+   "value": 2.306e21,
+   "unit": "kg",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "density_g_cm3",
+   "value": 1.236,
+   "unit": "g/cm3",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "gravity_m_s2",
+   "value": 0.264,
+   "unit": "m/s2",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "rotation_hours",
+   "value": 108.4,
+   "unit": "h",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "rotation_note",
+   "value": "4.518 d — tidally locked",
+   "unit": "text",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "orbital_period_days",
+   "value": 4.5182,
+   "unit": "d",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "axial_tilt_deg",
+   "value": 0.35,
+   "unit": "deg",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "mean_temp",
+   "value": "−174 °C",
+   "unit": "text",
+   "sourceId": "obs-rhea"
+  },
+  {
+   "entityId": "rhea",
+   "quantity": "moon_count",
+   "value": "0",
+   "unit": "text",
+   "sourceId": "obs-rhea"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "rhea",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 527040.0,
+    "periodDays": 4.5182,
+    "inclinationDeg": 0.35,
+    "phaseDeg": 200.0,
+    "epochJd": 2451545.0
+   },
+   "fittedFrom": [
+    "obs-rhea"
+   ]
+  }
+ ]
+}

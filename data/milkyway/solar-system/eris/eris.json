@@ -1,0 +1,125 @@
+{
+ "observations": [
+  {
+   "id": "obs-eris",
+   "source": "jpl-sbdb",
+   "sourceId": "136199",
+   "entityId": "eris",
+   "epochJd": 2461200.5,
+   "epochLabel": "JD 2461200.5",
+   "timescale": "TDB",
+   "frame": "heliocentric ecliptic J2000",
+   "note": "Osculating orbital elements from the JPL Small-Body Database at the stated epoch; physical constants from NASA NSSDC."
+  }
+ ],
+ "entity": {
+  "id": "eris",
+  "name": "Eris",
+  "kind": "dwarf_planet",
+  "parentId": "sun",
+  "systemId": "solar-system",
+  "aliases": [
+   "eris dwarf",
+   "2003 ub313"
+  ],
+  "color": "#d8d8dc",
+  "texture": "rock",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Its 2005 discovery forced the IAU's 2006 dwarf-planet definition, which reclassified Pluto. Eris is slightly more massive than Pluto and, near aphelion at ~97 AU, colder.",
+  "composition": "Methane-ice surface over rock-ice interior; the most massive known dwarf planet."
+ },
+ "properties": [
+  {
+   "entityId": "eris",
+   "quantity": "radius_km",
+   "value": 1163,
+   "unit": "km",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "mass_kg",
+   "value": 1.647e+22,
+   "unit": "kg",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "density_g_cm3",
+   "value": 2.52,
+   "unit": "g/cm3",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "gravity_m_s2",
+   "value": 0.82,
+   "unit": "m/s2",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "rotation_hours",
+   "value": 25.9,
+   "unit": "h",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "rotation_note",
+   "value": "~25.9 h",
+   "unit": "text",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "orbital_period_days",
+   "value": 204000,
+   "unit": "d",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "axial_tilt_deg",
+   "value": 0,
+   "unit": "deg",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "mean_temp",
+   "value": "−231 °C",
+   "unit": "text",
+   "sourceId": "obs-eris"
+  },
+  {
+   "entityId": "eris",
+   "quantity": "moon_count",
+   "value": "1 (Dysnomia)",
+   "unit": "text",
+   "sourceId": "obs-eris"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "eris",
+   "kind": "osculating",
+   "epochJd": 2461200.5,
+   "timescale": "TDB",
+   "params": {
+    "epochJD": 2461200.5,
+    "a": 67.93395,
+    "e": 0.438239,
+    "i": 43.92583,
+    "om": 36.00477,
+    "w": 150.79492,
+    "ma": 211.77443
+   },
+   "fittedFrom": [
+    "obs-eris"
+   ]
+  }
+ ]
+}

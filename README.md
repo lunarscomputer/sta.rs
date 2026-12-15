@@ -16,8 +16,8 @@ elements, Newton–Raphson Kepler solver) compiled to WebAssembly and
 running in the page, and served natively by the same Rust engine behind
 a zero-dependency HTTP server. Rendering is Three.js with real or
 deterministic-procedural surfaces, a spring-driven UI in the Mirage
-typeface, unlimited inertial zoom, and a catalogue of 25 bodies (Sun,
-8 planets, 5 dwarf planets, 11 moons) with live physical data.
+typeface, unlimited inertial zoom, and a catalogue of 26 bodies (Sun,
+8 planets, 5 dwarf planets, 12 moons) with live physical data.
 
 No loading screen: the scene starts rendering immediately and bodies
 materialise progressively as they are built.
@@ -72,7 +72,7 @@ The server (`crates/server`, standard library only) exposes:
 | Click a planet | Select + follow |
 | Double-click | Fly to body |
 | Click a label | Fly to body |
-| Search (top right, or press `/`) | Find any of the 25 bodies; ↑↓ + Enter flies there |
+| Search (top right, or press `/`) | Find any of the 26 bodies; ↑↓ + Enter flies there |
 | `Space` | Pause / resume time |
 | `+` / `−` | Simulation speed up / down |
 | Time bar | Play/pause, reverse, speed steps, jump to any date (UTC), “Now” |
@@ -119,9 +119,9 @@ returns to the system overview following the Sun.
   Database osculating elements at epoch JD 2461200.5, propagated by
   Kepler's third law. Rust tests cover the Kepler solver round-trip,
   Earth's distance/speed at J2000, and Mercury's orbital bounds.
-- **Bodies (25)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris, Haumea,
+- **Bodies (26)** — Sun; Mercury–Neptune; Ceres, Pluto, Eris, Haumea,
   Makemake; Moon, Phobos, Deimos, Io, Europa, Ganymede, Callisto,
-  Titan, Enceladus, Triton, Charon. Each carries mean radius, mass,
+  Titan, Enceladus, Rhea, Triton, Charon. Each carries mean radius, mass,
   density, surface gravity, sidereal rotation, orbital period, axial
   tilt, mean temperature, moon count, and a composition summary in the
   catalogue data (the panel shows the essentials: live distance and
@@ -203,8 +203,10 @@ web/
   textures/                 NASA-derived Earth/Moon photo textures
   assets/type/              Mirage.woff2 (also supplied at repo-root assets/)
 assets/type/Mirage.woff2    the supplied font source
-catalog/sources/            canonical catalogue sources (solar-system.json:
-                            observations / entities / properties / models)
+data/milkyway/solar-system/ canonical catalogue sources: one JSON file
+                            per body mirroring the physical hierarchy
+                            (jupiter/jupiter.json, jupiter/moons/io.json, …),
+                            each with observations/entity/properties/models
 scripts/build.sh            compile catalogue + WASM + server, then serve
 scripts/migrate_catalog.py  one-off migration tool (legacy data.js → sources)
 PLAN.md                     development plan (gitignored working document)
@@ -219,8 +221,13 @@ PLAN.md                     development plan (gitignored working document)
   is unavailable (e.g. `file://`), plus for bodies outside the Rust
   table. Bodies/Moons/belts beyond the nine use the same Kepler
   propagation in JS.
-- **Catalogue pipeline.** Canonical data lives in
-  `catalog/sources/solar-system.json` as separate, immutable layers:
+- **Catalogue pipeline.** Canonical data lives in per-body JSON files
+  under `data/milkyway/solar-system/<body>/<body>.json` (moons under
+  `<parent>/moons/<moon>.json`) — add a body by adding a folder + file,
+  no code changes (Rhea, Saturn's fifth moon here, joined exactly that
+  way). The compiler discovers and merges the tree, placement-checking
+  every file against the hierarchy (folder == file stem == entity id,
+  parent matches `parentId`), then validates the merged layers:
   **observations** (published measurements with epoch JD + timescale +
   frame + provenance), **entities** (stable identities), **properties**
   (each physical quantity tied to its source observation, with units),
@@ -279,10 +286,12 @@ shells as rendering policy rather than loading boundaries, streaming
 residency with flux-conserving multi-component aggregates, focus/
 camera/streaming-region separation) is specified in `PLAN.md` in the
 working tree. Its deliberately boring Phase 1 is done: canonical
-schema crate, the 25 bodies migrated to layered sources (field-by-field
-identical to the legacy literals), deterministic compilation, the
-renderer consuming the compiled catalogue, and the Saturn gate
-(rings/tilt/Titan/ephemeris) reverified. Next is the Phase 1.5 octree
+schema crate, the bodies migrated to layered per-body JSON sources under
+`data/milkyway/solar-system/` (field-by-field identical to the legacy
+literals for the original 25, plus Rhea added as a drop-in file),
+deterministic compilation from the tree alone, the renderer consuming
+the compiled catalogue, and the Saturn gate (rings/tilt/Titan/ephemeris)
+reverified after the restructure. Next is the Phase 1.5 octree
 prototype (offline, with flux-conservation tests) before any streaming
 or new-scope work.
 
