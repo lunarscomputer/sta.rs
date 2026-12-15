@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-lalande-21185",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Lalande 21185",
+   "entityId": "lalande-21185",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Lalande 21185, distance 8.3044 ±0.0007 ly (nearest-stars table). Gaia DR3 source 762815470562110464 matched by position (epoch J2016.0): Teff 3511.045 K, radius 0.4168 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "lalande-21185",
+  "name": "Lalande 21185",
+  "kind": "star",
+  "parentId": "lalande-21185-barycentre",
+  "systemId": "lalande-21185",
+  "aliases": [
+   "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735)"
+  ],
+  "color": "#ffb84d",
+  "texture": "lalande-21185",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Lalande 21185 (M2.0V) in the Lalande 21185 system, 8.3044 ±0.0007 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "lalande-21185",
+   "quantity": "radius_km",
+   "value": 289967.8,
+   "unit": "km",
+   "sourceId": "obs-lalande-21185"
+  },
+  {
+   "entityId": "lalande-21185",
+   "quantity": "mass_kg",
+   "value": 7.75515e+29,
+   "unit": "kg",
+   "sourceId": "obs-lalande-21185"
+  },
+  {
+   "entityId": "lalande-21185",
+   "quantity": "effective_temp_k",
+   "value": 3511,
+   "unit": "K",
+   "sourceId": "obs-lalande-21185"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lalande-21185",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-lalande-21185"
+   ]
+  }
+ ]
+}

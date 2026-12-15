@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-tau-ceti",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Tau Ceti",
+   "entityId": "tau-ceti",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Tau Ceti, distance 11.9118 ±0.0074 ly (nearest-stars table). Gaia DR3 source 2452378776434477184 matched by position (epoch J2016.0) but has no Teff/radius. Teff 5300 K estimated from spectral class G8.5Vp via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "tau-ceti",
+  "name": "Tau Ceti",
+  "kind": "star",
+  "parentId": "tau-ceti-barycentre",
+  "systemId": "tau-ceti",
+  "aliases": [
+   "Tau Ceti (BD−16°295)"
+  ],
+  "color": "#ffb84d",
+  "texture": "tau-ceti",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Tau Ceti (G8.5Vp) in the Tau Ceti system, 11.9118 ±0.0074 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "tau-ceti",
+   "quantity": "mass_kg",
+   "value": 1.5569955e+30,
+   "unit": "kg",
+   "sourceId": "obs-tau-ceti"
+  },
+  {
+   "entityId": "tau-ceti",
+   "quantity": "effective_temp_k",
+   "value": 5300,
+   "unit": "K",
+   "sourceId": "obs-tau-ceti"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "tau-ceti",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-tau-ceti"
+   ]
+  }
+ ]
+}

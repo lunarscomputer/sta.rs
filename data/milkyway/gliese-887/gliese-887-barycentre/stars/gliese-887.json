@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-887",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 887",
+   "entityId": "gliese-887",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 887, distance 10.7241 ±0.0007 ly (nearest-stars table). Gaia DR3 source 6553614253923452800 matched by position (epoch J2016.0): Teff 3376.0845 K, radius 0.5782 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-887",
+  "name": "Gliese 887",
+  "kind": "star",
+  "parentId": "gliese-887-barycentre",
+  "systemId": "gliese-887",
+  "aliases": [
+   "Gliese 887 (Lacaille 9352)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-887",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 887 (M0.5V) in the Gliese 887 system, 10.7241 ±0.0007 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-887",
+   "quantity": "radius_km",
+   "value": 402253.7,
+   "unit": "km",
+   "sourceId": "obs-gliese-887"
+  },
+  {
+   "entityId": "gliese-887",
+   "quantity": "mass_kg",
+   "value": 9.66411e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-887"
+  },
+  {
+   "entityId": "gliese-887",
+   "quantity": "effective_temp_k",
+   "value": 3376,
+   "unit": "K",
+   "sourceId": "obs-gliese-887"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-887",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-887"
+   ]
+  }
+ ]
+}

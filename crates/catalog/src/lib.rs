@@ -807,6 +807,10 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
         body.insert("aliases".into(), json!(e.aliases));
         body.insert("description".into(), json!(e.description));
         body.insert("composition".into(), json!(e.composition));
+        // Explicit model kind: the renderer must not infer renderability
+        // from the absence of elements/moonOrbit — a "fixed" star has
+        // neither, exactly like an unknown_orbit catalogue-only body.
+        body.insert("modelKind".into(), json!(model.kind));
 
         match model.kind.as_str() {
             "jpl2000" => {

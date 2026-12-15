@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-61-cygni-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "61-cygni-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System 61 Cygni, distance 11.4039 ±0.0012 ly (nearest-stars table). Gaia DR3 source 1872046609345556480 matched by position (epoch J2016.0): Teff 4353.7437 K, radius 0.676 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "61-cygni-a",
+  "name": "61 Cygni A",
+  "kind": "star",
+  "parentId": "61-cygni-barycentre",
+  "systemId": "61-cygni",
+  "aliases": [
+   "A (BD+38°4343)"
+  ],
+  "color": "#ffb84d",
+  "texture": "61-cygni-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "61 Cygni A (K5.0V) in the 61 Cygni system, 11.4039 ±0.0012 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "61-cygni-a",
+   "quantity": "radius_km",
+   "value": 470293.2,
+   "unit": "km",
+   "sourceId": "obs-61-cygni-a"
+  },
+  {
+   "entityId": "61-cygni-a",
+   "quantity": "mass_kg",
+   "value": 1.39195e+30,
+   "unit": "kg",
+   "sourceId": "obs-61-cygni-a"
+  },
+  {
+   "entityId": "61-cygni-a",
+   "quantity": "effective_temp_k",
+   "value": 4354,
+   "unit": "K",
+   "sourceId": "obs-61-cygni-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "61-cygni-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-61-cygni-a"
+   ]
+  }
+ ]
+}

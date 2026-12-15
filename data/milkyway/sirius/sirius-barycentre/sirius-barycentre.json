@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-sirius-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Sirius (Alpha Canis Majoris)",
+   "entityId": "sirius-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 8.7094 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "sirius-barycentre",
+  "name": "Sirius Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "sirius",
+  "aliases": [
+   "Sirius (Alpha Canis Majoris) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "sirius-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Sirius system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "sirius-barycentre",
+   "quantity": "mass_kg",
+   "value": 6.1265685e+30,
+   "unit": "kg",
+   "sourceId": "obs-sirius-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "sirius-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -103248.16228805891,
+     537643.3736233664,
+     60424.06161418103
+    ]
+   },
+   "fittedFrom": [
+    "obs-sirius-barycentre"
+   ]
+  }
+ ]
+}

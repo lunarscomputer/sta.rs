@@ -1,0 +1,80 @@
+{
+ "observations": [
+  {
+   "id": "obs-proxima-centauri",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Proxima Centauri",
+   "entityId": "proxima-centauri",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Alpha Centauri, distance 4.2465 ±0.0003 ly (nearest-stars table). Gaia DR3 source 5853498713190525696 matched by position (epoch J2016.0): Teff 2829.3542 K, radius 0.1617 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "proxima-centauri",
+  "name": "Proxima Centauri",
+  "kind": "star",
+  "parentId": "alpha-centauri-barycentre",
+  "systemId": "alpha-centauri",
+  "aliases": [
+   "Proxima Centauri (C, V645 Centauri)"
+  ],
+  "color": "#ffb84d",
+  "texture": "proxima-centauri",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Proxima Centauri (M5.5Ve) in the Alpha Centauri system, 4.2465 ±0.0003 ly from the Sun (source table). Distant third component of the Alpha Centauri system (a~8700 AU, e~0.5).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "proxima-centauri",
+   "quantity": "radius_km",
+   "value": 112494.7,
+   "unit": "km",
+   "sourceId": "obs-proxima-centauri"
+  },
+  {
+   "entityId": "proxima-centauri",
+   "quantity": "mass_kg",
+   "value": 2.42597e+29,
+   "unit": "kg",
+   "sourceId": "obs-proxima-centauri"
+  },
+  {
+   "entityId": "proxima-centauri",
+   "quantity": "effective_temp_k",
+   "value": 2829,
+   "unit": "K",
+   "sourceId": "obs-proxima-centauri"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "proxima-centauri",
+   "kind": "kepler_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "aKm": 1301501475090.0,
+    "e": 0.5,
+    "iDeg": 107.6,
+    "omegaNodeDeg": 126.0,
+    "varpiDeg": 198.3,
+    "meanAnomalyDeg": 359.8176308873324,
+    "epochJd": 2451545.0,
+    "periodDays": 204049253.38334325,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-proxima-centauri"
+   ]
+  }
+ ]
+}

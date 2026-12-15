@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-luhman-16-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "luhman-16-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Luhman 16, distance 6.5102 ±0.0006 ly (nearest-stars table). Teff 1200 K estimated from spectral class T1±2 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "luhman-16-b",
+  "name": "Luhman 16 B",
+  "kind": "star",
+  "parentId": "luhman-16-barycentre",
+  "systemId": "luhman-16",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "luhman-16-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Luhman 16 B (T1±2) in the Luhman 16 system, 6.5102 ±0.0006 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "luhman-16-b",
+   "quantity": "mass_kg",
+   "value": 5.36895e+28,
+   "unit": "kg",
+   "sourceId": "obs-luhman-16-b"
+  },
+  {
+   "entityId": "luhman-16-b",
+   "quantity": "effective_temp_k",
+   "value": 1200,
+   "unit": "K",
+   "sourceId": "obs-luhman-16-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "luhman-16-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-luhman-16-b"
+   ]
+  }
+ ]
+}

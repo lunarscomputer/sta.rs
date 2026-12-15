@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-groombridge-34-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Groombridge 34 (Gliese 15)",
+   "entityId": "groombridge-34-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 11.6191 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "groombridge-34-barycentre",
+  "name": "Groombridge 34 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "groombridge-34",
+  "aliases": [
+   "Groombridge 34 (Gliese 15) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "groombridge-34-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Groombridge 34 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "groombridge-34-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.053905e+30,
+   "unit": "kg",
+   "sourceId": "obs-groombridge-34-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "groombridge-34-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     526670.0573355822,
+     -164285.81374932113,
+     485351.7554608311
+    ]
+   },
+   "fittedFrom": [
+    "obs-groombridge-34-barycentre"
+   ]
+  }
+ ]
+}

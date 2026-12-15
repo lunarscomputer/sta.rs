@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-lalande-21185-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735)",
+   "entityId": "lalande-21185-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 8.3044 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "lalande-21185-barycentre",
+  "name": "Lalande 21185 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "lalande-21185",
+  "aliases": [
+   "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "lalande-21185-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Lalande 21185 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "lalande-21185-barycentre",
+   "quantity": "mass_kg",
+   "value": 7.75515e+29,
+   "unit": "kg",
+   "sourceId": "obs-lalande-21185-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lalande-21185-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -412115.6107272129,
+     -27265.963876074136,
+     324392.48340118455
+    ]
+   },
+   "fittedFrom": [
+    "obs-lalande-21185-barycentre"
+   ]
+  }
+ ]
+}

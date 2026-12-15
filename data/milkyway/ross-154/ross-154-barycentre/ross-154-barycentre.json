@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-ross-154-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Ross 154 (V1216 Sagittarii)",
+   "entityId": "ross-154-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 9.7063 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "ross-154-barycentre",
+  "name": "Ross 154 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "ross-154",
+  "aliases": [
+   "Ross 154 (V1216 Sagittarii) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "ross-154-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Ross 154 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "ross-154-barycentre",
+   "quantity": "mass_kg",
+   "value": 3.3804500000000005e+29,
+   "unit": "kg",
+   "sourceId": "obs-ross-154-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ross-154-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     121103.86333300144,
+     -404347.8619868014,
+     -445681.90390766715
+    ]
+   },
+   "fittedFrom": [
+    "obs-ross-154-barycentre"
+   ]
+  }
+ ]
+}

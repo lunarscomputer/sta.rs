@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-epsilon-indi-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Epsilon Indi (CPD−57°10015)",
+   "entityId": "epsilon-indi-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 11.867 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "epsilon-indi-barycentre",
+  "name": "Epsilon Indi Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "epsilon-indi",
+  "aliases": [
+   "Epsilon Indi (CPD−57°10015) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "epsilon-indi-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Epsilon Indi system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "epsilon-indi-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.7280065e+30,
+   "unit": "kg",
+   "sourceId": "obs-epsilon-indi-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "epsilon-indi-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     358989.5927901083,
+     65982.99963107734,
+     -655740.604856306
+    ]
+   },
+   "fittedFrom": [
+    "obs-epsilon-indi-barycentre"
+   ]
+  }
+ ]
+}

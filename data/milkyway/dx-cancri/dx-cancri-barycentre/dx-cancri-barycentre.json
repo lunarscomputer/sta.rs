@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-dx-cancri-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "DX Cancri (G 51-15)",
+   "entityId": "dx-cancri-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 11.6797 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "dx-cancri-barycentre",
+  "name": "DX Cancri Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "dx-cancri",
+  "aliases": [
+   "DX Cancri (G 51-15) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "dx-cancri-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the DX Cancri system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "dx-cancri-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.78965e+29,
+   "unit": "kg",
+   "sourceId": "obs-dx-cancri-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "dx-cancri-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -401036.38060104527,
+     347904.44608014036,
+     513533.49646901415
+    ]
+   },
+   "fittedFrom": [
+    "obs-dx-cancri-barycentre"
+   ]
+  }
+ ]
+}

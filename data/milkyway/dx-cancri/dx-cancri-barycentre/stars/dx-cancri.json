@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-dx-cancri",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "DX Cancri",
+   "entityId": "dx-cancri",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System DX Cancri, distance 11.6797 ±0.0027 ly (nearest-stars table). Gaia DR3 source 703790044252850688 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2800 K estimated from spectral class M6.5Ve via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "dx-cancri",
+  "name": "DX Cancri",
+  "kind": "star",
+  "parentId": "dx-cancri-barycentre",
+  "systemId": "dx-cancri",
+  "aliases": [
+   "DX Cancri (G 51-15)"
+  ],
+  "color": "#ffb84d",
+  "texture": "dx-cancri",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "DX Cancri (M6.5Ve) in the DX Cancri system, 11.6797 ±0.0027 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "dx-cancri",
+   "quantity": "mass_kg",
+   "value": 1.78965e+29,
+   "unit": "kg",
+   "sourceId": "obs-dx-cancri"
+  },
+  {
+   "entityId": "dx-cancri",
+   "quantity": "effective_temp_k",
+   "value": 2800,
+   "unit": "K",
+   "sourceId": "obs-dx-cancri"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "dx-cancri",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-dx-cancri"
+   ]
+  }
+ ]
+}

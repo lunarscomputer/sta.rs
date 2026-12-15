@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-yz-ceti",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "YZ Ceti",
+   "entityId": "yz-ceti",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System YZ Ceti, distance 12.1222 ±0.0015 ly (nearest-stars table). Gaia DR3 source 2358524597030794112 matched by position (epoch J2016.0) but has no Teff/radius. Teff 3200 K estimated from spectral class M4.5V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "yz-ceti",
+  "name": "YZ Ceti",
+  "kind": "star",
+  "parentId": "yz-ceti-barycentre",
+  "systemId": "yz-ceti",
+  "aliases": [
+   "YZ Ceti (LHS 138)"
+  ],
+  "color": "#ffb84d",
+  "texture": "yz-ceti",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "YZ Ceti (M4.5V) in the YZ Ceti system, 12.1222 ±0.0015 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "yz-ceti",
+   "quantity": "mass_kg",
+   "value": 2.58505e+29,
+   "unit": "kg",
+   "sourceId": "obs-yz-ceti"
+  },
+  {
+   "entityId": "yz-ceti",
+   "quantity": "effective_temp_k",
+   "value": 3200,
+   "unit": "K",
+   "sourceId": "obs-yz-ceti"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "yz-ceti",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-yz-ceti"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-tau-ceti-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Tau Ceti (BD−16°295)$",
+   "entityId": "tau-ceti-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 11.9118 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "tau-ceti-barycentre",
+  "name": "Tau Ceti Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "tau-ceti",
+  "aliases": [
+   "Tau Ceti (BD−16°295) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "tau-ceti-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Tau Ceti system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "tau-ceti-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.5569955e+30,
+   "unit": "kg",
+   "sourceId": "obs-tau-ceti-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "tau-ceti-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     650954.8371035366,
+     373794.46407014574,
+     -63396.224940533604
+    ]
+   },
+   "fittedFrom": [
+    "obs-tau-ceti-barycentre"
+   ]
+  }
+ ]
+}

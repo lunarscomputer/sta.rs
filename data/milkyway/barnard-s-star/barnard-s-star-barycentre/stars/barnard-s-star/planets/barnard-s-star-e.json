@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-barnard-s-star-e",
+   "source": "wikipedia-barnards-star-planetary-system",
+   "sourceId": "Barnard's Star e",
+   "entityId": "barnard-s-star-e",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "barnard-s-star-e",
+  "name": "Barnard's Star e",
+  "kind": "planet",
+  "parentId": "barnard-s-star",
+  "systemId": "barnard-s-star",
+  "aliases": [
+   "Barnard's Star e"
+  ],
+  "color": "#9aa5b1",
+  "texture": "barnard-s-star-e",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Barnard's Star e orbits Barnard's Star with semimajor axis 0.0381±0.0005 AU, period 6.7392±0.0028 d, eccentricity 0.04+0.04 −0.03, published inclination >20 (sky plane; rendered in the equatorial plane). Minimum mass 0.193±0.033 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "barnard-s-star-e",
+   "quantity": "mass_kg",
+   "value": 1.152596e+24,
+   "unit": "kg",
+   "sourceId": "obs-barnard-s-star-e"
+  },
+  {
+   "entityId": "barnard-s-star-e",
+   "quantity": "orbital_period_days",
+   "value": 6.7392,
+   "unit": "d",
+   "sourceId": "obs-barnard-s-star-e"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "barnard-s-star-e",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 5699678.87367,
+    "periodDays": 6.7392,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 216.9,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-barnard-s-star-e"
+   ]
+  }
+ ]
+}

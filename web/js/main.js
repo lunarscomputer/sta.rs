@@ -637,8 +637,11 @@ function updatePositions() {
     node.jsState = null;
 
     if (!body.parentId && !body.elements) {
-      // System origin (the fixed-model star): sits at the barycentre.
-      node.realPos.set(0, 0, 0); node.realVel.set(0, 0, 0);
+      // System root: at the origin, or at its fixed_offset position
+      // (ecliptic AU [x,y,z] -> three coords (x, z, -y)).
+      if (body.positionAu) node.realPos.set(body.positionAu[0], body.positionAu[2], -body.positionAu[1]);
+      else node.realPos.set(0, 0, 0);
+      node.realVel.set(0, 0, 0);
     } else if (body.elements) {
       const wi = WASM_ORDER.indexOf(body.id);
       if (rust && wi >= 0) {
@@ -666,6 +669,15 @@ function updatePositions() {
         }
         if (total > 0) node.realPos.addScaledVector(off, -1 / total);
       }
+    } else if (!body.elements && !body.moonOrbit) {
+      // Fixed component (e.g. a star at its system barycentre): sits
+      // exactly at its parent's position until a kepler_orbit model
+      // replaces the fixed model.
+      const parent = nodes.get(body.parentId);
+      if (!parent) continue;
+      node.parentOffset.set(0, 0, 0);
+      node.realPos.copy(parent.realPos);
+      node.realVel.copy(parent.realVel);
     } else if (body.moonOrbit?.kepler) {
       // Keplerian component orbit relative to its parent (e.g. a star
       // relative to a system barycentre): parent position + Kepler offset.
@@ -676,6 +688,7 @@ function updatePositions() {
     } else {
       // moon: parent heliocentric + geocentric offset (true km -> AU, linear)
       const parent = nodes.get(body.parentId);
+      if (!parent) continue; // parent not built yet (progressive boot)
       moonOffsetThree(body, jd, node.parentOffset);
       node.realPos.copy(parent.realPos).add(node.parentOffset);
       node.realVel.copy(parent.realVel);
@@ -684,6 +697,7 @@ function updatePositions() {
     // display position
     if (body.parentId && body.parentId !== STAR_ID) {
       const parent = nodes.get(body.parentId);
+      if (!parent) continue; // parent not built yet (progressive boot)
       _newPos.copy(parent.displayPos).add(node.parentOffset);
     } else {
       displayTransformVec(node.realPos, _newPos);
@@ -900,7 +914,7 @@ function populateInfo(body) {
 function updateLiveInfo(body, force = false) {
   const node = nodes.get(body.id);
   if (!node || !node.initialized) {
-    if (body.parentId && !body.moonOrbit && !body.elements) {
+    if (!renderable(body)) {
       $("infoLive").innerHTML = statRows([["Orbit", "not in source CSV"]]);
     }
     return;
@@ -1345,6 +1359,8 @@ function updateLabels() {
       const orbitR = body.moonOrbit.distanceKm / AU_KM;
       visible = dParent < orbitR * 60 + (parent.displayRadius || 0) * 40;
     }
+    // Distant-system stars: only label them at interstellar zoom (or when selected)
+    if (body.type === "Star" && body.parentId && body.id !== state.selectedId && camera.position.length() < 1000) visible = false;
     // Hide inner labels crowded onto the Sun at system zoom
     if (visible && body.id !== STAR_ID && body.id !== state.selectedId) {
       if (Math.hypot(sx - sunSx, sy - sunSy) < 58) visible = false;
@@ -1457,6 +1473,15 @@ window.addEventListener("resize", () => {
   if (ab) movePresetPill(ab);
 });
 
+function renderable(body) {
+  // Compiler emits modelKind on every body: "unknown_orbit" bodies are
+  // catalogue-only (no sourced orbit yet). A "fixed" star has neither
+  // elements nor moonOrbit — renderability must never be inferred from
+  // absent fields (that bug excluded every fixed star + froze frames).
+  if (body.modelKind) return body.modelKind !== "unknown_orbit";
+  return !body.parentId || !!body.elements || !!body.moonOrbit || body.type === "Star" || body.type === "Barycentre";
+}
+
 /* ---------------- boot ---------------- */
 async function boot() {
   // No loading screen: the render loop starts first and bodies appear
@@ -1477,7 +1502,7 @@ async function boot() {
     const depth = (x) => { let d = 0, c = x; while (c.parentId && BODY_BY_ID[c.parentId] && d++ < 20) c = BODY_BY_ID[c.parentId]; return d; };
     return depth(a) - depth(b);
   });
-  STAR_ID = (BODIES.find((b) => b.type === "Star") || {}).id || null;
+  STAR_ID = (BODIES.find((b) => b.type === "Star" && !b.parentId) || BODIES.find((b) => b.type === "Star") || {}).id || null;
   if (STAR_ID) state.selectedId = STAR_ID;
   applyStarLighting();
 
@@ -1511,8 +1536,18 @@ async function boot() {
   animate();
 
   let done = 0, starSelected = false;
+  // Primary star first: catalog order is alphabetical by system/body, so
+  // the Sun would otherwise appear hundreds of bodies into boot.
+  const primaryStar = STAR_ID ? BODY_BY_ID[STAR_ID] : null;
+  if (primaryStar && renderable(primaryStar)) {
+    buildBodyNode(primaryStar);
+    applyRadiusScale();
+    done++; starSelected = true;
+    selectBody(primaryStar.id, { follow: true });
+  }
   for (const body of BODIES) {
-    if (body.parentId && !body.elements && !body.moonOrbit) continue; // catalogue-only: no sourced orbit yet
+    if (!renderable(body)) continue; // catalogue-only: no sourced orbit yet
+    if (nodes.has(body.id)) continue; // primary star already built above
     buildBodyNode(body);
     applyRadiusScale(); // each body must enter at true size, not unit-sphere size
     done++;

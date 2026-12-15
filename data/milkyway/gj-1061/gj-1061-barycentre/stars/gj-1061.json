@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-1061",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "GJ 1061",
+   "entityId": "gj-1061",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System GJ 1061, distance 11.9839 ±0.0014 ly (nearest-stars table). Gaia DR3 source 4848140361962951552 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "gj-1061",
+  "name": "GJ 1061",
+  "kind": "star",
+  "parentId": "gj-1061-barycentre",
+  "systemId": "gj-1061",
+  "aliases": [
+   "GJ 1061 (LHS 1565)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gj-1061",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "GJ 1061 (M5.5V) in the GJ 1061 system, 11.9839 ±0.0014 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-1061",
+   "quantity": "mass_kg",
+   "value": 2.247005e+29,
+   "unit": "kg",
+   "sourceId": "obs-gj-1061"
+  },
+  {
+   "entityId": "gj-1061",
+   "quantity": "effective_temp_k",
+   "value": 2900,
+   "unit": "K",
+   "sourceId": "obs-gj-1061"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-1061",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gj-1061"
+   ]
+  }
+ ]
+}

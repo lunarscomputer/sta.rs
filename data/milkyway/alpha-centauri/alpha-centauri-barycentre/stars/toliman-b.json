@@ -1,0 +1,73 @@
+{
+ "observations": [
+  {
+   "id": "obs-toliman-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Toliman",
+   "entityId": "toliman-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Alpha Centauri, distance 4.3441 ±0.0022 ly (nearest-stars table). Teff 5150 K estimated from spectral class K1V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "toliman-b",
+  "name": "Toliman B",
+  "kind": "star",
+  "parentId": "alpha-centauri-barycentre",
+  "systemId": "alpha-centauri",
+  "aliases": [
+   "Toliman (B)"
+  ],
+  "color": "#ffb84d",
+  "texture": "toliman-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Toliman B (K1V) in the Alpha Centauri system, 4.3441 ±0.0022 ly from the Sun (source table). Component of the Alpha Centauri AB binary (relative orbit a=23.299 AU, e=0.519).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "toliman-b",
+   "quantity": "mass_kg",
+   "value": 1.8075465e+30,
+   "unit": "kg",
+   "sourceId": "obs-toliman-b"
+  },
+  {
+   "entityId": "toliman-b",
+   "quantity": "effective_temp_k",
+   "value": 5150,
+   "unit": "K",
+   "sourceId": "obs-toliman-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "toliman-b",
+   "kind": "kepler_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "aKm": 1891767490.8475876,
+    "e": 0.51947,
+    "iDeg": 79.243,
+    "omegaNodeDeg": 205.073,
+    "varpiDeg": 76.59199999999998,
+    "meanAnomalyDeg": 201.19737605194348,
+    "epochJd": 2451545.0,
+    "periodDays": 29133.66290024614,
+    "frame": "ecliptic"
+   },
+   "fittedFrom": [
+    "obs-toliman-b"
+   ]
+  }
+ ]
+}

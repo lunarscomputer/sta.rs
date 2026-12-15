@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-epsilon-eridani-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Epsilon Eridani (Ran)$",
+   "entityId": "epsilon-eridani-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 10.4749 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "epsilon-eridani-barycentre",
+  "name": "Epsilon Eridani Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "epsilon-eridani",
+  "aliases": [
+   "Epsilon Eridani (Ran) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "epsilon-eridani-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Epsilon Eridani system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "epsilon-eridani-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.6305699999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-epsilon-eridani-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "epsilon-eridani-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     391128.09238188993,
+     523558.30834540783,
+     108339.79447363569
+    ]
+   },
+   "fittedFrom": [
+    "obs-epsilon-eridani-barycentre"
+   ]
+  }
+ ]
+}

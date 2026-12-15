@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-luyten-s-star-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Luyten's Star (BD+05°1668)",
+   "entityId": "luyten-s-star-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 12.3485 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "luyten-s-star-barycentre",
+  "name": "Luyten's Star Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "luyten-s-star",
+  "aliases": [
+   "Luyten's Star (BD+05°1668) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "luyten-s-star-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Luyten's Star system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "luyten-s-star-barycentre",
+   "quantity": "mass_kg",
+   "value": 5.1701e+29,
+   "unit": "kg",
+   "sourceId": "obs-luyten-s-star-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "luyten-s-star-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -289463.9924164438,
+     633952.6412920894,
+     352377.8116216548
+    ]
+   },
+   "fittedFrom": [
+    "obs-luyten-s-star-barycentre"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-struve-2398-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "struve-2398-b",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Struve 2398, distance 11.4908 ±0.0009 ly (nearest-stars table). Gaia DR3 source 2154880616774131712 matched by position (epoch J2016.0): Teff 3179.6333 K, radius 0.3102 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "struve-2398-b",
+  "name": "Struve 2398 B",
+  "kind": "star",
+  "parentId": "struve-2398-barycentre",
+  "systemId": "struve-2398",
+  "aliases": [
+   "B (HD 173740)"
+  ],
+  "color": "#ffb84d",
+  "texture": "struve-2398-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Struve 2398 B (M3.5V) in the Struve 2398 system, 11.4908 ±0.0009 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "struve-2398-b",
+   "quantity": "radius_km",
+   "value": 215806.1,
+   "unit": "km",
+   "sourceId": "obs-struve-2398-b"
+  },
+  {
+   "entityId": "struve-2398-b",
+   "quantity": "mass_kg",
+   "value": 4.93148e+29,
+   "unit": "kg",
+   "sourceId": "obs-struve-2398-b"
+  },
+  {
+   "entityId": "struve-2398-b",
+   "quantity": "effective_temp_k",
+   "value": 3180,
+   "unit": "K",
+   "sourceId": "obs-struve-2398-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "struve-2398-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-struve-2398-b"
+   ]
+  }
+ ]
+}

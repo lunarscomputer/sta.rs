@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-luyten-s-star",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Luyten's Star",
+   "entityId": "luyten-s-star",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Luyten's Star, distance 12.3485 ±0.0019 ly (nearest-stars table). Gaia DR3 source 3139847906307949696 matched by position (epoch J2016.0): Teff 3024.395 K, radius 0.3945 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "luyten-s-star",
+  "name": "Luyten's Star",
+  "kind": "star",
+  "parentId": "luyten-s-star-barycentre",
+  "systemId": "luyten-s-star",
+  "aliases": [
+   "Luyten's Star (BD+05°1668)"
+  ],
+  "color": "#ffb84d",
+  "texture": "luyten-s-star",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Luyten's Star (M3.5Vn) in the Luyten's Star system, 12.3485 ±0.0019 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "luyten-s-star",
+   "quantity": "radius_km",
+   "value": 274453.7,
+   "unit": "km",
+   "sourceId": "obs-luyten-s-star"
+  },
+  {
+   "entityId": "luyten-s-star",
+   "quantity": "mass_kg",
+   "value": 5.1701e+29,
+   "unit": "kg",
+   "sourceId": "obs-luyten-s-star"
+  },
+  {
+   "entityId": "luyten-s-star",
+   "quantity": "effective_temp_k",
+   "value": 3024,
+   "unit": "K",
+   "sourceId": "obs-luyten-s-star"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "luyten-s-star",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-luyten-s-star"
+   ]
+  }
+ ]
+}

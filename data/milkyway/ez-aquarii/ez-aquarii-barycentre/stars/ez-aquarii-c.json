@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-ez-aquarii-c",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "C",
+   "entityId": "ez-aquarii-c",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System EZ Aquarii, distance 11.109 ±0.034 ly (nearest-stars table). Teff 3200 K estimated from spectral class M? via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "ez-aquarii-c",
+  "name": "EZ Aquarii C",
+  "kind": "star",
+  "parentId": "ez-aquarii-barycentre",
+  "systemId": "ez-aquarii",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "ez-aquarii-c",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "EZ Aquarii C (M?) in the EZ Aquarii system, 11.109 ±0.034 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "ez-aquarii-c",
+   "quantity": "mass_kg",
+   "value": 1.9885e+29,
+   "unit": "kg",
+   "sourceId": "obs-ez-aquarii-c"
+  },
+  {
+   "entityId": "ez-aquarii-c",
+   "quantity": "effective_temp_k",
+   "value": 3200,
+   "unit": "K",
+   "sourceId": "obs-ez-aquarii-c"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ez-aquarii-c",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-ez-aquarii-c"
+   ]
+  }
+ ]
+}

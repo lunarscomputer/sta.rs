@@ -1,6 +1,348 @@
 {
   "entities": [
     {
+      "id": "61-cygni-barycentre",
+      "kind": "barycentre",
+      "name": "61 Cygni Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "61-cygni-a",
+      "kind": "star",
+      "name": "61 Cygni A",
+      "parentId": "61-cygni-barycentre"
+    },
+    {
+      "id": "61-cygni-b",
+      "kind": "star",
+      "name": "61 Cygni B",
+      "parentId": "61-cygni-barycentre"
+    },
+    {
+      "id": "alpha-centauri-barycentre",
+      "kind": "barycentre",
+      "name": "Alpha Centauri Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "proxima-centauri-b",
+      "kind": "planet",
+      "name": "Proxima Centauri b",
+      "parentId": "proxima-centauri"
+    },
+    {
+      "id": "proxima-centauri-c",
+      "kind": "planet",
+      "name": "Proxima Centauri c",
+      "parentId": "proxima-centauri"
+    },
+    {
+      "id": "proxima-centauri-d",
+      "kind": "planet",
+      "name": "Proxima Centauri d",
+      "parentId": "proxima-centauri"
+    },
+    {
+      "id": "proxima-centauri",
+      "kind": "star",
+      "name": "Proxima Centauri",
+      "parentId": "alpha-centauri-barycentre"
+    },
+    {
+      "id": "rigil-kentaurus-a",
+      "kind": "star",
+      "name": "Rigil Kentaurus A",
+      "parentId": "alpha-centauri-barycentre"
+    },
+    {
+      "id": "toliman-b",
+      "kind": "star",
+      "name": "Toliman B",
+      "parentId": "alpha-centauri-barycentre"
+    },
+    {
+      "id": "barnard-s-star-barycentre",
+      "kind": "barycentre",
+      "name": "Barnard's Star Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "barnard-s-star-b",
+      "kind": "planet",
+      "name": "Barnard's Star b",
+      "parentId": "barnard-s-star"
+    },
+    {
+      "id": "barnard-s-star-c",
+      "kind": "planet",
+      "name": "Barnard's Star c",
+      "parentId": "barnard-s-star"
+    },
+    {
+      "id": "barnard-s-star-d",
+      "kind": "planet",
+      "name": "Barnard's Star d",
+      "parentId": "barnard-s-star"
+    },
+    {
+      "id": "barnard-s-star-e",
+      "kind": "planet",
+      "name": "Barnard's Star e",
+      "parentId": "barnard-s-star"
+    },
+    {
+      "id": "barnard-s-star",
+      "kind": "star",
+      "name": "Barnard's Star",
+      "parentId": "barnard-s-star-barycentre"
+    },
+    {
+      "id": "dx-cancri-barycentre",
+      "kind": "barycentre",
+      "name": "DX Cancri Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "dx-cancri",
+      "kind": "star",
+      "name": "DX Cancri",
+      "parentId": "dx-cancri-barycentre"
+    },
+    {
+      "id": "epsilon-eridani-barycentre",
+      "kind": "barycentre",
+      "name": "Epsilon Eridani Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "epsilon-eridani",
+      "kind": "star",
+      "name": "Epsilon Eridani",
+      "parentId": "epsilon-eridani-barycentre"
+    },
+    {
+      "id": "epsilon-indi-barycentre",
+      "kind": "barycentre",
+      "name": "Epsilon Indi Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "epsilon-indi-a",
+      "kind": "star",
+      "name": "Epsilon Indi A",
+      "parentId": "epsilon-indi-barycentre"
+    },
+    {
+      "id": "epsilon-indi-ba",
+      "kind": "star",
+      "name": "Epsilon Indi Ba",
+      "parentId": "epsilon-indi-barycentre"
+    },
+    {
+      "id": "epsilon-indi-bb",
+      "kind": "star",
+      "name": "Epsilon Indi Bb",
+      "parentId": "epsilon-indi-barycentre"
+    },
+    {
+      "id": "ez-aquarii-barycentre",
+      "kind": "barycentre",
+      "name": "EZ Aquarii Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "ez-aquarii-a",
+      "kind": "star",
+      "name": "EZ Aquarii A",
+      "parentId": "ez-aquarii-barycentre"
+    },
+    {
+      "id": "ez-aquarii-b",
+      "kind": "star",
+      "name": "EZ Aquarii B",
+      "parentId": "ez-aquarii-barycentre"
+    },
+    {
+      "id": "ez-aquarii-c",
+      "kind": "star",
+      "name": "EZ Aquarii C",
+      "parentId": "ez-aquarii-barycentre"
+    },
+    {
+      "id": "gj-1061-barycentre",
+      "kind": "barycentre",
+      "name": "GJ 1061 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "gj-1061",
+      "kind": "star",
+      "name": "GJ 1061",
+      "parentId": "gj-1061-barycentre"
+    },
+    {
+      "id": "gliese-65-barycentre",
+      "kind": "barycentre",
+      "name": "Gliese 65 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "gliese-65-a",
+      "kind": "star",
+      "name": "Gliese 65 A",
+      "parentId": "gliese-65-barycentre"
+    },
+    {
+      "id": "gliese-65-b",
+      "kind": "star",
+      "name": "Gliese 65 B",
+      "parentId": "gliese-65-barycentre"
+    },
+    {
+      "id": "gliese-887-barycentre",
+      "kind": "barycentre",
+      "name": "Gliese 887 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "gliese-887",
+      "kind": "star",
+      "name": "Gliese 887",
+      "parentId": "gliese-887-barycentre"
+    },
+    {
+      "id": "groombridge-34-barycentre",
+      "kind": "barycentre",
+      "name": "Groombridge 34 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "groombridge-34-a",
+      "kind": "star",
+      "name": "Groombridge 34 A",
+      "parentId": "groombridge-34-barycentre"
+    },
+    {
+      "id": "groombridge-34-b",
+      "kind": "star",
+      "name": "Groombridge 34 B",
+      "parentId": "groombridge-34-barycentre"
+    },
+    {
+      "id": "lalande-21185-barycentre",
+      "kind": "barycentre",
+      "name": "Lalande 21185 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "lalande-21185",
+      "kind": "star",
+      "name": "Lalande 21185",
+      "parentId": "lalande-21185-barycentre"
+    },
+    {
+      "id": "luhman-16-barycentre",
+      "kind": "barycentre",
+      "name": "Luhman 16 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "luhman-16-a",
+      "kind": "star",
+      "name": "Luhman 16 A",
+      "parentId": "luhman-16-barycentre"
+    },
+    {
+      "id": "luhman-16-b",
+      "kind": "star",
+      "name": "Luhman 16 B",
+      "parentId": "luhman-16-barycentre"
+    },
+    {
+      "id": "luyten-s-star-barycentre",
+      "kind": "barycentre",
+      "name": "Luyten's Star Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "luyten-s-star",
+      "kind": "star",
+      "name": "Luyten's Star",
+      "parentId": "luyten-s-star-barycentre"
+    },
+    {
+      "id": "procyon-barycentre",
+      "kind": "barycentre",
+      "name": "Procyon Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "procyon-a",
+      "kind": "star",
+      "name": "Procyon A",
+      "parentId": "procyon-barycentre"
+    },
+    {
+      "id": "procyon-b",
+      "kind": "star",
+      "name": "Procyon B",
+      "parentId": "procyon-barycentre"
+    },
+    {
+      "id": "ross-128-barycentre",
+      "kind": "barycentre",
+      "name": "Ross 128 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "ross-128",
+      "kind": "star",
+      "name": "Ross 128",
+      "parentId": "ross-128-barycentre"
+    },
+    {
+      "id": "ross-154-barycentre",
+      "kind": "barycentre",
+      "name": "Ross 154 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "ross-154",
+      "kind": "star",
+      "name": "Ross 154",
+      "parentId": "ross-154-barycentre"
+    },
+    {
+      "id": "ross-248-barycentre",
+      "kind": "barycentre",
+      "name": "Ross 248 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "ross-248",
+      "kind": "star",
+      "name": "Ross 248",
+      "parentId": "ross-248-barycentre"
+    },
+    {
+      "id": "sirius-barycentre",
+      "kind": "barycentre",
+      "name": "Sirius Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "sirius-a",
+      "kind": "star",
+      "name": "Sirius A",
+      "parentId": "sirius-barycentre"
+    },
+    {
+      "id": "sirius-b",
+      "kind": "star",
+      "name": "Sirius B",
+      "parentId": "sirius-barycentre"
+    },
+    {
       "id": "ceres",
       "kind": "dwarf_planet",
       "name": "Ceres",
@@ -2825,9 +3167,850 @@
       "kind": "planet",
       "name": "Venus",
       "parentId": "sun"
+    },
+    {
+      "id": "struve-2398-a",
+      "kind": "star",
+      "name": "Struve 2398 A",
+      "parentId": "struve-2398-barycentre"
+    },
+    {
+      "id": "struve-2398-b",
+      "kind": "star",
+      "name": "Struve 2398 B",
+      "parentId": "struve-2398-barycentre"
+    },
+    {
+      "id": "struve-2398-barycentre",
+      "kind": "barycentre",
+      "name": "Struve 2398 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "tau-ceti",
+      "kind": "star",
+      "name": "Tau Ceti",
+      "parentId": "tau-ceti-barycentre"
+    },
+    {
+      "id": "tau-ceti-barycentre",
+      "kind": "barycentre",
+      "name": "Tau Ceti Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "teegarden-s-star",
+      "kind": "star",
+      "name": "Teegarden's Star",
+      "parentId": "teegarden-s-star-barycentre"
+    },
+    {
+      "id": "teegarden-s-star-barycentre",
+      "kind": "barycentre",
+      "name": "Teegarden's Star Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "wise-0855-0714",
+      "kind": "star",
+      "name": "WISE 0855−0714",
+      "parentId": "wise-0855-0714-barycentre"
+    },
+    {
+      "id": "wise-0855-0714-barycentre",
+      "kind": "barycentre",
+      "name": "WISE 0855−0714 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "wolf-359",
+      "kind": "star",
+      "name": "Wolf 359",
+      "parentId": "wolf-359-barycentre"
+    },
+    {
+      "id": "wolf-359-barycentre",
+      "kind": "barycentre",
+      "name": "Wolf 359 Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "yz-ceti",
+      "kind": "star",
+      "name": "YZ Ceti",
+      "parentId": "yz-ceti-barycentre"
+    },
+    {
+      "id": "yz-ceti-barycentre",
+      "kind": "barycentre",
+      "name": "YZ Ceti Barycentre",
+      "parentId": null
     }
   ],
   "models": [
+    {
+      "entityId": "61-cygni-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-61-cygni-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          409503.51449117216,
+          -533308.4620675893,
+          260789.31542918985
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "61-cygni-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-61-cygni-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "61-cygni-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-61-cygni-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "alpha-centauri-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-alpha-centauri-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -102709.28424023386,
+          16626.392108548724,
+          -254260.6948802119
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-proxima-centauri-b"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 7252504.771536,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 11.18465,
+        "phaseDeg": 59.9
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri-c",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-proxima-centauri-c"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 239356593.12,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 2106.0,
+        "phaseDeg": 294.6
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri-d",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-proxima-centauri-d"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 4309914.654866999,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 5.12338,
+        "phaseDeg": 253.7
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-proxima-centauri"
+      ],
+      "kind": "kepler_orbit",
+      "params": {
+        "aKm": 1301501475090.0,
+        "e": 0.5,
+        "epochJd": 2451545.0,
+        "frame": "ecliptic",
+        "iDeg": 107.6,
+        "meanAnomalyDeg": 359.8176308873324,
+        "omegaNodeDeg": 126.0,
+        "periodDays": 204049253.38334325,
+        "varpiDeg": 198.3
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "rigil-kentaurus-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-rigil-kentaurus-a"
+      ],
+      "kind": "kepler_orbit",
+      "params": {
+        "aKm": 1593713298.591712,
+        "e": 0.51947,
+        "epochJd": 2451545.0,
+        "frame": "ecliptic",
+        "iDeg": 79.243,
+        "meanAnomalyDeg": 201.19737605194348,
+        "omegaNodeDeg": 205.073,
+        "periodDays": 29133.66290024614,
+        "varpiDeg": 256.592
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "toliman-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-toliman-b"
+      ],
+      "kind": "kepler_orbit",
+      "params": {
+        "aKm": 1891767490.8475876,
+        "e": 0.51947,
+        "epochJd": 2451545.0,
+        "frame": "ecliptic",
+        "iDeg": 79.243,
+        "meanAnomalyDeg": 201.19737605194348,
+        "omegaNodeDeg": 205.073,
+        "periodDays": 29133.66290024614,
+        "varpiDeg": 76.59199999999998
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-barnard-s-star-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -3594.043835657371,
+          -357080.3641042294,
+          -121182.80095527953
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-barnard-s-star-b"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 3425791.23903,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 3.1542,
+        "phaseDeg": 56.8
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-c",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-barnard-s-star-c"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 4098981.65718,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 4.1244,
+        "phaseDeg": 354.4
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-d",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-barnard-s-star-d"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 2812439.96916,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 2.3402,
+        "phaseDeg": 285.1
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-e",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-barnard-s-star-e"
+      ],
+      "kind": "circular_orbit",
+      "params": {
+        "distanceKm": 5699678.87367,
+        "epochJd": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 6.7392,
+        "phaseDeg": 216.9
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-barnard-s-star"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "dx-cancri-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-dx-cancri-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -401036.38060104527,
+          347904.44608014036,
+          513533.49646901415
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "dx-cancri",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-dx-cancri"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-eridani-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-epsilon-eridani-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          391128.09238188993,
+          523558.30834540783,
+          108339.79447363567
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-eridani",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-epsilon-eridani"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-epsilon-indi-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          358989.5927901083,
+          65982.99963107734,
+          -655740.604856306
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-epsilon-indi-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-ba",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-epsilon-indi-ba"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-bb",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-epsilon-indi-bb"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ez-aquarii-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          635308.407380416,
+          -142582.14987250709,
+          -263862.10636086756
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ez-aquarii-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ez-aquarii-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-c",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ez-aquarii-c"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gj-1061-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gj-1061-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          317671.3765158435,
+          612485.4715847168,
+          -313561.1116405453
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gj-1061",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gj-1061"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-65-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gliese-65-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          479140.46178776986,
+          270702.2862853357,
+          -68940.15057242296
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-65-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gliese-65-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-65-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gliese-65-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-887-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gliese-887-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          534435.8642690276,
+          39987.946312291955,
+          -415619.3466786371
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-887",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-gliese-887"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "groombridge-34-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-groombridge-34-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          526670.0573355822,
+          -164285.81374932113,
+          485351.7554608311
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "groombridge-34-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-groombridge-34-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "groombridge-34-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-groombridge-34-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "lalande-21185-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-lalande-21185-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -412115.6107272129,
+          -27265.963876074136,
+          324392.48340118455
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "lalande-21185",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-lalande-21185"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luhman-16-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-luhman-16-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -234332.61628538137,
+          199834.79489031044,
+          -273241.83441308513
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luhman-16-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-luhman-16-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luhman-16-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-luhman-16-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luyten-s-star-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-luyten-s-star-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -289463.9924164438,
+          633952.6412920894,
+          352377.8116216548
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luyten-s-star",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-luyten-s-star"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "procyon-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-procyon-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -303101.6131343191,
+          574881.8504821709,
+          321196.7485154475
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "procyon-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-procyon-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "procyon-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-procyon-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-128-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ross-128-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -695055.5327752322,
+          30258.363077930186,
+          23770.95250890666
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-128",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ross-128"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-154-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ross-154-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          121103.86333300144,
+          -404347.8619868014,
+          -445681.90390766715
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-154",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ross-154"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-248-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ross-248-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          465984.95861179393,
+          -214471.3372012198,
+          402032.0166802017
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-248",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-ross-248"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sirius-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sirius-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -103248.16228805891,
+          537643.3736233664,
+          60424.06161418103
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sirius-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sirius-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sirius-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-sirius-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
     {
       "entityId": "ceres",
       "epochJd": 2461200.5,
@@ -10871,9 +12054,802 @@
         "varpi": 131.60246718
       },
       "timescale": "TT"
+    },
+    {
+      "entityId": "struve-2398-a",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-struve-2398-a"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "struve-2398-b",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-struve-2398-b"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "struve-2398-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-struve-2398-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          68179.54190358824,
+          -580622.8880487487,
+          431633.8661106641
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "tau-ceti",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-tau-ceti"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "tau-ceti-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-tau-ceti-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          650954.8371035366,
+          373794.46407014574,
+          -63396.2249405336
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "teegarden-s-star",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-teegarden-s-star"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "teegarden-s-star-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-teegarden-s-star-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          550809.069646934,
+          384164.1019971233,
+          416700.0432542555
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wise-0855-0714",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-wise-0855-0714"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wise-0855-0714-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-wise-0855-0714-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -322598.8972310985,
+          332269.98720489425,
+          79466.67095620008
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wolf-359",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-wolf-359"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wolf-359-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-wolf-359-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -474288.6649426368,
+          99643.49518975794,
+          109331.77972072488
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "yz-ceti",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-yz-ceti"
+      ],
+      "kind": "fixed",
+      "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "yz-ceti-barycentre",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-yz-ceti-barycentre"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          696739.9553615062,
+          298428.9941477115,
+          -114896.92829345258
+        ]
+      },
+      "timescale": "TT"
     }
   ],
   "observations": [
+    {
+      "entityId": "61-cygni-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-61-cygni-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.4039 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "61 Cygni",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "61-cygni-a",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-61-cygni-a",
+      "note": "System 61 Cygni, distance 11.4039 ±0.0012 ly (nearest-stars table). Gaia DR3 source 1872046609345556480 matched by position (epoch J2016.0): Teff 4353.7437 K, radius 0.676 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "61-cygni-b",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-61-cygni-b",
+      "note": "System 61 Cygni, distance 11.4039 ±0.0012 ly (nearest-stars table). Gaia DR3 source 1872046574983497216 matched by position (epoch J2016.0): Teff 3889.6328 K, radius 0.6636 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "alpha-centauri-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-alpha-centauri-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 4.3441 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Alpha Centauri",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-proxima-centauri-b",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. ",
+      "source": "wikipedia-proxima-centauri-planetary-system",
+      "sourceId": "Proxima Centauri b",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri-c",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-proxima-centauri-c",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. Candidate marked disputed in the source table.",
+      "source": "wikipedia-proxima-centauri-planetary-system",
+      "sourceId": "Proxima Centauri c",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri-d",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-proxima-centauri-d",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. ",
+      "source": "wikipedia-proxima-centauri-planetary-system",
+      "sourceId": "Proxima Centauri d",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "proxima-centauri",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-proxima-centauri",
+      "note": "System Alpha Centauri, distance 4.2465 ±0.0003 ly (nearest-stars table). Gaia DR3 source 5853498713190525696 matched by position (epoch J2016.0): Teff 2829.3542 K, radius 0.1617 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Proxima Centauri",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "rigil-kentaurus-a",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-rigil-kentaurus-a",
+      "note": "System Alpha Centauri, distance 4.3441 ±0.0022 ly (nearest-stars table). Teff 5778 K estimated from spectral class G2V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Rigil Kentaurus",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "toliman-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-toliman-b",
+      "note": "System Alpha Centauri, distance 4.3441 ±0.0022 ly (nearest-stars table). Teff 5150 K estimated from spectral class K1V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Toliman",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-barnard-s-star-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 5.9629 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Barnard's Star (BD+04°3561a)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-barnard-s-star-b",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. ",
+      "source": "wikipedia-barnards-star-planetary-system",
+      "sourceId": "Barnard's Star b",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-c",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-barnard-s-star-c",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. ",
+      "source": "wikipedia-barnards-star-planetary-system",
+      "sourceId": "Barnard's Star c",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-d",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-barnard-s-star-d",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. ",
+      "source": "wikipedia-barnards-star-planetary-system",
+      "sourceId": "Barnard's Star d",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star-e",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "planetocentric ecliptic (simplified circular model)",
+      "id": "obs-barnard-s-star-e",
+      "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. ",
+      "source": "wikipedia-barnards-star-planetary-system",
+      "sourceId": "Barnard's Star e",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "barnard-s-star",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-barnard-s-star",
+      "note": "System Barnard's Star, distance 5.9629 ±0.0004 ly (nearest-stars table). Gaia DR3 source 4472832130942575872 matched by position (epoch J2016.0): Teff 3099.6335 K, radius 0.207 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Barnard's Star",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "dx-cancri-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-dx-cancri-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.6797 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "DX Cancri (G 51-15)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "dx-cancri",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-dx-cancri",
+      "note": "System DX Cancri, distance 11.6797 ±0.0027 ly (nearest-stars table). Gaia DR3 source 703790044252850688 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2800 K estimated from spectral class M6.5Ve via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "DX Cancri",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-eridani-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-epsilon-eridani-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 10.4749 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Epsilon Eridani (Ran)$",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-eridani",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-epsilon-eridani",
+      "note": "System Epsilon Eridani, distance 10.4749 ±0.0037 ly (nearest-stars table). Gaia DR3 source 5164707970261890560 matched by position (epoch J2016.0): Teff 5002.0435 K, radius 0.7769 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Epsilon Eridani",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-epsilon-indi-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.867 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Epsilon Indi (CPD−57°10015)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-a",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-epsilon-indi-a",
+      "note": "System Epsilon Indi, distance 11.8670 ±0.0041 ly (nearest-stars table). Gaia DR3 source 6412595290592307840 matched by position (epoch J2016.0): Teff 4560.303 K, radius 0.7631 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-ba",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-epsilon-indi-ba",
+      "note": "System Epsilon Indi, distance 11.8670 ±0.0041 ly (nearest-stars table). Gaia DR3 source 6412596012146801152 matched by position (epoch J2016.0) but has no Teff/radius. Teff 1200 K estimated from spectral class T1.0V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Ba",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "epsilon-indi-bb",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-epsilon-indi-bb",
+      "note": "System Epsilon Indi, distance 11.8670 ±0.0041 ly (nearest-stars table). Teff 1200 K estimated from spectral class T6.0V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Bb",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ez-aquarii-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.109 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "EZ Aquarii (Gliese 866, Luyten 789-6)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-a",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ez-aquarii-a",
+      "note": "System EZ Aquarii, distance 11.109 ±0.034 ly (nearest-stars table). Teff 2900 K estimated from spectral class M5.0Ve via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ez-aquarii-b",
+      "note": "System EZ Aquarii, distance 11.109 ±0.034 ly (nearest-stars table). Teff 3200 K estimated from spectral class M? via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ez-aquarii-c",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ez-aquarii-c",
+      "note": "System EZ Aquarii, distance 11.109 ±0.034 ly (nearest-stars table). Teff 3200 K estimated from spectral class M? via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "C",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gj-1061-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gj-1061-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.9839 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "GJ 1061 (LHS 1565)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gj-1061",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gj-1061",
+      "note": "System GJ 1061, distance 11.9839 ±0.0014 ly (nearest-stars table). Gaia DR3 source 4848140361962951552 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "GJ 1061",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-65-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gliese-65-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 8.77 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Gliese 65 (Luyten 726–8)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-65-a",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gliese-65-a",
+      "note": "System Gliese 65, distance 8.770 ±0.010 ly (nearest-stars table). Gaia DR3 source 5140693571158739840 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5Ve via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-65-b",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gliese-65-b",
+      "note": "System Gliese 65, distance 8.770 ±0.010 ly (nearest-stars table). Gaia DR3 source 5140693571158946048 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2800 K estimated from spectral class M6.0Ve via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-887-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gliese-887-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 10.7241 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Gliese 887 (Lacaille 9352)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "gliese-887",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-gliese-887",
+      "note": "System Gliese 887, distance 10.7241 ±0.0007 ly (nearest-stars table). Gaia DR3 source 6553614253923452800 matched by position (epoch J2016.0): Teff 3376.0845 K, radius 0.5782 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Gliese 887",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "groombridge-34-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-groombridge-34-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.6191 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Groombridge 34 (Gliese 15)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "groombridge-34-a",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-groombridge-34-a",
+      "note": "System Groombridge 34, distance 11.6191 ±0.0008 ly (nearest-stars table). Gaia DR3 source 385334230892516480 matched by position (epoch J2016.0): Teff 3352.2085 K, radius 0.4611 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "groombridge-34-b",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-groombridge-34-b",
+      "note": "System Groombridge 34, distance 11.6191 ±0.0008 ly (nearest-stars table). Gaia DR3 source 385334196532776576 matched by position (epoch J2016.0): Teff 3020.2869 K, radius 0.2235 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "lalande-21185-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-lalande-21185-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 8.3044 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "lalande-21185",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-lalande-21185",
+      "note": "System Lalande 21185, distance 8.3044 ±0.0007 ly (nearest-stars table). Gaia DR3 source 762815470562110464 matched by position (epoch J2016.0): Teff 3511.045 K, radius 0.4168 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Lalande 21185",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luhman-16-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-luhman-16-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 6.5102 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Luhman 16 (WISE 1049−5319)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luhman-16-a",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-luhman-16-a",
+      "note": "System Luhman 16, distance 6.5102 ±0.0006 ly (nearest-stars table). Teff 1400 K estimated from spectral class L8±1 via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luhman-16-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-luhman-16-b",
+      "note": "System Luhman 16, distance 6.5102 ±0.0006 ly (nearest-stars table). Teff 1200 K estimated from spectral class T1±2 via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luyten-s-star-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-luyten-s-star-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 12.3485 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Luyten's Star (BD+05°1668)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "luyten-s-star",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-luyten-s-star",
+      "note": "System Luyten's Star, distance 12.3485 ±0.0019 ly (nearest-stars table). Gaia DR3 source 3139847906307949696 matched by position (epoch J2016.0): Teff 3024.395 K, radius 0.3945 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Luyten's Star",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "procyon-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-procyon-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.463 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Procyon (Alpha Canis Minoris)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "procyon-a",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-procyon-a",
+      "note": "System Procyon, distance 11.463 ±0.051 ly (nearest-stars table). Teff 6510 K estimated from spectral class F5IV–V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "procyon-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-procyon-b",
+      "note": "System Procyon, distance 11.463 ±0.051 ly (nearest-stars table). Teff 8000 K estimated from spectral class DQZ via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-128-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ross-128-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.0074 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Ross 128 (FI Virginis)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-128",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ross-128",
+      "note": "System Ross 128, distance 11.0074 ±0.0011 ly (nearest-stars table). Gaia DR3 source 3796072592206250624 matched by position (epoch J2016.0): Teff 3093.4 K, radius 0.2154 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Ross 128",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-154-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ross-154-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 9.7063 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Ross 154 (V1216 Sagittarii)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-154",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ross-154",
+      "note": "System Ross 154, distance 9.7063 ±0.0009 ly (nearest-stars table). Gaia DR3 source 4075141768785646848 matched by position (epoch J2016.0): Teff 3117.376 K, radius 0.2161 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Ross 154",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-248-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ross-248-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 10.3057 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Ross 248 (HH Andromedae)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "ross-248",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-ross-248",
+      "note": "System Ross 248, distance 10.3057 ±0.0014 ly (nearest-stars table). Gaia DR3 source 1926461164913660160 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5Ve via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Ross 248",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sirius-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-sirius-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 8.7094 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Sirius (Alpha Canis Majoris)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sirius-a",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-sirius-a",
+      "note": "System Sirius, distance 8.7094 ±0.0054 ly (nearest-stars table). Gaia DR3 source 2947050466531873024 matched by position (epoch J2016.0) but has no Teff/radius. Teff 9600 K estimated from spectral class A1V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "sirius-b",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-sirius-b",
+      "note": "System Sirius, distance 8.7094 ±0.0054 ly (nearest-stars table). Teff 25200 K estimated from spectral class DA2 via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
     {
       "entityId": "ceres",
       "epochJd": 2461200.5,
@@ -20245,9 +22221,922 @@
       "source": "jpl-keplerian-table1",
       "sourceId": "venus",
       "timescale": "TT"
+    },
+    {
+      "entityId": "struve-2398-a",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-struve-2398-a",
+      "note": "System Struve 2398, distance 11.4908 ±0.0009 ly (nearest-stars table). Gaia DR3 source 2154880616774131840 matched by position (epoch J2016.0): Teff 3352.192 K, radius 0.3724 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "A",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "struve-2398-b",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-struve-2398-b",
+      "note": "System Struve 2398, distance 11.4908 ±0.0009 ly (nearest-stars table). Gaia DR3 source 2154880616774131712 matched by position (epoch J2016.0): Teff 3179.6333 K, radius 0.3102 Rsun",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "struve-2398-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-struve-2398-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.4908 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Struve 2398 (Gliese 725, BD+59°1915)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "tau-ceti",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-tau-ceti",
+      "note": "System Tau Ceti, distance 11.9118 ±0.0074 ly (nearest-stars table). Gaia DR3 source 2452378776434477184 matched by position (epoch J2016.0) but has no Teff/radius. Teff 5300 K estimated from spectral class G8.5Vp via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Tau Ceti",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "tau-ceti-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-tau-ceti-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 11.9118 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Tau Ceti (BD−16°295)$",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "teegarden-s-star",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-teegarden-s-star",
+      "note": "System Teegarden's Star, distance 12.4970 ±0.0045 ly (nearest-stars table). Gaia DR3 source 35227046884571776 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2800 K estimated from spectral class M6.5V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Teegarden's Star",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "teegarden-s-star-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-teegarden-s-star-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 12.497 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Teegarden's Star (SO025300.5+165258)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wise-0855-0714",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-wise-0855-0714",
+      "note": "System WISE 0855−0714, distance 7.430 ±0.041 ly (nearest-stars table). Teff 600 K estimated from spectral class Y4 via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "WISE 0855−0714",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wise-0855-0714-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-wise-0855-0714-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 7.43 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "WISE 0855−0714&",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wolf-359",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-wolf-359",
+      "note": "System Wolf 359, distance 7.856 ±0.001 ly (nearest-stars table). Gaia DR3 source 3864972938605115520 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2800 K estimated from spectral class M6.0V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "Wolf 359",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "wolf-359-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-wolf-359-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 7.856 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "Wolf 359 (CN Leonis)",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "yz-ceti",
+      "epochJd": 2457389.0,
+      "epochLabel": "J2016.0 (Gaia DR3)",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-yz-ceti",
+      "note": "System YZ Ceti, distance 12.1222 ±0.0015 ly (nearest-stars table). Gaia DR3 source 2358524597030794112 matched by position (epoch J2016.0) but has no Teff/radius. Teff 3200 K estimated from spectral class M4.5V via standard calibration (estimate, not measurement).",
+      "source": "wikipedia-nearest-stars+gaia-dr3",
+      "sourceId": "YZ Ceti",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "yz-ceti-barycentre",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-yz-ceti-barycentre",
+      "note": "System barycentre placed at RA/Dec J2000 + distance 12.1222 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
+      "source": "wikipedia-nearest-stars",
+      "sourceId": "YZ Ceti (LHS 138)",
+      "timescale": "TT"
     }
   ],
   "properties": [
+    {
+      "entityId": "61-cygni-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-61-cygni-barycentre",
+      "unit": "kg",
+      "value": 2.6447050000000003e+30
+    },
+    {
+      "entityId": "61-cygni-a",
+      "quantity": "radius_km",
+      "sourceId": "obs-61-cygni-a",
+      "unit": "km",
+      "value": 470293.2
+    },
+    {
+      "entityId": "61-cygni-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-61-cygni-a",
+      "unit": "kg",
+      "value": 1.3919500000000002e+30
+    },
+    {
+      "entityId": "61-cygni-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-61-cygni-a",
+      "unit": "K",
+      "value": 4354
+    },
+    {
+      "entityId": "61-cygni-b",
+      "quantity": "radius_km",
+      "sourceId": "obs-61-cygni-b",
+      "unit": "km",
+      "value": 461666.5
+    },
+    {
+      "entityId": "61-cygni-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-61-cygni-b",
+      "unit": "kg",
+      "value": 1.252755e+30
+    },
+    {
+      "entityId": "61-cygni-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-61-cygni-b",
+      "unit": "K",
+      "value": 3890
+    },
+    {
+      "entityId": "alpha-centauri-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-alpha-centauri-barycentre",
+      "unit": "kg",
+      "value": 4.195734999999999e+30
+    },
+    {
+      "entityId": "proxima-centauri-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-proxima-centauri-b",
+      "unit": "kg",
+      "value": 6.30046e+24
+    },
+    {
+      "entityId": "proxima-centauri-b",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-proxima-centauri-b",
+      "unit": "d",
+      "value": 11.18465
+    },
+    {
+      "entityId": "proxima-centauri-c",
+      "quantity": "mass_kg",
+      "sourceId": "obs-proxima-centauri-c",
+      "unit": "kg",
+      "value": 3.1054400000000004e+25
+    },
+    {
+      "entityId": "proxima-centauri-c",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-proxima-centauri-c",
+      "unit": "d",
+      "value": 2106.0
+    },
+    {
+      "entityId": "proxima-centauri-d",
+      "quantity": "mass_kg",
+      "sourceId": "obs-proxima-centauri-d",
+      "unit": "kg",
+      "value": 1.5527200000000002e+24
+    },
+    {
+      "entityId": "proxima-centauri-d",
+      "quantity": "radius_km",
+      "sourceId": "obs-proxima-centauri-d",
+      "unit": "km",
+      "value": 5160.5
+    },
+    {
+      "entityId": "proxima-centauri-d",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-proxima-centauri-d",
+      "unit": "d",
+      "value": 5.12338
+    },
+    {
+      "entityId": "proxima-centauri",
+      "quantity": "radius_km",
+      "sourceId": "obs-proxima-centauri",
+      "unit": "km",
+      "value": 112494.7
+    },
+    {
+      "entityId": "proxima-centauri",
+      "quantity": "mass_kg",
+      "sourceId": "obs-proxima-centauri",
+      "unit": "kg",
+      "value": 2.42597e+29
+    },
+    {
+      "entityId": "proxima-centauri",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-proxima-centauri",
+      "unit": "K",
+      "value": 2829
+    },
+    {
+      "entityId": "rigil-kentaurus-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-rigil-kentaurus-a",
+      "unit": "kg",
+      "value": 2.1455914999999997e+30
+    },
+    {
+      "entityId": "rigil-kentaurus-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-rigil-kentaurus-a",
+      "unit": "K",
+      "value": 5778
+    },
+    {
+      "entityId": "toliman-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-toliman-b",
+      "unit": "kg",
+      "value": 1.8075464999999998e+30
+    },
+    {
+      "entityId": "toliman-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-toliman-b",
+      "unit": "K",
+      "value": 5150
+    },
+    {
+      "entityId": "barnard-s-star-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-barnard-s-star-barycentre",
+      "unit": "kg",
+      "value": 2.8634399999999996e+29
+    },
+    {
+      "entityId": "barnard-s-star-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-barnard-s-star-b",
+      "unit": "kg",
+      "value": 1.785628e+24
+    },
+    {
+      "entityId": "barnard-s-star-b",
+      "quantity": "radius_km",
+      "sourceId": "obs-barnard-s-star-b",
+      "unit": "km",
+      "value": 4778.2
+    },
+    {
+      "entityId": "barnard-s-star-b",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-barnard-s-star-b",
+      "unit": "d",
+      "value": 3.1542
+    },
+    {
+      "entityId": "barnard-s-star-c",
+      "quantity": "mass_kg",
+      "sourceId": "obs-barnard-s-star-c",
+      "unit": "kg",
+      "value": 2.00062e+24
+    },
+    {
+      "entityId": "barnard-s-star-c",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-barnard-s-star-c",
+      "unit": "d",
+      "value": 4.1244
+    },
+    {
+      "entityId": "barnard-s-star-d",
+      "quantity": "mass_kg",
+      "sourceId": "obs-barnard-s-star-d",
+      "unit": "kg",
+      "value": 1.570636e+24
+    },
+    {
+      "entityId": "barnard-s-star-d",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-barnard-s-star-d",
+      "unit": "d",
+      "value": 2.3402
+    },
+    {
+      "entityId": "barnard-s-star-e",
+      "quantity": "mass_kg",
+      "sourceId": "obs-barnard-s-star-e",
+      "unit": "kg",
+      "value": 1.152596e+24
+    },
+    {
+      "entityId": "barnard-s-star-e",
+      "quantity": "orbital_period_days",
+      "sourceId": "obs-barnard-s-star-e",
+      "unit": "d",
+      "value": 6.7392
+    },
+    {
+      "entityId": "barnard-s-star",
+      "quantity": "radius_km",
+      "sourceId": "obs-barnard-s-star",
+      "unit": "km",
+      "value": 144009.9
+    },
+    {
+      "entityId": "barnard-s-star",
+      "quantity": "mass_kg",
+      "sourceId": "obs-barnard-s-star",
+      "unit": "kg",
+      "value": 2.8634399999999996e+29
+    },
+    {
+      "entityId": "barnard-s-star",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-barnard-s-star",
+      "unit": "K",
+      "value": 3100
+    },
+    {
+      "entityId": "dx-cancri-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-dx-cancri-barycentre",
+      "unit": "kg",
+      "value": 1.78965e+29
+    },
+    {
+      "entityId": "dx-cancri",
+      "quantity": "mass_kg",
+      "sourceId": "obs-dx-cancri",
+      "unit": "kg",
+      "value": 1.78965e+29
+    },
+    {
+      "entityId": "dx-cancri",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-dx-cancri",
+      "unit": "K",
+      "value": 2800
+    },
+    {
+      "entityId": "epsilon-eridani-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-epsilon-eridani-barycentre",
+      "unit": "kg",
+      "value": 1.6305699999999998e+30
+    },
+    {
+      "entityId": "epsilon-eridani",
+      "quantity": "radius_km",
+      "sourceId": "obs-epsilon-eridani",
+      "unit": "km",
+      "value": 540489.3
+    },
+    {
+      "entityId": "epsilon-eridani",
+      "quantity": "mass_kg",
+      "sourceId": "obs-epsilon-eridani",
+      "unit": "kg",
+      "value": 1.6305699999999998e+30
+    },
+    {
+      "entityId": "epsilon-eridani",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-epsilon-eridani",
+      "unit": "K",
+      "value": 5002
+    },
+    {
+      "entityId": "epsilon-indi-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-epsilon-indi-barycentre",
+      "unit": "kg",
+      "value": 1.7280064999999998e+30
+    },
+    {
+      "entityId": "epsilon-indi-a",
+      "quantity": "radius_km",
+      "sourceId": "obs-epsilon-indi-a",
+      "unit": "km",
+      "value": 530888.7
+    },
+    {
+      "entityId": "epsilon-indi-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-epsilon-indi-a",
+      "unit": "kg",
+      "value": 1.499329e+30
+    },
+    {
+      "entityId": "epsilon-indi-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-epsilon-indi-a",
+      "unit": "K",
+      "value": 4560
+    },
+    {
+      "entityId": "epsilon-indi-ba",
+      "quantity": "mass_kg",
+      "sourceId": "obs-epsilon-indi-ba",
+      "unit": "kg",
+      "value": 1.2925249999999998e+29
+    },
+    {
+      "entityId": "epsilon-indi-ba",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-epsilon-indi-ba",
+      "unit": "K",
+      "value": 1200
+    },
+    {
+      "entityId": "epsilon-indi-bb",
+      "quantity": "mass_kg",
+      "sourceId": "obs-epsilon-indi-bb",
+      "unit": "kg",
+      "value": 9.9425e+28
+    },
+    {
+      "entityId": "epsilon-indi-bb",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-epsilon-indi-bb",
+      "unit": "K",
+      "value": 1200
+    },
+    {
+      "entityId": "ez-aquarii-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ez-aquarii-barycentre",
+      "unit": "kg",
+      "value": 6.3632e+29
+    },
+    {
+      "entityId": "ez-aquarii-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ez-aquarii-a",
+      "unit": "kg",
+      "value": 2.1873499999999998e+29
+    },
+    {
+      "entityId": "ez-aquarii-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-ez-aquarii-a",
+      "unit": "K",
+      "value": 2900
+    },
+    {
+      "entityId": "ez-aquarii-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ez-aquarii-b",
+      "unit": "kg",
+      "value": 2.1873499999999998e+29
+    },
+    {
+      "entityId": "ez-aquarii-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-ez-aquarii-b",
+      "unit": "K",
+      "value": 3200
+    },
+    {
+      "entityId": "ez-aquarii-c",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ez-aquarii-c",
+      "unit": "kg",
+      "value": 1.9885e+29
+    },
+    {
+      "entityId": "ez-aquarii-c",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-ez-aquarii-c",
+      "unit": "K",
+      "value": 3200
+    },
+    {
+      "entityId": "gj-1061-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gj-1061-barycentre",
+      "unit": "kg",
+      "value": 2.2470049999999998e+29
+    },
+    {
+      "entityId": "gj-1061",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gj-1061",
+      "unit": "kg",
+      "value": 2.2470049999999998e+29
+    },
+    {
+      "entityId": "gj-1061",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-gj-1061",
+      "unit": "K",
+      "value": 2900
+    },
+    {
+      "entityId": "gliese-65-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gliese-65-barycentre",
+      "unit": "kg",
+      "value": 4.0167700000000005e+29
+    },
+    {
+      "entityId": "gliese-65-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gliese-65-a",
+      "unit": "kg",
+      "value": 2.02827e+29
+    },
+    {
+      "entityId": "gliese-65-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-gliese-65-a",
+      "unit": "K",
+      "value": 2900
+    },
+    {
+      "entityId": "gliese-65-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gliese-65-b",
+      "unit": "kg",
+      "value": 1.9885e+29
+    },
+    {
+      "entityId": "gliese-65-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-gliese-65-b",
+      "unit": "K",
+      "value": 2800
+    },
+    {
+      "entityId": "gliese-887-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gliese-887-barycentre",
+      "unit": "kg",
+      "value": 9.66411e+29
+    },
+    {
+      "entityId": "gliese-887",
+      "quantity": "radius_km",
+      "sourceId": "obs-gliese-887",
+      "unit": "km",
+      "value": 402253.7
+    },
+    {
+      "entityId": "gliese-887",
+      "quantity": "mass_kg",
+      "sourceId": "obs-gliese-887",
+      "unit": "kg",
+      "value": 9.66411e+29
+    },
+    {
+      "entityId": "gliese-887",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-gliese-887",
+      "unit": "K",
+      "value": 3376
+    },
+    {
+      "entityId": "groombridge-34-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-groombridge-34-barycentre",
+      "unit": "kg",
+      "value": 1.053905e+30
+    },
+    {
+      "entityId": "groombridge-34-a",
+      "quantity": "radius_km",
+      "sourceId": "obs-groombridge-34-a",
+      "unit": "km",
+      "value": 320787.3
+    },
+    {
+      "entityId": "groombridge-34-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-groombridge-34-a",
+      "unit": "kg",
+      "value": 7.556300000000001e+29
+    },
+    {
+      "entityId": "groombridge-34-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-groombridge-34-a",
+      "unit": "K",
+      "value": 3352
+    },
+    {
+      "entityId": "groombridge-34-b",
+      "quantity": "radius_km",
+      "sourceId": "obs-groombridge-34-b",
+      "unit": "km",
+      "value": 155489.0
+    },
+    {
+      "entityId": "groombridge-34-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-groombridge-34-b",
+      "unit": "kg",
+      "value": 2.98275e+29
+    },
+    {
+      "entityId": "groombridge-34-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-groombridge-34-b",
+      "unit": "K",
+      "value": 3020
+    },
+    {
+      "entityId": "lalande-21185-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-lalande-21185-barycentre",
+      "unit": "kg",
+      "value": 7.75515e+29
+    },
+    {
+      "entityId": "lalande-21185",
+      "quantity": "radius_km",
+      "sourceId": "obs-lalande-21185",
+      "unit": "km",
+      "value": 289967.8
+    },
+    {
+      "entityId": "lalande-21185",
+      "quantity": "mass_kg",
+      "sourceId": "obs-lalande-21185",
+      "unit": "kg",
+      "value": 7.75515e+29
+    },
+    {
+      "entityId": "lalande-21185",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-lalande-21185",
+      "unit": "K",
+      "value": 3511
+    },
+    {
+      "entityId": "luhman-16-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-luhman-16-barycentre",
+      "unit": "kg",
+      "value": 1.173215e+29
+    },
+    {
+      "entityId": "luhman-16-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-luhman-16-a",
+      "unit": "kg",
+      "value": 6.3632e+28
+    },
+    {
+      "entityId": "luhman-16-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-luhman-16-a",
+      "unit": "K",
+      "value": 1400
+    },
+    {
+      "entityId": "luhman-16-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-luhman-16-b",
+      "unit": "kg",
+      "value": 5.368949999999999e+28
+    },
+    {
+      "entityId": "luhman-16-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-luhman-16-b",
+      "unit": "K",
+      "value": 1200
+    },
+    {
+      "entityId": "luyten-s-star-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-luyten-s-star-barycentre",
+      "unit": "kg",
+      "value": 5.170100000000001e+29
+    },
+    {
+      "entityId": "luyten-s-star",
+      "quantity": "radius_km",
+      "sourceId": "obs-luyten-s-star",
+      "unit": "km",
+      "value": 274453.7
+    },
+    {
+      "entityId": "luyten-s-star",
+      "quantity": "mass_kg",
+      "sourceId": "obs-luyten-s-star",
+      "unit": "kg",
+      "value": 5.170100000000001e+29
+    },
+    {
+      "entityId": "luyten-s-star",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-luyten-s-star",
+      "unit": "K",
+      "value": 3024
+    },
+    {
+      "entityId": "procyon-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-procyon-barycentre",
+      "unit": "kg",
+      "value": 4.1778385e+30
+    },
+    {
+      "entityId": "procyon-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-procyon-a",
+      "unit": "kg",
+      "value": 2.9807614999999996e+30
+    },
+    {
+      "entityId": "procyon-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-procyon-a",
+      "unit": "K",
+      "value": 6510
+    },
+    {
+      "entityId": "procyon-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-procyon-b",
+      "unit": "kg",
+      "value": 1.197077e+30
+    },
+    {
+      "entityId": "procyon-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-procyon-b",
+      "unit": "K",
+      "value": 8000
+    },
+    {
+      "entityId": "ross-128-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ross-128-barycentre",
+      "unit": "kg",
+      "value": 3.34068e+29
+    },
+    {
+      "entityId": "ross-128",
+      "quantity": "radius_km",
+      "sourceId": "obs-ross-128",
+      "unit": "km",
+      "value": 149853.8
+    },
+    {
+      "entityId": "ross-128",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ross-128",
+      "unit": "kg",
+      "value": 3.34068e+29
+    },
+    {
+      "entityId": "ross-128",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-ross-128",
+      "unit": "K",
+      "value": 3093
+    },
+    {
+      "entityId": "ross-154-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ross-154-barycentre",
+      "unit": "kg",
+      "value": 3.3804500000000005e+29
+    },
+    {
+      "entityId": "ross-154",
+      "quantity": "radius_km",
+      "sourceId": "obs-ross-154",
+      "unit": "km",
+      "value": 150340.8
+    },
+    {
+      "entityId": "ross-154",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ross-154",
+      "unit": "kg",
+      "value": 3.3804500000000005e+29
+    },
+    {
+      "entityId": "ross-154",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-ross-154",
+      "unit": "K",
+      "value": 3117
+    },
+    {
+      "entityId": "ross-248-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ross-248-barycentre",
+      "unit": "kg",
+      "value": 2.7043600000000003e+29
+    },
+    {
+      "entityId": "ross-248",
+      "quantity": "mass_kg",
+      "sourceId": "obs-ross-248",
+      "unit": "kg",
+      "value": 2.7043600000000003e+29
+    },
+    {
+      "entityId": "ross-248",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-ross-248",
+      "unit": "K",
+      "value": 2900
+    },
+    {
+      "entityId": "sirius-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-sirius-barycentre",
+      "unit": "kg",
+      "value": 6.126568499999999e+30
+    },
+    {
+      "entityId": "sirius-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-sirius-a",
+      "unit": "kg",
+      "value": 4.102275500000001e+30
+    },
+    {
+      "entityId": "sirius-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-sirius-a",
+      "unit": "K",
+      "value": 9600
+    },
+    {
+      "entityId": "sirius-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-sirius-b",
+      "unit": "kg",
+      "value": 2.024293e+30
+    },
+    {
+      "entityId": "sirius-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-sirius-b",
+      "unit": "K",
+      "value": 25200
+    },
     {
       "entityId": "ceres",
       "quantity": "radius_km",
@@ -38048,6 +40937,146 @@
       "sourceId": "obs-venus",
       "unit": "text",
       "value": "0"
+    },
+    {
+      "entityId": "struve-2398-a",
+      "quantity": "radius_km",
+      "sourceId": "obs-struve-2398-a",
+      "unit": "km",
+      "value": 259078.7
+    },
+    {
+      "entityId": "struve-2398-a",
+      "quantity": "mass_kg",
+      "sourceId": "obs-struve-2398-a",
+      "unit": "kg",
+      "value": 6.64159e+29
+    },
+    {
+      "entityId": "struve-2398-a",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-struve-2398-a",
+      "unit": "K",
+      "value": 3352
+    },
+    {
+      "entityId": "struve-2398-b",
+      "quantity": "radius_km",
+      "sourceId": "obs-struve-2398-b",
+      "unit": "km",
+      "value": 215806.1
+    },
+    {
+      "entityId": "struve-2398-b",
+      "quantity": "mass_kg",
+      "sourceId": "obs-struve-2398-b",
+      "unit": "kg",
+      "value": 4.93148e+29
+    },
+    {
+      "entityId": "struve-2398-b",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-struve-2398-b",
+      "unit": "K",
+      "value": 3180
+    },
+    {
+      "entityId": "struve-2398-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-struve-2398-barycentre",
+      "unit": "kg",
+      "value": 1.1573070000000002e+30
+    },
+    {
+      "entityId": "tau-ceti",
+      "quantity": "mass_kg",
+      "sourceId": "obs-tau-ceti",
+      "unit": "kg",
+      "value": 1.5569955e+30
+    },
+    {
+      "entityId": "tau-ceti",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-tau-ceti",
+      "unit": "K",
+      "value": 5300
+    },
+    {
+      "entityId": "tau-ceti-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-tau-ceti-barycentre",
+      "unit": "kg",
+      "value": 1.5569955e+30
+    },
+    {
+      "entityId": "teegarden-s-star",
+      "quantity": "mass_kg",
+      "sourceId": "obs-teegarden-s-star",
+      "unit": "kg",
+      "value": 1.5908e+29
+    },
+    {
+      "entityId": "teegarden-s-star",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-teegarden-s-star",
+      "unit": "K",
+      "value": 2800
+    },
+    {
+      "entityId": "teegarden-s-star-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-teegarden-s-star-barycentre",
+      "unit": "kg",
+      "value": 1.5908e+29
+    },
+    {
+      "entityId": "wise-0855-0714",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-wise-0855-0714",
+      "unit": "K",
+      "value": 600
+    },
+    {
+      "entityId": "wolf-359",
+      "quantity": "mass_kg",
+      "sourceId": "obs-wolf-359",
+      "unit": "kg",
+      "value": 1.78965e+29
+    },
+    {
+      "entityId": "wolf-359",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-wolf-359",
+      "unit": "K",
+      "value": 2800
+    },
+    {
+      "entityId": "wolf-359-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-wolf-359-barycentre",
+      "unit": "kg",
+      "value": 1.78965e+29
+    },
+    {
+      "entityId": "yz-ceti",
+      "quantity": "mass_kg",
+      "sourceId": "obs-yz-ceti",
+      "unit": "kg",
+      "value": 2.58505e+29
+    },
+    {
+      "entityId": "yz-ceti",
+      "quantity": "effective_temp_k",
+      "sourceId": "obs-yz-ceti",
+      "unit": "K",
+      "value": 3200
+    },
+    {
+      "entityId": "yz-ceti-barycentre",
+      "quantity": "mass_kg",
+      "sourceId": "obs-yz-ceti-barycentre",
+      "unit": "kg",
+      "value": 2.58505e+29
     }
   ],
   "schemaVersion": 1

@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-sirius-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "sirius-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Sirius, distance 8.7094 ±0.0054 ly (nearest-stars table). Gaia DR3 source 2947050466531873024 matched by position (epoch J2016.0) but has no Teff/radius. Teff 9600 K estimated from spectral class A1V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "sirius-a",
+  "name": "Sirius A",
+  "kind": "star",
+  "parentId": "sirius-barycentre",
+  "systemId": "sirius",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "sirius-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Sirius A (A1V) in the Sirius system, 8.7094 ±0.0054 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "sirius-a",
+   "quantity": "mass_kg",
+   "value": 4.1022755000000005e+30,
+   "unit": "kg",
+   "sourceId": "obs-sirius-a"
+  },
+  {
+   "entityId": "sirius-a",
+   "quantity": "effective_temp_k",
+   "value": 9600,
+   "unit": "K",
+   "sourceId": "obs-sirius-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "sirius-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-sirius-a"
+   ]
+  }
+ ]
+}

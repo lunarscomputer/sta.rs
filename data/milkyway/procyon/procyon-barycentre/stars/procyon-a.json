@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-procyon-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "procyon-a",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Procyon, distance 11.463 ±0.051 ly (nearest-stars table). Teff 6510 K estimated from spectral class F5IV–V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "procyon-a",
+  "name": "Procyon A",
+  "kind": "star",
+  "parentId": "procyon-barycentre",
+  "systemId": "procyon",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "procyon-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Procyon A (F5IV–V) in the Procyon system, 11.463 ±0.051 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "procyon-a",
+   "quantity": "mass_kg",
+   "value": 2.9807615e+30,
+   "unit": "kg",
+   "sourceId": "obs-procyon-a"
+  },
+  {
+   "entityId": "procyon-a",
+   "quantity": "effective_temp_k",
+   "value": 6510,
+   "unit": "K",
+   "sourceId": "obs-procyon-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "procyon-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-procyon-a"
+   ]
+  }
+ ]
+}

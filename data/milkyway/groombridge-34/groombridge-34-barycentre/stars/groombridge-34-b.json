@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-groombridge-34-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "groombridge-34-b",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Groombridge 34, distance 11.6191 ±0.0008 ly (nearest-stars table). Gaia DR3 source 385334196532776576 matched by position (epoch J2016.0): Teff 3020.2869 K, radius 0.2235 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "groombridge-34-b",
+  "name": "Groombridge 34 B",
+  "kind": "star",
+  "parentId": "groombridge-34-barycentre",
+  "systemId": "groombridge-34",
+  "aliases": [
+   "B (GQ Andromedae)"
+  ],
+  "color": "#ffb84d",
+  "texture": "groombridge-34-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Groombridge 34 B (M3.5V) in the Groombridge 34 system, 11.6191 ±0.0008 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "groombridge-34-b",
+   "quantity": "radius_km",
+   "value": 155489.0,
+   "unit": "km",
+   "sourceId": "obs-groombridge-34-b"
+  },
+  {
+   "entityId": "groombridge-34-b",
+   "quantity": "mass_kg",
+   "value": 2.98275e+29,
+   "unit": "kg",
+   "sourceId": "obs-groombridge-34-b"
+  },
+  {
+   "entityId": "groombridge-34-b",
+   "quantity": "effective_temp_k",
+   "value": 3020,
+   "unit": "K",
+   "sourceId": "obs-groombridge-34-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "groombridge-34-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-groombridge-34-b"
+   ]
+  }
+ ]
+}

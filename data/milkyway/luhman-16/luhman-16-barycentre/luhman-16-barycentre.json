@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-luhman-16-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Luhman 16 (WISE 1049−5319)",
+   "entityId": "luhman-16-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 6.5102 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "luhman-16-barycentre",
+  "name": "Luhman 16 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "luhman-16",
+  "aliases": [
+   "Luhman 16 (WISE 1049−5319) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "luhman-16-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Luhman 16 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "luhman-16-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.1732149999999999e+29,
+   "unit": "kg",
+   "sourceId": "obs-luhman-16-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "luhman-16-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -234332.61628538137,
+     199834.79489031044,
+     -273241.83441308513
+    ]
+   },
+   "fittedFrom": [
+    "obs-luhman-16-barycentre"
+   ]
+  }
+ ]
+}

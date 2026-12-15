@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-barnard-s-star-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Barnard's Star (BD+04°3561a)",
+   "entityId": "barnard-s-star-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 5.9629 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "barnard-s-star-barycentre",
+  "name": "Barnard's Star Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "barnard-s-star",
+  "aliases": [
+   "Barnard's Star (BD+04°3561a) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "barnard-s-star-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Barnard's Star system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "barnard-s-star-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.8634399999999996e+29,
+   "unit": "kg",
+   "sourceId": "obs-barnard-s-star-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "barnard-s-star-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -3594.043835657371,
+     -357080.3641042294,
+     -121182.80095527953
+    ]
+   },
+   "fittedFrom": [
+    "obs-barnard-s-star-barycentre"
+   ]
+  }
+ ]
+}

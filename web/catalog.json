@@ -43,6 +43,2070 @@
   "bodies": [
     {
       "aliases": [
+        "61 Cygni barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the 61 Cygni system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "61-cygni-barycentre",
+      "massKg": 2.6447050000000003e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "61 Cygni Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        409503.51449117216,
+        -533308.4620675893,
+        260789.31542918985
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "61-cygni-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "A (BD+38°4343)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "61 Cygni A (K5.0V) in the 61 Cygni system, 11.4039 ±0.0012 ly from the Sun (source table).",
+      "effectiveTempK": 4354.0,
+      "gravity": null,
+      "id": "61-cygni-a",
+      "massKg": 1.3919500000000002e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "61 Cygni A",
+      "orbitalPeriodDays": null,
+      "parentId": "61-cygni-barycentre",
+      "radiusKm": 470293.2,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "61-cygni-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "B (BD+38°4344)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "61 Cygni B (K7.0V) in the 61 Cygni system, 11.4039 ±0.0012 ly from the Sun (source table).",
+      "effectiveTempK": 3890.0,
+      "gravity": null,
+      "id": "61-cygni-b",
+      "massKg": 1.252755e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "61 Cygni B",
+      "orbitalPeriodDays": null,
+      "parentId": "61-cygni-barycentre",
+      "radiusKm": 461666.5,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "61-cygni-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Alpha Centauri barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Alpha Centauri system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "alpha-centauri-barycentre",
+      "massKg": 4.195734999999999e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Alpha Centauri Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -102709.28424023386,
+        16626.392108548724,
+        -254260.6948802119
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "alpha-centauri-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Proxima Centauri b"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Proxima Centauri b orbits Proxima Centauri with semimajor axis 0.04848±0.00029 AU, period 11.18465±0.00053 d, eccentricity ~0, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥1.055±0.055 M🜨 Earth masses; radius 0.94 – 1.4[c] R🜨. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "proxima-centauri-b",
+      "massKg": 6.30046e+24,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 7252504.771536,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 11.18465,
+        "phaseDeg": 59.9
+      },
+      "moons": "",
+      "name": "Proxima Centauri b",
+      "orbitalPeriodDays": 11.18465,
+      "parentId": "proxima-centauri",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "proxima-centauri-b",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Proxima Centauri c"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Proxima Centauri c orbits Proxima Centauri with semimajor axis 1.60±0.38 AU, period 2,106±730 d, eccentricity ~0, published inclination 73.1±7.8° (sky plane; rendered in the equatorial plane). Minimum mass 5.2±3.9 M🜨 Earth masses; radius —. The source table marks this candidate as disputed. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "proxima-centauri-c",
+      "massKg": 3.1054400000000004e+25,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 239356593.12,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 2106.0,
+        "phaseDeg": 294.6
+      },
+      "moons": "",
+      "name": "Proxima Centauri c",
+      "orbitalPeriodDays": 2106.0,
+      "parentId": "proxima-centauri",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "proxima-centauri-c",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Proxima Centauri d"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Proxima Centauri d orbits Proxima Centauri with semimajor axis 0.02881±0.00017 AU, period 5.12338±0.00035 d, eccentricity ~0, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥0.260±0.038 M🜨 Earth masses; radius ~0.81±0.08[b] R🜨. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "proxima-centauri-d",
+      "massKg": 1.5527200000000002e+24,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 4309914.654866999,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 5.12338,
+        "phaseDeg": 253.7
+      },
+      "moons": "",
+      "name": "Proxima Centauri d",
+      "orbitalPeriodDays": 5.12338,
+      "parentId": "proxima-centauri",
+      "radiusKm": 5160.5,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "proxima-centauri-d",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Proxima Centauri (C, V645 Centauri)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Proxima Centauri (M5.5Ve) in the Alpha Centauri system, 4.2465 ±0.0003 ly from the Sun (source table). Distant third component of the Alpha Centauri system (a~8700 AU, e~0.5).",
+      "effectiveTempK": 2829.0,
+      "gravity": null,
+      "id": "proxima-centauri",
+      "massKg": 2.42597e+29,
+      "meanTemp": "",
+      "modelKind": "kepler_orbit",
+      "moonOrbit": {
+        "distanceKm": 1301501475090.0,
+        "epochJD": 2451545.0,
+        "frame": "ecliptic",
+        "inclinationDeg": 107.6,
+        "kepler": {
+          "aKm": 1301501475090.0,
+          "e": 0.5,
+          "epochJd": 2451545.0,
+          "iDeg": 107.6,
+          "meanAnomalyDeg": 359.8176308873324,
+          "omegaNodeDeg": 126.0,
+          "varpiDeg": 198.3
+        },
+        "periodDays": 204049253.38334325,
+        "phaseDeg": 0.0
+      },
+      "moons": "",
+      "name": "Proxima Centauri",
+      "orbitalPeriodDays": null,
+      "parentId": "alpha-centauri-barycentre",
+      "radiusKm": 112494.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "proxima-centauri",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Rigil Kentaurus (A)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Rigil Kentaurus A (G2V) in the Alpha Centauri system, 4.3441 ±0.0022 ly from the Sun (source table). Component of the Alpha Centauri AB binary (relative orbit a=23.299 AU, e=0.519).",
+      "effectiveTempK": 5778.0,
+      "gravity": null,
+      "id": "rigil-kentaurus-a",
+      "massKg": 2.1455914999999997e+30,
+      "meanTemp": "",
+      "modelKind": "kepler_orbit",
+      "moonOrbit": {
+        "distanceKm": 1593713298.591712,
+        "epochJD": 2451545.0,
+        "frame": "ecliptic",
+        "inclinationDeg": 79.243,
+        "kepler": {
+          "aKm": 1593713298.591712,
+          "e": 0.51947,
+          "epochJd": 2451545.0,
+          "iDeg": 79.243,
+          "meanAnomalyDeg": 201.19737605194348,
+          "omegaNodeDeg": 205.073,
+          "varpiDeg": 256.592
+        },
+        "periodDays": 29133.66290024614,
+        "phaseDeg": 0.0
+      },
+      "moons": "",
+      "name": "Rigil Kentaurus A",
+      "orbitalPeriodDays": null,
+      "parentId": "alpha-centauri-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "rigil-kentaurus-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Toliman (B)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Toliman B (K1V) in the Alpha Centauri system, 4.3441 ±0.0022 ly from the Sun (source table). Component of the Alpha Centauri AB binary (relative orbit a=23.299 AU, e=0.519).",
+      "effectiveTempK": 5150.0,
+      "gravity": null,
+      "id": "toliman-b",
+      "massKg": 1.8075464999999998e+30,
+      "meanTemp": "",
+      "modelKind": "kepler_orbit",
+      "moonOrbit": {
+        "distanceKm": 1891767490.8475876,
+        "epochJD": 2451545.0,
+        "frame": "ecliptic",
+        "inclinationDeg": 79.243,
+        "kepler": {
+          "aKm": 1891767490.8475876,
+          "e": 0.51947,
+          "epochJd": 2451545.0,
+          "iDeg": 79.243,
+          "meanAnomalyDeg": 201.19737605194348,
+          "omegaNodeDeg": 205.073,
+          "varpiDeg": 76.59199999999998
+        },
+        "periodDays": 29133.66290024614,
+        "phaseDeg": 0.0
+      },
+      "moons": "",
+      "name": "Toliman B",
+      "orbitalPeriodDays": null,
+      "parentId": "alpha-centauri-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "toliman-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Barnard's Star (BD+04°3561a) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Barnard's Star system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "barnard-s-star-barycentre",
+      "massKg": 2.8634399999999996e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Barnard's Star Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -3594.043835657371,
+        -357080.3641042294,
+        -121182.80095527953
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "barnard-s-star-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Barnard's Star b"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Barnard's Star b orbits Barnard's Star with semimajor axis 0.0229±0.0003 AU, period 3.1542±0.0004 d, eccentricity 0.03+0.03 −0.02, published inclination 20–87.9[36] (sky plane; rendered in the equatorial plane). Minimum mass 0.299±0.026 Earth masses; radius ~0.75[note 1]. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "barnard-s-star-b",
+      "massKg": 1.785628e+24,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 3425791.23903,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 3.1542,
+        "phaseDeg": 56.8
+      },
+      "moons": "",
+      "name": "Barnard's Star b",
+      "orbitalPeriodDays": 3.1542,
+      "parentId": "barnard-s-star",
+      "radiusKm": 4778.2,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "barnard-s-star-b",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Barnard's Star c"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Barnard's Star c orbits Barnard's Star with semimajor axis 0.0274±0.0004 AU, period 4.1244±0.0006 d, eccentricity 0.08+0.06 −0.05, published inclination >20 (sky plane; rendered in the equatorial plane). Minimum mass 0.335±0.030 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "barnard-s-star-c",
+      "massKg": 2.00062e+24,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 4098981.65718,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 4.1244,
+        "phaseDeg": 354.4
+      },
+      "moons": "",
+      "name": "Barnard's Star c",
+      "orbitalPeriodDays": 4.1244,
+      "parentId": "barnard-s-star",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "barnard-s-star-c",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Barnard's Star d"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Barnard's Star d orbits Barnard's Star with semimajor axis 0.0188±0.0003 AU, period 2.3402±0.0003 d, eccentricity 0.04+0.05 −0.03, published inclination >20 (sky plane; rendered in the equatorial plane). Minimum mass 0.263±0.024 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "barnard-s-star-d",
+      "massKg": 1.570636e+24,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 2812439.96916,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 2.3402,
+        "phaseDeg": 285.1
+      },
+      "moons": "",
+      "name": "Barnard's Star d",
+      "orbitalPeriodDays": 2.3402,
+      "parentId": "barnard-s-star",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "barnard-s-star-d",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Barnard's Star e"
+      ],
+      "appearance": {
+        "features": {
+          "craters": {
+            "alpha": 0.35,
+            "count": 60,
+            "maxR": 5
+          }
+        },
+        "kind": "surface",
+        "material": {
+          "bumpScale": 0.02,
+          "roughness": 0.9
+        },
+        "palette": [
+          [
+            0,
+            [
+              70,
+              74,
+              82
+            ]
+          ],
+          [
+            0.5,
+            [
+              120,
+              128,
+              140
+            ]
+          ],
+          [
+            1,
+            [
+              170,
+              178,
+              190
+            ]
+          ]
+        ]
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9aa5b1",
+      "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured).",
+      "density": null,
+      "description": "Barnard's Star e orbits Barnard's Star with semimajor axis 0.0381±0.0005 AU, period 6.7392±0.0028 d, eccentricity 0.04+0.04 −0.03, published inclination >20 (sky plane; rendered in the equatorial plane). Minimum mass 0.193±0.033 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+      "gravity": null,
+      "id": "barnard-s-star-e",
+      "massKg": 1.152596e+24,
+      "meanTemp": "",
+      "modelKind": "circular_orbit",
+      "moonOrbit": {
+        "distanceKm": 5699678.87367,
+        "epochJD": 2451545.0,
+        "frame": "equatorial",
+        "inclinationDeg": 0.0,
+        "periodDays": 6.7392,
+        "phaseDeg": 216.9
+      },
+      "moons": "",
+      "name": "Barnard's Star e",
+      "orbitalPeriodDays": 6.7392,
+      "parentId": "barnard-s-star",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "barnard-s-star-e",
+      "type": "Planet"
+    },
+    {
+      "aliases": [
+        "Barnard's Star (BD+04°3561a)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Barnard's Star (M4.0Ve) in the Barnard's Star system, 5.9629 ±0.0004 ly from the Sun (source table).",
+      "effectiveTempK": 3100.0,
+      "gravity": null,
+      "id": "barnard-s-star",
+      "massKg": 2.8634399999999996e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Barnard's Star",
+      "orbitalPeriodDays": null,
+      "parentId": "barnard-s-star-barycentre",
+      "radiusKm": 144009.9,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "barnard-s-star",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "DX Cancri (G 51-15) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the DX Cancri system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "dx-cancri-barycentre",
+      "massKg": 1.78965e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "DX Cancri Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -401036.38060104527,
+        347904.44608014036,
+        513533.49646901415
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "dx-cancri-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "DX Cancri (G 51-15)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "DX Cancri (M6.5Ve) in the DX Cancri system, 11.6797 ±0.0027 ly from the Sun (source table).",
+      "effectiveTempK": 2800.0,
+      "gravity": null,
+      "id": "dx-cancri",
+      "massKg": 1.78965e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "DX Cancri",
+      "orbitalPeriodDays": null,
+      "parentId": "dx-cancri-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "dx-cancri",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Epsilon Eridani (Ran) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Epsilon Eridani system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "epsilon-eridani-barycentre",
+      "massKg": 1.6305699999999998e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Epsilon Eridani Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        391128.09238188993,
+        523558.30834540783,
+        108339.79447363567
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "epsilon-eridani-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Epsilon Eridani (Ran)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Epsilon Eridani (K2V) in the Epsilon Eridani system, 10.4749 ±0.0037 ly from the Sun (source table).",
+      "effectiveTempK": 5002.0,
+      "gravity": null,
+      "id": "epsilon-eridani",
+      "massKg": 1.6305699999999998e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Epsilon Eridani",
+      "orbitalPeriodDays": null,
+      "parentId": "epsilon-eridani-barycentre",
+      "radiusKm": 540489.3,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "epsilon-eridani",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Epsilon Indi (CPD−57°10015) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Epsilon Indi system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "epsilon-indi-barycentre",
+      "massKg": 1.7280064999999998e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Epsilon Indi Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        358989.5927901083,
+        65982.99963107734,
+        -655740.604856306
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "epsilon-indi-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Epsilon Indi A (K5Ve) in the Epsilon Indi system, 11.8670 ±0.0041 ly from the Sun (source table).",
+      "effectiveTempK": 4560.0,
+      "gravity": null,
+      "id": "epsilon-indi-a",
+      "massKg": 1.499329e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Epsilon Indi A",
+      "orbitalPeriodDays": null,
+      "parentId": "epsilon-indi-barycentre",
+      "radiusKm": 530888.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "epsilon-indi-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Epsilon Indi Ba (T1.0V) in the Epsilon Indi system, 11.8670 ±0.0041 ly from the Sun (source table).",
+      "effectiveTempK": 1200.0,
+      "gravity": null,
+      "id": "epsilon-indi-ba",
+      "massKg": 1.2925249999999998e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Epsilon Indi Ba",
+      "orbitalPeriodDays": null,
+      "parentId": "epsilon-indi-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "epsilon-indi-ba",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Epsilon Indi Bb (T6.0V) in the Epsilon Indi system, 11.8670 ±0.0041 ly from the Sun (source table).",
+      "effectiveTempK": 1200.0,
+      "gravity": null,
+      "id": "epsilon-indi-bb",
+      "massKg": 9.9425e+28,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Epsilon Indi Bb",
+      "orbitalPeriodDays": null,
+      "parentId": "epsilon-indi-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "epsilon-indi-bb",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "EZ Aquarii (Gliese 866, Luyten 789-6) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the EZ Aquarii system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "ez-aquarii-barycentre",
+      "massKg": 6.3632e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "EZ Aquarii Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        635308.407380416,
+        -142582.14987250709,
+        -263862.10636086756
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ez-aquarii-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "EZ Aquarii A (M5.0Ve) in the EZ Aquarii system, 11.109 ±0.034 ly from the Sun (source table).",
+      "effectiveTempK": 2900.0,
+      "gravity": null,
+      "id": "ez-aquarii-a",
+      "massKg": 2.1873499999999998e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "EZ Aquarii A",
+      "orbitalPeriodDays": null,
+      "parentId": "ez-aquarii-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ez-aquarii-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "EZ Aquarii B (M?) in the EZ Aquarii system, 11.109 ±0.034 ly from the Sun (source table).",
+      "effectiveTempK": 3200.0,
+      "gravity": null,
+      "id": "ez-aquarii-b",
+      "massKg": 2.1873499999999998e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "EZ Aquarii B",
+      "orbitalPeriodDays": null,
+      "parentId": "ez-aquarii-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ez-aquarii-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "EZ Aquarii C (M?) in the EZ Aquarii system, 11.109 ±0.034 ly from the Sun (source table).",
+      "effectiveTempK": 3200.0,
+      "gravity": null,
+      "id": "ez-aquarii-c",
+      "massKg": 1.9885e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "EZ Aquarii C",
+      "orbitalPeriodDays": null,
+      "parentId": "ez-aquarii-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ez-aquarii-c",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "GJ 1061 (LHS 1565) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the GJ 1061 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "gj-1061-barycentre",
+      "massKg": 2.2470049999999998e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "GJ 1061 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        317671.3765158435,
+        612485.4715847168,
+        -313561.1116405453
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gj-1061-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "GJ 1061 (LHS 1565)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "GJ 1061 (M5.5V) in the GJ 1061 system, 11.9839 ±0.0014 ly from the Sun (source table).",
+      "effectiveTempK": 2900.0,
+      "gravity": null,
+      "id": "gj-1061",
+      "massKg": 2.2470049999999998e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "GJ 1061",
+      "orbitalPeriodDays": null,
+      "parentId": "gj-1061-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gj-1061",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Gliese 65 (Luyten 726–8) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Gliese 65 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "gliese-65-barycentre",
+      "massKg": 4.0167700000000005e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Gliese 65 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        479140.46178776986,
+        270702.2862853357,
+        -68940.15057242296
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gliese-65-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "A (BL Ceti)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Gliese 65 A (M5.5Ve) in the Gliese 65 system, 8.770 ±0.010 ly from the Sun (source table).",
+      "effectiveTempK": 2900.0,
+      "gravity": null,
+      "id": "gliese-65-a",
+      "massKg": 2.02827e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Gliese 65 A",
+      "orbitalPeriodDays": null,
+      "parentId": "gliese-65-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gliese-65-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "B (UV Ceti)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Gliese 65 B (M6.0Ve) in the Gliese 65 system, 8.770 ±0.010 ly from the Sun (source table).",
+      "effectiveTempK": 2800.0,
+      "gravity": null,
+      "id": "gliese-65-b",
+      "massKg": 1.9885e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Gliese 65 B",
+      "orbitalPeriodDays": null,
+      "parentId": "gliese-65-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gliese-65-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Gliese 887 (Lacaille 9352) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Gliese 887 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "gliese-887-barycentre",
+      "massKg": 9.66411e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Gliese 887 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        534435.8642690276,
+        39987.946312291955,
+        -415619.3466786371
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gliese-887-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Gliese 887 (Lacaille 9352)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Gliese 887 (M0.5V) in the Gliese 887 system, 10.7241 ±0.0007 ly from the Sun (source table).",
+      "effectiveTempK": 3376.0,
+      "gravity": null,
+      "id": "gliese-887",
+      "massKg": 9.66411e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Gliese 887",
+      "orbitalPeriodDays": null,
+      "parentId": "gliese-887-barycentre",
+      "radiusKm": 402253.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "gliese-887",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Groombridge 34 (Gliese 15) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Groombridge 34 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "groombridge-34-barycentre",
+      "massKg": 1.053905e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Groombridge 34 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        526670.0573355822,
+        -164285.81374932113,
+        485351.7554608311
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "groombridge-34-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "A (GX Andromedae)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Groombridge 34 A (M1.5V) in the Groombridge 34 system, 11.6191 ±0.0008 ly from the Sun (source table).",
+      "effectiveTempK": 3352.0,
+      "gravity": null,
+      "id": "groombridge-34-a",
+      "massKg": 7.556300000000001e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Groombridge 34 A",
+      "orbitalPeriodDays": null,
+      "parentId": "groombridge-34-barycentre",
+      "radiusKm": 320787.3,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "groombridge-34-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "B (GQ Andromedae)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Groombridge 34 B (M3.5V) in the Groombridge 34 system, 11.6191 ±0.0008 ly from the Sun (source table).",
+      "effectiveTempK": 3020.0,
+      "gravity": null,
+      "id": "groombridge-34-b",
+      "massKg": 2.98275e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Groombridge 34 B",
+      "orbitalPeriodDays": null,
+      "parentId": "groombridge-34-barycentre",
+      "radiusKm": 155489.0,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "groombridge-34-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Lalande 21185 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "lalande-21185-barycentre",
+      "massKg": 7.75515e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Lalande 21185 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -412115.6107272129,
+        -27265.963876074136,
+        324392.48340118455
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "lalande-21185-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Lalande 21185 (BD+36°2147, Gliese 411, HD 95735)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Lalande 21185 (M2.0V) in the Lalande 21185 system, 8.3044 ±0.0007 ly from the Sun (source table).",
+      "effectiveTempK": 3511.0,
+      "gravity": null,
+      "id": "lalande-21185",
+      "massKg": 7.75515e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Lalande 21185",
+      "orbitalPeriodDays": null,
+      "parentId": "lalande-21185-barycentre",
+      "radiusKm": 289967.8,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "lalande-21185",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Luhman 16 (WISE 1049−5319) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Luhman 16 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "luhman-16-barycentre",
+      "massKg": 1.173215e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Luhman 16 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -234332.61628538137,
+        199834.79489031044,
+        -273241.83441308513
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "luhman-16-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Luhman 16 A (L8±1) in the Luhman 16 system, 6.5102 ±0.0006 ly from the Sun (source table).",
+      "effectiveTempK": 1400.0,
+      "gravity": null,
+      "id": "luhman-16-a",
+      "massKg": 6.3632e+28,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Luhman 16 A",
+      "orbitalPeriodDays": null,
+      "parentId": "luhman-16-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "luhman-16-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Luhman 16 B (T1±2) in the Luhman 16 system, 6.5102 ±0.0006 ly from the Sun (source table).",
+      "effectiveTempK": 1200.0,
+      "gravity": null,
+      "id": "luhman-16-b",
+      "massKg": 5.368949999999999e+28,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Luhman 16 B",
+      "orbitalPeriodDays": null,
+      "parentId": "luhman-16-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "luhman-16-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Luyten's Star (BD+05°1668) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Luyten's Star system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "luyten-s-star-barycentre",
+      "massKg": 5.170100000000001e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Luyten's Star Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -289463.9924164438,
+        633952.6412920894,
+        352377.8116216548
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "luyten-s-star-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Luyten's Star (BD+05°1668)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Luyten's Star (M3.5Vn) in the Luyten's Star system, 12.3485 ±0.0019 ly from the Sun (source table).",
+      "effectiveTempK": 3024.0,
+      "gravity": null,
+      "id": "luyten-s-star",
+      "massKg": 5.170100000000001e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Luyten's Star",
+      "orbitalPeriodDays": null,
+      "parentId": "luyten-s-star-barycentre",
+      "radiusKm": 274453.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "luyten-s-star",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Procyon (Alpha Canis Minoris) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Procyon system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "procyon-barycentre",
+      "massKg": 4.1778385e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Procyon Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -303101.6131343191,
+        574881.8504821709,
+        321196.7485154475
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "procyon-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Procyon A (F5IV–V) in the Procyon system, 11.463 ±0.051 ly from the Sun (source table).",
+      "effectiveTempK": 6510.0,
+      "gravity": null,
+      "id": "procyon-a",
+      "massKg": 2.9807614999999996e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Procyon A",
+      "orbitalPeriodDays": null,
+      "parentId": "procyon-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "procyon-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Procyon B (DQZ) in the Procyon system, 11.463 ±0.051 ly from the Sun (source table).",
+      "effectiveTempK": 8000.0,
+      "gravity": null,
+      "id": "procyon-b",
+      "massKg": 1.197077e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Procyon B",
+      "orbitalPeriodDays": null,
+      "parentId": "procyon-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "procyon-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Ross 128 (FI Virginis) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Ross 128 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "ross-128-barycentre",
+      "massKg": 3.34068e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Ross 128 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -695055.5327752322,
+        30258.363077930186,
+        23770.95250890666
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ross-128-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Ross 128 (FI Virginis)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Ross 128 (M4.0Vn) in the Ross 128 system, 11.0074 ±0.0011 ly from the Sun (source table).",
+      "effectiveTempK": 3093.0,
+      "gravity": null,
+      "id": "ross-128",
+      "massKg": 3.34068e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Ross 128",
+      "orbitalPeriodDays": null,
+      "parentId": "ross-128-barycentre",
+      "radiusKm": 149853.8,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ross-128",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Ross 154 (V1216 Sagittarii) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Ross 154 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "ross-154-barycentre",
+      "massKg": 3.3804500000000005e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Ross 154 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        121103.86333300144,
+        -404347.8619868014,
+        -445681.90390766715
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ross-154-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Ross 154 (V1216 Sagittarii)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Ross 154 (M3.5Ve) in the Ross 154 system, 9.7063 ±0.0009 ly from the Sun (source table).",
+      "effectiveTempK": 3117.0,
+      "gravity": null,
+      "id": "ross-154",
+      "massKg": 3.3804500000000005e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Ross 154",
+      "orbitalPeriodDays": null,
+      "parentId": "ross-154-barycentre",
+      "radiusKm": 150340.8,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ross-154",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Ross 248 (HH Andromedae) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Ross 248 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "ross-248-barycentre",
+      "massKg": 2.7043600000000003e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Ross 248 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        465984.95861179393,
+        -214471.3372012198,
+        402032.0166802017
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ross-248-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Ross 248 (HH Andromedae)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Ross 248 (M5.5Ve) in the Ross 248 system, 10.3057 ±0.0014 ly from the Sun (source table).",
+      "effectiveTempK": 2900.0,
+      "gravity": null,
+      "id": "ross-248",
+      "massKg": 2.7043600000000003e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Ross 248",
+      "orbitalPeriodDays": null,
+      "parentId": "ross-248-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "ross-248",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Sirius (Alpha Canis Majoris) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Sirius system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "sirius-barycentre",
+      "massKg": 6.126568499999999e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Sirius Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -103248.16228805891,
+        537643.3736233664,
+        60424.06161418103
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sirius-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Sirius A (A1V) in the Sirius system, 8.7094 ±0.0054 ly from the Sun (source table).",
+      "effectiveTempK": 9600.0,
+      "gravity": null,
+      "id": "sirius-a",
+      "massKg": 4.102275500000001e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Sirius A",
+      "orbitalPeriodDays": null,
+      "parentId": "sirius-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sirius-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Sirius B (DA2) in the Sirius system, 8.7094 ±0.0054 ly from the Sun (source table).",
+      "effectiveTempK": 25200.0,
+      "gravity": null,
+      "id": "sirius-b",
+      "massKg": 2.024293e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Sirius B",
+      "orbitalPeriodDays": null,
+      "parentId": "sirius-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "sirius-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
         "1 ceres",
         "dwarf planet ceres"
       ],
@@ -115,6 +2179,7 @@
       "id": "ceres",
       "massKg": 9.383e+20,
       "meanTemp": "−105 °C",
+      "modelKind": "osculating",
       "moons": "0",
       "name": "Ceres",
       "orbitalPeriodDays": 1679.6,
@@ -236,6 +2301,7 @@
       "id": "earth",
       "massKg": 5.972e+24,
       "meanTemp": "15 °C (global mean)",
+      "modelKind": "jpl2000",
       "moons": "1 (the Moon)",
       "name": "Earth",
       "orbitalPeriodDays": 365.256,
@@ -316,6 +2382,7 @@
       "id": "moon",
       "massKg": 7.348e+22,
       "meanTemp": "−20 °C mean (127 °C / −173 °C extremes)",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 384400.0,
         "epochJD": 2451545.0,
@@ -403,6 +2470,7 @@
       "id": "eris",
       "massKg": 1.647e+22,
       "meanTemp": "−231 °C",
+      "modelKind": "osculating",
       "moons": "1 (Dysnomia)",
       "name": "Eris",
       "orbitalPeriodDays": 204000,
@@ -483,6 +2551,7 @@
       "id": "haumea",
       "massKg": 4.006e+21,
       "meanTemp": "−241 °C",
+      "modelKind": "osculating",
       "moons": "2 (Hiʻiaka, Namaka)",
       "name": "Haumea",
       "orbitalPeriodDays": 103200,
@@ -640,6 +2709,7 @@
       "id": "jupiter",
       "massKg": 1.898e+27,
       "meanTemp": "−108 °C (1 bar level)",
+      "modelKind": "jpl2000",
       "moons": "95 recognised",
       "name": "Jupiter",
       "orbitalPeriodDays": 4332.59,
@@ -710,6 +2780,7 @@
       "id": "adrastea",
       "massKg": 2000000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 129000.0,
         "epochJD": 2451545.0,
@@ -783,6 +2854,7 @@
       "id": "aitne",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23059400.0,
         "epochJD": 2451545.0,
@@ -854,6 +2926,7 @@
       "id": "amalthea",
       "massKg": 2.08e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 181400.0,
         "epochJD": 2451545.0,
@@ -925,6 +2998,7 @@
       "id": "ananke",
       "massKg": 1.3e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21029500.0,
         "epochJD": 2451545.0,
@@ -998,6 +3072,7 @@
       "id": "aoede",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23773100.0,
         "epochJD": 2451545.0,
@@ -1071,6 +3146,7 @@
       "id": "arche",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23093200.0,
         "epochJD": 2451545.0,
@@ -1144,6 +3220,7 @@
       "id": "autonoe",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23785200.0,
         "epochJD": 2451545.0,
@@ -1217,6 +3294,7 @@
       "id": "callirrhoe",
       "massKg": 460000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23789400.0,
         "epochJD": 2451545.0,
@@ -1287,6 +3365,7 @@
       "id": "callisto",
       "massKg": 1.076e+23,
       "meanTemp": "−139 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 1882700.0,
         "epochJD": 2451545.0,
@@ -1357,6 +3436,7 @@
       "id": "carme",
       "massKg": 5.3e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23139200.0,
         "epochJD": 2451545.0,
@@ -1430,6 +3510,7 @@
       "id": "carpo",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17039500.0,
         "epochJD": 2451545.0,
@@ -1503,6 +3584,7 @@
       "id": "chaldene",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22926300.0,
         "epochJD": 2451545.0,
@@ -1576,6 +3658,7 @@
       "id": "cyllene",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23650000.0,
         "epochJD": 2451545.0,
@@ -1649,6 +3732,7 @@
       "id": "dia",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 12257900.0,
         "epochJD": 2451545.0,
@@ -1722,6 +3806,7 @@
       "id": "eirene",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23051300.0,
         "epochJD": 2451545.0,
@@ -1793,6 +3878,7 @@
       "id": "elara",
       "massKg": 2.7e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11710700.0,
         "epochJD": 2451545.0,
@@ -1866,6 +3952,7 @@
       "id": "erinome",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23027200.0,
         "epochJD": 2451545.0,
@@ -1939,6 +4026,7 @@
       "id": "ersa",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11399400.0,
         "epochJD": 2451545.0,
@@ -2012,6 +4100,7 @@
       "id": "euanthe",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20822900.0,
         "epochJD": 2451545.0,
@@ -2085,6 +4174,7 @@
       "id": "eukelade",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23062400.0,
         "epochJD": 2451545.0,
@@ -2158,6 +4248,7 @@
       "id": "eupheme",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20763400.0,
         "epochJD": 2451545.0,
@@ -2231,6 +4322,7 @@
       "id": "euporie",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19261900.0,
         "epochJD": 2451545.0,
@@ -2301,6 +4393,7 @@
       "id": "europa",
       "massKg": 4.8e+22,
       "meanTemp": "−160 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 670900.0,
         "epochJD": 2451545.0,
@@ -2373,6 +4466,7 @@
       "id": "eurydome",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22894500.0,
         "epochJD": 2451545.0,
@@ -2448,6 +4542,7 @@
       "id": "ganymede",
       "massKg": 1.482e+23,
       "meanTemp": "−163 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 1070400.0,
         "epochJD": 2451545.0,
@@ -2520,6 +4615,7 @@
       "id": "harpalyke",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20887500.0,
         "epochJD": 2451545.0,
@@ -2593,6 +4689,7 @@
       "id": "hegemone",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23342600.0,
         "epochJD": 2451545.0,
@@ -2666,6 +4763,7 @@
       "id": "helike",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20911400.0,
         "epochJD": 2451545.0,
@@ -2739,6 +4837,7 @@
       "id": "hermippe",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21103600.0,
         "epochJD": 2451545.0,
@@ -2812,6 +4911,7 @@
       "id": "herse",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23146700.0,
         "epochJD": 2451545.0,
@@ -2883,6 +4983,7 @@
       "id": "himalia",
       "massKg": 4.2e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11439000.0,
         "epochJD": 2451545.0,
@@ -2969,6 +5070,7 @@
       "id": "io",
       "massKg": 8.932e+22,
       "meanTemp": "−130 °C (volcanoes >1,200 °C at vents)",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 421700.0,
         "epochJD": 2451545.0,
@@ -3041,6 +5143,7 @@
       "id": "iocaste",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21062300.0,
         "epochJD": 2451545.0,
@@ -3114,6 +5217,7 @@
       "id": "isonoe",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22976300.0,
         "epochJD": 2451545.0,
@@ -3187,6 +5291,7 @@
       "id": "kale",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23047800.0,
         "epochJD": 2451545.0,
@@ -3260,6 +5365,7 @@
       "id": "kallichore",
       "massKg": 29000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23017100.0,
         "epochJD": 2451545.0,
@@ -3333,6 +5439,7 @@
       "id": "kalyke",
       "massKg": 170000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23298000.0,
         "epochJD": 2451545.0,
@@ -3406,6 +5513,7 @@
       "id": "kore",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24203300.0,
         "epochJD": 2451545.0,
@@ -3477,6 +5585,7 @@
       "id": "leda",
       "massKg": 5200000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11145200.0,
         "epochJD": 2451545.0,
@@ -3548,6 +5657,7 @@
       "id": "lysithea",
       "massKg": 3.9e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11699100.0,
         "epochJD": 2451545.0,
@@ -3621,6 +5731,7 @@
       "id": "megaclite",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23640100.0,
         "epochJD": 2451545.0,
@@ -3694,6 +5805,7 @@
       "id": "metis",
       "massKg": 3.6e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 128000.0,
         "epochJD": 2451545.0,
@@ -3767,6 +5879,7 @@
       "id": "mneme",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20815800.0,
         "epochJD": 2451545.0,
@@ -3840,6 +5953,7 @@
       "id": "orthosie",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20897800.0,
         "epochJD": 2451545.0,
@@ -3913,6 +6027,7 @@
       "id": "pandia",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11479600.0,
         "epochJD": 2451545.0,
@@ -3984,6 +6099,7 @@
       "id": "pasiphae",
       "massKg": 1e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23463200.0,
         "epochJD": 2451545.0,
@@ -4057,6 +6173,7 @@
       "id": "pasithee",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22840800.0,
         "epochJD": 2451545.0,
@@ -4130,6 +6247,7 @@
       "id": "philophrosyne",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22600200.0,
         "epochJD": 2451545.0,
@@ -4203,6 +6321,7 @@
       "id": "praxidike",
       "massKg": 180000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20931100.0,
         "epochJD": 2451545.0,
@@ -4276,6 +6395,7 @@
       "id": "s-2003-j10",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23384400.0,
         "epochJD": 2451545.0,
@@ -4349,6 +6469,7 @@
       "id": "s-2003-j12",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20959300.0,
         "epochJD": 2451545.0,
@@ -4422,6 +6543,7 @@
       "id": "s-2003-j16",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20877500.0,
         "epochJD": 2451545.0,
@@ -4495,6 +6617,7 @@
       "id": "s-2003-j18",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20332800.0,
         "epochJD": 2451545.0,
@@ -4568,6 +6691,7 @@
       "id": "s-2003-j19",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23153100.0,
         "epochJD": 2451545.0,
@@ -4641,6 +6765,7 @@
       "id": "s-2003-j2",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20992900.0,
         "epochJD": 2451545.0,
@@ -4714,6 +6839,7 @@
       "id": "s-2003-j23",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23824000.0,
         "epochJD": 2451545.0,
@@ -4787,6 +6913,7 @@
       "id": "s-2003-j24",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22882400.0,
         "epochJD": 2451545.0,
@@ -4860,6 +6987,7 @@
       "id": "s-2003-j4",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22922300.0,
         "epochJD": 2451545.0,
@@ -4933,6 +7061,7 @@
       "id": "s-2003-j9",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23195100.0,
         "epochJD": 2451545.0,
@@ -5006,6 +7135,7 @@
       "id": "s-2010-j1",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23185600.0,
         "epochJD": 2451545.0,
@@ -5079,6 +7209,7 @@
       "id": "s-2010-j2",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20786900.0,
         "epochJD": 2451545.0,
@@ -5150,6 +7281,7 @@
       "id": "s-2010j3",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23862900.0,
         "epochJD": 2451545.0,
@@ -5221,6 +7353,7 @@
       "id": "s-2010j4",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22793400.0,
         "epochJD": 2451545.0,
@@ -5292,6 +7425,7 @@
       "id": "s-2010j5",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23581000.0,
         "epochJD": 2451545.0,
@@ -5363,6 +7497,7 @@
       "id": "s-2010j6",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21489800.0,
         "epochJD": 2451545.0,
@@ -5436,6 +7571,7 @@
       "id": "s-2011-j1",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23120800.0,
         "epochJD": 2451545.0,
@@ -5509,6 +7645,7 @@
       "id": "s-2011-j2",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22903400.0,
         "epochJD": 2451545.0,
@@ -5582,6 +7719,7 @@
       "id": "s-2011-j3",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11716800.0,
         "epochJD": 2451545.0,
@@ -5655,6 +7793,7 @@
       "id": "s-2011-j4",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11104600.0,
         "epochJD": 2451545.0,
@@ -5728,6 +7867,7 @@
       "id": "s-2011-j5",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23527800.0,
         "epochJD": 2451545.0,
@@ -5799,6 +7939,7 @@
       "id": "s-2011j6",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23238700.0,
         "epochJD": 2451545.0,
@@ -5872,6 +8013,7 @@
       "id": "s-2016-j1",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20796700.0,
         "epochJD": 2451545.0,
@@ -5945,6 +8087,7 @@
       "id": "s-2016-j3",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22719300.0,
         "epochJD": 2451545.0,
@@ -6018,6 +8161,7 @@
       "id": "s-2016-j4",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23113900.0,
         "epochJD": 2451545.0,
@@ -6091,6 +8235,7 @@
       "id": "s-2017-j1",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23739600.0,
         "epochJD": 2451545.0,
@@ -6164,6 +8309,7 @@
       "id": "s-2017-j2",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22949600.0,
         "epochJD": 2451545.0,
@@ -6237,6 +8383,7 @@
       "id": "s-2017-j3",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20936500.0,
         "epochJD": 2451545.0,
@@ -6310,6 +8457,7 @@
       "id": "s-2017-j5",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23202000.0,
         "epochJD": 2451545.0,
@@ -6383,6 +8531,7 @@
       "id": "s-2017-j6",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23251200.0,
         "epochJD": 2451545.0,
@@ -6456,6 +8605,7 @@
       "id": "s-2017-j7",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20960400.0,
         "epochJD": 2451545.0,
@@ -6529,6 +8679,7 @@
       "id": "s-2017-j8",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22819600.0,
         "epochJD": 2451545.0,
@@ -6602,6 +8753,7 @@
       "id": "s-2017-j9",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21764200.0,
         "epochJD": 2451545.0,
@@ -6673,6 +8825,7 @@
       "id": "s-2017j10",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21075800.0,
         "epochJD": 2451545.0,
@@ -6744,6 +8897,7 @@
       "id": "s-2017j11",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22991300.0,
         "epochJD": 2451545.0,
@@ -6815,6 +8969,7 @@
       "id": "s-2017j12",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23270500.0,
         "epochJD": 2451545.0,
@@ -6886,6 +9041,7 @@
       "id": "s-2017j13",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22842700.0,
         "epochJD": 2451545.0,
@@ -6957,6 +9113,7 @@
       "id": "s-2017j14",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23412500.0,
         "epochJD": 2451545.0,
@@ -7028,6 +9185,7 @@
       "id": "s-2017j15",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23170300.0,
         "epochJD": 2451545.0,
@@ -7099,6 +9257,7 @@
       "id": "s-2017j16",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23007800.0,
         "epochJD": 2451545.0,
@@ -7170,6 +9329,7 @@
       "id": "s-2017j17",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11776100.0,
         "epochJD": 2451545.0,
@@ -7241,6 +9401,7 @@
       "id": "s-2017j18",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22923800.0,
         "epochJD": 2451545.0,
@@ -7314,6 +9475,7 @@
       "id": "s-2018-j2",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11419700.0,
         "epochJD": 2451545.0,
@@ -7387,6 +9549,7 @@
       "id": "s-2018-j3",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23400200.0,
         "epochJD": 2451545.0,
@@ -7460,6 +9623,7 @@
       "id": "s-2018-j4",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16328500.0,
         "epochJD": 2451545.0,
@@ -7533,6 +9697,7 @@
       "id": "s-2018-j5",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23269900.0,
         "epochJD": 2451545.0,
@@ -7606,6 +9771,7 @@
       "id": "s-2021-j1",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20954700.0,
         "epochJD": 2451545.0,
@@ -7679,6 +9845,7 @@
       "id": "s-2021-j2",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20926600.0,
         "epochJD": 2451545.0,
@@ -7752,6 +9919,7 @@
       "id": "s-2021-j3",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20776600.0,
         "epochJD": 2451545.0,
@@ -7825,6 +9993,7 @@
       "id": "s-2021-j4",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23019700.0,
         "epochJD": 2451545.0,
@@ -7898,6 +10067,7 @@
       "id": "s-2021-j5",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23414600.0,
         "epochJD": 2451545.0,
@@ -7971,6 +10141,7 @@
       "id": "s-2021-j6",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22870400.0,
         "epochJD": 2451545.0,
@@ -8042,6 +10213,7 @@
       "id": "s-2021j7",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23305900.0,
         "epochJD": 2451545.0,
@@ -8113,6 +10285,7 @@
       "id": "s-2021j8",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20978900.0,
         "epochJD": 2451545.0,
@@ -8186,6 +10359,7 @@
       "id": "s-2022-j1",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22744700.0,
         "epochJD": 2451545.0,
@@ -8259,6 +10433,7 @@
       "id": "s-2022-j2",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23073400.0,
         "epochJD": 2451545.0,
@@ -8332,6 +10507,7 @@
       "id": "s-2022-j3",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21015100.0,
         "epochJD": 2451545.0,
@@ -8405,6 +10581,7 @@
       "id": "s-2024-j1",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23462100.0,
         "epochJD": 2451545.0,
@@ -8476,6 +10653,7 @@
       "id": "sinope",
       "massKg": 2.2e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23679300.0,
         "epochJD": 2451545.0,
@@ -8549,6 +10727,7 @@
       "id": "sponde",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23538700.0,
         "epochJD": 2451545.0,
@@ -8622,6 +10801,7 @@
       "id": "taygete",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23103400.0,
         "epochJD": 2451545.0,
@@ -8695,6 +10875,7 @@
       "id": "thebe",
       "massKg": 4.3e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 221900.0,
         "epochJD": 2451545.0,
@@ -8768,6 +10949,7 @@
       "id": "thelxinoe",
       "massKg": 4199999999999.999,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20972300.0,
         "epochJD": 2451545.0,
@@ -8841,6 +11023,7 @@
       "id": "themisto",
       "massKg": 380000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 7397000.0,
         "epochJD": 2451545.0,
@@ -8914,6 +11097,7 @@
       "id": "thyone",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20972700.0,
         "epochJD": 2451545.0,
@@ -8987,6 +11171,7 @@
       "id": "valetudo",
       "massKg": 519999999999.99994,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18690100.0,
         "epochJD": 2451545.0,
@@ -9075,6 +11260,7 @@
       "id": "makemake",
       "massKg": 3.1e+21,
       "meanTemp": "−239 °C",
+      "modelKind": "osculating",
       "moons": "1 (MK2)",
       "name": "Makemake",
       "orbitalPeriodDays": 112300,
@@ -9179,6 +11365,7 @@
       "id": "mars",
       "massKg": 6.417e+23,
       "meanTemp": "−63 °C mean",
+      "modelKind": "jpl2000",
       "moons": "2 (Phobos, Deimos)",
       "name": "Mars",
       "orbitalPeriodDays": 686.98,
@@ -9252,6 +11439,7 @@
       "id": "deimos",
       "massKg": 1476000000000000,
       "meanTemp": "−40 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23463.0,
         "epochJD": 2451545.0,
@@ -9332,6 +11520,7 @@
       "id": "phobos",
       "massKg": 10650000000000000,
       "meanTemp": "−40 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 9376.0,
         "epochJD": 2451545.0,
@@ -9434,6 +11623,7 @@
       "id": "mercury",
       "massKg": 3.301e+23,
       "meanTemp": "167 °C day / −173 °C night",
+      "modelKind": "jpl2000",
       "moons": "0",
       "name": "Mercury",
       "orbitalPeriodDays": 87.969,
@@ -9499,6 +11689,7 @@
       "id": "despina",
       "massKg": 2.1e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 52526.0,
         "epochJD": 2451545.0,
@@ -9572,6 +11763,7 @@
       "id": "galatea",
       "massKg": 2.1e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 61953.0,
         "epochJD": 2451545.0,
@@ -9645,6 +11837,7 @@
       "id": "halimede",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16590500.0,
         "epochJD": 2451545.0,
@@ -9718,6 +11911,7 @@
       "id": "hippocamp",
       "massKg": 5e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 105283.0,
         "epochJD": 2451545.0,
@@ -9791,6 +11985,7 @@
       "id": "laomedeia",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23499900.0,
         "epochJD": 2451545.0,
@@ -9864,6 +12059,7 @@
       "id": "larissa",
       "massKg": 4.2e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 73548.0,
         "epochJD": 2451545.0,
@@ -9937,6 +12133,7 @@
       "id": "naiad",
       "massKg": 1.9e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 48227.0,
         "epochJD": 2451545.0,
@@ -10008,6 +12205,7 @@
       "id": "nereid",
       "massKg": 2e+19,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 5513400.0,
         "epochJD": 2451545.0,
@@ -10081,6 +12279,7 @@
       "id": "neso",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 49897800.0,
         "epochJD": 2451545.0,
@@ -10154,6 +12353,7 @@
       "id": "proteus",
       "massKg": 4.4e+19,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 117647.0,
         "epochJD": 2451545.0,
@@ -10227,6 +12427,7 @@
       "id": "psamathe",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 47646600.0,
         "epochJD": 2451545.0,
@@ -10300,6 +12501,7 @@
       "id": "s-2002-n5",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23414700.0,
         "epochJD": 2451545.0,
@@ -10373,6 +12575,7 @@
       "id": "s-2021-n1",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 50700200.0,
         "epochJD": 2451545.0,
@@ -10446,6 +12649,7 @@
       "id": "sao",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22239900.0,
         "epochJD": 2451545.0,
@@ -10519,6 +12723,7 @@
       "id": "thalassa",
       "massKg": 3.5e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 50074.0,
         "epochJD": 2451545.0,
@@ -10592,6 +12797,7 @@
       "id": "triton",
       "massKg": 2.139e+23,
       "meanTemp": "−235 °C (coldest measured)",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 354760.0,
         "epochJD": 2451545.0,
@@ -10699,6 +12905,7 @@
       "id": "neptune",
       "massKg": 1.024e+26,
       "meanTemp": "−201 °C",
+      "modelKind": "jpl2000",
       "moons": "16 recognised",
       "name": "Neptune",
       "orbitalPeriodDays": 60182,
@@ -10777,6 +12984,7 @@
       "id": "charon",
       "massKg": 1.586e+21,
       "meanTemp": "−220 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19591.0,
         "epochJD": 2451545.0,
@@ -10883,6 +13091,7 @@
       "id": "pluto",
       "massKg": 1.303e+22,
       "meanTemp": "−229 °C",
+      "modelKind": "jpl2000",
       "moons": "5",
       "name": "Pluto",
       "orbitalPeriodDays": 90560,
@@ -10948,6 +13157,7 @@
       "id": "aegaeon",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 167494.0,
         "epochJD": 2451545.0,
@@ -11020,6 +13230,7 @@
       "id": "aegir",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20664400.0,
         "epochJD": 2451545.0,
@@ -11093,6 +13304,7 @@
       "id": "albiorix",
       "massKg": 1.2e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16329200.0,
         "epochJD": 2451545.0,
@@ -11166,6 +13378,7 @@
       "id": "alvaldi",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21993800.0,
         "epochJD": 2451545.0,
@@ -11239,6 +13452,7 @@
       "id": "angrboda",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20591500.0,
         "epochJD": 2451545.0,
@@ -11312,6 +13526,7 @@
       "id": "anthe",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 197669.0,
         "epochJD": 2451545.0,
@@ -11384,6 +13599,7 @@
       "id": "atlas",
       "massKg": 6600000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 137666.0,
         "epochJD": 2451545.0,
@@ -11456,6 +13672,7 @@
       "id": "bebhionn",
       "massKg": 180000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17027300.0,
         "epochJD": 2451545.0,
@@ -11529,6 +13746,7 @@
       "id": "beli",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20703700.0,
         "epochJD": 2451545.0,
@@ -11602,6 +13820,7 @@
       "id": "bergelmir",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19268100.0,
         "epochJD": 2451545.0,
@@ -11675,6 +13894,7 @@
       "id": "bestla",
       "massKg": 270000000000000.03,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20337800.0,
         "epochJD": 2451545.0,
@@ -11748,6 +13968,7 @@
       "id": "calypso",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 294675.0,
         "epochJD": 2451545.0,
@@ -11820,6 +14041,7 @@
       "id": "daphnis",
       "massKg": 77000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 136504.0,
         "epochJD": 2451545.0,
@@ -11892,6 +14114,7 @@
       "id": "dione",
       "massKg": 1.1e+21,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 377400.0,
         "epochJD": 2451545.0,
@@ -11964,6 +14187,7 @@
       "id": "eggther",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19844600.0,
         "epochJD": 2451545.0,
@@ -12034,6 +14258,7 @@
       "id": "enceladus",
       "massKg": 1.08e+20,
       "meanTemp": "−198 °C (tiger-stripes ~−93 °C)",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 237948.0,
         "epochJD": 2451545.0,
@@ -12106,6 +14331,7 @@
       "id": "epimetheus",
       "massKg": 5.27e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 151452.0,
         "epochJD": 2451545.0,
@@ -12178,6 +14404,7 @@
       "id": "erriapus",
       "massKg": 950000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17506900.0,
         "epochJD": 2451545.0,
@@ -12251,6 +14478,7 @@
       "id": "farbauti",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20290700.0,
         "epochJD": 2451545.0,
@@ -12324,6 +14552,7 @@
       "id": "fenrir",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22330800.0,
         "epochJD": 2451545.0,
@@ -12397,6 +14626,7 @@
       "id": "fornjot",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24936800.0,
         "epochJD": 2451545.0,
@@ -12470,6 +14700,7 @@
       "id": "geirrod",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22259400.0,
         "epochJD": 2451545.0,
@@ -12543,6 +14774,7 @@
       "id": "gerd",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20947500.0,
         "epochJD": 2451545.0,
@@ -12616,6 +14848,7 @@
       "id": "greip",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18380000.0,
         "epochJD": 2451545.0,
@@ -12689,6 +14922,7 @@
       "id": "gridr",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19250600.0,
         "epochJD": 2451545.0,
@@ -12762,6 +14996,7 @@
       "id": "gunnlod",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21141800.0,
         "epochJD": 2451545.0,
@@ -12835,6 +15070,7 @@
       "id": "hati",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19695000.0,
         "epochJD": 2451545.0,
@@ -12908,6 +15144,7 @@
       "id": "helene",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 377400.0,
         "epochJD": 2451545.0,
@@ -12980,6 +15217,7 @@
       "id": "hyperion",
       "massKg": 5.58e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 1500934.0,
         "epochJD": 2451545.0,
@@ -13052,6 +15290,7 @@
       "id": "hyrrokkin",
       "massKg": 380000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18340900.0,
         "epochJD": 2451545.0,
@@ -13125,6 +15364,7 @@
       "id": "iapetus",
       "massKg": 1.81e+21,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 3560851.0,
         "epochJD": 2451545.0,
@@ -13197,6 +15437,7 @@
       "id": "ijiraq",
       "massKg": 1800000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11344700.0,
         "epochJD": 2451545.0,
@@ -13270,6 +15511,7 @@
       "id": "janus",
       "massKg": 1.9e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 151452.0,
         "epochJD": 2451545.0,
@@ -13342,6 +15584,7 @@
       "id": "jarnsaxa",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19273500.0,
         "epochJD": 2451545.0,
@@ -13415,6 +15658,7 @@
       "id": "kari",
       "massKg": 270000000000000.03,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22032100.0,
         "epochJD": 2451545.0,
@@ -13488,6 +15732,7 @@
       "id": "kiviuq",
       "massKg": 3600000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11307400.0,
         "epochJD": 2451545.0,
@@ -13561,6 +15806,7 @@
       "id": "loge",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22919200.0,
         "epochJD": 2451545.0,
@@ -13634,6 +15880,7 @@
       "id": "methone",
       "massKg": 3920000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 194230.0,
         "epochJD": 2451545.0,
@@ -13706,6 +15953,7 @@
       "id": "mimas",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 185537.0,
         "epochJD": 2451545.0,
@@ -13778,6 +16026,7 @@
       "id": "mundilfari",
       "massKg": 270000000000000.03,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18588200.0,
         "epochJD": 2451545.0,
@@ -13851,6 +16100,7 @@
       "id": "narvi",
       "massKg": 270000000000000.03,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19285000.0,
         "epochJD": 2451545.0,
@@ -13924,6 +16174,7 @@
       "id": "paaliaq",
       "massKg": 1.4e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14997700.0,
         "epochJD": 2451545.0,
@@ -13997,6 +16248,7 @@
       "id": "pallene",
       "massKg": 1.15e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 212283.0,
         "epochJD": 2451545.0,
@@ -14069,6 +16321,7 @@
       "id": "pan",
       "massKg": 4950000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 133584.0,
         "epochJD": 2451545.0,
@@ -14141,6 +16394,7 @@
       "id": "pandora",
       "massKg": 1.37e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 141713.0,
         "epochJD": 2451545.0,
@@ -14213,6 +16467,7 @@
       "id": "phoebe",
       "massKg": 8.29e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 12948000.0,
         "epochJD": 2451545.0,
@@ -14285,6 +16540,7 @@
       "id": "polydeuces",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 377400.0,
         "epochJD": 2451545.0,
@@ -14357,6 +16613,7 @@
       "id": "prometheus",
       "massKg": 1.59e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 139378.0,
         "epochJD": 2451545.0,
@@ -14430,6 +16687,7 @@
       "id": "rhea",
       "massKg": 2.306e+21,
       "meanTemp": "−174 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 527040.0,
         "epochJD": 2451545.0,
@@ -14502,6 +16760,7 @@
       "id": "s-2004-s12",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19801000.0,
         "epochJD": 2451545.0,
@@ -14575,6 +16834,7 @@
       "id": "s-2004-s13",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18453700.0,
         "epochJD": 2451545.0,
@@ -14648,6 +16908,7 @@
       "id": "s-2004-s17",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19699000.0,
         "epochJD": 2451545.0,
@@ -14721,6 +16982,7 @@
       "id": "s-2004-s21",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23160900.0,
         "epochJD": 2451545.0,
@@ -14794,6 +17056,7 @@
       "id": "s-2004-s24",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23338200.0,
         "epochJD": 2451545.0,
@@ -14867,6 +17130,7 @@
       "id": "s-2004-s26",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 26097500.0,
         "epochJD": 2451545.0,
@@ -14940,6 +17204,7 @@
       "id": "s-2004-s28",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21865900.0,
         "epochJD": 2451545.0,
@@ -15013,6 +17278,7 @@
       "id": "s-2004-s29",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17063900.0,
         "epochJD": 2451545.0,
@@ -15086,6 +17352,7 @@
       "id": "s-2004-s31",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17497100.0,
         "epochJD": 2451545.0,
@@ -15159,6 +17426,7 @@
       "id": "s-2004-s34",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24145800.0,
         "epochJD": 2451545.0,
@@ -15232,6 +17500,7 @@
       "id": "s-2004-s36",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23390800.0,
         "epochJD": 2451545.0,
@@ -15305,6 +17574,7 @@
       "id": "s-2004-s37",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15956300.0,
         "epochJD": 2451545.0,
@@ -15378,6 +17648,7 @@
       "id": "s-2004-s39",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23192400.0,
         "epochJD": 2451545.0,
@@ -15451,6 +17722,7 @@
       "id": "s-2004-s40",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16075600.0,
         "epochJD": 2451545.0,
@@ -15524,6 +17796,7 @@
       "id": "s-2004-s41",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18095400.0,
         "epochJD": 2451545.0,
@@ -15597,6 +17870,7 @@
       "id": "s-2004-s42",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18240700.0,
         "epochJD": 2451545.0,
@@ -15670,6 +17944,7 @@
       "id": "s-2004-s43",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18935700.0,
         "epochJD": 2451545.0,
@@ -15743,6 +18018,7 @@
       "id": "s-2004-s44",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19515400.0,
         "epochJD": 2451545.0,
@@ -15816,6 +18092,7 @@
       "id": "s-2004-s45",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19693700.0,
         "epochJD": 2451545.0,
@@ -15889,6 +18166,7 @@
       "id": "s-2004-s46",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20513800.0,
         "epochJD": 2451545.0,
@@ -15962,6 +18240,7 @@
       "id": "s-2004-s47",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16050700.0,
         "epochJD": 2451545.0,
@@ -16035,6 +18314,7 @@
       "id": "s-2004-s48",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22137400.0,
         "epochJD": 2451545.0,
@@ -16108,6 +18388,7 @@
       "id": "s-2004-s49",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22399400.0,
         "epochJD": 2451545.0,
@@ -16181,6 +18462,7 @@
       "id": "s-2004-s50",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22345000.0,
         "epochJD": 2451545.0,
@@ -16254,6 +18536,7 @@
       "id": "s-2004-s51",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25207100.0,
         "epochJD": 2451545.0,
@@ -16327,6 +18610,7 @@
       "id": "s-2004-s52",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 26446400.0,
         "epochJD": 2451545.0,
@@ -16400,6 +18684,7 @@
       "id": "s-2004-s53",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23279800.0,
         "epochJD": 2451545.0,
@@ -16473,6 +18758,7 @@
       "id": "s-2004-s7",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21327600.0,
         "epochJD": 2451545.0,
@@ -16544,6 +18830,7 @@
       "id": "s-2004s54",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11277500.0,
         "epochJD": 2451545.0,
@@ -16615,6 +18902,7 @@
       "id": "s-2004s55",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11294700.0,
         "epochJD": 2451545.0,
@@ -16686,6 +18974,7 @@
       "id": "s-2004s56",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 13670200.0,
         "epochJD": 2451545.0,
@@ -16757,6 +19046,7 @@
       "id": "s-2004s57",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18150500.0,
         "epochJD": 2451545.0,
@@ -16828,6 +19118,7 @@
       "id": "s-2004s58",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18254500.0,
         "epochJD": 2451545.0,
@@ -16899,6 +19190,7 @@
       "id": "s-2004s59",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19170700.0,
         "epochJD": 2451545.0,
@@ -16970,6 +19262,7 @@
       "id": "s-2004s60",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19517000.0,
         "epochJD": 2451545.0,
@@ -17041,6 +19334,7 @@
       "id": "s-2004s61",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20986900.0,
         "epochJD": 2451545.0,
@@ -17114,6 +19408,7 @@
       "id": "s-2005-s4",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11324500.0,
         "epochJD": 2451545.0,
@@ -17187,6 +19482,7 @@
       "id": "s-2005-s5",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21364900.0,
         "epochJD": 2451545.0,
@@ -17258,6 +19554,7 @@
       "id": "s-2005s6",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18107300.0,
         "epochJD": 2451545.0,
@@ -17329,6 +19626,7 @@
       "id": "s-2005s7",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18502500.0,
         "epochJD": 2451545.0,
@@ -17402,6 +19700,7 @@
       "id": "s-2006-s1",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18746300.0,
         "epochJD": 2451545.0,
@@ -17475,6 +19774,7 @@
       "id": "s-2006-s10",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18979900.0,
         "epochJD": 2451545.0,
@@ -17548,6 +19848,7 @@
       "id": "s-2006-s11",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19711900.0,
         "epochJD": 2451545.0,
@@ -17621,6 +19922,7 @@
       "id": "s-2006-s12",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19570300.0,
         "epochJD": 2451545.0,
@@ -17694,6 +19996,7 @@
       "id": "s-2006-s13",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19953300.0,
         "epochJD": 2451545.0,
@@ -17767,6 +20070,7 @@
       "id": "s-2006-s14",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21062300.0,
         "epochJD": 2451545.0,
@@ -17840,6 +20144,7 @@
       "id": "s-2006-s15",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21799600.0,
         "epochJD": 2451545.0,
@@ -17913,6 +20218,7 @@
       "id": "s-2006-s16",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21721200.0,
         "epochJD": 2451545.0,
@@ -17986,6 +20292,7 @@
       "id": "s-2006-s17",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22384200.0,
         "epochJD": 2451545.0,
@@ -18059,6 +20366,7 @@
       "id": "s-2006-s18",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22760600.0,
         "epochJD": 2451545.0,
@@ -18132,6 +20440,7 @@
       "id": "s-2006-s19",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23800500.0,
         "epochJD": 2451545.0,
@@ -18205,6 +20514,7 @@
       "id": "s-2006-s20",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 13193700.0,
         "epochJD": 2451545.0,
@@ -18278,6 +20588,7 @@
       "id": "s-2006-s21",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14976500.0,
         "epochJD": 2451545.0,
@@ -18351,6 +20662,7 @@
       "id": "s-2006-s22",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15109500.0,
         "epochJD": 2451545.0,
@@ -18424,6 +20736,7 @@
       "id": "s-2006-s23",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18269700.0,
         "epochJD": 2451545.0,
@@ -18497,6 +20810,7 @@
       "id": "s-2006-s24",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18210700.0,
         "epochJD": 2451545.0,
@@ -18570,6 +20884,7 @@
       "id": "s-2006-s25",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18572400.0,
         "epochJD": 2451545.0,
@@ -18643,6 +20958,7 @@
       "id": "s-2006-s26",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18619300.0,
         "epochJD": 2451545.0,
@@ -18716,6 +21032,7 @@
       "id": "s-2006-s27",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19205700.0,
         "epochJD": 2451545.0,
@@ -18789,6 +21106,7 @@
       "id": "s-2006-s28",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21955100.0,
         "epochJD": 2451545.0,
@@ -18862,6 +21180,7 @@
       "id": "s-2006-s29",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25212100.0,
         "epochJD": 2451545.0,
@@ -18935,6 +21254,7 @@
       "id": "s-2006-s3",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21353100.0,
         "epochJD": 2451545.0,
@@ -19008,6 +21328,7 @@
       "id": "s-2006-s9",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14406700.0,
         "epochJD": 2451545.0,
@@ -19081,6 +21402,7 @@
       "id": "s-2007-s10",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11364900.0,
         "epochJD": 2451545.0,
@@ -19154,6 +21476,7 @@
       "id": "s-2007-s11",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17434400.0,
         "epochJD": 2451545.0,
@@ -19227,6 +21550,7 @@
       "id": "s-2007-s2",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15939100.0,
         "epochJD": 2451545.0,
@@ -19300,6 +21624,7 @@
       "id": "s-2007-s3",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19614400.0,
         "epochJD": 2451545.0,
@@ -19373,6 +21698,7 @@
       "id": "s-2007-s5",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15835600.0,
         "epochJD": 2451545.0,
@@ -19446,6 +21772,7 @@
       "id": "s-2007-s6",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18545000.0,
         "epochJD": 2451545.0,
@@ -19519,6 +21846,7 @@
       "id": "s-2007-s7",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15931600.0,
         "epochJD": 2451545.0,
@@ -19592,6 +21920,7 @@
       "id": "s-2007-s8",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17048900.0,
         "epochJD": 2451545.0,
@@ -19665,6 +21994,7 @@
       "id": "s-2007-s9",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20174600.0,
         "epochJD": 2451545.0,
@@ -19738,6 +22068,7 @@
       "id": "s-2009-s1",
       "massKg": 7100000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 116914.0,
         "epochJD": 2451545.0,
@@ -19811,6 +22142,7 @@
       "id": "s-2009-s2",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 117059.0,
         "epochJD": 2451545.0,
@@ -19884,6 +22216,7 @@
       "id": "s-2019-s1",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11245400.0,
         "epochJD": 2451545.0,
@@ -19957,6 +22290,7 @@
       "id": "s-2019-s10",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20700300.0,
         "epochJD": 2451545.0,
@@ -20030,6 +22364,7 @@
       "id": "s-2019-s11",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20664200.0,
         "epochJD": 2451545.0,
@@ -20103,6 +22438,7 @@
       "id": "s-2019-s12",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20895000.0,
         "epochJD": 2451545.0,
@@ -20176,6 +22512,7 @@
       "id": "s-2019-s13",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20964500.0,
         "epochJD": 2451545.0,
@@ -20249,6 +22586,7 @@
       "id": "s-2019-s14",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17852800.0,
         "epochJD": 2451545.0,
@@ -20322,6 +22660,7 @@
       "id": "s-2019-s15",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21191100.0,
         "epochJD": 2451545.0,
@@ -20395,6 +22734,7 @@
       "id": "s-2019-s16",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23265200.0,
         "epochJD": 2451545.0,
@@ -20468,6 +22808,7 @@
       "id": "s-2019-s17",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22722700.0,
         "epochJD": 2451545.0,
@@ -20541,6 +22882,7 @@
       "id": "s-2019-s18",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23139500.0,
         "epochJD": 2451545.0,
@@ -20614,6 +22956,7 @@
       "id": "s-2019-s19",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23044400.0,
         "epochJD": 2451545.0,
@@ -20687,6 +23030,7 @@
       "id": "s-2019-s2",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16560300.0,
         "epochJD": 2451545.0,
@@ -20760,6 +23104,7 @@
       "id": "s-2019-s20",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23677900.0,
         "epochJD": 2451545.0,
@@ -20833,6 +23178,7 @@
       "id": "s-2019-s21",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 26439500.0,
         "epochJD": 2451545.0,
@@ -20906,6 +23252,7 @@
       "id": "s-2019-s22",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11305100.0,
         "epochJD": 2451545.0,
@@ -20979,6 +23326,7 @@
       "id": "s-2019-s23",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11310200.0,
         "epochJD": 2451545.0,
@@ -21052,6 +23400,7 @@
       "id": "s-2019-s24",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11360500.0,
         "epochJD": 2451545.0,
@@ -21125,6 +23474,7 @@
       "id": "s-2019-s25",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11329400.0,
         "epochJD": 2451545.0,
@@ -21198,6 +23548,7 @@
       "id": "s-2019-s26",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11390900.0,
         "epochJD": 2451545.0,
@@ -21271,6 +23622,7 @@
       "id": "s-2019-s27",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16267000.0,
         "epochJD": 2451545.0,
@@ -21344,6 +23696,7 @@
       "id": "s-2019-s28",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17496000.0,
         "epochJD": 2451545.0,
@@ -21417,6 +23770,7 @@
       "id": "s-2019-s29",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17353900.0,
         "epochJD": 2451545.0,
@@ -21490,6 +23844,7 @@
       "id": "s-2019-s3",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17077400.0,
         "epochJD": 2451545.0,
@@ -21563,6 +23918,7 @@
       "id": "s-2019-s30",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17709900.0,
         "epochJD": 2451545.0,
@@ -21636,6 +23992,7 @@
       "id": "s-2019-s31",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17739100.0,
         "epochJD": 2451545.0,
@@ -21709,6 +24066,7 @@
       "id": "s-2019-s32",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17960500.0,
         "epochJD": 2451545.0,
@@ -21782,6 +24140,7 @@
       "id": "s-2019-s33",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18696100.0,
         "epochJD": 2451545.0,
@@ -21855,6 +24214,7 @@
       "id": "s-2019-s34",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18446800.0,
         "epochJD": 2451545.0,
@@ -21928,6 +24288,7 @@
       "id": "s-2019-s35",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18557800.0,
         "epochJD": 2451545.0,
@@ -22001,6 +24362,7 @@
       "id": "s-2019-s36",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19903200.0,
         "epochJD": 2451545.0,
@@ -22074,6 +24436,7 @@
       "id": "s-2019-s37",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19996900.0,
         "epochJD": 2451545.0,
@@ -22147,6 +24510,7 @@
       "id": "s-2019-s38",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21998400.0,
         "epochJD": 2451545.0,
@@ -22220,6 +24584,7 @@
       "id": "s-2019-s39",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23784500.0,
         "epochJD": 2451545.0,
@@ -22293,6 +24658,7 @@
       "id": "s-2019-s4",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17951900.0,
         "epochJD": 2451545.0,
@@ -22366,6 +24732,7 @@
       "id": "s-2019-s40",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24087800.0,
         "epochJD": 2451545.0,
@@ -22439,6 +24806,7 @@
       "id": "s-2019-s41",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24493600.0,
         "epochJD": 2451545.0,
@@ -22512,6 +24880,7 @@
       "id": "s-2019-s42",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24111600.0,
         "epochJD": 2451545.0,
@@ -22585,6 +24954,7 @@
       "id": "s-2019-s43",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 26664100.0,
         "epochJD": 2451545.0,
@@ -22658,6 +25028,7 @@
       "id": "s-2019-s44",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 26796900.0,
         "epochJD": 2451545.0,
@@ -22731,6 +25102,7 @@
       "id": "s-2019-s5",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19090100.0,
         "epochJD": 2451545.0,
@@ -22804,6 +25176,7 @@
       "id": "s-2019-s6",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18205600.0,
         "epochJD": 2451545.0,
@@ -22877,6 +25250,7 @@
       "id": "s-2019-s7",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20185100.0,
         "epochJD": 2451545.0,
@@ -22950,6 +25324,7 @@
       "id": "s-2019-s8",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20287400.0,
         "epochJD": 2451545.0,
@@ -23023,6 +25398,7 @@
       "id": "s-2019-s9",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20359700.0,
         "epochJD": 2451545.0,
@@ -23096,6 +25472,7 @@
       "id": "s-2020-s1",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11338600.0,
         "epochJD": 2451545.0,
@@ -23169,6 +25546,7 @@
       "id": "s-2020-s10",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25315300.0,
         "epochJD": 2451545.0,
@@ -23242,6 +25620,7 @@
       "id": "s-2020-s11",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11295600.0,
         "epochJD": 2451545.0,
@@ -23315,6 +25694,7 @@
       "id": "s-2020-s12",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11314500.0,
         "epochJD": 2451545.0,
@@ -23388,6 +25768,7 @@
       "id": "s-2020-s13",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11415600.0,
         "epochJD": 2451545.0,
@@ -23461,6 +25842,7 @@
       "id": "s-2020-s14",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16186200.0,
         "epochJD": 2451545.0,
@@ -23534,6 +25916,7 @@
       "id": "s-2020-s15",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16729200.0,
         "epochJD": 2451545.0,
@@ -23607,6 +25990,7 @@
       "id": "s-2020-s16",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16963400.0,
         "epochJD": 2451545.0,
@@ -23680,6 +26064,7 @@
       "id": "s-2020-s17",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17094200.0,
         "epochJD": 2451545.0,
@@ -23753,6 +26138,7 @@
       "id": "s-2020-s18",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17777900.0,
         "epochJD": 2451545.0,
@@ -23826,6 +26212,7 @@
       "id": "s-2020-s19",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17726700.0,
         "epochJD": 2451545.0,
@@ -23899,6 +26286,7 @@
       "id": "s-2020-s2",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17869000.0,
         "epochJD": 2451545.0,
@@ -23972,6 +26360,7 @@
       "id": "s-2020-s20",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17997300.0,
         "epochJD": 2451545.0,
@@ -24045,6 +26434,7 @@
       "id": "s-2020-s21",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18862100.0,
         "epochJD": 2451545.0,
@@ -24118,6 +26508,7 @@
       "id": "s-2020-s22",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19443000.0,
         "epochJD": 2451545.0,
@@ -24191,6 +26582,7 @@
       "id": "s-2020-s23",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19801500.0,
         "epochJD": 2451545.0,
@@ -24264,6 +26656,7 @@
       "id": "s-2020-s24",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20618300.0,
         "epochJD": 2451545.0,
@@ -24337,6 +26730,7 @@
       "id": "s-2020-s25",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20763700.0,
         "epochJD": 2451545.0,
@@ -24410,6 +26804,7 @@
       "id": "s-2020-s26",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21264400.0,
         "epochJD": 2451545.0,
@@ -24483,6 +26878,7 @@
       "id": "s-2020-s27",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21802300.0,
         "epochJD": 2451545.0,
@@ -24556,6 +26952,7 @@
       "id": "s-2020-s28",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21993700.0,
         "epochJD": 2451545.0,
@@ -24629,6 +27026,7 @@
       "id": "s-2020-s29",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22301400.0,
         "epochJD": 2451545.0,
@@ -24702,6 +27100,7 @@
       "id": "s-2020-s3",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18056800.0,
         "epochJD": 2451545.0,
@@ -24775,6 +27174,7 @@
       "id": "s-2020-s30",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21790700.0,
         "epochJD": 2451545.0,
@@ -24848,6 +27248,7 @@
       "id": "s-2020-s31",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22457300.0,
         "epochJD": 2451545.0,
@@ -24921,6 +27322,7 @@
       "id": "s-2020-s32",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21884100.0,
         "epochJD": 2451545.0,
@@ -24994,6 +27396,7 @@
       "id": "s-2020-s33",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22922500.0,
         "epochJD": 2451545.0,
@@ -25067,6 +27470,7 @@
       "id": "s-2020-s34",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22435600.0,
         "epochJD": 2451545.0,
@@ -25140,6 +27544,7 @@
       "id": "s-2020-s35",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23030300.0,
         "epochJD": 2451545.0,
@@ -25213,6 +27618,7 @@
       "id": "s-2020-s36",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22806200.0,
         "epochJD": 2451545.0,
@@ -25286,6 +27692,7 @@
       "id": "s-2020-s37",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23751800.0,
         "epochJD": 2451545.0,
@@ -25359,6 +27766,7 @@
       "id": "s-2020-s38",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23583900.0,
         "epochJD": 2451545.0,
@@ -25432,6 +27840,7 @@
       "id": "s-2020-s39",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24262400.0,
         "epochJD": 2451545.0,
@@ -25505,6 +27914,7 @@
       "id": "s-2020-s4",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18236400.0,
         "epochJD": 2451545.0,
@@ -25578,6 +27988,7 @@
       "id": "s-2020-s40",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23785900.0,
         "epochJD": 2451545.0,
@@ -25651,6 +28062,7 @@
       "id": "s-2020-s41",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25876400.0,
         "epochJD": 2451545.0,
@@ -25724,6 +28136,7 @@
       "id": "s-2020-s42",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25329400.0,
         "epochJD": 2451545.0,
@@ -25797,6 +28210,7 @@
       "id": "s-2020-s43",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 26657400.0,
         "epochJD": 2451545.0,
@@ -25870,6 +28284,7 @@
       "id": "s-2020-s44",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 27259400.0,
         "epochJD": 2451545.0,
@@ -25943,6 +28358,7 @@
       "id": "s-2020-s45",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23507700.0,
         "epochJD": 2451545.0,
@@ -26016,6 +28432,7 @@
       "id": "s-2020-s46",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18892100.0,
         "epochJD": 2451545.0,
@@ -26089,6 +28506,7 @@
       "id": "s-2020-s47",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21397400.0,
         "epochJD": 2451545.0,
@@ -26162,6 +28580,7 @@
       "id": "s-2020-s48",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11355100.0,
         "epochJD": 2451545.0,
@@ -26235,6 +28654,7 @@
       "id": "s-2020-s49",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11305900.0,
         "epochJD": 2451545.0,
@@ -26308,6 +28728,7 @@
       "id": "s-2020-s5",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18391000.0,
         "epochJD": 2451545.0,
@@ -26381,6 +28802,7 @@
       "id": "s-2020-s6",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21253300.0,
         "epochJD": 2451545.0,
@@ -26454,6 +28876,7 @@
       "id": "s-2020-s7",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17394000.0,
         "epochJD": 2451545.0,
@@ -26527,6 +28950,7 @@
       "id": "s-2020-s8",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21967200.0,
         "epochJD": 2451545.0,
@@ -26600,6 +29024,7 @@
       "id": "s-2020-s9",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25408700.0,
         "epochJD": 2451545.0,
@@ -26673,6 +29098,7 @@
       "id": "s-2023-s1",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11205400.0,
         "epochJD": 2451545.0,
@@ -26746,6 +29172,7 @@
       "id": "s-2023-s10",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15500200.0,
         "epochJD": 2451545.0,
@@ -26819,6 +29246,7 @@
       "id": "s-2023-s11",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14046100.0,
         "epochJD": 2451545.0,
@@ -26892,6 +29320,7 @@
       "id": "s-2023-s12",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15805900.0,
         "epochJD": 2451545.0,
@@ -26965,6 +29394,7 @@
       "id": "s-2023-s13",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15193000.0,
         "epochJD": 2451545.0,
@@ -27038,6 +29468,7 @@
       "id": "s-2023-s14",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16853000.0,
         "epochJD": 2451545.0,
@@ -27111,6 +29542,7 @@
       "id": "s-2023-s15",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18241300.0,
         "epochJD": 2451545.0,
@@ -27184,6 +29616,7 @@
       "id": "s-2023-s16",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17005300.0,
         "epochJD": 2451545.0,
@@ -27257,6 +29690,7 @@
       "id": "s-2023-s17",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17385300.0,
         "epochJD": 2451545.0,
@@ -27330,6 +29764,7 @@
       "id": "s-2023-s18",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17381700.0,
         "epochJD": 2451545.0,
@@ -27403,6 +29838,7 @@
       "id": "s-2023-s19",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17590300.0,
         "epochJD": 2451545.0,
@@ -27476,6 +29912,7 @@
       "id": "s-2023-s2",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11309900.0,
         "epochJD": 2451545.0,
@@ -27549,6 +29986,7 @@
       "id": "s-2023-s20",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17261000.0,
         "epochJD": 2451545.0,
@@ -27622,6 +30060,7 @@
       "id": "s-2023-s21",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17755400.0,
         "epochJD": 2451545.0,
@@ -27695,6 +30134,7 @@
       "id": "s-2023-s22",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18577500.0,
         "epochJD": 2451545.0,
@@ -27768,6 +30208,7 @@
       "id": "s-2023-s23",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18783700.0,
         "epochJD": 2451545.0,
@@ -27841,6 +30282,7 @@
       "id": "s-2023-s24",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18351800.0,
         "epochJD": 2451545.0,
@@ -27914,6 +30356,7 @@
       "id": "s-2023-s25",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19136600.0,
         "epochJD": 2451545.0,
@@ -27987,6 +30430,7 @@
       "id": "s-2023-s26",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19894300.0,
         "epochJD": 2451545.0,
@@ -28060,6 +30504,7 @@
       "id": "s-2023-s27",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19820100.0,
         "epochJD": 2451545.0,
@@ -28133,6 +30578,7 @@
       "id": "s-2023-s28",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19881000.0,
         "epochJD": 2451545.0,
@@ -28206,6 +30652,7 @@
       "id": "s-2023-s29",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20042400.0,
         "epochJD": 2451545.0,
@@ -28279,6 +30726,7 @@
       "id": "s-2023-s3",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17646400.0,
         "epochJD": 2451545.0,
@@ -28352,6 +30800,7 @@
       "id": "s-2023-s30",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18238300.0,
         "epochJD": 2451545.0,
@@ -28425,6 +30874,7 @@
       "id": "s-2023-s31",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20729200.0,
         "epochJD": 2451545.0,
@@ -28498,6 +30948,7 @@
       "id": "s-2023-s32",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20454400.0,
         "epochJD": 2451545.0,
@@ -28571,6 +31022,7 @@
       "id": "s-2023-s33",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21621900.0,
         "epochJD": 2451545.0,
@@ -28644,6 +31096,7 @@
       "id": "s-2023-s34",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20803900.0,
         "epochJD": 2451545.0,
@@ -28717,6 +31170,7 @@
       "id": "s-2023-s35",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22269700.0,
         "epochJD": 2451545.0,
@@ -28790,6 +31244,7 @@
       "id": "s-2023-s36",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22230600.0,
         "epochJD": 2451545.0,
@@ -28863,6 +31318,7 @@
       "id": "s-2023-s37",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19889800.0,
         "epochJD": 2451545.0,
@@ -28936,6 +31392,7 @@
       "id": "s-2023-s38",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 12823500.0,
         "epochJD": 2451545.0,
@@ -29009,6 +31466,7 @@
       "id": "s-2023-s39",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20824500.0,
         "epochJD": 2451545.0,
@@ -29082,6 +31540,7 @@
       "id": "s-2023-s4",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17764600.0,
         "epochJD": 2451545.0,
@@ -29155,6 +31614,7 @@
       "id": "s-2023-s40",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21065100.0,
         "epochJD": 2451545.0,
@@ -29228,6 +31688,7 @@
       "id": "s-2023-s41",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21286400.0,
         "epochJD": 2451545.0,
@@ -29301,6 +31762,7 @@
       "id": "s-2023-s42",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21837000.0,
         "epochJD": 2451545.0,
@@ -29374,6 +31836,7 @@
       "id": "s-2023-s43",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22563900.0,
         "epochJD": 2451545.0,
@@ -29447,6 +31910,7 @@
       "id": "s-2023-s44",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19292400.0,
         "epochJD": 2451545.0,
@@ -29520,6 +31984,7 @@
       "id": "s-2023-s45",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23438400.0,
         "epochJD": 2451545.0,
@@ -29593,6 +32058,7 @@
       "id": "s-2023-s46",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 24708900.0,
         "epochJD": 2451545.0,
@@ -29666,6 +32132,7 @@
       "id": "s-2023-s47",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25102300.0,
         "epochJD": 2451545.0,
@@ -29739,6 +32206,7 @@
       "id": "s-2023-s48",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20029200.0,
         "epochJD": 2451545.0,
@@ -29812,6 +32280,7 @@
       "id": "s-2023-s49",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21766500.0,
         "epochJD": 2451545.0,
@@ -29885,6 +32354,7 @@
       "id": "s-2023-s5",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 25583500.0,
         "epochJD": 2451545.0,
@@ -29958,6 +32428,7 @@
       "id": "s-2023-s50",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11656500.0,
         "epochJD": 2451545.0,
@@ -30031,6 +32502,7 @@
       "id": "s-2023-s51",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23431500.0,
         "epochJD": 2451545.0,
@@ -30104,6 +32576,7 @@
       "id": "s-2023-s52",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22528000.0,
         "epochJD": 2451545.0,
@@ -30177,6 +32650,7 @@
       "id": "s-2023-s53",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17181100.0,
         "epochJD": 2451545.0,
@@ -30250,6 +32724,7 @@
       "id": "s-2023-s54",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17485100.0,
         "epochJD": 2451545.0,
@@ -30323,6 +32798,7 @@
       "id": "s-2023-s55",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16875100.0,
         "epochJD": 2451545.0,
@@ -30396,6 +32872,7 @@
       "id": "s-2023-s56",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11287500.0,
         "epochJD": 2451545.0,
@@ -30469,6 +32946,7 @@
       "id": "s-2023-s57",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20536100.0,
         "epochJD": 2451545.0,
@@ -30542,6 +33020,7 @@
       "id": "s-2023-s58",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17206000.0,
         "epochJD": 2451545.0,
@@ -30615,6 +33094,7 @@
       "id": "s-2023-s59",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20064000.0,
         "epochJD": 2451545.0,
@@ -30688,6 +33168,7 @@
       "id": "s-2023-s6",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 11953100.0,
         "epochJD": 2451545.0,
@@ -30761,6 +33242,7 @@
       "id": "s-2023-s60",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17493700.0,
         "epochJD": 2451545.0,
@@ -30834,6 +33316,7 @@
       "id": "s-2023-s61",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18067700.0,
         "epochJD": 2451545.0,
@@ -30907,6 +33390,7 @@
       "id": "s-2023-s62",
       "massKg": 4000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14025900.0,
         "epochJD": 2451545.0,
@@ -30980,6 +33464,7 @@
       "id": "s-2023-s63",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18482600.0,
         "epochJD": 2451545.0,
@@ -31053,6 +33538,7 @@
       "id": "s-2023-s7",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 12133700.0,
         "epochJD": 2451545.0,
@@ -31126,6 +33612,7 @@
       "id": "s-2023-s8",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14018800.0,
         "epochJD": 2451545.0,
@@ -31199,6 +33686,7 @@
       "id": "s-2023-s9",
       "massKg": 14000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 13167500.0,
         "epochJD": 2451545.0,
@@ -31272,6 +33760,7 @@
       "id": "siarnaq",
       "massKg": 3.2e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17881100.0,
         "epochJD": 2451545.0,
@@ -31345,6 +33834,7 @@
       "id": "skathi",
       "massKg": 380000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 15575400.0,
         "epochJD": 2451545.0,
@@ -31418,6 +33908,7 @@
       "id": "skoll",
       "massKg": 110000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17623400.0,
         "epochJD": 2451545.0,
@@ -31491,6 +33982,7 @@
       "id": "skrymir",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 21447400.0,
         "epochJD": 2451545.0,
@@ -31564,6 +34056,7 @@
       "id": "surtur",
       "massKg": 65000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22748000.0,
         "epochJD": 2451545.0,
@@ -31637,6 +34130,7 @@
       "id": "suttungr",
       "massKg": 270000000000000.03,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 19391900.0,
         "epochJD": 2451545.0,
@@ -31710,6 +34204,7 @@
       "id": "tarqeq",
       "massKg": 180000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17751000.0,
         "epochJD": 2451545.0,
@@ -31783,6 +34278,7 @@
       "id": "tarvos",
       "massKg": 2100000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 18216600.0,
         "epochJD": 2451545.0,
@@ -31856,6 +34352,7 @@
       "id": "telesto",
       "massKg": null,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 294675.0,
         "epochJD": 2451545.0,
@@ -31928,6 +34425,7 @@
       "id": "tethys",
       "massKg": 6.17e+20,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 294672.0,
         "epochJD": 2451545.0,
@@ -32000,6 +34498,7 @@
       "id": "thiazzi",
       "massKg": 34000000000000.004,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 23577500.0,
         "epochJD": 2451545.0,
@@ -32073,6 +34572,7 @@
       "id": "thrymr",
       "massKg": 380000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20330500.0,
         "epochJD": 2451545.0,
@@ -32145,6 +34645,7 @@
       "id": "titan",
       "massKg": 1.345e+23,
       "meanTemp": "−179 °C",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 1221870.0,
         "epochJD": 2451545.0,
@@ -32217,6 +34718,7 @@
       "id": "ymir",
       "massKg": 5600000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 22955600.0,
         "epochJD": 2451545.0,
@@ -32326,6 +34828,7 @@
       "id": "saturn",
       "massKg": 5.683e+27,
       "meanTemp": "−139 °C",
+      "modelKind": "jpl2000",
       "moons": "146 recognised",
       "name": "Saturn",
       "orbitalPeriodDays": 10759.22,
@@ -32362,6 +34865,7 @@
       "id": "sun",
       "massKg": 1.9885e+30,
       "meanTemp": "5,505 °C surface · 15.7M °C core",
+      "modelKind": "fixed",
       "moons": "8 planets",
       "name": "Sun",
       "orbitalPeriodDays": null,
@@ -32425,6 +34929,7 @@
       "id": "ariel",
       "massKg": 1.35e+21,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 190900.0,
         "epochJD": 2451545.0,
@@ -32498,6 +35003,7 @@
       "id": "belinda",
       "massKg": 2.7e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 75258.0,
         "epochJD": 2451545.0,
@@ -32571,6 +35077,7 @@
       "id": "bianca",
       "massKg": 6.9e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 59170.0,
         "epochJD": 2451545.0,
@@ -32644,6 +35151,7 @@
       "id": "caliban",
       "massKg": 3.9e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 7167000.0,
         "epochJD": 2451545.0,
@@ -32717,6 +35225,7 @@
       "id": "cordelia",
       "massKg": 6.08e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 49755.0,
         "epochJD": 2451545.0,
@@ -32790,6 +35299,7 @@
       "id": "cressida",
       "massKg": 1.839e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 61770.0,
         "epochJD": 2451545.0,
@@ -32863,6 +35373,7 @@
       "id": "cupid",
       "massKg": 3000000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 74396.0,
         "epochJD": 2451545.0,
@@ -32936,6 +35447,7 @@
       "id": "desdemona",
       "massKg": 1.4e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 62663.0,
         "epochJD": 2451545.0,
@@ -33009,6 +35521,7 @@
       "id": "ferdinand",
       "massKg": 4800000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 20421400.0,
         "epochJD": 2451545.0,
@@ -33082,6 +35595,7 @@
       "id": "francisco",
       "massKg": 5600000000000001.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 4275700.0,
         "epochJD": 2451545.0,
@@ -33155,6 +35669,7 @@
       "id": "juliet",
       "massKg": 4.4e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 64362.0,
         "epochJD": 2451545.0,
@@ -33228,6 +35743,7 @@
       "id": "mab",
       "massKg": 900000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 97737.0,
         "epochJD": 2451545.0,
@@ -33301,6 +35817,7 @@
       "id": "margaret",
       "massKg": 4200000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 14425000.0,
         "epochJD": 2451545.0,
@@ -33372,6 +35889,7 @@
       "id": "miranda",
       "massKg": 6.59e+19,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 129900.0,
         "epochJD": 2451545.0,
@@ -33443,6 +35961,7 @@
       "id": "oberon",
       "massKg": 3.01e+21,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 583520.0,
         "epochJD": 2451545.0,
@@ -33516,6 +36035,7 @@
       "id": "ophelia",
       "massKg": 3.57e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 53765.0,
         "epochJD": 2451545.0,
@@ -33589,6 +36109,7 @@
       "id": "perdita",
       "massKg": 9900000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 76418.0,
         "epochJD": 2451545.0,
@@ -33662,6 +36183,7 @@
       "id": "portia",
       "massKg": 1.3e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 66101.0,
         "epochJD": 2451545.0,
@@ -33735,6 +36257,7 @@
       "id": "prospero",
       "massKg": 6.5e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 16221000.0,
         "epochJD": 2451545.0,
@@ -33808,6 +36331,7 @@
       "id": "puck",
       "massKg": 2.2e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 86004.0,
         "epochJD": 2451545.0,
@@ -33881,6 +36405,7 @@
       "id": "rosalind",
       "massKg": 2e+17,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 69930.0,
         "epochJD": 2451545.0,
@@ -33954,6 +36479,7 @@
       "id": "s-2023-u1",
       "massKg": 270000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 7976600.0,
         "epochJD": 2451545.0,
@@ -34027,6 +36553,7 @@
       "id": "s-2025-u1",
       "massKg": 400000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 57844.0,
         "epochJD": 2451545.0,
@@ -34100,6 +36627,7 @@
       "id": "setebos",
       "massKg": 5.4e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 17519800.0,
         "epochJD": 2451545.0,
@@ -34173,6 +36701,7 @@
       "id": "stephano",
       "massKg": 1.7e+16,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 7951400.0,
         "epochJD": 2451545.0,
@@ -34246,6 +36775,7 @@
       "id": "sycorax",
       "massKg": 2e+18,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 12193200.0,
         "epochJD": 2451545.0,
@@ -34317,6 +36847,7 @@
       "id": "titania",
       "massKg": 3.53e+21,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 435910.0,
         "epochJD": 2451545.0,
@@ -34390,6 +36921,7 @@
       "id": "trinculo",
       "massKg": 3100000000000000.0,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 8502600.0,
         "epochJD": 2451545.0,
@@ -34461,6 +36993,7 @@
       "id": "umbriel",
       "massKg": 1.17e+21,
       "meanTemp": "",
+      "modelKind": "circular_orbit",
       "moonOrbit": {
         "distanceKm": 266000.0,
         "epochJD": 2451545.0,
@@ -34546,6 +37079,7 @@
       "id": "uranus",
       "massKg": 8.681e+25,
       "meanTemp": "−195 °C (coldest measured atmosphere)",
+      "modelKind": "jpl2000",
       "moons": "28 recognised",
       "name": "Uranus",
       "orbitalPeriodDays": 30688.5,
@@ -34636,6 +37170,7 @@
       "id": "venus",
       "massKg": 4.867e+24,
       "meanTemp": "464 °C (uniform)",
+      "modelKind": "jpl2000",
       "moons": "0",
       "name": "Venus",
       "orbitalPeriodDays": 224.701,
@@ -34646,6 +37181,400 @@
       "rotationNote": "243.02 d — retrograde (solar day 117 d)",
       "texture": "venus",
       "type": "Planet"
+    },
+    {
+      "aliases": [
+        "A (HD 173739)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Struve 2398 A (M3.0V) in the Struve 2398 system, 11.4908 ±0.0009 ly from the Sun (source table).",
+      "effectiveTempK": 3352.0,
+      "gravity": null,
+      "id": "struve-2398-a",
+      "massKg": 6.64159e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Struve 2398 A",
+      "orbitalPeriodDays": null,
+      "parentId": "struve-2398-barycentre",
+      "radiusKm": 259078.7,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "struve-2398-a",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "B (HD 173740)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Struve 2398 B (M3.5V) in the Struve 2398 system, 11.4908 ±0.0009 ly from the Sun (source table).",
+      "effectiveTempK": 3180.0,
+      "gravity": null,
+      "id": "struve-2398-b",
+      "massKg": 4.93148e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Struve 2398 B",
+      "orbitalPeriodDays": null,
+      "parentId": "struve-2398-barycentre",
+      "radiusKm": 215806.1,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "struve-2398-b",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Struve 2398 (Gliese 725, BD+59°1915) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Struve 2398 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "struve-2398-barycentre",
+      "massKg": 1.1573070000000002e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Struve 2398 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        68179.54190358824,
+        -580622.8880487487,
+        431633.8661106641
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "struve-2398-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Tau Ceti (BD−16°295)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Tau Ceti (G8.5Vp) in the Tau Ceti system, 11.9118 ±0.0074 ly from the Sun (source table).",
+      "effectiveTempK": 5300.0,
+      "gravity": null,
+      "id": "tau-ceti",
+      "massKg": 1.5569955e+30,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Tau Ceti",
+      "orbitalPeriodDays": null,
+      "parentId": "tau-ceti-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "tau-ceti",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Tau Ceti (BD−16°295) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Tau Ceti system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "tau-ceti-barycentre",
+      "massKg": 1.5569955e+30,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Tau Ceti Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        650954.8371035366,
+        373794.46407014574,
+        -63396.2249405336
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "tau-ceti-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Teegarden's Star (SO025300.5+165258)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Teegarden's Star (M6.5V) in the Teegarden's Star system, 12.4970 ±0.0045 ly from the Sun (source table).",
+      "effectiveTempK": 2800.0,
+      "gravity": null,
+      "id": "teegarden-s-star",
+      "massKg": 1.5908e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Teegarden's Star",
+      "orbitalPeriodDays": null,
+      "parentId": "teegarden-s-star-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "teegarden-s-star",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Teegarden's Star (SO025300.5+165258) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Teegarden's Star system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "teegarden-s-star-barycentre",
+      "massKg": 1.5908e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Teegarden's Star Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        550809.069646934,
+        384164.1019971233,
+        416700.0432542555
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "teegarden-s-star-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "WISE 0855−0714 (Y4) in the WISE 0855−0714 system, 7.430 ±0.041 ly from the Sun (source table).",
+      "effectiveTempK": 600.0,
+      "gravity": null,
+      "id": "wise-0855-0714",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "WISE 0855−0714",
+      "orbitalPeriodDays": null,
+      "parentId": "wise-0855-0714-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "wise-0855-0714",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "WISE 0855−0714 barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the WISE 0855−0714 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "wise-0855-0714-barycentre",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "WISE 0855−0714 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -322598.8972310985,
+        332269.98720489425,
+        79466.67095620008
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "wise-0855-0714-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Wolf 359 (CN Leonis)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "Wolf 359 (M6.0V) in the Wolf 359 system, 7.856 ±0.001 ly from the Sun (source table).",
+      "effectiveTempK": 2800.0,
+      "gravity": null,
+      "id": "wolf-359",
+      "massKg": 1.78965e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "Wolf 359",
+      "orbitalPeriodDays": null,
+      "parentId": "wolf-359-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "wolf-359",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "Wolf 359 (CN Leonis) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the Wolf 359 system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "wolf-359-barycentre",
+      "massKg": 1.78965e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Wolf 359 Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -474288.6649426368,
+        99643.49518975794,
+        109331.77972072488
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "wolf-359-barycentre",
+      "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "YZ Ceti (LHS 138)"
+      ],
+      "appearance": {
+        "kind": "star"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb84d",
+      "composition": "Hydrogen/helium plasma (main-sequence star).",
+      "density": null,
+      "description": "YZ Ceti (M4.5V) in the YZ Ceti system, 12.1222 ±0.0015 ly from the Sun (source table).",
+      "effectiveTempK": 3200.0,
+      "gravity": null,
+      "id": "yz-ceti",
+      "massKg": 2.58505e+29,
+      "meanTemp": "",
+      "modelKind": "fixed",
+      "moons": "",
+      "name": "YZ Ceti",
+      "orbitalPeriodDays": null,
+      "parentId": "yz-ceti-barycentre",
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "yz-ceti",
+      "type": "Star"
+    },
+    {
+      "aliases": [
+        "YZ Ceti (LHS 138) barycentre"
+      ],
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#8a8f98",
+      "composition": "Not applicable (dynamical anchor point).",
+      "density": null,
+      "description": "Barycentre of the YZ Ceti system (anchor for its components' orbits).",
+      "gravity": null,
+      "id": "yz-ceti-barycentre",
+      "massKg": 2.58505e+29,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "YZ Ceti Barycentre",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        696739.9553615062,
+        298428.9941477115,
+        -114896.92829345258
+      ],
+      "radiusKm": null,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "texture": "yz-ceti-barycentre",
+      "type": "Barycentre"
     }
   ],
   "schemaVersion": 1,

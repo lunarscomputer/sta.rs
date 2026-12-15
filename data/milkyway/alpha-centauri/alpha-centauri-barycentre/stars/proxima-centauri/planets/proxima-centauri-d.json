@@ -1,0 +1,114 @@
+{
+ "observations": [
+  {
+   "id": "obs-proxima-centauri-d",
+   "source": "wikipedia-proxima-centauri-planetary-system",
+   "sourceId": "Proxima Centauri d",
+   "entityId": "proxima-centauri-d",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "proxima-centauri-d",
+  "name": "Proxima Centauri d",
+  "kind": "planet",
+  "parentId": "proxima-centauri",
+  "systemId": "alpha-centauri",
+  "aliases": [
+   "Proxima Centauri d"
+  ],
+  "color": "#9aa5b1",
+  "texture": "proxima-centauri-d",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Proxima Centauri d orbits Proxima Centauri with semimajor axis 0.02881±0.00017 AU, period 5.12338±0.00035 d, eccentricity ~0, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥0.260±0.038 M🜨 Earth masses; radius ~0.81±0.08[b] R🜨. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "proxima-centauri-d",
+   "quantity": "mass_kg",
+   "value": 1.5527200000000002e+24,
+   "unit": "kg",
+   "sourceId": "obs-proxima-centauri-d"
+  },
+  {
+   "entityId": "proxima-centauri-d",
+   "quantity": "radius_km",
+   "value": 5160.5,
+   "unit": "km",
+   "sourceId": "obs-proxima-centauri-d"
+  },
+  {
+   "entityId": "proxima-centauri-d",
+   "quantity": "orbital_period_days",
+   "value": 5.12338,
+   "unit": "d",
+   "sourceId": "obs-proxima-centauri-d"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "proxima-centauri-d",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 4309914.654866999,
+    "periodDays": 5.12338,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 253.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-proxima-centauri-d"
+   ]
+  }
+ ]
+}
