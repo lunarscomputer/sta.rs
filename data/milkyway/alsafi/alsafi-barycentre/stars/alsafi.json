@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-alsafi",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Alsafi",
+   "entityId": "alsafi",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Alsafi, distance 18.7993 ±0.0081 ly (nearest-stars table). Gaia DR3 source 2261614264931057664 matched by position (epoch J2016.0): Teff 5153.247 K, radius 0.827 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "alsafi",
+  "name": "Alsafi",
+  "kind": "star",
+  "parentId": "alsafi-barycentre",
+  "systemId": "alsafi",
+  "aliases": [
+   "Alsafi (Sigma Draconis)"
+  ],
+  "color": "#ffb84d",
+  "texture": "alsafi",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Alsafi (K0 V) in the Alsafi system, 18.7993 ±0.0081 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "alsafi",
+   "quantity": "radius_km",
+   "value": 575343.9,
+   "unit": "km",
+   "sourceId": "obs-alsafi"
+  },
+  {
+   "entityId": "alsafi",
+   "quantity": "mass_kg",
+   "value": 1.6902249999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-alsafi"
+  },
+  {
+   "entityId": "alsafi",
+   "quantity": "effective_temp_k",
+   "value": 5153,
+   "unit": "K",
+   "sourceId": "obs-alsafi"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "alsafi",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-alsafi"
+   ]
+  }
+ ]
+}

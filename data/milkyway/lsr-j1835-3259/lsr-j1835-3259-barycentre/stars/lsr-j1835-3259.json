@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-lsr-j1835-3259",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "LSR J1835+3259",
+   "entityId": "lsr-j1835-3259",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System LSR J1835+3259, distance 18.5534 ±0.0049 ly (nearest-stars table). Gaia DR3 source 2091177593123254016 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2400 K estimated from spectral class M8.5 V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "lsr-j1835-3259",
+  "name": "LSR J1835+3259",
+  "kind": "star",
+  "parentId": "lsr-j1835-3259-barycentre",
+  "systemId": "lsr-j1835-3259",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "lsr-j1835-3259",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "LSR J1835+3259 (M8.5 V) in the LSR J1835+3259 system, 18.5534 ±0.0049 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "lsr-j1835-3259",
+   "quantity": "mass_kg",
+   "value": 1.053905e+29,
+   "unit": "kg",
+   "sourceId": "obs-lsr-j1835-3259"
+  },
+  {
+   "entityId": "lsr-j1835-3259",
+   "quantity": "effective_temp_k",
+   "value": 2400,
+   "unit": "K",
+   "sourceId": "obs-lsr-j1835-3259"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lsr-j1835-3259",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-lsr-j1835-3259"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-kapteyn-s-star",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Kapteyn's Star",
+   "entityId": "kapteyn-s-star",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Kapteyn's Star, distance 12.8308 ±0.0008 ly (nearest-stars table). Gaia DR3 source 4810594479418041856 matched by position (epoch J2016.0): Teff 3451.8704 K, radius 0.3122 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "kapteyn-s-star",
+  "name": "Kapteyn's Star",
+  "kind": "star",
+  "parentId": "kapteyn-s-star-barycentre",
+  "systemId": "kapteyn-s-star",
+  "aliases": [
+   "Kapteyn's Star (CD−45°1841)"
+  ],
+  "color": "#ffb84d",
+  "texture": "kapteyn-s-star",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Kapteyn's Star (M1.5VI) in the Kapteyn's Star system, 12.8308 ±0.0008 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "kapteyn-s-star",
+   "quantity": "radius_km",
+   "value": 217197.5,
+   "unit": "km",
+   "sourceId": "obs-kapteyn-s-star"
+  },
+  {
+   "entityId": "kapteyn-s-star",
+   "quantity": "mass_kg",
+   "value": 5.587685e+29,
+   "unit": "kg",
+   "sourceId": "obs-kapteyn-s-star"
+  },
+  {
+   "entityId": "kapteyn-s-star",
+   "quantity": "effective_temp_k",
+   "value": 3452,
+   "unit": "K",
+   "sourceId": "obs-kapteyn-s-star"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "kapteyn-s-star",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-kapteyn-s-star"
+   ]
+  }
+ ]
+}

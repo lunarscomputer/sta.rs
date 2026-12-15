@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-altair-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Altair (Alpha Aquilae)$",
+   "entityId": "altair-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 16.73 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "altair-barycentre",
+  "name": "Altair Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "altair",
+  "aliases": [
+   "Altair (Alpha Aquilae) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "altair-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Altair system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "altair-barycentre",
+   "quantity": "mass_kg",
+   "value": 3.559415e+30,
+   "unit": "kg",
+   "sourceId": "obs-altair-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "altair-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     485866.8436914792,
+     -914105.862967843,
+     -218533.78398702765
+    ]
+   },
+   "fittedFrom": [
+    "obs-altair-barycentre"
+   ]
+  }
+ ]
+}

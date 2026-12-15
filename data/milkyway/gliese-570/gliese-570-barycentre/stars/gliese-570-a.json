@@ -1,0 +1,68 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-570-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "gliese-570-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 570, distance 19.1987 ±0.0074 ly (nearest-stars table). Gaia DR3 source 6232511606838403968 matched by position (epoch J2016.0): Teff 4503.0303 K, radius 0.782 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-570-a",
+  "name": "Gliese 570 A",
+  "kind": "star",
+  "parentId": "gliese-570-barycentre",
+  "systemId": "gliese-570",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "gliese-570-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 570 A (K4 V) in the Gliese 570 system, 19.1987 ±0.0074 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-570-a",
+   "quantity": "radius_km",
+   "value": 544037.4,
+   "unit": "km",
+   "sourceId": "obs-gliese-570-a"
+  },
+  {
+   "entityId": "gliese-570-a",
+   "quantity": "mass_kg",
+   "value": 1.5947770000000001e+30,
+   "unit": "kg",
+   "sourceId": "obs-gliese-570-a"
+  },
+  {
+   "entityId": "gliese-570-a",
+   "quantity": "effective_temp_k",
+   "value": 4503,
+   "unit": "K",
+   "sourceId": "obs-gliese-570-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-570-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-570-a"
+   ]
+  }
+ ]
+}

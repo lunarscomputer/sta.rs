@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-832-b",
+   "source": "wikipedia-gliese-832-planetary-system",
+   "sourceId": "Gliese 832 b",
+   "entityId": "gliese-832-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "gliese-832-b",
+  "name": "Gliese 832 b",
+  "kind": "planet",
+  "parentId": "gliese-832",
+  "systemId": "gliese-832",
+  "aliases": [
+   "Gliese 832 b"
+  ],
+  "color": "#9aa5b1",
+  "texture": "gliese-832-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Gliese 832 b orbits Gliese 832 with semimajor axis 3.580+0.053 −0.056 AU, period 3,736.7+13.1 −13.2 d, eccentricity 0.013+0.013 −0.009, published inclination 54.1+2.1 −2.0 (sky plane; rendered in the equatorial plane). Minimum mass 0.938±0.038 MJ Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-832-b",
+   "quantity": "mass_kg",
+   "value": 5.601736e+24,
+   "unit": "kg",
+   "sourceId": "obs-gliese-832-b"
+  },
+  {
+   "entityId": "gliese-832-b",
+   "quantity": "orbital_period_days",
+   "value": 3736.7,
+   "unit": "d",
+   "sourceId": "obs-gliese-832-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-832-b",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 535560377.10599995,
+    "periodDays": 3736.7,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 351.1,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-gliese-832-b"
+   ]
+  }
+ ]
+}

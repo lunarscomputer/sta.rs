@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-1002-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "GJ 1002",
+   "entityId": "gj-1002-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 15.806 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gj-1002-barycentre",
+  "name": "GJ 1002 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gj-1002",
+  "aliases": [
+   "GJ 1002 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gj-1002-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the GJ 1002 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-1002-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.18735e+29,
+   "unit": "kg",
+   "sourceId": "obs-gj-1002-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-1002-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     990519.5673998815,
+     78864.5915962766,
+     -108758.72810806653
+    ]
+   },
+   "fittedFrom": [
+    "obs-gj-1002-barycentre"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "observations": [
+  {
+   "id": "obs-wise-0350-5658",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "WISE 0350−5658",
+   "entityId": "wise-0350-5658",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System WISE 0350−5658, distance 17.84 ±0.30 ly (nearest-stars table). Teff 600 K estimated from spectral class Y1 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "wise-0350-5658",
+  "name": "WISE 0350−5658",
+  "kind": "star",
+  "parentId": "wise-0350-5658-barycentre",
+  "systemId": "wise-0350-5658",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "wise-0350-5658",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "WISE 0350−5658 (Y1) in the WISE 0350−5658 system, 17.84 ±0.30 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "wise-0350-5658",
+   "quantity": "effective_temp_k",
+   "value": 600,
+   "unit": "K",
+   "sourceId": "obs-wise-0350-5658"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wise-0350-5658",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-wise-0350-5658"
+   ]
+  }
+ ]
+}

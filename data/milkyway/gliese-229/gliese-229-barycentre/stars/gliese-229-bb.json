@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-229-bb",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Bb",
+   "entityId": "gliese-229-bb",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 229, distance 18.7906 ±0.0018 ly (nearest-stars table). Teff 1200 K estimated from spectral class T8 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "gliese-229-bb",
+  "name": "Gliese 229 Bb",
+  "kind": "star",
+  "parentId": "gliese-229-barycentre",
+  "systemId": "gliese-229",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "gliese-229-bb",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 229 Bb (T8) in the Gliese 229 system, 18.7906 ±0.0018 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-229-bb",
+   "quantity": "mass_kg",
+   "value": 6.56205e+28,
+   "unit": "kg",
+   "sourceId": "obs-gliese-229-bb"
+  },
+  {
+   "entityId": "gliese-229-bb",
+   "quantity": "effective_temp_k",
+   "value": 1200,
+   "unit": "K",
+   "sourceId": "obs-gliese-229-bb"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-229-bb",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-229-bb"
+   ]
+  }
+ ]
+}

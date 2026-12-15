@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-delta-pavonis-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Delta Pavonis$",
+   "entityId": "delta-pavonis-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.893 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "delta-pavonis-barycentre",
+  "name": "Delta Pavonis Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "delta-pavonis",
+  "aliases": [
+   "Delta Pavonis barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "delta-pavonis-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Delta Pavonis system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "delta-pavonis-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.0899134999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-delta-pavonis-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "delta-pavonis-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     270587.44009132,
+     63296.52646671882,
+     -1226979.1082310718
+    ]
+   },
+   "fittedFrom": [
+    "obs-delta-pavonis-barycentre"
+   ]
+  }
+ ]
+}

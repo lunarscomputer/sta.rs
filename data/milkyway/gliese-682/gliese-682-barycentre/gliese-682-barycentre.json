@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-682-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 682 (CD-44 11909)",
+   "entityId": "gliese-682-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 16.3328 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-682-barycentre",
+  "name": "Gliese 682 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-682",
+  "aliases": [
+   "Gliese 682 (CD-44 11909) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-682-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 682 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-682-barycentre",
+   "quantity": "mass_kg",
+   "value": 5.36895e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-682-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-682-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -73841.17401204695,
+     -387573.4740045363,
+     -954580.8897759686
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-682-barycentre"
+   ]
+  }
+ ]
+}

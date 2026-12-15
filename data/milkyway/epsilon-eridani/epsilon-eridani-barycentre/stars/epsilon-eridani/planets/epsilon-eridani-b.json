@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-epsilon-eridani-b",
+   "source": "wikipedia-epsilon-eridani-planetary-system",
+   "sourceId": "Epsilon Eridani b",
+   "entityId": "epsilon-eridani-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "epsilon-eridani-b",
+  "name": "Epsilon Eridani b",
+  "kind": "planet",
+  "parentId": "epsilon-eridani",
+  "systemId": "epsilon-eridani",
+  "aliases": [
+   "Epsilon Eridani b"
+  ],
+  "color": "#9aa5b1",
+  "texture": "epsilon-eridani-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Epsilon Eridani b orbits Epsilon Eridani with semimajor axis 3.52±0.03[111] AU, period 7.287+0.057 −0.051[111] d, eccentricity 0.04+0.04 −0.03[111], published inclination 43±4[111] (sky plane; rendered in the equatorial plane). Minimum mass 0.91±0.04[111] MJ Earth masses; radius 0.85+0.09 −0.11 – 0.970+0.009 −0.022[111] RJ. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "epsilon-eridani-b",
+   "quantity": "mass_kg",
+   "value": 5.434520000000001e+24,
+   "unit": "kg",
+   "sourceId": "obs-epsilon-eridani-b"
+  },
+  {
+   "entityId": "epsilon-eridani-b",
+   "quantity": "orbital_period_days",
+   "value": 7.287,
+   "unit": "d",
+   "sourceId": "obs-epsilon-eridani-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "epsilon-eridani-b",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 526584504.86399996,
+    "periodDays": 7.287,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 63.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-epsilon-eridani-b"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "observations": [
+  {
+   "id": "obs-36-ophiuchi-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "36-ophiuchi-b",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System 36 Ophiuchi, distance 19.4185 ±0.0036 ly (nearest-stars table). Gaia DR3 source 4109030160308320128 matched by position (epoch J2016.0): Teff 4991.236 K, radius 0.7698 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "36-ophiuchi-b",
+  "name": "36 Ophiuchi B",
+  "kind": "star",
+  "parentId": "36-ophiuchi-barycentre",
+  "systemId": "36-ophiuchi",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "36-ophiuchi-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "36 Ophiuchi B (K1 V) in the 36 Ophiuchi system, 19.4185 ±0.0036 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "36-ophiuchi-b",
+   "quantity": "radius_km",
+   "value": 535549.9,
+   "unit": "km",
+   "sourceId": "obs-36-ophiuchi-b"
+  },
+  {
+   "entityId": "36-ophiuchi-b",
+   "quantity": "mass_kg",
+   "value": 1.6902249999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-36-ophiuchi-b"
+  },
+  {
+   "entityId": "36-ophiuchi-b",
+   "quantity": "effective_temp_k",
+   "value": 4991,
+   "unit": "K",
+   "sourceId": "obs-36-ophiuchi-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "36-ophiuchi-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-36-ophiuchi-b"
+   ]
+  }
+ ]
+}

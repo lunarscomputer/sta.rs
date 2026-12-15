@@ -1,0 +1,54 @@
+{
+ "observations": [
+  {
+   "id": "obs-ugps-j0722-0540",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "UGPS J0722-0540",
+   "entityId": "ugps-j0722-0540",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System UGPS J0722-0540, distance 13.43 ±0.13 ly (nearest-stars table). Teff 1200 K estimated from spectral class T9 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "ugps-j0722-0540",
+  "name": "UGPS J0722-0540",
+  "kind": "star",
+  "parentId": "ugps-j0722-0540-barycentre",
+  "systemId": "ugps-j0722-0540",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "ugps-j0722-0540",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "UGPS J0722-0540 (T9) in the UGPS J0722-0540 system, 13.43 ±0.13 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "ugps-j0722-0540",
+   "quantity": "effective_temp_k",
+   "value": 1200,
+   "unit": "K",
+   "sourceId": "obs-ugps-j0722-0540"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ugps-j0722-0540",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-ugps-j0722-0540"
+   ]
+  }
+ ]
+}

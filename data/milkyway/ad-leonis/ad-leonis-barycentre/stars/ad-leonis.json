@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-ad-leonis",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "AD Leonis",
+   "entityId": "ad-leonis",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System AD Leonis, distance 16.1939 ±0.0024 ly (nearest-stars table). Gaia DR3 source 625453654702751872 matched by position (epoch J2016.0): Teff 3187.3616 K, radius 0.4985 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "ad-leonis",
+  "name": "AD Leonis",
+  "kind": "star",
+  "parentId": "ad-leonis-barycentre",
+  "systemId": "ad-leonis",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "ad-leonis",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "AD Leonis (M3.0V) in the AD Leonis system, 16.1939 ±0.0024 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "ad-leonis",
+   "quantity": "radius_km",
+   "value": 346806.5,
+   "unit": "km",
+   "sourceId": "obs-ad-leonis"
+  },
+  {
+   "entityId": "ad-leonis",
+   "quantity": "effective_temp_k",
+   "value": 3187,
+   "unit": "K",
+   "sourceId": "obs-ad-leonis"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ad-leonis",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-ad-leonis"
+   ]
+  }
+ ]
+}

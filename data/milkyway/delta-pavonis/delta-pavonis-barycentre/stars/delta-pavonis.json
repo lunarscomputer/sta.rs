@@ -1,0 +1,68 @@
+{
+ "observations": [
+  {
+   "id": "obs-delta-pavonis",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Delta Pavonis",
+   "entityId": "delta-pavonis",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Delta Pavonis, distance 19.893 ±0.015 ly (nearest-stars table). Gaia DR3 source 6427464123776727168 matched by position (epoch J2016.0): Teff 5437.5474 K, radius 1.266 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "delta-pavonis",
+  "name": "Delta Pavonis",
+  "kind": "star",
+  "parentId": "delta-pavonis-barycentre",
+  "systemId": "delta-pavonis",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "delta-pavonis",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Delta Pavonis (G8 IV) in the Delta Pavonis system, 19.893 ±0.015 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "delta-pavonis",
+   "quantity": "radius_km",
+   "value": 880756.2,
+   "unit": "km",
+   "sourceId": "obs-delta-pavonis"
+  },
+  {
+   "entityId": "delta-pavonis",
+   "quantity": "mass_kg",
+   "value": 2.0899134999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-delta-pavonis"
+  },
+  {
+   "entityId": "delta-pavonis",
+   "quantity": "effective_temp_k",
+   "value": 5438,
+   "unit": "K",
+   "sourceId": "obs-delta-pavonis"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "delta-pavonis",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-delta-pavonis"
+   ]
+  }
+ ]
+}

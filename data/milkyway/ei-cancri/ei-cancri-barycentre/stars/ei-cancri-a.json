@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-ei-cancri-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "ei-cancri-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System EI Cancri, distance 16.800 ±0.011 ly (nearest-stars table). Gaia DR3 source 660597997697274752 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5 V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "ei-cancri-a",
+  "name": "EI Cancri A",
+  "kind": "star",
+  "parentId": "ei-cancri-barycentre",
+  "systemId": "ei-cancri",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "ei-cancri-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "EI Cancri A (M5.5 V) in the EI Cancri system, 16.800 ±0.011 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "ei-cancri-a",
+   "quantity": "mass_kg",
+   "value": 2.3862e+29,
+   "unit": "kg",
+   "sourceId": "obs-ei-cancri-a"
+  },
+  {
+   "entityId": "ei-cancri-a",
+   "quantity": "effective_temp_k",
+   "value": 2900,
+   "unit": "K",
+   "sourceId": "obs-ei-cancri-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ei-cancri-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-ei-cancri-a"
+   ]
+  }
+ ]
+}

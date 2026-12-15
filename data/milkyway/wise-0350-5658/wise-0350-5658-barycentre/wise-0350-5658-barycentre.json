@@ -1,0 +1,51 @@
+{
+ "observations": [
+  {
+   "id": "obs-wise-0350-5658-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "WISE 0350−5658§",
+   "entityId": "wise-0350-5658-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 17.84 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "wise-0350-5658-barycentre",
+  "name": "WISE 0350−5658 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "wise-0350-5658",
+  "aliases": [
+   "WISE 0350−5658 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "wise-0350-5658-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the WISE 0350−5658 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "wise-0350-5658-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     330366.63802972256,
+     852075.3492375155,
+     -661594.8091631293
+    ]
+   },
+   "fittedFrom": [
+    "obs-wise-0350-5658-barycentre"
+   ]
+  }
+ ]
+}

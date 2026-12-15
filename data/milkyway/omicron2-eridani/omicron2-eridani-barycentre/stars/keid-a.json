@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-keid-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Keid",
+   "entityId": "keid-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Omicron2 Eridani, distance 16.3330 ±0.0042 ly (nearest-stars table). Gaia DR3 source 3195919528989223040 matched by position (epoch J2016.0) but has no Teff/radius. Teff 5150 K estimated from spectral class K0.5 V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "keid-a",
+  "name": "Keid A",
+  "kind": "star",
+  "parentId": "omicron2-eridani-barycentre",
+  "systemId": "omicron2-eridani",
+  "aliases": [
+   "Keid (A)"
+  ],
+  "color": "#ffb84d",
+  "texture": "keid-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Keid A (K0.5 V) in the Omicron2 Eridani system, 16.3330 ±0.0042 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "keid-a",
+   "quantity": "mass_kg",
+   "value": 1.6703399999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-keid-a"
+  },
+  {
+   "entityId": "keid-a",
+   "quantity": "effective_temp_k",
+   "value": 5150,
+   "unit": "K",
+   "sourceId": "obs-keid-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "keid-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-keid-a"
+   ]
+  }
+ ]
+}

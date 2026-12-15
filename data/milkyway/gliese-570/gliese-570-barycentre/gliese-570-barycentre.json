@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-570-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 570 (Lalande 27173, 33 G. Librae)",
+   "entityId": "gliese-570-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.1987 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-570-barycentre",
+  "name": "Gliese 570 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-570",
+  "aliases": [
+   "Gliese 570 (Lalande 27173, 33 G. Librae) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-570-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 570 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-570-barycentre",
+   "quantity": "mass_kg",
+   "value": 3.483852e+30,
+   "unit": "kg",
+   "sourceId": "obs-gliese-570-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-570-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -808041.1517925326,
+     -548809.3645476573,
+     -721130.6544551044
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-570-barycentre"
+   ]
+  }
+ ]
+}

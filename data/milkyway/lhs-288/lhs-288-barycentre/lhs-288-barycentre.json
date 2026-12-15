@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-lhs-288-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "LHS 288 (Luyten 143-23)",
+   "entityId": "lhs-288-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 15.7586 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "lhs-288-barycentre",
+  "name": "LHS 288 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "lhs-288",
+  "aliases": [
+   "LHS 288 (Luyten 143-23) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "lhs-288-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the LHS 288 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "lhs-288-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.18735e+29,
+   "unit": "kg",
+   "sourceId": "obs-lhs-288-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lhs-288-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -454050.39121163,
+     490142.67295525543,
+     -739453.6492973185
+    ]
+   },
+   "fittedFrom": [
+    "obs-lhs-288-barycentre"
+   ]
+  }
+ ]
+}

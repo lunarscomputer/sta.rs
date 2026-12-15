@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-achird-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Achird",
+   "entityId": "achird-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Eta Cassiopeiae, distance 19.3314 ±0.0025 ly (nearest-stars table). Gaia DR3 source 425040000962559616 matched by position (epoch J2016.0): Teff 5726.01 K, radius 1.1377 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "achird-a",
+  "name": "Achird A",
+  "kind": "star",
+  "parentId": "eta-cassiopeiae-barycentre",
+  "systemId": "eta-cassiopeiae",
+  "aliases": [
+   "Achird (A)"
+  ],
+  "color": "#ffb84d",
+  "texture": "achird-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Achird A (G0 V) in the Eta Cassiopeiae system, 19.3314 ±0.0025 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "achird-a",
+   "quantity": "radius_km",
+   "value": 791497.9,
+   "unit": "km",
+   "sourceId": "obs-achird-a"
+  },
+  {
+   "entityId": "achird-a",
+   "quantity": "mass_kg",
+   "value": 1.932822e+30,
+   "unit": "kg",
+   "sourceId": "obs-achird-a"
+  },
+  {
+   "entityId": "achird-a",
+   "quantity": "effective_temp_k",
+   "value": 5726,
+   "unit": "K",
+   "sourceId": "obs-achird-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "achird-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-achird-a"
+   ]
+  }
+ ]
+}

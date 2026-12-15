@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-stein-2051-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Stein 2051 (Gliese 169.1, G 175-34)",
+   "entityId": "stein-2051-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 17.9925 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "stein-2051-barycentre",
+  "name": "Stein 2051 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "stein-2051",
+  "aliases": [
+   "Stein 2051 (Gliese 169.1, G 175-34) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "stein-2051-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Stein 2051 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "stein-2051-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.714087e+30,
+   "unit": "kg",
+   "sourceId": "obs-stein-2051-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "stein-2051-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     221599.2824270074,
+     110278.18514701165,
+     1110616.6840609172
+    ]
+   },
+   "fittedFrom": [
+    "obs-stein-2051-barycentre"
+   ]
+  }
+ ]
+}

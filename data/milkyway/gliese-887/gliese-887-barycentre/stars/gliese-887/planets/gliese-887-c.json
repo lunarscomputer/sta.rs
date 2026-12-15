@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-887-c",
+   "source": "wikipedia-gliese-887-planetary-system",
+   "sourceId": "Gliese 887 c",
+   "entityId": "gliese-887-c",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "gliese-887-c",
+  "name": "Gliese 887 c",
+  "kind": "planet",
+  "parentId": "gliese-887",
+  "systemId": "gliese-887",
+  "aliases": [
+   "Gliese 887 c"
+  ],
+  "color": "#9aa5b1",
+  "texture": "gliese-887-c",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Gliese 887 c orbits Gliese 887 with semimajor axis 0.121+0.004 −0.005 AU, period 21.784±0.004 d, eccentricity 0.17±0.06, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥ 6.5+1.0 −0.9 M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-887-c",
+   "quantity": "mass_kg",
+   "value": 3.8818e+25,
+   "unit": "kg",
+   "sourceId": "obs-gliese-887-c"
+  },
+  {
+   "entityId": "gliese-887-c",
+   "quantity": "orbital_period_days",
+   "value": 21.784,
+   "unit": "d",
+   "sourceId": "obs-gliese-887-c"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-887-c",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 18101342.3547,
+    "periodDays": 21.784,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 235.9,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-gliese-887-c"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-ross-47",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Ross 47",
+   "entityId": "ross-47",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Ross 47, distance 18.8883 ±0.0031 ly (nearest-stars table). Gaia DR3 source 3340477717172813568 matched by position (epoch J2016.0): Teff 3000.0286 K, radius 0.309 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "ross-47",
+  "name": "Ross 47",
+  "kind": "star",
+  "parentId": "ross-47-barycentre",
+  "systemId": "ross-47",
+  "aliases": [
+   "Ross 47 (Gliese 213)"
+  ],
+  "color": "#ffb84d",
+  "texture": "ross-47",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Ross 47 (M4 V) in the Ross 47 system, 18.8883 ±0.0031 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "ross-47",
+   "quantity": "radius_km",
+   "value": 214971.3,
+   "unit": "km",
+   "sourceId": "obs-ross-47"
+  },
+  {
+   "entityId": "ross-47",
+   "quantity": "mass_kg",
+   "value": 6.95975e+29,
+   "unit": "kg",
+   "sourceId": "obs-ross-47"
+  },
+  {
+   "entityId": "ross-47",
+   "quantity": "effective_temp_k",
+   "value": 3000,
+   "unit": "K",
+   "sourceId": "obs-ross-47"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ross-47",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-ross-47"
+   ]
+  }
+ ]
+}

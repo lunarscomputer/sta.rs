@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-752-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 752 (Wolf 1055, HD 180617)",
+   "entityId": "gliese-752-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.2922 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-752-barycentre",
+  "name": "Gliese 752 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-752",
+  "aliases": [
+   "Gliese 752 (Wolf 1055, HD 180617) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-752-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 752 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-752-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.0638475e+30,
+   "unit": "kg",
+   "sourceId": "obs-gliese-752-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-752-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     400214.35836716247,
+     -1096347.6723374599,
+     -355521.3778822812
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-752-barycentre"
+   ]
+  }
+ ]
+}

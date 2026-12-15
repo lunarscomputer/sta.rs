@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-wise-1541-2250",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "WISE 1541−2250",
+   "entityId": "wise-1541-2250",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System WISE 1541−2250, distance 18.93 ±0.17 ly (nearest-stars table). Teff 600 K estimated from spectral class Y0.5 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "wise-1541-2250",
+  "name": "WISE 1541−2250",
+  "kind": "star",
+  "parentId": "wise-1541-2250-barycentre",
+  "systemId": "wise-1541-2250",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "wise-1541-2250",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "WISE 1541−2250 (Y0.5) in the WISE 1541−2250 system, 18.93 ±0.17 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "wise-1541-2250",
+   "quantity": "mass_kg",
+   "value": 2.18735e+28,
+   "unit": "kg",
+   "sourceId": "obs-wise-1541-2250"
+  },
+  {
+   "entityId": "wise-1541-2250",
+   "quantity": "effective_temp_k",
+   "value": 600,
+   "unit": "K",
+   "sourceId": "obs-wise-1541-2250"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wise-1541-2250",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-wise-1541-2250"
+   ]
+  }
+ ]
+}

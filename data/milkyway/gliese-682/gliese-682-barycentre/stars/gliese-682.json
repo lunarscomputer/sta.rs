@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-682",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 682",
+   "entityId": "gliese-682",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 682, distance 16.3328 ±0.0026 ly (nearest-stars table). Gaia DR3 source 5955305209191546112 matched by position (epoch J2016.0): Teff 3155.8037 K, radius 0.3016 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-682",
+  "name": "Gliese 682",
+  "kind": "star",
+  "parentId": "gliese-682-barycentre",
+  "systemId": "gliese-682",
+  "aliases": [
+   "Gliese 682 (CD-44 11909)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-682",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 682 (M4 V) in the Gliese 682 system, 16.3328 ±0.0026 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-682",
+   "quantity": "radius_km",
+   "value": 209823.1,
+   "unit": "km",
+   "sourceId": "obs-gliese-682"
+  },
+  {
+   "entityId": "gliese-682",
+   "quantity": "mass_kg",
+   "value": 5.36895e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-682"
+  },
+  {
+   "entityId": "gliese-682",
+   "quantity": "effective_temp_k",
+   "value": 3156,
+   "unit": "K",
+   "sourceId": "obs-gliese-682"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-682",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-682"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-lhs-288",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "LHS 288",
+   "entityId": "lhs-288",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System LHS 288, distance 15.7586 ±0.0034 ly (nearest-stars table). Gaia DR3 source 5254061535106490112 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "lhs-288",
+  "name": "LHS 288",
+  "kind": "star",
+  "parentId": "lhs-288-barycentre",
+  "systemId": "lhs-288",
+  "aliases": [
+   "LHS 288 (Luyten 143-23)"
+  ],
+  "color": "#ffb84d",
+  "texture": "lhs-288",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "LHS 288 (M5.5V) in the LHS 288 system, 15.7586 ±0.0034 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "lhs-288",
+   "quantity": "mass_kg",
+   "value": 2.18735e+29,
+   "unit": "kg",
+   "sourceId": "obs-lhs-288"
+  },
+  {
+   "entityId": "lhs-288",
+   "quantity": "effective_temp_k",
+   "value": 2900,
+   "unit": "K",
+   "sourceId": "obs-lhs-288"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lhs-288",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-lhs-288"
+   ]
+  }
+ ]
+}

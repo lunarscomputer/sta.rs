@@ -1,0 +1,68 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-412-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "gliese-412-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 412, distance 15.9969 ±0.0026 ly (nearest-stars table). Gaia DR3 source 778947814402602752 matched by position (epoch J2016.0): Teff 3382.1968 K, radius 0.446 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-412-a",
+  "name": "Gliese 412 A",
+  "kind": "star",
+  "parentId": "gliese-412-barycentre",
+  "systemId": "gliese-412",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "gliese-412-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 412 A (M1.0V) in the Gliese 412 system, 15.9969 ±0.0026 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-412-a",
+   "quantity": "radius_km",
+   "value": 310282.2,
+   "unit": "km",
+   "sourceId": "obs-gliese-412-a"
+  },
+  {
+   "entityId": "gliese-412-a",
+   "quantity": "mass_kg",
+   "value": 9.5448e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-412-a"
+  },
+  {
+   "entityId": "gliese-412-a",
+   "quantity": "effective_temp_k",
+   "value": 3382,
+   "unit": "K",
+   "sourceId": "obs-gliese-412-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-412-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-412-a"
+   ]
+  }
+ ]
+}

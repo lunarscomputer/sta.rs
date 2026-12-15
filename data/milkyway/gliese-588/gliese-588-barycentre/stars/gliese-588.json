@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-588",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 588",
+   "entityId": "gliese-588",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 588, distance 19.2996 ±0.0031 ly (nearest-stars table). Gaia DR3 source 6002807341299977216 matched by position (epoch J2016.0): Teff 3211.7449 K, radius 0.5667 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-588",
+  "name": "Gliese 588",
+  "kind": "star",
+  "parentId": "gliese-588-barycentre",
+  "systemId": "gliese-588",
+  "aliases": [
+   "Gliese 588 (CD-40 9712)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-588",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 588 (M2.5 V) in the Gliese 588 system, 19.2996 ±0.0031 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-588",
+   "quantity": "radius_km",
+   "value": 394253.2,
+   "unit": "km",
+   "sourceId": "obs-gliese-588"
+  },
+  {
+   "entityId": "gliese-588",
+   "quantity": "mass_kg",
+   "value": 8.550549999999999e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-588"
+  },
+  {
+   "entityId": "gliese-588",
+   "quantity": "effective_temp_k",
+   "value": 3212,
+   "unit": "K",
+   "sourceId": "obs-gliese-588"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-588",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-588"
+   ]
+  }
+ ]
+}

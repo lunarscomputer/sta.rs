@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-wolf-424-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Wolf 424 (FL Virginis, LHS 333, Gliese 473)",
+   "entityId": "wolf-424-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 14.595 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "wolf-424-barycentre",
+  "name": "Wolf 424 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "wolf-424",
+  "aliases": [
+   "Wolf 424 (FL Virginis, LHS 333, Gliese 473) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "wolf-424-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Wolf 424 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "wolf-424-barycentre",
+   "quantity": "mass_kg",
+   "value": 5.44849e+29,
+   "unit": "kg",
+   "sourceId": "obs-wolf-424-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wolf-424-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -901989.2690076254,
+     -178614.12829920283,
+     80298.50423401175
+    ]
+   },
+   "fittedFrom": [
+    "obs-wolf-424-barycentre"
+   ]
+  }
+ ]
+}

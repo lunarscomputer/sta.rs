@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-teegarden-s-star-d",
+   "source": "wikipedia-teegardens-star-planetary-system",
+   "sourceId": "Teegarden's Star d",
+   "entityId": "teegarden-s-star-d",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "teegarden-s-star-d",
+  "name": "Teegarden's Star d",
+  "kind": "planet",
+  "parentId": "teegarden-s-star",
+  "systemId": "teegarden-s-star",
+  "aliases": [
+   "Teegarden's Star d"
+  ],
+  "color": "#9aa5b1",
+  "texture": "teegarden-s-star-d",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Teegarden's Star d orbits Teegarden's Star with semimajor axis 0.0791+0.0025 −0.0027 AU, period 26.13+0.03 −0.04 d, eccentricity 0.07+0.10 −0.05, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥0.82±0.17 M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "teegarden-s-star-d",
+   "quantity": "mass_kg",
+   "value": 4.89704e+24,
+   "unit": "kg",
+   "sourceId": "obs-teegarden-s-star-d"
+  },
+  {
+   "entityId": "teegarden-s-star-d",
+   "quantity": "orbital_period_days",
+   "value": 26.13,
+   "unit": "d",
+   "sourceId": "obs-teegarden-s-star-d"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "teegarden-s-star-d",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 11833191.57237,
+    "periodDays": 26.13,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 328.8,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-teegarden-s-star-d"
+   ]
+  }
+ ]
+}

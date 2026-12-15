@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-wolf-424-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "A",
+   "entityId": "wolf-424-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Wolf 424, distance 14.595 ±0.031 ly (nearest-stars table). Gaia DR3 source 3902874650601954816 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2900 K estimated from spectral class M5.5Ve via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "wolf-424-a",
+  "name": "Wolf 424 A",
+  "kind": "star",
+  "parentId": "wolf-424-barycentre",
+  "systemId": "wolf-424",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "wolf-424-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Wolf 424 A (M5.5Ve) in the Wolf 424 system, 14.595 ±0.031 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "wolf-424-a",
+   "quantity": "mass_kg",
+   "value": 2.8435549999999997e+29,
+   "unit": "kg",
+   "sourceId": "obs-wolf-424-a"
+  },
+  {
+   "entityId": "wolf-424-a",
+   "quantity": "effective_temp_k",
+   "value": 2900,
+   "unit": "K",
+   "sourceId": "obs-wolf-424-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wolf-424-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-wolf-424-a"
+   ]
+  }
+ ]
+}

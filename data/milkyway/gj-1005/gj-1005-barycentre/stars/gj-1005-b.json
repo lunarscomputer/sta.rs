@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-1005-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "gj-1005-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System GJ 1005, distance 19.577 ±0.035 ly (nearest-stars table). Teff 3200 K estimated from spectral class M V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "gj-1005-b",
+  "name": "GJ 1005 B",
+  "kind": "star",
+  "parentId": "gj-1005-barycentre",
+  "systemId": "gj-1005",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "gj-1005-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "GJ 1005 B (M V) in the GJ 1005 system, 19.577 ±0.035 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-1005-b",
+   "quantity": "mass_kg",
+   "value": 2.22712e+29,
+   "unit": "kg",
+   "sourceId": "obs-gj-1005-b"
+  },
+  {
+   "entityId": "gj-1005-b",
+   "quantity": "effective_temp_k",
+   "value": 3200,
+   "unit": "K",
+   "sourceId": "obs-gj-1005-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-1005-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gj-1005-b"
+   ]
+  }
+ ]
+}

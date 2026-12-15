@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-82-g-eridani-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "82 G. Eridani (e Eridani, Gliese 139, HD 20794)$",
+   "entityId": "82-g-eridani-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.7045 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "82-g-eridani-barycentre",
+  "name": "82 G. Eridani Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "82-g-eridani",
+  "aliases": [
+   "82 G. Eridani (e Eridani, Gliese 139, HD 20794) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "82-g-eridani-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the 82 G. Eridani system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "82-g-eridani-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.39195e+30,
+   "unit": "kg",
+   "sourceId": "obs-82-g-eridani-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "82-g-eridani-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     585366.6980682557,
+     978137.1549245436,
+     -503431.21768737666
+    ]
+   },
+   "fittedFrom": [
+    "obs-82-g-eridani-barycentre"
+   ]
+  }
+ ]
+}

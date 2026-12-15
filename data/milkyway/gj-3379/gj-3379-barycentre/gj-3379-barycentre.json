@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-3379-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "GJ 3379 (G 99-49)",
+   "entityId": "gj-3379-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 16.9861 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gj-3379-barycentre",
+  "name": "GJ 3379 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gj-3379",
+  "aliases": [
+   "GJ 3379 (G 99-49) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gj-3379-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the GJ 3379 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-3379-barycentre",
+   "quantity": "mass_kg",
+   "value": 4.597412e+29,
+   "unit": "kg",
+   "sourceId": "obs-gj-3379-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-3379-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -273.11296999212743,
+     964299.1865493058,
+     473364.57580464496
+    ]
+   },
+   "fittedFrom": [
+    "obs-gj-3379-barycentre"
+   ]
+  }
+ ]
+}

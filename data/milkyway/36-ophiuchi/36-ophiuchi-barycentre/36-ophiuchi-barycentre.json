@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-36-ophiuchi-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "36 Ophiuchi (Gliese 663)",
+   "entityId": "36-ophiuchi-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.4185 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "36-ophiuchi-barycentre",
+  "name": "36 Ophiuchi Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "36-ophiuchi",
+  "aliases": [
+   "36 Ophiuchi (Gliese 663) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "36-ophiuchi-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the 36 Ophiuchi system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "36-ophiuchi-barycentre",
+   "quantity": "mass_kg",
+   "value": 4.7922850000000004e+30,
+   "unit": "kg",
+   "sourceId": "obs-36-ophiuchi-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "36-ophiuchi-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -212579.76233694807,
+     -769627.1568475487,
+     -933050.3539729975
+    ]
+   },
+   "fittedFrom": [
+    "obs-36-ophiuchi-barycentre"
+   ]
+  }
+ ]
+}

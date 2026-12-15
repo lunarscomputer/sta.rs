@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-70-ophiuchi-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "70-ophiuchi-b",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System 70 Ophiuchi, distance 16.7074 ±0.0087 ly (nearest-stars table). Gaia DR3 source 4468557611977674496 matched by position (epoch J2016.0) but has no Teff/radius. Teff 4450 K estimated from spectral class K5 V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "70-ophiuchi-b",
+  "name": "70 Ophiuchi B",
+  "kind": "star",
+  "parentId": "70-ophiuchi-barycentre",
+  "systemId": "70-ophiuchi",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "70-ophiuchi-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "70 Ophiuchi B (K5 V) in the 70 Ophiuchi system, 16.7074 ±0.0087 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "70-ophiuchi-b",
+   "quantity": "mass_kg",
+   "value": 1.39195e+30,
+   "unit": "kg",
+   "sourceId": "obs-70-ophiuchi-b"
+  },
+  {
+   "entityId": "70-ophiuchi-b",
+   "quantity": "effective_temp_k",
+   "value": 4450,
+   "unit": "K",
+   "sourceId": "obs-70-ophiuchi-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "70-ophiuchi-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-70-ophiuchi-b"
+   ]
+  }
+ ]
+}

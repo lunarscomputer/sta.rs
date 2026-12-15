@@ -1,0 +1,114 @@
+{
+ "observations": [
+  {
+   "id": "obs-ross-128-b",
+   "source": "wikipedia-ross-128-planetary-system",
+   "sourceId": "Ross 128 b",
+   "entityId": "ross-128-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "ross-128-b",
+  "name": "Ross 128 b",
+  "kind": "planet",
+  "parentId": "ross-128",
+  "systemId": "ross-128",
+  "aliases": [
+   "Ross 128 b"
+  ],
+  "color": "#9aa5b1",
+  "texture": "ross-128-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Ross 128 b orbits Ross 128 with semimajor axis 0.049640±0.000004 AU, period 9.8556+0.0012 −0.0011 d, eccentricity 0.21+0.09 −0.10, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥1.40±0.13 M🜨 Earth masses; radius ~1.6+1.1 −0.65[30] R🜨. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "ross-128-b",
+   "quantity": "mass_kg",
+   "value": 8.3608e+24,
+   "unit": "kg",
+   "sourceId": "obs-ross-128-b"
+  },
+  {
+   "entityId": "ross-128-b",
+   "quantity": "radius_km",
+   "value": 10193.6,
+   "unit": "km",
+   "sourceId": "obs-ross-128-b"
+  },
+  {
+   "entityId": "ross-128-b",
+   "quantity": "orbital_period_days",
+   "value": 9.8556,
+   "unit": "d",
+   "sourceId": "obs-ross-128-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ross-128-b",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 7426038.301547999,
+    "periodDays": 9.8556,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 136.9,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-ross-128-b"
+   ]
+  }
+ ]
+}

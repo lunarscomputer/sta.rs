@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-205-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 205 (Wolf 1453, HD 36395)",
+   "entityId": "gliese-205-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 18.6042 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-205-barycentre",
+  "name": "Gliese 205 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-205",
+  "aliases": [
+   "Gliese 205 (Wolf 1453, HD 36395) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-205-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 205 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-205-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.1056060000000001e+30,
+   "unit": "kg",
+   "sourceId": "obs-gliese-205-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-205-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     145852.5268500784,
+     1098912.7760096192,
+     394191.3511506907
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-205-barycentre"
+   ]
+  }
+ ]
+}

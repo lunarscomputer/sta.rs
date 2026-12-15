@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-lacaille-8760-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Lacaille 8760 (AX Microscopii)",
+   "entityId": "lacaille-8760-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 12.9472 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "lacaille-8760-barycentre",
+  "name": "Lacaille 8760 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "lacaille-8760",
+  "aliases": [
+   "Lacaille 8760 (AX Microscopii) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "lacaille-8760-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Lacaille 8760 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "lacaille-8760-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.1931e+30,
+   "unit": "kg",
+   "sourceId": "obs-lacaille-8760-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lacaille-8760-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     483420.2872342322,
+     -176928.03213855263,
+     -636730.9806772172
+    ]
+   },
+   "fittedFrom": [
+    "obs-lacaille-8760-barycentre"
+   ]
+  }
+ ]
+}

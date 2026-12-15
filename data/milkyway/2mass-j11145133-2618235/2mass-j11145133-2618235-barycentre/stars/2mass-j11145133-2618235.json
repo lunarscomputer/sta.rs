@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-2mass-j11145133-2618235",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "2MASS J11145133−2618235",
+   "entityId": "2mass-j11145133-2618235",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System 2MASS J11145133−2618235, distance 18.20 ±0.14 ly (nearest-stars table). Teff 1200 K estimated from spectral class T7.5 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "2mass-j11145133-2618235",
+  "name": "2MASS J11145133−2618235",
+  "kind": "star",
+  "parentId": "2mass-j11145133-2618235-barycentre",
+  "systemId": "2mass-j11145133-2618235",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "2mass-j11145133-2618235",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "2MASS J11145133−2618235 (T7.5) in the 2MASS J11145133−2618235 system, 18.20 ±0.14 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "2mass-j11145133-2618235",
+   "quantity": "mass_kg",
+   "value": 5.76665e+28,
+   "unit": "kg",
+   "sourceId": "obs-2mass-j11145133-2618235"
+  },
+  {
+   "entityId": "2mass-j11145133-2618235",
+   "quantity": "effective_temp_k",
+   "value": 1200,
+   "unit": "K",
+   "sourceId": "obs-2mass-j11145133-2618235"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "2mass-j11145133-2618235",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-2mass-j11145133-2618235"
+   ]
+  }
+ ]
+}

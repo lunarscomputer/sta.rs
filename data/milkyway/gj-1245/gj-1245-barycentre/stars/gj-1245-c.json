@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-1245-c",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "C",
+   "entityId": "gj-1245-c",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System GJ 1245, distance 15.2001 ±0.0034 ly (nearest-stars table). Teff 2900 K estimated from spectral class M5.5 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "gj-1245-c",
+  "name": "GJ 1245 C",
+  "kind": "star",
+  "parentId": "gj-1245-barycentre",
+  "systemId": "gj-1245",
+  "aliases": [
+   "C (G 208-44 B)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gj-1245-c",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "GJ 1245 C (M5.5) in the GJ 1245 system, 15.2001 ±0.0034 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-1245-c",
+   "quantity": "mass_kg",
+   "value": 1.39195e+29,
+   "unit": "kg",
+   "sourceId": "obs-gj-1245-c"
+  },
+  {
+   "entityId": "gj-1245-c",
+   "quantity": "effective_temp_k",
+   "value": 2900,
+   "unit": "K",
+   "sourceId": "obs-gj-1245-c"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-1245-c",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gj-1245-c"
+   ]
+  }
+ ]
+}

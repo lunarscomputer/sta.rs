@@ -1,0 +1,51 @@
+{
+ "observations": [
+  {
+   "id": "obs-ugps-j0722-0540-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "UGPS J0722-0540&",
+   "entityId": "ugps-j0722-0540-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 13.43 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "ugps-j0722-0540-barycentre",
+  "name": "UGPS J0722-0540 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "ugps-j0722-0540",
+  "aliases": [
+   "UGPS J0722-0540 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "ugps-j0722-0540-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the UGPS J0722-0540 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [],
+ "models": [
+  {
+   "entityId": "ugps-j0722-0540-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -297554.0770545107,
+     759185.0889115131,
+     237606.9337110492
+    ]
+   },
+   "fittedFrom": [
+    "obs-ugps-j0722-0540-barycentre"
+   ]
+  }
+ ]
+}

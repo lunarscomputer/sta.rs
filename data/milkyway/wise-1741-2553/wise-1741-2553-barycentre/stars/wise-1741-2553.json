@@ -1,0 +1,54 @@
+{
+ "observations": [
+  {
+   "id": "obs-wise-1741-2553",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "WISE 1741+2553",
+   "entityId": "wise-1741-2553",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System WISE 1741+2553, distance 15.22 ±0.20 ly (nearest-stars table). Teff 1200 K estimated from spectral class T9 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "wise-1741-2553",
+  "name": "WISE 1741+2553",
+  "kind": "star",
+  "parentId": "wise-1741-2553-barycentre",
+  "systemId": "wise-1741-2553",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "wise-1741-2553",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "WISE 1741+2553 (T9) in the WISE 1741+2553 system, 15.22 ±0.20 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "wise-1741-2553",
+   "quantity": "effective_temp_k",
+   "value": 1200,
+   "unit": "K",
+   "sourceId": "obs-wise-1741-2553"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wise-1741-2553",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-wise-1741-2553"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-908",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 908",
+   "entityId": "gliese-908",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 908, distance 19.2745 ±0.0032 ly (nearest-stars table). Gaia DR3 source 2739689239311660672 matched by position (epoch J2016.0): Teff 3619.1145 K, radius 0.4192 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-908",
+  "name": "Gliese 908",
+  "kind": "star",
+  "parentId": "gliese-908-barycentre",
+  "systemId": "gliese-908",
+  "aliases": [
+   "Gliese 908 (Lalande 46650, BR Piscium)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-908",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 908 (M1 V) in the Gliese 908 system, 19.2745 ±0.0032 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-908",
+   "quantity": "radius_km",
+   "value": 291637.4,
+   "unit": "km",
+   "sourceId": "obs-gliese-908"
+  },
+  {
+   "entityId": "gliese-908",
+   "quantity": "mass_kg",
+   "value": 7.35745e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-908"
+  },
+  {
+   "entityId": "gliese-908",
+   "quantity": "effective_temp_k",
+   "value": 3619,
+   "unit": "K",
+   "sourceId": "obs-gliese-908"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-908",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-908"
+   ]
+  }
+ ]
+}

@@ -146,11 +146,11 @@ def first_float(s):
 def parse_radec(s):
     """'14h 29m 43.0s −62° 40′ 46″' -> (ra_deg, dec_deg) or None."""
     m = re.search(r"(\d+)h\s*(\d+)m\s*([\d.]+)s", s)
-    d = re.search(r"([+\-−])\s*(\d+)°\s*(\d+)′\s*([\d.]+)″", s)
+    d = re.search(r"([+\-−–])\s*(\d+)°\s*(\d+)′\s*([\d.]+)″", s)
     if not m or not d:
         return None
     ra = (int(m.group(1)) + int(m.group(2)) / 60 + float(m.group(3)) / 3600) * 15.0
-    sign = -1 if d.group(1) in ("-", "−") else 1
+    sign = -1 if d.group(1) in ("-", "−", "–") else 1
     dec = sign * (int(d.group(2)) + int(d.group(3)) / 60 + float(d.group(4)) / 3600)
     return ra, dec
 
@@ -194,23 +194,29 @@ def phase_deg(name):
 
 
 def load_gaia():
-    path = "tempdata/research/gaia_nearby.csv"
-    if not os.path.exists(path):
-        return []
+    # Merge the <=12.5 ly sample (gaia_nearby.csv) and the <=25 ly sample
+    # (gaia_25ly.csv, parallax > 130 mas), deduped by source_id.
     out = []
-    for r in csv.DictReader(open(path)):
-        try:
-            out.append({
-                "ra": float(r["ra"]), "dec": float(r["dec"]),
-                "parallax": float(r["parallax"]) if r["parallax"] else None,
-                "teff": float(r["teff_gspphot"]) if r.get("teff_gspphot") else None,
-                "radius_rsun": float(r["radius_gspphot"]) if r.get("radius_gspphot") else None,
-                "pmra": float(r["pmra"]) if r.get("pmra") else None,
-                "pmdec": float(r["pmdec"]) if r.get("pmdec") else None,
-                "source_id": r["source_id"],
-            })
-        except (TypeError, ValueError):
+    seen = set()
+    for path in ("tempdata/research/gaia_25ly.csv", "tempdata/research/gaia_nearby.csv"):
+        if not os.path.exists(path):
             continue
+        for r in csv.DictReader(open(path)):
+            if r.get("source_id") in seen:
+                continue
+            seen.add(r.get("source_id"))
+            try:
+                out.append({
+                    "ra": float(r["ra"]), "dec": float(r["dec"]),
+                    "parallax": float(r["parallax"]) if r["parallax"] else None,
+                    "teff": float(r["teff_gspphot"]) if r.get("teff_gspphot") else None,
+                    "radius_rsun": float(r["radius_gspphot"]) if r.get("radius_gspphot") else None,
+                    "pmra": float(r["pmra"]) if r.get("pmra") else None,
+                    "pmdec": float(r["pmdec"]) if r.get("pmdec") else None,
+                    "source_id": r["source_id"],
+                })
+            except (TypeError, ValueError):
+                continue
     return out
 
 

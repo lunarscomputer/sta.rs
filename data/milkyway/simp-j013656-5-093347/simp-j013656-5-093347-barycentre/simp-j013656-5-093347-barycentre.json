@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-simp-j013656-5-093347-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "SIMP J013656.5+093347&",
+   "entityId": "simp-j013656-5-093347-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.955 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "simp-j013656-5-093347-barycentre",
+  "name": "SIMP J013656.5+093347 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "simp-j013656-5-093347",
+  "aliases": [
+   "SIMP J013656.5+093347 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "simp-j013656-5-093347-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the SIMP J013656.5+093347 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "simp-j013656-5-093347-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.3862e+28,
+   "unit": "kg",
+   "sourceId": "obs-simp-j013656-5-093347-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "simp-j013656-5-093347-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     1134761.8251433293,
+     385277.0720030884,
+     395550.032556511
+    ]
+   },
+   "fittedFrom": [
+    "obs-simp-j013656-5-093347-barycentre"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-3379",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "GJ 3379",
+   "entityId": "gj-3379",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System GJ 3379, distance 16.9861 ±0.0027 ly (nearest-stars table). Gaia DR3 source 3316364602541746048 matched by position (epoch J2016.0): Teff 3138.287 K, radius 0.2709 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gj-3379",
+  "name": "GJ 3379",
+  "kind": "star",
+  "parentId": "gj-3379-barycentre",
+  "systemId": "gj-3379",
+  "aliases": [
+   "GJ 3379 (G 99-49)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gj-3379",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "GJ 3379 (M3.5 V) in the GJ 3379 system, 16.9861 ±0.0027 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-3379",
+   "quantity": "radius_km",
+   "value": 188465.1,
+   "unit": "km",
+   "sourceId": "obs-gj-3379"
+  },
+  {
+   "entityId": "gj-3379",
+   "quantity": "mass_kg",
+   "value": 4.597412e+29,
+   "unit": "kg",
+   "sourceId": "obs-gj-3379"
+  },
+  {
+   "entityId": "gj-3379",
+   "quantity": "effective_temp_k",
+   "value": 3138,
+   "unit": "K",
+   "sourceId": "obs-gj-3379"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-3379",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gj-3379"
+   ]
+  }
+ ]
+}

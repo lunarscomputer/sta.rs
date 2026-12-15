@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-eta-cassiopeiae-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Eta Cassiopeiae (Gliese 34)",
+   "entityId": "eta-cassiopeiae-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.3314 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "eta-cassiopeiae-barycentre",
+  "name": "Eta Cassiopeiae Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "eta-cassiopeiae",
+  "aliases": [
+   "Eta Cassiopeiae (Gliese 34) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "eta-cassiopeiae-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Eta Cassiopeiae system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "eta-cassiopeiae-barycentre",
+   "quantity": "mass_kg",
+   "value": 3.0662669999999996e+30,
+   "unit": "kg",
+   "sourceId": "obs-eta-cassiopeiae-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "eta-cassiopeiae-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     636295.7720221267,
+     -284537.5507326253,
+     1004373.733934942
+    ]
+   },
+   "fittedFrom": [
+    "obs-eta-cassiopeiae-barycentre"
+   ]
+  }
+ ]
+}

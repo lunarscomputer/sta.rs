@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-yz-canis-minoris",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "YZ Canis Minoris",
+   "entityId": "yz-canis-minoris",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System YZ Canis Minoris, distance 19.5330 ±0.0040 ly (nearest-stars table). Gaia DR3 source 3136952686035250688 matched by position (epoch J2016.0): Teff 3098.9648 K, radius 0.3721 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "yz-canis-minoris",
+  "name": "YZ Canis Minoris",
+  "kind": "star",
+  "parentId": "yz-canis-minoris-barycentre",
+  "systemId": "yz-canis-minoris",
+  "aliases": [
+   "YZ Canis Minoris (Ross 882, Gliese 285)"
+  ],
+  "color": "#ffb84d",
+  "texture": "yz-canis-minoris",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "YZ Canis Minoris (M4 V) in the YZ Canis Minoris system, 19.5330 ±0.0040 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "yz-canis-minoris",
+   "quantity": "radius_km",
+   "value": 258870.0,
+   "unit": "km",
+   "sourceId": "obs-yz-canis-minoris"
+  },
+  {
+   "entityId": "yz-canis-minoris",
+   "quantity": "mass_kg",
+   "value": 6.12458e+29,
+   "unit": "kg",
+   "sourceId": "obs-yz-canis-minoris"
+  },
+  {
+   "entityId": "yz-canis-minoris",
+   "quantity": "effective_temp_k",
+   "value": 3099,
+   "unit": "K",
+   "sourceId": "obs-yz-canis-minoris"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "yz-canis-minoris",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-yz-canis-minoris"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "observations": [
+  {
+   "id": "obs-lp-816-60",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "LP 816-60",
+   "entityId": "lp-816-60",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System LP 816-60, distance 18.3305 ±0.0038 ly (nearest-stars table). Gaia DR3 source 6882963066420161664 matched by position (epoch J2016.0): Teff 3000.1555 K, radius 0.305 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "lp-816-60",
+  "name": "LP 816-60",
+  "kind": "star",
+  "parentId": "lp-816-60-barycentre",
+  "systemId": "lp-816-60",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "lp-816-60",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "LP 816-60 (M3.5 V) in the LP 816-60 system, 18.3305 ±0.0038 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "lp-816-60",
+   "quantity": "radius_km",
+   "value": 212188.5,
+   "unit": "km",
+   "sourceId": "obs-lp-816-60"
+  },
+  {
+   "entityId": "lp-816-60",
+   "quantity": "mass_kg",
+   "value": 4.45424e+29,
+   "unit": "kg",
+   "sourceId": "obs-lp-816-60"
+  },
+  {
+   "entityId": "lp-816-60",
+   "quantity": "effective_temp_k",
+   "value": 3000,
+   "unit": "K",
+   "sourceId": "obs-lp-816-60"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lp-816-60",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-lp-816-60"
+   ]
+  }
+ ]
+}

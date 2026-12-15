@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-1",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 1",
+   "entityId": "gliese-1",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 1, distance 14.1747 ±0.0022 ly (nearest-stars table). Gaia DR3 source 2306965202564744064 matched by position (epoch J2016.0): Teff 3355.3533 K, radius 0.4591 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-1",
+  "name": "Gliese 1",
+  "kind": "star",
+  "parentId": "gliese-1-barycentre",
+  "systemId": "gliese-1",
+  "aliases": [
+   "Gliese 1 (CD−37°15492)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-1",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 1 (M1.5 V) in the Gliese 1 system, 14.1747 ±0.0022 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-1",
+   "quantity": "radius_km",
+   "value": 319395.9,
+   "unit": "km",
+   "sourceId": "obs-gliese-1"
+  },
+  {
+   "entityId": "gliese-1",
+   "quantity": "effective_temp_k",
+   "value": 3355,
+   "unit": "K",
+   "sourceId": "obs-gliese-1"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-1",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-1"
+   ]
+  }
+ ]
+}

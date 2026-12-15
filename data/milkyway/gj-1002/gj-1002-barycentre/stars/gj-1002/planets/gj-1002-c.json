@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-gj-1002-c",
+   "source": "wikipedia-gj-1002-planetary-system",
+   "sourceId": "GJ 1002 c",
+   "entityId": "gj-1002-c",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "gj-1002-c",
+  "name": "GJ 1002 c",
+  "kind": "planet",
+  "parentId": "gj-1002",
+  "systemId": "gj-1002",
+  "aliases": [
+   "GJ 1002 c"
+  ],
+  "color": "#9aa5b1",
+  "texture": "gj-1002-c",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "GJ 1002 c orbits GJ 1002 with semimajor axis 0.0738±0.0021 AU, period 21.202±0.013 d, eccentricity —, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥1.36±0.17 M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "gj-1002-c",
+   "quantity": "mass_kg",
+   "value": 8.121920000000001e+24,
+   "unit": "kg",
+   "sourceId": "obs-gj-1002-c"
+  },
+  {
+   "entityId": "gj-1002-c",
+   "quantity": "orbital_period_days",
+   "value": 21.202,
+   "unit": "d",
+   "sourceId": "obs-gj-1002-c"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gj-1002-c",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 11040322.85766,
+    "periodDays": 21.202,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 153.7,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-gj-1002-c"
+   ]
+  }
+ ]
+}

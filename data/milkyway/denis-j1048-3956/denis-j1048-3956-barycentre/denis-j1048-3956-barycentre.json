@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-denis-j1048-3956-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "DENIS J1048−3956",
+   "entityId": "denis-j1048-3956-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 13.1932 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "denis-j1048-3956-barycentre",
+  "name": "DENIS J1048−3956 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "denis-j1048-3956",
+  "aliases": [
+   "DENIS J1048−3956 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "denis-j1048-3956-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the DENIS J1048−3956 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "denis-j1048-3956-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.5908e+29,
+   "unit": "kg",
+   "sourceId": "obs-denis-j1048-3956-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "denis-j1048-3956-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -608657.8290505882,
+     393829.72109276376,
+     -413010.11509007565
+    ]
+   },
+   "fittedFrom": [
+    "obs-denis-j1048-3956-barycentre"
+   ]
+  }
+ ]
+}

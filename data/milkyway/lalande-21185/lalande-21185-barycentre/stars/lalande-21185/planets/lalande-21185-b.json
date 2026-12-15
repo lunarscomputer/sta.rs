@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-lalande-21185-b",
+   "source": "wikipedia-lalande-21185-planetary-system",
+   "sourceId": "Lalande 21185 b",
+   "entityId": "lalande-21185-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "lalande-21185-b",
+  "name": "Lalande 21185 b",
+  "kind": "planet",
+  "parentId": "lalande-21185",
+  "systemId": "lalande-21185",
+  "aliases": [
+   "Lalande 21185 b"
+  ],
+  "color": "#9aa5b1",
+  "texture": "lalande-21185-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Lalande 21185 b orbits Lalande 21185 with semimajor axis 0.07879+0.00056 −0.00055 AU, period 12.9394+0.0014 −0.0013 d, eccentricity 0.063+0.061 −0.043, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥2.69+0.19 −0.18 M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "lalande-21185-b",
+   "quantity": "mass_kg",
+   "value": 1.606468e+25,
+   "unit": "kg",
+   "sourceId": "obs-lalande-21185-b"
+  },
+  {
+   "entityId": "lalande-21185-b",
+   "quantity": "orbital_period_days",
+   "value": 12.9394,
+   "unit": "d",
+   "sourceId": "obs-lalande-21185-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "lalande-21185-b",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 11786816.232453,
+    "periodDays": 12.9394,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 331.4,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-lalande-21185-b"
+   ]
+  }
+ ]
+}

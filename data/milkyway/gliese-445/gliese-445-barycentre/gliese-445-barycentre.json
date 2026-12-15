@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-445-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 445 (LHS 2459, G 254-29)",
+   "entityId": "gliese-445-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 17.1368 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-445-barycentre",
+  "name": "Gliese 445 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-445",
+  "aliases": [
+   "Gliese 445 (LHS 2459, G 254-29) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-445-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 445 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-445-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.7839e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-445-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-445-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -212214.95244936438,
+     -412252.6655049038,
+     979553.9514667775
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-445-barycentre"
+   ]
+  }
+ ]
+}

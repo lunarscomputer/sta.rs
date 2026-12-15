@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-tz-arietis-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "TZ Arietis (Gliese 83.1, L 1159–16)",
+   "entityId": "tz-arietis-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 14.578 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "tz-arietis-barycentre",
+  "name": "TZ Arietis Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "tz-arietis",
+  "aliases": [
+   "TZ Arietis (Gliese 83.1, L 1159–16) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "tz-arietis-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the TZ Arietis system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "tz-arietis-barycentre",
+   "quantity": "mass_kg",
+   "value": 2.7839e+29,
+   "unit": "kg",
+   "sourceId": "obs-tz-arietis-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "tz-arietis-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     777354.7058645544,
+     329864.65807445993,
+     369947.27114197717
+    ]
+   },
+   "fittedFrom": [
+    "obs-tz-arietis-barycentre"
+   ]
+  }
+ ]
+}

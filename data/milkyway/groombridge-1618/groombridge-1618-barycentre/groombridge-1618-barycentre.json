@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-groombridge-1618-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Groombridge 1618 (Gliese 380)$",
+   "entityId": "groombridge-1618-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 15.8857 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "groombridge-1618-barycentre",
+  "name": "Groombridge 1618 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "groombridge-1618",
+  "aliases": [
+   "Groombridge 1618 (Gliese 380) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "groombridge-1618-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Groombridge 1618 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "groombridge-1618-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.3322950000000002e+30,
+   "unit": "kg",
+   "sourceId": "obs-groombridge-1618-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "groombridge-1618-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -581065.8815627956,
+     -30173.96362866601,
+     818981.6574659146
+    ]
+   },
+   "fittedFrom": [
+    "obs-groombridge-1618-barycentre"
+   ]
+  }
+ ]
+}

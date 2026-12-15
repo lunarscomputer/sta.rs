@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-omicron2-eridani-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Omicron2 Eridani (40 Eridani, Gliese 166)",
+   "entityId": "omicron2-eridani-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 16.333 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "omicron2-eridani-barycentre",
+  "name": "Omicron2 Eridani Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "omicron2-eridani",
+  "aliases": [
+   "Omicron2 Eridani (40 Eridani, Gliese 166) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "omicron2-eridani-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Omicron2 Eridani system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "omicron2-eridani-barycentre",
+   "quantity": "mass_kg",
+   "value": 3.2146091e+30,
+   "unit": "kg",
+   "sourceId": "obs-omicron2-eridani-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "omicron2-eridani-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     451689.62877296034,
+     897587.4831007832,
+     239227.31917106558
+    ]
+   },
+   "fittedFrom": [
+    "obs-omicron2-eridani-barycentre"
+   ]
+  }
+ ]
+}

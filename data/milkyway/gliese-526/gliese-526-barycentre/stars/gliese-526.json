@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-526",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 526",
+   "entityId": "gliese-526",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 526, distance 17.7263 ±0.0024 ly (nearest-stars table). Gaia DR3 source 3741297293732404352 matched by position (epoch J2016.0): Teff 3424.9907 K, radius 0.5658 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-526",
+  "name": "Gliese 526",
+  "kind": "star",
+  "parentId": "gliese-526-barycentre",
+  "systemId": "gliese-526",
+  "aliases": [
+   "Gliese 526 (Wolf 498, HD 119850)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-526",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 526 (M1 V) in the Gliese 526 system, 17.7263 ±0.0024 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-526",
+   "quantity": "radius_km",
+   "value": 393627.1,
+   "unit": "km",
+   "sourceId": "obs-gliese-526"
+  },
+  {
+   "entityId": "gliese-526",
+   "quantity": "mass_kg",
+   "value": 5.5678e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-526"
+  },
+  {
+   "entityId": "gliese-526",
+   "quantity": "effective_temp_k",
+   "value": 3425,
+   "unit": "K",
+   "sourceId": "obs-gliese-526"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-526",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-526"
+   ]
+  }
+ ]
+}

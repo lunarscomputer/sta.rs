@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-674",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 674",
+   "entityId": "gliese-674",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 674, distance 14.8492 ±0.0018 ly (nearest-stars table). Gaia DR3 source 5951824121022278144 matched by position (epoch J2016.0): Teff 3274.975 K, radius 0.4162 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-674",
+  "name": "Gliese 674",
+  "kind": "star",
+  "parentId": "gliese-674-barycentre",
+  "systemId": "gliese-674",
+  "aliases": [
+   "Gliese 674 (LHS 449)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-674",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 674 (M3.0V) in the Gliese 674 system, 14.8492 ±0.0018 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-674",
+   "quantity": "radius_km",
+   "value": 289550.3,
+   "unit": "km",
+   "sourceId": "obs-gliese-674"
+  },
+  {
+   "entityId": "gliese-674",
+   "quantity": "mass_kg",
+   "value": 6.95975e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-674"
+  },
+  {
+   "entityId": "gliese-674",
+   "quantity": "effective_temp_k",
+   "value": 3275,
+   "unit": "K",
+   "sourceId": "obs-gliese-674"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-674",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-674"
+   ]
+  }
+ ]
+}

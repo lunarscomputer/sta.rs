@@ -1,0 +1,68 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-832",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 832",
+   "entityId": "gliese-832",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 832, distance 16.2005 ±0.0019 ly (nearest-stars table). Gaia DR3 source 6562924609150908416 matched by position (epoch J2016.0): Teff 3310.1243 K, radius 0.5305 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-832",
+  "name": "Gliese 832",
+  "kind": "star",
+  "parentId": "gliese-832-barycentre",
+  "systemId": "gliese-832",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "gliese-832",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 832 (M1.5 V) in the Gliese 832 system, 16.2005 ±0.0019 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-832",
+   "quantity": "radius_km",
+   "value": 369068.8,
+   "unit": "km",
+   "sourceId": "obs-gliese-832"
+  },
+  {
+   "entityId": "gliese-832",
+   "quantity": "mass_kg",
+   "value": 8.948250000000001e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-832"
+  },
+  {
+   "entityId": "gliese-832",
+   "quantity": "effective_temp_k",
+   "value": 3310,
+   "unit": "K",
+   "sourceId": "obs-gliese-832"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-832",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-832"
+   ]
+  }
+ ]
+}

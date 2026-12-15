@@ -1,0 +1,54 @@
+{
+ "observations": [
+  {
+   "id": "obs-wise-j150649-97-702736-1",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "WISE J150649.97+702736.1",
+   "entityId": "wise-j150649-97-702736-1",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System WISE J150649.97+702736.1, distance 16.856 ±0.052 ly (nearest-stars table). Gaia DR3 source 1695191332232990720 matched by position (epoch J2016.0) but has no Teff/radius. Teff 1200 K estimated from spectral class T6 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "wise-j150649-97-702736-1",
+  "name": "WISE J150649.97+702736.1",
+  "kind": "star",
+  "parentId": "wise-j150649-97-702736-1-barycentre",
+  "systemId": "wise-j150649-97-702736-1",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "wise-j150649-97-702736-1",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "WISE J150649.97+702736.1 (T6) in the WISE J150649.97+702736.1 system, 16.856 ±0.052 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "wise-j150649-97-702736-1",
+   "quantity": "effective_temp_k",
+   "value": 1200,
+   "unit": "K",
+   "sourceId": "obs-wise-j150649-97-702736-1"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wise-j150649-97-702736-1",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-wise-j150649-97-702736-1"
+   ]
+  }
+ ]
+}

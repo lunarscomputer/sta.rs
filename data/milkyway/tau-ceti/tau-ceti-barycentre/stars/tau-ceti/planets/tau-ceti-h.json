@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-tau-ceti-h",
+   "source": "wikipedia-tau-ceti-planetary-system",
+   "sourceId": "Tau Ceti h",
+   "entityId": "tau-ceti-h",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "tau-ceti-h",
+  "name": "Tau Ceti h",
+  "kind": "planet",
+  "parentId": "tau-ceti",
+  "systemId": "tau-ceti",
+  "aliases": [
+   "Tau Ceti h"
+  ],
+  "color": "#9aa5b1",
+  "texture": "tau-ceti-h",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Tau Ceti h orbits Tau Ceti with semimajor axis 0.243 ± 0.003 AU, period 49.41+0.08 −0.10 d, eccentricity 0.23+0.16 −0.15, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥1.83+0.68 −0.26 M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "tau-ceti-h",
+   "quantity": "mass_kg",
+   "value": 1.0928760000000001e+25,
+   "unit": "kg",
+   "sourceId": "obs-tau-ceti-h"
+  },
+  {
+   "entityId": "tau-ceti-h",
+   "quantity": "orbital_period_days",
+   "value": 49.41,
+   "unit": "d",
+   "sourceId": "obs-tau-ceti-h"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "tau-ceti-h",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 36352282.58009999,
+    "periodDays": 49.41,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 11.1,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-tau-ceti-h"
+   ]
+  }
+ ]
+}

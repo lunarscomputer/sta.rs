@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-693",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 693",
+   "entityId": "gliese-693",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 693, distance 19.2078 ±0.0053 ly (nearest-stars table). Gaia DR3 source 5918660719983560192 matched by position (epoch J2016.0): Teff 3104.3184 K, radius 0.3442 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-693",
+  "name": "Gliese 693",
+  "kind": "star",
+  "parentId": "gliese-693-barycentre",
+  "systemId": "gliese-693",
+  "aliases": [
+   "Gliese 693 (Luyten 205–128)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-693",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 693 (M3 V) in the Gliese 693 system, 19.2078 ±0.0053 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-693",
+   "quantity": "radius_km",
+   "value": 239459.9,
+   "unit": "km",
+   "sourceId": "obs-gliese-693"
+  },
+  {
+   "entityId": "gliese-693",
+   "quantity": "mass_kg",
+   "value": 5.1701e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-693"
+  },
+  {
+   "entityId": "gliese-693",
+   "quantity": "effective_temp_k",
+   "value": 3104,
+   "unit": "K",
+   "sourceId": "obs-gliese-693"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-693",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-693"
+   ]
+  }
+ ]
+}

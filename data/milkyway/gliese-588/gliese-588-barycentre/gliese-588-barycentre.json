@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-588-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 588 (CD-40 9712)",
+   "entityId": "gliese-588-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.2996 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-588-barycentre",
+  "name": "Gliese 588 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-588",
+  "aliases": [
+   "Gliese 588 (CD-40 9712) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-588-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 588 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-588-barycentre",
+   "quantity": "mass_kg",
+   "value": 8.550549999999999e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-588-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-588-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -551346.6800008283,
+     -352324.7760543215,
+     -1030325.8938988367
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-588-barycentre"
+   ]
+  }
+ ]
+}

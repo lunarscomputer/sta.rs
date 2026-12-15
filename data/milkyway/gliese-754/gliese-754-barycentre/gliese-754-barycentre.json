@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-754-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 754 (Luyten 347–14)",
+   "entityId": "gliese-754-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.2724 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-754-barycentre",
+  "name": "Gliese 754 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-754",
+  "aliases": [
+   "Gliese 754 (Luyten 347–14) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-754-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 754 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-754-barycentre",
+   "quantity": "mass_kg",
+   "value": 3.4401049999999994e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-754-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-754-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     294673.28838966525,
+     -388670.861002461,
+     -1116957.44427732
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-754-barycentre"
+   ]
+  }
+ ]
+}

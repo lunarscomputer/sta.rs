@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-denis-j1048-3956",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "DENIS J1048−3956",
+   "entityId": "denis-j1048-3956",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System DENIS J1048−3956, distance 13.1932 ±0.0027 ly (nearest-stars table). Gaia DR3 source 5393446658454453632 matched by position (epoch J2016.0) but has no Teff/radius. Teff 2400 K estimated from spectral class M8.5V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "denis-j1048-3956",
+  "name": "DENIS J1048−3956",
+  "kind": "star",
+  "parentId": "denis-j1048-3956-barycentre",
+  "systemId": "denis-j1048-3956",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "denis-j1048-3956",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "DENIS J1048−3956 (M8.5V) in the DENIS J1048−3956 system, 13.1932 ±0.0027 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "denis-j1048-3956",
+   "quantity": "mass_kg",
+   "value": 1.5908e+29,
+   "unit": "kg",
+   "sourceId": "obs-denis-j1048-3956"
+  },
+  {
+   "entityId": "denis-j1048-3956",
+   "quantity": "effective_temp_k",
+   "value": 2400,
+   "unit": "K",
+   "sourceId": "obs-denis-j1048-3956"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "denis-j1048-3956",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-denis-j1048-3956"
+   ]
+  }
+ ]
+}

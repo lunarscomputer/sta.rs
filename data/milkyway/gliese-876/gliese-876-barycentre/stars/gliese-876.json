@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-876",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 876",
+   "entityId": "gliese-876",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 876, distance 15.2382 ±0.0025 ly (nearest-stars table). Gaia DR3 source 2603090003484152064 matched by position (epoch J2016.0): Teff 3185.4407 K, radius 0.3775 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-876",
+  "name": "Gliese 876",
+  "kind": "star",
+  "parentId": "gliese-876-barycentre",
+  "systemId": "gliese-876",
+  "aliases": [
+   "Gliese 876 (Ross 780)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-876",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 876 (M3.5V) in the Gliese 876 system, 15.2382 ±0.0025 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-876",
+   "quantity": "radius_km",
+   "value": 262626.8,
+   "unit": "km",
+   "sourceId": "obs-gliese-876"
+  },
+  {
+   "entityId": "gliese-876",
+   "quantity": "mass_kg",
+   "value": 7.35745e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-876"
+  },
+  {
+   "entityId": "gliese-876",
+   "quantity": "effective_temp_k",
+   "value": 3185,
+   "unit": "K",
+   "sourceId": "obs-gliese-876"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-876",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-876"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-ross-614-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "ross-614-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Ross 614, distance 13.363 ±0.040 ly (nearest-stars table). Teff 2900 K estimated from spectral class M5.5V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "ross-614-b",
+  "name": "Ross 614 B",
+  "kind": "star",
+  "parentId": "ross-614-barycentre",
+  "systemId": "ross-614",
+  "aliases": [
+   "B (LHS 1850)"
+  ],
+  "color": "#ffb84d",
+  "texture": "ross-614-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Ross 614 B (M5.5V) in the Ross 614 system, 13.363 ±0.040 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "ross-614-b",
+   "quantity": "mass_kg",
+   "value": 2.207235e+29,
+   "unit": "kg",
+   "sourceId": "obs-ross-614-b"
+  },
+  {
+   "entityId": "ross-614-b",
+   "quantity": "effective_temp_k",
+   "value": 2900,
+   "unit": "K",
+   "sourceId": "obs-ross-614-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "ross-614-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-ross-614-b"
+   ]
+  }
+ ]
+}

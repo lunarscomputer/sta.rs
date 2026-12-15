@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-van-maanen-s-star-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Van Maanen's Star (Gliese 35, LHS 7)‡",
+   "entityId": "van-maanen-s-star-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 14.0718 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "van-maanen-s-star-barycentre",
+  "name": "Van Maanen's Star Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "van-maanen-s-star",
+  "aliases": [
+   "Van Maanen's Star (Gliese 35, LHS 7) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "van-maanen-s-star-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Van Maanen's Star system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "van-maanen-s-star-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.3322950000000002e+30,
+   "unit": "kg",
+   "sourceId": "obs-van-maanen-s-star-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "van-maanen-s-star-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     865674.5245536375,
+     139802.3035063177,
+     151700.50797650142
+    ]
+   },
+   "fittedFrom": [
+    "obs-van-maanen-s-star-barycentre"
+   ]
+  }
+ ]
+}

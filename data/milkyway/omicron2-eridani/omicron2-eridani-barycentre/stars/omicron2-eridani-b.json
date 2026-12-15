@@ -1,0 +1,61 @@
+{
+ "observations": [
+  {
+   "id": "obs-omicron2-eridani-b",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "B",
+   "entityId": "omicron2-eridani-b",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Omicron2 Eridani, distance 16.3330 ±0.0042 ly (nearest-stars table). Gaia DR3 source 3195919254111315712 matched by position (epoch J2016.0) but has no Teff/radius. Teff 12600 K estimated from spectral class DA4 via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "omicron2-eridani-b",
+  "name": "Omicron2 Eridani B",
+  "kind": "star",
+  "parentId": "omicron2-eridani-barycentre",
+  "systemId": "omicron2-eridani",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "omicron2-eridani-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Omicron2 Eridani B (DA4) in the Omicron2 Eridani system, 16.3330 ±0.0042 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "omicron2-eridani-b",
+   "quantity": "mass_kg",
+   "value": 1.1394105e+30,
+   "unit": "kg",
+   "sourceId": "obs-omicron2-eridani-b"
+  },
+  {
+   "entityId": "omicron2-eridani-b",
+   "quantity": "effective_temp_k",
+   "value": 12600,
+   "unit": "K",
+   "sourceId": "obs-omicron2-eridani-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "omicron2-eridani-b",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-omicron2-eridani-b"
+   ]
+  }
+ ]
+}

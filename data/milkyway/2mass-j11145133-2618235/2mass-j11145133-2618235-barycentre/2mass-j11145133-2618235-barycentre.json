@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-2mass-j11145133-2618235-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "2MASS J11145133−2618235§",
+   "entityId": "2mass-j11145133-2618235-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 18.2 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "2mass-j11145133-2618235-barycentre",
+  "name": "2MASS J11145133−2618235 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "2mass-j11145133-2618235",
+  "aliases": [
+   "2MASS J11145133−2618235 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "2mass-j11145133-2618235-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the 2MASS J11145133−2618235 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "2mass-j11145133-2618235-barycentre",
+   "quantity": "mass_kg",
+   "value": 5.76665e+28,
+   "unit": "kg",
+   "sourceId": "obs-2mass-j11145133-2618235-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "2mass-j11145133-2618235-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -1011832.3994461705,
+     388170.4671040297,
+     -387674.2782364923
+    ]
+   },
+   "fittedFrom": [
+    "obs-2mass-j11145133-2618235-barycentre"
+   ]
+  }
+ ]
+}

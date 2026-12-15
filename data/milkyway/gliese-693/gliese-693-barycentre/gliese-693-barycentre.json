@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-693-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "Gliese 693 (Luyten 205–128)",
+   "entityId": "gliese-693-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 19.2078 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "gliese-693-barycentre",
+  "name": "Gliese 693 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "gliese-693",
+  "aliases": [
+   "Gliese 693 (Luyten 205–128) barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "gliese-693-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the Gliese 693 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-693-barycentre",
+   "quantity": "mass_kg",
+   "value": 5.1701e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-693-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-693-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -38499.06996061827,
+     -194043.21237777697,
+     -1198505.1082356183
+    ]
+   },
+   "fittedFrom": [
+    "obs-gliese-693-barycentre"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-251",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 251",
+   "entityId": "gliese-251",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 251, distance 18.2146 ±0.0028 ly (nearest-stars table). Gaia DR3 source 939072613334579328 matched by position (epoch J2016.0): Teff 3337.7017 K, radius 0.3829 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-251",
+  "name": "Gliese 251",
+  "kind": "star",
+  "parentId": "gliese-251-barycentre",
+  "systemId": "gliese-251",
+  "aliases": [
+   "Gliese 251 (Wolf 294, HD 265866)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-251",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 251 (M3 V) in the Gliese 251 system, 18.2146 ±0.0028 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-251",
+   "quantity": "radius_km",
+   "value": 266383.5,
+   "unit": "km",
+   "sourceId": "obs-gliese-251"
+  },
+  {
+   "entityId": "gliese-251",
+   "quantity": "mass_kg",
+   "value": 7.1586e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-251"
+  },
+  {
+   "entityId": "gliese-251",
+   "quantity": "effective_temp_k",
+   "value": 3338,
+   "unit": "K",
+   "sourceId": "obs-gliese-251"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-251",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-251"
+   ]
+  }
+ ]
+}

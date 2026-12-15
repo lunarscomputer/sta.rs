@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-876-d",
+   "source": "wikipedia-gliese-876-planetary-system",
+   "sourceId": "Gliese 876 d",
+   "entityId": "gliese-876-d",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "gliese-876-d",
+  "name": "Gliese 876 d",
+  "kind": "planet",
+  "parentId": "gliese-876",
+  "systemId": "gliese-876",
+  "aliases": [
+   "Gliese 876 d"
+  ],
+  "color": "#9aa5b1",
+  "texture": "gliese-876-d",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Gliese 876 d orbits Gliese 876 with semimajor axis 0.0218±0.0001 AU, period 1.9377904+0.0000064 −0.0000073[39] d, eccentricity 0.104±0.042, published inclination 56.7±1.0[39] (sky plane; rendered in the equatorial plane). Minimum mass 6.68±0.22[39][note 1] M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-876-d",
+   "quantity": "mass_kg",
+   "value": 3.9892960000000005e+25,
+   "unit": "kg",
+   "sourceId": "obs-gliese-876-d"
+  },
+  {
+   "entityId": "gliese-876-d",
+   "quantity": "orbital_period_days",
+   "value": 1.9377904,
+   "unit": "d",
+   "sourceId": "obs-gliese-876-d"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-876-d",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 3261233.58126,
+    "periodDays": 1.9377904,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 125.1,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-gliese-876-d"
+   ]
+  }
+ ]
+}

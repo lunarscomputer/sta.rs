@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-674-b",
+   "source": "wikipedia-gliese-674-planetary-system",
+   "sourceId": "Gliese 674 b",
+   "entityId": "gliese-674-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "gliese-674-b",
+  "name": "Gliese 674 b",
+  "kind": "planet",
+  "parentId": "gliese-674",
+  "systemId": "gliese-674",
+  "aliases": [
+   "Gliese 674 b"
+  ],
+  "color": "#9aa5b1",
+  "texture": "gliese-674-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Gliese 674 b orbits Gliese 674 with semimajor axis 0.03867087(15) AU, period 4.69502±0.00003 d, eccentricity 0.242+0.012 −0.013, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥10.95±0.14 M🜨 Earth masses; radius —. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-674-b",
+   "quantity": "mass_kg",
+   "value": 6.53934e+25,
+   "unit": "kg",
+   "sourceId": "obs-gliese-674-b"
+  },
+  {
+   "entityId": "gliese-674-b",
+   "quantity": "orbital_period_days",
+   "value": 4.69502,
+   "unit": "d",
+   "sourceId": "obs-gliese-674-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-674-b",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 5785079.810116509,
+    "periodDays": 4.69502,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 74.3,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-gliese-674-b"
+   ]
+  }
+ ]
+}

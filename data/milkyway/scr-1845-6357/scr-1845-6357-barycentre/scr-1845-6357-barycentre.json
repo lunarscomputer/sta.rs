@@ -1,0 +1,59 @@
+{
+ "observations": [
+  {
+   "id": "obs-scr-1845-6357-barycentre",
+   "source": "wikipedia-nearest-stars",
+   "sourceId": "SCR 1845−6357",
+   "entityId": "scr-1845-6357-barycentre",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System barycentre placed at RA/Dec J2000 + distance 13.0638 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic."
+  }
+ ],
+ "entity": {
+  "id": "scr-1845-6357-barycentre",
+  "name": "SCR 1845−6357 Barycentre",
+  "kind": "barycentre",
+  "parentId": null,
+  "systemId": "scr-1845-6357",
+  "aliases": [
+   "SCR 1845−6357 barycentre"
+  ],
+  "color": "#8a8f98",
+  "texture": "scr-1845-6357-barycentre",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "description": "Barycentre of the SCR 1845−6357 system (anchor for its components' orbits).",
+  "composition": "Not applicable (dynamical anchor point)."
+ },
+ "properties": [
+  {
+   "entityId": "scr-1845-6357-barycentre",
+   "quantity": "mass_kg",
+   "value": 1.9885e+29,
+   "unit": "kg",
+   "sourceId": "obs-scr-1845-6357-barycentre"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "scr-1845-6357-barycentre",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     70885.35476662361,
+     -31021.679804167594,
+     -822537.403135672
+    ]
+   },
+   "fittedFrom": [
+    "obs-scr-1845-6357-barycentre"
+   ]
+  }
+ ]
+}

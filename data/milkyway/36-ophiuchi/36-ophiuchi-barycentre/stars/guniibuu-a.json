@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-guniibuu-a",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Guniibuu",
+   "entityId": "guniibuu-a",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System 36 Ophiuchi, distance 19.4185 ±0.0036 ly (nearest-stars table). Gaia DR3 source 4109030160308317312 matched by position (epoch J2016.0): Teff 4997.0127 K, radius 0.7682 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "guniibuu-a",
+  "name": "Guniibuu A",
+  "kind": "star",
+  "parentId": "36-ophiuchi-barycentre",
+  "systemId": "36-ophiuchi",
+  "aliases": [
+   "Guniibuu (A)"
+  ],
+  "color": "#ffb84d",
+  "texture": "guniibuu-a",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Guniibuu A (K1.5 V) in the 36 Ophiuchi system, 19.4185 ±0.0036 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "guniibuu-a",
+   "quantity": "radius_km",
+   "value": 534436.7,
+   "unit": "km",
+   "sourceId": "obs-guniibuu-a"
+  },
+  {
+   "entityId": "guniibuu-a",
+   "quantity": "mass_kg",
+   "value": 1.6902249999999998e+30,
+   "unit": "kg",
+   "sourceId": "obs-guniibuu-a"
+  },
+  {
+   "entityId": "guniibuu-a",
+   "quantity": "effective_temp_k",
+   "value": 4997,
+   "unit": "K",
+   "sourceId": "obs-guniibuu-a"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "guniibuu-a",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-guniibuu-a"
+   ]
+  }
+ ]
+}

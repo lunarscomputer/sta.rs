@@ -1,0 +1,107 @@
+{
+ "observations": [
+  {
+   "id": "obs-yz-ceti-d",
+   "source": "wikipedia-yz-ceti-planetary-system",
+   "sourceId": "YZ Ceti d",
+   "entityId": "yz-ceti-d",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "yz-ceti-d",
+  "name": "YZ Ceti d",
+  "kind": "planet",
+  "parentId": "yz-ceti",
+  "systemId": "yz-ceti",
+  "aliases": [
+   "YZ Ceti d"
+  ],
+  "color": "#9aa5b1",
+  "texture": "yz-ceti-d",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "YZ Ceti d orbits YZ Ceti with semimajor axis 0.02851+0.00061 −0.00071 AU, period 4.65626+0.00028 −0.00029 d, eccentricity 0.07+0.04 −0.05, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥1.09±0.12 Earth masses; radius not measured. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "yz-ceti-d",
+   "quantity": "mass_kg",
+   "value": 6.509480000000001e+24,
+   "unit": "kg",
+   "sourceId": "obs-yz-ceti-d"
+  },
+  {
+   "entityId": "yz-ceti-d",
+   "quantity": "orbital_period_days",
+   "value": 4.65626,
+   "unit": "d",
+   "sourceId": "obs-yz-ceti-d"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "yz-ceti-d",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 4265035.293657,
+    "periodDays": 4.65626,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 287.1,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-yz-ceti-d"
+   ]
+  }
+ ]
+}

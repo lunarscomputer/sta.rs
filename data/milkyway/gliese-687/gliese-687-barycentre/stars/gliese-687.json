@@ -1,0 +1,70 @@
+{
+ "observations": [
+  {
+   "id": "obs-gliese-687",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "Gliese 687",
+   "entityId": "gliese-687",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System Gliese 687, distance 14.8395 ±0.0014 ly (nearest-stars table). Gaia DR3 source 1637645127018395776 matched by position (epoch J2016.0): Teff 3192.2751 K, radius 0.4894 Rsun"
+  }
+ ],
+ "entity": {
+  "id": "gliese-687",
+  "name": "Gliese 687",
+  "kind": "star",
+  "parentId": "gliese-687-barycentre",
+  "systemId": "gliese-687",
+  "aliases": [
+   "Gliese 687 (LHS 450, BD+68°946)"
+  ],
+  "color": "#ffb84d",
+  "texture": "gliese-687",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gliese 687 (M3.0V) in the Gliese 687 system, 14.8395 ±0.0014 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "gliese-687",
+   "quantity": "radius_km",
+   "value": 340475.6,
+   "unit": "km",
+   "sourceId": "obs-gliese-687"
+  },
+  {
+   "entityId": "gliese-687",
+   "quantity": "mass_kg",
+   "value": 7.973885000000001e+29,
+   "unit": "kg",
+   "sourceId": "obs-gliese-687"
+  },
+  {
+   "entityId": "gliese-687",
+   "quantity": "effective_temp_k",
+   "value": 3192,
+   "unit": "K",
+   "sourceId": "obs-gliese-687"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gliese-687",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-gliese-687"
+   ]
+  }
+ ]
+}

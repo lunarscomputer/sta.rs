@@ -222,11 +222,31 @@ def import_system(page_path, system_slug, star_name_prefix, star_display, source
     return created
 
 
+SYSTEMS = [
+    # (page snapshot, system slug, star name prefix, display name, source label)
+    ("page_Proxima_Centauri.html", "alpha-centauri", "Proxima", "Proxima Centauri", "wikipedia-proxima-centauri-planetary-system"),
+    ("page_Barnard%27s_star.html", "barnard-s-star", "Barnard", "Barnard's Star", "wikipedia-barnards-star-planetary-system"),
+    ("page_Tau_Ceti.html", "tau-ceti", "Tau Ceti", "Tau Ceti", "wikipedia-tau-ceti-planetary-system"),
+    ("page_Epsilon_Eridani.html", "epsilon-eridani", "Epsilon Eridani", "Epsilon Eridani", "wikipedia-epsilon-eridani-planetary-system"),
+    ("page_GJ_1061.html", "gj-1061", "GJ 1061", "GJ 1061", "wikipedia-gj-1061-planetary-system"),
+    ("page_Teegarden%27s_Star.html", "teegarden-s-star", "Teegarden", "Teegarden's Star", "wikipedia-teegardens-star-planetary-system"),
+    ("page_Ross_128.html", "ross-128", "Ross 128", "Ross 128", "wikipedia-ross-128-planetary-system"),
+    ("page_YZ_Ceti.html", "yz-ceti", "YZ Ceti", "YZ Ceti", "wikipedia-yz-ceti-planetary-system"),
+    ("page_Lalande_21185.html", "lalande-21185", "Lalande", "Lalande 21185", "wikipedia-lalande-21185-planetary-system"),
+    ("page_Gliese_887.html", "gliese-887", "Gliese 887", "Gliese 887", "wikipedia-gliese-887-planetary-system"),
+    ("page_Gliese_682.html", "gliese-682", "Gliese 682", "Gliese 682", "wikipedia-gliese-682-planetary-system"),
+    ("page_GJ_1002.html", "gj-1002", "GJ 1002", "GJ 1002", "wikipedia-gj-1002-planetary-system"),
+    ("page_Gliese_876.html", "gliese-876", "Gliese 876", "Gliese 876", "wikipedia-gliese-876-planetary-system"),
+    ("page_Gliese_674.html", "gliese-674", "Gliese 674", "Gliese 674", "wikipedia-gliese-674-planetary-system"),
+    ("page_Gliese_832.html", "gliese-832", "Gliese 832", "Gliese 832", "wikipedia-gliese-832-planetary-system"),
+    ("page_Wolf_1061.html", "wolf-1061", "Wolf 1061", "Wolf 1061", "wikipedia-wolf-1061-planetary-system"),
+    ("page_Kapteyn%27s_Star.html", "kapteyn-s-star", "Kapteyn", "Kapteyn's Star", "wikipedia-kapteyns-star-planetary-system"),
+]
+
+
 def main():
-    import_system("tempdata/research/page_Proxima_Centauri.html", "alpha-centauri",
-                  "Proxima", "Proxima Centauri", "wikipedia-proxima-centauri-planetary-system")
-    import_system("tempdata/research/page_Barnard%27s_star.html", "barnard-s-star",
-                  "Barnard", "Barnard's Star", "wikipedia-barnards-star-planetary-system")
+    for page, slug, prefix, display, label in SYSTEMS:
+        import_system(f"tempdata/research/{page}", slug, prefix, display, label)
 
 
 if __name__ == "__main__":

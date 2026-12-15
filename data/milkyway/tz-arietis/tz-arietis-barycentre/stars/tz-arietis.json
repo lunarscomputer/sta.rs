@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-tz-arietis",
+   "source": "wikipedia-nearest-stars+gaia-dr3",
+   "sourceId": "TZ Arietis",
+   "entityId": "tz-arietis",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "System TZ Arietis, distance 14.5780 ±0.0046 ly (nearest-stars table). Gaia DR3 source 76868614540049408 matched by position (epoch J2016.0) but has no Teff/radius. Teff 3200 K estimated from spectral class M4.5V via standard calibration (estimate, not measurement)."
+  }
+ ],
+ "entity": {
+  "id": "tz-arietis",
+  "name": "TZ Arietis",
+  "kind": "star",
+  "parentId": "tz-arietis-barycentre",
+  "systemId": "tz-arietis",
+  "aliases": [
+   "TZ Arietis (Gliese 83.1, L 1159–16)"
+  ],
+  "color": "#ffb84d",
+  "texture": "tz-arietis",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "TZ Arietis (M4.5V) in the TZ Arietis system, 14.5780 ±0.0046 ly from the Sun (source table).",
+  "composition": "Hydrogen/helium plasma (main-sequence star)."
+ },
+ "properties": [
+  {
+   "entityId": "tz-arietis",
+   "quantity": "mass_kg",
+   "value": 2.7839e+29,
+   "unit": "kg",
+   "sourceId": "obs-tz-arietis"
+  },
+  {
+   "entityId": "tz-arietis",
+   "quantity": "effective_temp_k",
+   "value": 3200,
+   "unit": "K",
+   "sourceId": "obs-tz-arietis"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "tz-arietis",
+   "kind": "fixed",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {},
+   "fittedFrom": [
+    "obs-tz-arietis"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "observations": [
+  {
+   "id": "obs-wolf-1061-b",
+   "source": "wikipedia-wolf-1061-planetary-system",
+   "sourceId": "Wolf 1061 b",
+   "entityId": "wolf-1061-b",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "planetocentric ecliptic (simplified circular model)",
+   "note": "Planetary-system table snapshot in tempdata/research/ (accessed 2026-12-15). Mass is a minimum mass (m sin i) in Earth masses as tabulated. "
+  }
+ ],
+ "entity": {
+  "id": "wolf-1061-b",
+  "name": "Wolf 1061 b",
+  "kind": "planet",
+  "parentId": "wolf-1061",
+  "systemId": "wolf-1061",
+  "aliases": [
+   "Wolf 1061 b"
+  ],
+  "color": "#9aa5b1",
+  "texture": "wolf-1061-b",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "surface",
+   "palette": [
+    [
+     0,
+     [
+      70,
+      74,
+      82
+     ]
+    ],
+    [
+     0.5,
+     [
+      120,
+      128,
+      140
+     ]
+    ],
+    [
+     1,
+     [
+      170,
+      178,
+      190
+     ]
+    ]
+   ],
+   "features": {
+    "craters": {
+     "count": 60,
+     "maxR": 5,
+     "alpha": 0.35
+    }
+   },
+   "material": {
+    "roughness": 0.9,
+    "bumpScale": 0.02
+   }
+  },
+  "description": "Wolf 1061 b orbits Wolf 1061 with semimajor axis 0.0375 ± 0.0012 AU, period 4.8869 ± 0.0005 d, eccentricity 0.15 +0.13 −0.10, published inclination — (sky plane; rendered in the equatorial plane). Minimum mass ≥1.91 ± 0.25 M🜨 Earth masses; radius 1.2 (estimated) R🜨. Surface appearance is generic (no surface data exists).",
+  "composition": "Rocky exoplanet (assumed for rendering; bulk composition not measured)."
+ },
+ "properties": [
+  {
+   "entityId": "wolf-1061-b",
+   "quantity": "mass_kg",
+   "value": 1.140652e+25,
+   "unit": "kg",
+   "sourceId": "obs-wolf-1061-b"
+  },
+  {
+   "entityId": "wolf-1061-b",
+   "quantity": "radius_km",
+   "value": 7645.2,
+   "unit": "km",
+   "sourceId": "obs-wolf-1061-b"
+  },
+  {
+   "entityId": "wolf-1061-b",
+   "quantity": "orbital_period_days",
+   "value": 4.8869,
+   "unit": "d",
+   "sourceId": "obs-wolf-1061-b"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "wolf-1061-b",
+   "kind": "circular_orbit",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "distanceKm": 5609920.151249999,
+    "periodDays": 4.8869,
+    "inclinationDeg": 0.0,
+    "phaseDeg": 128.8,
+    "epochJd": 2451545.0,
+    "frame": "equatorial"
+   },
+   "fittedFrom": [
+    "obs-wolf-1061-b"
+   ]
+  }
+ ]
+}
