@@ -208,20 +208,23 @@ pub fn placement_errors(rel_components: &[String], entity: &Entity, root_ids: &s
                 Some(p) => err(format!("placement: top-level '{}' parentId '{p}' is not a system root", entity.id)),
             }
         }
-        3 => {
-            // <parent>/<collection>/<child>.json
+        n if n >= 3 && n % 2 == 1 => {
+            // <ancestor>/<collection>/<ancestor>/<collection>/…/<child>.json
+            // (recursive physical hierarchy; parent is the container at len-3)
+            let parent_seg = &rel_components[rel_components.len() - 3];
+            let collection = &rel_components[rel_components.len() - 2];
             let expect_collection = collection_for(&entity.kind);
-            if rel_components[1] != expect_collection {
+            if collection != expect_collection {
                 err(format!(
                     "placement: '{}' must be under a {}/ folder (found '{}')",
-                    rel_components.join("/"), expect_collection, rel_components[1]
+                    rel_components.join("/"), expect_collection, collection
                 ));
             }
             match entity.parent_id.as_deref() {
-                Some(p) if p == rel_components[0] => {}
+                Some(p) if p == parent_seg => {}
                 other => err(format!(
                     "placement: '{}' parentId '{:?}' != folder parent '{}'",
-                    entity.id, other, rel_components[0]
+                    entity.id, other, parent_seg
                 )),
             }
         }
@@ -402,15 +405,13 @@ pub fn validate(cat: &SourceCatalog) -> Vec<String> {
         if model_kind == Some("unknown_orbit") {
             continue;
         }
+        // Planets/dwarfs need at least one size/mass measurement (stars
+        // and small bodies may legitimately lack both in the sources).
         if matches!(e.kind.as_str(), "planet" | "dwarf_planet")
             && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "radius_km")
-        {
-            errs.push(format!("entity '{}': missing required property radius_km", e.id));
-        }
-        if matches!(e.kind.as_str(), "planet" | "dwarf_planet")
             && !cat.properties.iter().any(|p| p.entity_id == e.id && p.quantity == "mass_kg")
         {
-            errs.push(format!("entity '{}': missing required property mass_kg", e.id));
+            errs.push(format!("entity '{}': missing required property radius_km or mass_kg", e.id));
         }
     }
 
@@ -994,6 +995,11 @@ mod tests {
             &["jupiter".into(), "moons".into(), "ganymede.json".into()], &ganymede, &roots).is_empty());
         let sun = entity("sun", "star", None);
         assert!(placement_errors(&["sun".into(), "sun.json".into()], &sun, &roots).is_empty());
+        // Exoplanet nested depth-5: <barycentre>/stars/<star>/planets/<planet>.json
+        let planet = entity("proxima-b", "planet", Some("proxima-centauri"));
+        assert!(placement_errors(
+            &["proxima-barycentre".into(), "stars".into(), "proxima-centauri".into(), "planets".into(), "proxima-b.json".into()],
+            &planet, &roots).is_empty());
         // Binary-system shapes: root barycentre, star child, inner barycentre.
         let broots: std::collections::HashSet<String> = ["testbinary-barycentre".into()].into_iter().collect();
         let bary = entity("testbinary-barycentre", "barycentre", None);
@@ -1092,7 +1098,7 @@ mod tests {
         assert!(validate(&cat).is_empty(), "{:?}", validate(&cat));
         // ... but a planet without a radius is not.
         cat.entities.iter_mut().find(|e| e.id == "testmoon").unwrap().kind = "planet".into();
-        assert!(validate(&cat).iter().any(|e| e.contains("missing required property radius_km")));
+        assert!(validate(&cat).iter().any(|e| e.contains("radius_km or mass_kg")));
     }
 
     #[test]
