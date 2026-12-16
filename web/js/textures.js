@@ -460,6 +460,63 @@ export function createNebulaTexture(seedText, rgb = [200, 210, 240]) {
   return tex;
 }
 
+/** Resolved-star texture for star clusters: thousands of individual
+ *  points with a concentrated core (King-like profile), colour mix of
+ *  warm giants and blue-white main sequence, a few bright stars.
+ *  Clusters are stars, not gas — never use the nebula blob texture. */
+export function createStarClusterTexture(seedText, rgb = [255, 230, 190]) {
+  const s = 512;
+  const canvas = makeCanvas(s, s);
+  const ctx = canvas.getContext("2d");
+  let h = 2166136261;
+  for (let i = 0; i < String(seedText).length; i++) { h ^= String(seedText).charCodeAt(i); h = Math.imul(h, 16777619); }
+  const rand = mulberry32((h ^ 0x5bd1) >>> 0);
+  const [r, g, b] = rgb;
+  // Unresolved glow background (integrated light of distant members).
+  const bg = ctx.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s * 0.42);
+  bg.addColorStop(0, `rgba(${r},${g},${b},0.20)`);
+  bg.addColorStop(0.35, `rgba(${r},${g},${b},0.07)`);
+  bg.addColorStop(1, `rgba(${r},${g},${b},0)`);
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, s, s);
+  // Resolved members: radius sampled so density plummets outward —
+  // mix a tight core component with a diffuse halo component.
+  const star = (x, y, rad, cr, cg, cb, a) => {
+    ctx.fillStyle = `rgba(${cr},${cg},${cb},${a})`;
+    ctx.beginPath();
+    ctx.arc(x, y, rad, 0, Math.PI * 2);
+    ctx.fill();
+  };
+  for (let i = 0; i < 3200; i++) {
+    const core = rand() < 0.72;
+    const ang = rand() * Math.PI * 2;
+    const dist = core
+      ? Math.pow(rand(), 2.1) * s * 0.16
+      : (s * 0.05 + Math.pow(rand(), 1.4) * s * 0.36);
+    const x = s / 2 + Math.cos(ang) * dist;
+    const y = s / 2 + Math.sin(ang) * dist * 0.94;
+    const roll = rand();
+    let cr, cg, cb;
+    if (roll < 0.12) { cr = 255; cg = 214; cb = 150; }          // warm giants
+    else if (roll < 0.30) { cr = 190; cg = 212; cb = 255; }     // blue-white MS
+    else { cr = 235 + rand() * 20; cg = 230 + rand() * 20; cb = 215 + rand() * 30; }
+    const bright = rand();
+    if (bright > 0.985) { // rare bright star with a small halo
+      star(x, y, 2.1, cr, cg, cb, 0.95);
+      const halo = ctx.createRadialGradient(x, y, 0, x, y, 7);
+      halo.addColorStop(0, `rgba(${cr},${cg},${cb},0.35)`);
+      halo.addColorStop(1, `rgba(${cr},${cg},${cb},0)`);
+      ctx.fillStyle = halo;
+      ctx.beginPath(); ctx.arc(x, y, 7, 0, Math.PI * 2); ctx.fill();
+    } else {
+      star(x, y, bright > 0.9 ? 1.35 : 0.8, cr, cg, cb, 0.55 + rand() * 0.45);
+    }
+  }
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
 export function createGlowTexture(rgb = [255, 240, 200]) {
   const s = 512;
   const canvas = makeCanvas(s, s);

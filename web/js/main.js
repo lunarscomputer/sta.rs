@@ -17,7 +17,7 @@ let STAR_ID = null;
 let BELT_CFG = null;
 let BODY_ORDER = []; // topological (parents before children), set at boot
 import {
-  createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture, createNebulaTexture,
+  createBodyTexture, createCloudTexture, createRingTexture, createGlowTexture, createNebulaTexture, createStarClusterTexture,
   blackbodyColor, rgbCss,
 } from "./textures.js";
 import {
@@ -201,19 +201,74 @@ function buildBodyNode(body) {
     pickMeshes.push(mesh);
   }
 
-  // Accretion ring for black holes (unit-sphere space, tilted frame).
+  // Accretion disc for black holes: camera-facing shader quad (see
+  // updateStarGlows for the per-frame disc basis). Physics-informed
+  // direct image + lensed halo + photon ring + shadow, in Rs units.
+  let bhDisc = null;
   if (body.type === "Black hole") {
-    const ring = new THREE.Mesh(
-      new THREE.RingGeometry(1.5, 2.7, 96, 1),
-      new THREE.MeshBasicMaterial({
-        color: new THREE.Color(body.color || "#ff9a3c"), transparent: true, opacity: 0.75,
-        side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false,
+    bhDisc = new THREE.Mesh(
+      new THREE.PlaneGeometry(2, 2),
+      new THREE.ShaderMaterial({
+        uniforms: {
+          uM: { value: new THREE.Vector4(1, 0, 0, 1) },
+          uE1: { value: new THREE.Vector3(1, 0, 0) },
+          uE2: { value: new THREE.Vector3(0, 1, 0) },
+          uAxis2: { value: new THREE.Vector2(0, 1) },
+        },
+        vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+        fragmentShader: `
+          uniform vec4 uM; uniform vec3 uE1; uniform vec3 uE2; uniform vec2 uAxis2;
+          varying vec2 vUv;
+          vec3 bbColor(float t){
+            vec3 col = mix(vec3(0.32,0.04,0.01), vec3(0.82,0.28,0.04), smoothstep(0.0,0.45,t));
+            col = mix(col, vec3(1.0,0.72,0.32), smoothstep(0.4,0.75,t));
+            col = mix(col, vec3(0.82,0.90,1.06), smoothstep(0.7,1.0,t));
+            return col;
+          }
+          float profile(float rd){
+            if (rd < 3.0 || rd > 16.0) return 0.0;
+            return smoothstep(3.0, 3.4, rd) * smoothstep(16.0, 9.5, rd) * pow(3.0 / rd, 1.55);
+          }
+          float doppler(float rd, float phi, vec3 E1, vec3 E2){
+            float beta = clamp(0.95 / sqrt(max(rd, 0.1)), 0.0, 0.62);
+            vec3 vel = -sin(phi) * E1 + cos(phi) * E2;
+            return clamp(1.0 / max(0.25, 1.0 - beta * vel.z), 0.72, 4.0);
+          }
+          void main(){
+            vec2 p = (vUv * 2.0 - 1.0) * 17.0; // Rs units, shadow radius 2.6
+            float b = length(p);
+            vec2 dvec = vec2(uM.x * p.x + uM.y * p.y, uM.z * p.x + uM.w * p.y);
+            float rd = length(dvec);
+            float phi = atan(dvec.y, dvec.x);
+            float dop = doppler(rd, phi, uE1, uE2);
+            float grav = pow(max(1.0 - 1.0 / max(rd, 1.01), 0.0), 1.5);
+            float I = clamp(profile(rd) * pow(dop, 2.2) * (0.22 + 0.78 * grav), 0.0, 2.0);
+            float tempD = clamp(pow(3.0 / max(rd, 3.0), 0.75) * dop, 0.0, 1.15);
+            vec3 col = bbColor(clamp(tempD, 0.0, 1.0)) * I * 1.15;
+            // Lensed far-side image: halo arcs above/below the shadow.
+            float rdH = 3.05 + (b - 2.6) * 3.2;
+            vec2 phv = b > 1e-4 ? p / b : vec2(0.0);
+            float pole = pow(clamp(abs(dot(phv, uAxis2)), 0.0, 1.0), 3.0);
+            float haloBand = smoothstep(2.5, 2.75, b) * exp(-pow((b - 3.05) / 0.4, 2.0));
+            float phiH = atan(-dvec.y, dvec.x);
+            float dopH = doppler(rdH, phiH, uE1, uE2);
+            float IH = clamp(haloBand * pole * profile(rdH) * pow(dopH, 2.2) * 1.25, 0.0, 1.6);
+            vec3 colH = bbColor(clamp(pow(3.0 / max(rdH, 3.0), 0.75) * dopH, 0.0, 1.0)) * IH * 1.15;
+            // Photon ring at the shadow edge.
+            float photon = exp(-pow((b - 2.62) / 0.05, 2.0));
+            vec3 colP = vec3(1.0, 0.93, 0.8) * photon * 1.35;
+            float shadow = smoothstep(2.68, 2.56, b);
+            vec3 finalCol = (col + colH) * (1.0 - shadow) + colP;
+            float alpha = clamp(I + IH + photon, 0.0, 1.0);
+            gl_FragColor = vec4(finalCol, alpha);
+          }`,
+        transparent: true, depthWrite: false, side: THREE.DoubleSide,
+        blending: THREE.AdditiveBlending,
       })
     );
-    ring.rotation.x = -Math.PI / 2;
-    ring.userData.bodyId = body.id;
-    tiltGroup.add(ring);
-    pickMeshes.push(ring);
+    bhDisc.frustumCulled = false;
+    bhDisc.renderOrder = 4;
+    scene.add(bhDisc);
   }
 
   // Scene-level sprites: PSF glows for stars/black holes (angular floor,
@@ -234,11 +289,15 @@ function buildBodyNode(body) {
   if (body.type === "Star" && body.id !== STAR_ID) {
     glowSprite = mkSprite(createGlowTexture(blackbodyColor(body.effectiveTempK)), 0.9);
   } else if (body.type === "Black hole") {
-    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.5);
+    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.35);
   } else if (body.type === "Comet") {
     glowSprite = mkSprite(createGlowTexture([190, 220, 255]), 0);
-  } else if (body.type === "Nebula" || body.type === "Star cluster") {
+  } else if (body.type === "Nebula") {
     glowSprite = mkSprite(createNebulaTexture(body.id, hexRgb(body.color)), 0.9);
+    glowSprite.renderOrder = 2;
+  } else if (body.type === "Star cluster") {
+    // Resolved stars, not gas: granular point texture (see textures.js).
+    glowSprite = mkSprite(createStarClusterTexture(body.id, hexRgb(body.color)), 0.95);
     glowSprite.renderOrder = 2;
   } else if (body.type === "Dust cloud") {
     glowSprite = mkSprite(createNebulaTexture(body.id, hexRgb(body.color)), 0.5, THREE.NormalBlending);
@@ -314,7 +373,7 @@ function buildBodyNode(body) {
 
   scene.add(group);
   const node = {
-    body, group, tiltGroup, spinGroup, mesh, cloudMesh, glowSprite, cometTail,
+    body, group, tiltGroup, spinGroup, mesh, cloudMesh, glowSprite, cometTail, bhDisc,
     realPos: new THREE.Vector3(), realVel: new THREE.Vector3(),
     displayPos: new THREE.Vector3(), lastDisplayPos: new THREE.Vector3(),
     initialized: false, labelEl, orbitLine: null, moonOrbitLine: null,
@@ -488,6 +547,11 @@ function evictSystem(rootId) {
       node.cometTail.geometry.dispose();
       node.cometTail.material.dispose();
     }
+    if (node.bhDisc) {
+      scene.remove(node.bhDisc);
+      node.bhDisc.geometry.dispose();
+      node.bhDisc.material.dispose();
+    }
     if (node.moonOrbitLine) {
       scene.remove(node.moonOrbitLine);
       node.moonOrbitLine.geometry.dispose();
@@ -522,6 +586,13 @@ function updateResidency(dt) {
 }
 const _glowDir = new THREE.Vector3();
 const _glowY = new THREE.Vector3(0, 1, 0);
+// Disc plane basis fixed in the world (it does not roll with the
+// camera — appearance changes only by viewpoint). Oriented edge-on
+// to the Sun->Galactic-Centre line, matching the classic JPL view.
+const _bhE1W = new THREE.Vector3(0.93, 0, 0.37).normalize();
+const _bhE2W = new THREE.Vector3(0.14, 0.93, -0.35).normalize();
+_bhE2W.addScaledVector(_bhE1W, -_bhE1W.dot(_bhE2W)).normalize();
+const _bhNormal = new THREE.Vector3().crossVectors(_bhE1W, _bhE2W).normalize();
 function updateStarGlows() {
   const sunNode = nodes.get(STAR_ID);
   for (const node of nodes.values()) {
@@ -565,6 +636,26 @@ function updateStarGlows() {
       // close so it halos the disc instead of swallowing the screen.
       const s = Math.min(Math.max((node.displayRadius || 0) * 4.5, dCam * 0.018), dCam * 0.35);
       node.glowSprite.scale.set(s, s, 1);
+      // Shader disc: billboard at the BH, sized in Schwarzschild radii;
+      // disc basis (spin axis fixed in world ecliptic coords) given in
+      // view space so the shader can invert screen->disc coordinates.
+      if (node.bhDisc) {
+        const disc = node.bhDisc;
+        disc.position.copy(node.displayPos);
+        disc.quaternion.copy(camera.quaternion);
+        disc.scale.setScalar(Math.max(node.displayRadius || 0, 1e-12) * 17.0);
+        const nV = _bhNormal.clone().transformDirection(camera.matrixWorldInverse);
+        const E1v = _bhE1W.clone().transformDirection(camera.matrixWorldInverse);
+        const E2v = _bhE2W.clone().transformDirection(camera.matrixWorldInverse);
+        let det = E1v.x * E2v.y - E2v.x * E1v.y;
+        if (Math.abs(det) < 0.22) det = 0.22 * Math.sign(det || 1); // edge-on: floor gives the disc apparent thickness (scale height + lensing spread)
+        const u = disc.material.uniforms;
+        u.uM.value.set(E2v.y / det, -E2v.x / det, -E1v.y / det, E1v.x / det);
+        u.uE1.value.copy(E1v);
+        u.uE2.value.copy(E2v);
+        const ax = Math.hypot(nV.x, nV.y);
+        if (ax > 1e-4) u.uAxis2.value.set(nV.x / ax, nV.y / ax);
+      }
     } else {
       const s = Math.max((node.displayRadius || 0) * 11, dCam * 0.018);
       node.glowSprite.scale.set(s, s, 1);
@@ -1283,7 +1374,8 @@ function flyToBody(id) {
   dir.normalize();
   // Keep a pleasing elevated offset for heliocentric bodies
   if (!node.body.moonOrbit) dir.lerp(new THREE.Vector3(0.25, 0.55, 0.8).normalize(), 0.25).normalize();
-  const dist = Math.max(r * 7, r + (node.body.moonOrbit ? r * 4 : 0));
+  // Black holes: frame the whole disc/shadow system (~17 Rs wide), not the horizon point.
+  const dist = node.body.type === "Black hole" ? r * 42 : Math.max(r * 7, r + (node.body.moonOrbit ? r * 4 : 0));
   const offset = dir.multiplyScalar(dist);
   flyAnim = {
     start: performance.now(),
