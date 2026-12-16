@@ -175,9 +175,12 @@ returns to the system overview following the Sun.
   catalogued stars (blackbody colours, luminosity-scaled brightness).
   Real-star coverage: individual fly-to-able catalogue entities to
   81 ly (2,211 Gaia DR3 stars with measured Teff/radius, plus the
-  named systems to ~20 ly), and a real Gaia point shell from 81–250 ly
-  (35,790 measured stars rendered as glowing points, loaded lazily).
-  Beyond 250 ly the aggregate population below takes over.
+  named systems to ~20 ly), a real Gaia point shell from 81–250 ly
+  (35,790 measured stars), and a real Gaia point shell from
+  250 ly–1 kpc (~1.9M stars brighter than G=12, measured positions
+  and BP−RP colours; loaded lazily as a compact binary). Beyond
+  1 kpc the aggregate population below takes over, plus named
+  landmarks (black holes, clusters, nebulae) across the galaxy.
 - **Milky Way aggregate model** — a world-fixed particle population
   (70k star tracers, 16k H II gas tracers, 30k dust grains) sampled
   from a parametric disc model: exponential thin disc (scale length
