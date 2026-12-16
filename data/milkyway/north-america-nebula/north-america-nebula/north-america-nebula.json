@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-north-america-nebula",
+   "source": "wikipedia-north-america-nebula",
+   "sourceId": "North America Nebula",
+   "entityId": "north-america-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2590 ly, radius ~45 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "north-america-nebula",
+  "name": "North America Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "north-america-nebula",
+  "aliases": [
+   "NGC 7000"
+  ],
+  "color": "#ffa0a8",
+  "texture": "north-america-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission nebula whose shape evokes North America; ionised by Deneb's companion region. Distance 2590 ly from the Sun (infobox value); radius ~45 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "north-america-nebula",
+   "quantity": "radius_km",
+   "value": 425732871266136,
+   "unit": "km",
+   "sourceId": "obs-north-america-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "north-america-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     82309819.06660071,
+     -121680676.58279926,
+     72439690.16925946
+    ]
+   },
+   "fittedFrom": [
+    "obs-north-america-nebula"
+   ]
+  }
+ ]
+}

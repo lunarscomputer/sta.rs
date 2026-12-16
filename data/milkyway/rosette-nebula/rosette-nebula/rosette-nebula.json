@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-rosette-nebula",
+   "source": "wikipedia-rosette-nebula",
+   "sourceId": "Rosette Nebula",
+   "entityId": "rosette-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5200 ly, radius ~65 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "rosette-nebula",
+  "name": "Rosette Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "rosette-nebula",
+  "aliases": [
+   "NGC 2237",
+   "Caldwell 49"
+  ],
+  "color": "#ff9ab0",
+  "texture": "rosette-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission nebula + open cluster in Monoceros, shaped by the cluster's stellar winds. Distance 5200 ly from the Sun (infobox value); radius ~65 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "rosette-nebula",
+   "quantity": "radius_km",
+   "value": 614947480717752,
+   "unit": "km",
+   "sourceId": "obs-rosette-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "rosette-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -48069350.54771414,
+     285919639.8525762,
+     155190166.79137295
+    ]
+   },
+   "fittedFrom": [
+    "obs-rosette-nebula"
+   ]
+  }
+ ]
+}

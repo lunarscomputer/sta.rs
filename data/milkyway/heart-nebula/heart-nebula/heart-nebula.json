@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-heart-nebula",
+   "source": "wikipedia-heart-nebula",
+   "sourceId": "Heart Nebula",
+   "entityId": "heart-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 7000 ly, radius ~165 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "heart-nebula",
+  "name": "Heart Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "heart-nebula",
+  "aliases": [
+   "IC 1805",
+   "W4"
+  ],
+  "color": "#ff8aa0",
+  "texture": "heart-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission nebula in Cassiopeia (~7,000 ly), lit by the Melotte 15 cluster. Distance 7000 ly from the Sun (infobox value); radius ~165 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "heart-nebula",
+   "quantity": "radius_km",
+   "value": 1561020527975832,
+   "unit": "km",
+   "sourceId": "obs-heart-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "heart-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     165976522.73159683,
+     -34224733.606662855,
+     408965425.4574682
+    ]
+   },
+   "fittedFrom": [
+    "obs-heart-nebula"
+   ]
+  }
+ ]
+}

@@ -790,6 +790,7 @@ pub fn compile(cat: &SourceCatalog) -> Result<Value, Vec<String>> {
         body.insert("name".into(), json!(e.name));
         body.insert("type".into(), json!(display_type(&e.kind)));
         body.insert("parentId".into(), json!(e.parent_id));
+        body.insert("systemId".into(), json!(e.system_id));
         body.insert("radiusKm".into(), num_or_null("radius_km"));
         body.insert("massKg".into(), num_or_null("mass_kg"));
         body.insert("density".into(), num_or_null("density_g_cm3"));

@@ -172,9 +172,20 @@ returns to the system overview following the Sun.
   thickest-looking, Venus' haze, Titan's orange veil) and a rotating
   cloud layer over Earth.
 - **Sky** — no decorative starfield: the sky points are the real
-  catalogued stars (blackbody colours, luminosity-scaled brightness)
-  plus a smooth galactic aggregate glow that fades in only at
-  interstellar zoom.
+  catalogued stars (blackbody colours, luminosity-scaled brightness).
+- **Milky Way aggregate model** — a world-fixed particle population
+  (70k star tracers, 16k H II gas tracers, 30k dust grains) sampled
+  from a parametric disc model: exponential thin disc (scale length
+  3.6 kpc) + thick disc, four log-spiral arms (pitch ~12.7°, Sun in
+  the Orion Spur between Sagittarius and Perseus), central bar
+  (half-length ~4.3 kpc, 25° to the Sun–centre line) and bulge, dust
+  lanes on the arms' inner edges. This is an *aggregate statistical
+  model* (PLAN §4), **not** a star catalogue, hydrodynamic gas
+  simulation, or radiative transfer — individual point brightness is
+  statistical. It is one fixed 3D distribution (no camera-following
+  textures): from inside it reads as the dust-rifted galactic band,
+  from outside as the spiral galaxy. Parameters and sources are
+  documented in `web/js/main.js` (`galacticParticles`).
 
 ## Interface
 

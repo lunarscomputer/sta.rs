@@ -1,0 +1,67 @@
+{
+ "observations": [
+  {
+   "id": "obs-gaia-4803556711646531840",
+   "source": "gaia-dr3",
+   "sourceId": "4803556711646531840",
+   "entityId": "gaia-4803556711646531840",
+   "epochJd": 2457389.0,
+   "epochLabel": "J2016.0 (Gaia DR3)",
+   "timescale": "TT",
+   "frame": "barycentric ICRS",
+   "note": "Gaia DR3 source 4803556711646531840: parallax 48.132 mas (distance 67.76 ly), Teff 3136 K and radius 0.3646 Rsun from gaiadr3.astrophysical_parameters (GSP-Phot), G magnitude 12.10367. Position propagated J2016.0 -> J2000.0 with the source proper motion. Gaia source may be an unresolved multiple system."
+  }
+ ],
+ "entity": {
+  "id": "gaia-4803556711646531840",
+  "name": "Gaia DR3 4803556711646531840",
+  "kind": "star",
+  "parentId": null,
+  "systemId": "gaia-4803556711646531840",
+  "aliases": [],
+  "color": "#ffb84d",
+  "texture": "gaia-4803556711646531840",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "star"
+  },
+  "description": "Gaia DR3 source 4803556711646531840, a real star 67.8 ly away (parallax 48.13 mas) with measured radius 0.3646 Rsun and Teff 3136 K. Single Gaia source; multiplicity unresolved at Gaia resolution.",
+  "composition": "Hydrogen/helium plasma (main-sequence star, temperature from Gaia GSP-Phot)."
+ },
+ "properties": [
+  {
+   "entityId": "gaia-4803556711646531840",
+   "quantity": "radius_km",
+   "value": 253652.2,
+   "unit": "km",
+   "sourceId": "obs-gaia-4803556711646531840"
+  },
+  {
+   "entityId": "gaia-4803556711646531840",
+   "quantity": "effective_temp_k",
+   "value": 3136,
+   "unit": "K",
+   "sourceId": "obs-gaia-4803556711646531840"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "gaia-4803556711646531840",
+   "kind": "fixed_offset",
+   "epochJd": 2457389.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     87002.15325071986,
+     4044574.822142656,
+     -1413781.0263569457
+    ]
+   },
+   "fittedFrom": [
+    "obs-gaia-4803556711646531840"
+   ]
+  }
+ ]
+}

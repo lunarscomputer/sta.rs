@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-soul-nebula",
+   "source": "wikipedia-soul-nebula",
+   "sourceId": "Soul Nebula",
+   "entityId": "soul-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 7500 ly, radius ~165 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "soul-nebula",
+  "name": "Soul Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "soul-nebula",
+  "aliases": [
+   "IC 1848",
+   "W5"
+  ],
+  "color": "#ff9a90",
+  "texture": "soul-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Companion emission nebula to the Heart, hosting the Westerhout 5 cluster core. Distance 7500 ly from the Sun (infobox value); radius ~165 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "soul-nebula",
+   "quantity": "radius_km",
+   "value": 1561020527975832,
+   "unit": "km",
+   "sourceId": "obs-soul-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "soul-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     168900949.39738518,
+     -15198301.527870566,
+     442955566.51271296
+    ]
+   },
+   "fittedFrom": [
+    "obs-soul-nebula"
+   ]
+  }
+ ]
+}

@@ -199,6 +199,10 @@ function buildBodyNode(body) {
     mesh.userData.bodyId = body.id;
     spinGroup.add(mesh);
     pickMeshes.push(mesh);
+    // Black-hole horizon mesh = the apparent shadow (2.6 Rs), not the
+    // horizon itself (1 Rs): it must occlude glow/dome/disc behind the
+    // shadow so the event horizon stays pure black from every angle.
+    if (body.type === "Black hole") mesh.scale.setScalar(2.6);
   }
 
   // Accretion disc for black holes: camera-facing shader quad (see
@@ -238,13 +242,14 @@ function buildBodyNode(body) {
             vec2 p = (vUv * 2.0 - 1.0) * 17.0; // Rs units, shadow radius 2.6
             float b = length(p);
             vec2 dvec = vec2(uM.x * p.x + uM.y * p.y, uM.z * p.x + uM.w * p.y);
+            dvec.y = 14.0 * tanh(dvec.y / 14.0); // soft minor-axis compression (disc thickness/lensing spread near edge-on)
             float rd = length(dvec);
             float phi = atan(dvec.y, dvec.x);
             float dop = doppler(rd, phi, uE1, uE2);
             float grav = pow(max(1.0 - 1.0 / max(rd, 1.01), 0.0), 1.5);
             float I = clamp(profile(rd) * pow(dop, 2.2) * (0.22 + 0.78 * grav), 0.0, 2.0);
             float tempD = clamp(pow(3.0 / max(rd, 3.0), 0.75) * dop, 0.0, 1.15);
-            vec3 col = bbColor(clamp(tempD, 0.0, 1.0)) * I * 1.15;
+            vec3 col = bbColor(clamp(tempD, 0.0, 1.0)) * I * 2.1;
             // Lensed far-side image: halo arcs above/below the shadow.
             float rdH = 3.05 + (b - 2.6) * 3.2;
             vec2 phv = b > 1e-4 ? p / b : vec2(0.0);
@@ -253,10 +258,10 @@ function buildBodyNode(body) {
             float phiH = atan(-dvec.y, dvec.x);
             float dopH = doppler(rdH, phiH, uE1, uE2);
             float IH = clamp(haloBand * pole * profile(rdH) * pow(dopH, 2.2) * 1.25, 0.0, 1.6);
-            vec3 colH = bbColor(clamp(pow(3.0 / max(rdH, 3.0), 0.75) * dopH, 0.0, 1.0)) * IH * 1.15;
+            vec3 colH = bbColor(clamp(pow(3.0 / max(rdH, 3.0), 0.75) * dopH, 0.0, 1.0)) * IH * 1.9;
             // Photon ring at the shadow edge.
             float photon = exp(-pow((b - 2.62) / 0.05, 2.0));
-            vec3 colP = vec3(1.0, 0.93, 0.8) * photon * 1.35;
+            vec3 colP = vec3(1.0, 0.93, 0.8) * photon * 2.1;
             float shadow = smoothstep(2.68, 2.56, b);
             vec3 finalCol = (col + colH) * (1.0 - shadow) + colP;
             float alpha = clamp(I + IH + photon, 0.0, 1.0);
@@ -289,7 +294,7 @@ function buildBodyNode(body) {
   if (body.type === "Star" && body.id !== STAR_ID) {
     glowSprite = mkSprite(createGlowTexture(blackbodyColor(body.effectiveTempK)), 0.9);
   } else if (body.type === "Black hole") {
-    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.35);
+    glowSprite = mkSprite(createGlowTexture(hexRgb(body.color)), 0.55);
   } else if (body.type === "Comet") {
     glowSprite = mkSprite(createGlowTexture([190, 220, 255]), 0);
   } else if (body.type === "Nebula") {
@@ -408,7 +413,6 @@ const SYSTEM_BODIES = new Map(); // rootId -> bodies (topological order)
 const ROOT_OF = new Map(); // bodyId -> rootId
 const ROOT_POS3 = new Map(); // rootId -> THREE.Vector3 (three coords, AU)
 const builtSystems = new Set();
-const unbuiltPoints = new Map(); // rootId -> {points, starBodies}
 let SOLAR_ROOT = null;
 
 function renderable(body) {
@@ -441,59 +445,111 @@ function starLuminosity(body) {
   if (body.massKg) return Math.pow(body.massKg / 1.9885e30, 3.5);
   return 1;
 }
-function createUnbuiltPoints(rootId) {
-  // Glimmer points: stars by blackbody colour; landmarks (black holes,
-  // nebulae, clusters, dust) by catalogue colour at true position.
-  const stars = (SYSTEM_BODIES.get(rootId) || []).filter((b) => renderable(b) &&
-    (b.type === "Star" || ["Black hole", "Nebula", "Star cluster", "Dust cloud"].includes(b.type)));
-  if (!stars.length) return;
-  const pos = new Float32Array(stars.length * 3);
-  const col = new Float32Array(stars.length * 3);
+let glimmerPoints = null; // single merged Points object for ALL unbuilt systems (one draw call, however many systems the catalogue holds)
+const GLIMMER_RANGES = new Map(); // rootId -> [startIndex, count]
+const glimmerKeplerIdx = []; // [{idx, body}] points whose position depends on JD
+let glimmerHideAttr = null;
+function setGlimmerHidden(rootId, hidden) {
+  const r = GLIMMER_RANGES.get(rootId);
+  if (!r || !glimmerHideAttr) return;
+  const a = glimmerHideAttr.array;
+  for (let i = r[0]; i < r[0] + r[1]; i++) a[i] = hidden ? 1 : 0;
+  glimmerHideAttr.needsUpdate = true;
+}
+function buildGlimmerPoints() {
+  const pos = [], col = [], phase = [], hide = [];
   const hexRgb = (hex) => {
     const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
     return m ? [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4, 6), 16)] : [255, 255, 255];
   };
-  stars.forEach((b, i) => {
-    if (b.type === "Star") {
-      const rgb = blackbodyColor(b.effectiveTempK);
-      const bright = clamp(0.45 * Math.pow(Math.max(starLuminosity(b), 1e-4), 0.12), 0.3, 1.6);
-      col.set([rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright], i * 3);
-    } else {
-      const rgb = hexRgb(b.color);
-      col.set([rgb[0] / 255, rgb[1] / 255, rgb[2] / 255], i * 3);
+  let count = 0;
+  for (const rootId of SYSTEM_BODIES.keys()) {
+    if (rootId === SOLAR_ROOT) continue;
+    const stars = (SYSTEM_BODIES.get(rootId) || []).filter((b) => renderable(b) &&
+      (b.type === "Star" || ["Black hole", "Nebula", "Star cluster", "Dust cloud"].includes(b.type)));
+    if (!stars.length) continue;
+    const start = count;
+    const base = rootPos3(rootId);
+    let ph = 0;
+    for (let i = 0; i < rootId.length; i++) ph += rootId.charCodeAt(i) * (i + 1);
+    const phaseV = (ph % 628) / 100;
+    for (const b of stars) {
+      pos.push(base.x, base.y, base.z);
+      if (b.type === "Star") {
+        const rgb = blackbodyColor(b.effectiveTempK);
+        const bright = clamp(0.45 * Math.pow(Math.max(starLuminosity(b), 1e-4), 0.12), 0.3, 1.6);
+        col.push(rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright);
+      } else {
+        const rgb = hexRgb(b.color);
+        col.push(rgb[0] / 255, rgb[1] / 255, rgb[2] / 255);
+      }
+      phase.push(phaseV);
+      hide.push(0);
+      if (b.moonOrbit?.kepler) glimmerKeplerIdx.push({ idx: count, body: b });
+      count++;
     }
-  });
+    GLIMMER_RANGES.set(rootId, [start, count - start]);
+  }
+  if (!count) return;
   const geo = new THREE.BufferGeometry();
-  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-  geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
-  const pts = new THREE.Points(geo, new THREE.PointsMaterial({
-    size: 2.6, sizeAttenuation: false, vertexColors: true, transparent: true,
-    opacity: 0.95, depthWrite: false, toneMapped: false, blending: THREE.AdditiveBlending,
-  }));
-  pts.frustumCulled = false;
-  scene.add(pts);
-  let phase = 0;
-  for (let i = 0; i < rootId.length; i++) phase += rootId.charCodeAt(i) * (i + 1);
-  unbuiltPoints.set(rootId, { points: pts, starBodies: stars, phase: (phase % 628) / 100 });
+  geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
+  geo.setAttribute("aPhase", new THREE.Float32BufferAttribute(phase, 1));
+  glimmerHideAttr = new THREE.Float32BufferAttribute(hide, 1);
+  geo.setAttribute("aHide", glimmerHideAttr);
+  const mat = new THREE.ShaderMaterial({
+    uniforms: {
+      uTime: { value: 0 }, uLogFC: { value: 0.06 },
+      uPx: { value: Math.min(window.devicePixelRatio || 1, 2) },
+    },
+    vertexShader: `
+      attribute vec3 color; attribute float aPhase; attribute float aHide;
+      varying vec3 vColor; varying float vAlpha; varying float vViewZ; varying float vHide;
+      uniform float uTime; uniform float uPx;
+      void main(){
+        vColor = color; vHide = aHide;
+        vec4 mv = modelViewMatrix * vec4(position, 1.0);
+        vViewZ = max(-mv.z, 0.0);
+        gl_PointSize = (2.7 + 0.5 * sin(uTime * 0.0016 + aPhase)) * uPx;
+        vAlpha = 0.95;
+        gl_Position = projectionMatrix * mv;
+      }`,
+    fragmentShader: `
+      varying vec3 vColor; varying float vAlpha; varying float vViewZ; varying float vHide;
+      uniform float uLogFC;
+      void main(){
+        if (vHide > 0.5) discard;
+        gl_FragDepthEXT = log2(1.0 + vViewZ) * uLogFC;
+        vec2 c = gl_PointCoord - 0.5;
+        float d = length(c) * 2.0;
+        float a = exp(-d * d * 3.2) * (1.0 - smoothstep(0.55, 1.0, d)) * vAlpha;
+        if (a < 0.004) discard;
+        gl_FragColor = vec4(vColor * 1.7, a);
+      }`,
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  });
+  glimmerPoints = new THREE.Points(geo, mat);
+  glimmerPoints.frustumCulled = false;
+  glimmerPoints.renderOrder = 1;
+  scene.add(glimmerPoints);
 }
 const _upTmp = new THREE.Vector3();
+const _tmpMoon2 = new THREE.Vector3();
 function updateUnbuiltPoints(jd, nowMs = 0) {
-  for (const [rootId, entry] of unbuiltPoints) {
-    if (builtSystems.has(rootId)) continue;
-    // Glimmer: gentle per-system twinkle so distant stars read as
-    // bright points of light, not texture-generated discs.
-    entry.points.material.size = 2.6 + 0.5 * Math.sin(nowMs * 0.0016 + entry.phase);
-    const base = rootPos3(rootId);
-    const attr = entry.points.geometry.getAttribute("position");
-    entry.starBodies.forEach((b, i) => {
-      _upTmp.copy(base);
-      if (b.moonOrbit?.kepler) { moonOffsetThree(b, jd, _tmpMoon2); _upTmp.add(_tmpMoon2); }
-      attr.setXYZ(i, _upTmp.x, _upTmp.y, _upTmp.z);
-    });
+  if (!glimmerPoints) return;
+  glimmerPoints.material.uniforms.uTime.value = nowMs;
+  glimmerPoints.material.uniforms.uLogFC.value = 2.0 / Math.log2(camera.far + 1.0);
+  if (glimmerKeplerIdx.length) {
+    const attr = glimmerPoints.geometry.getAttribute("position");
+    for (const { idx, body } of glimmerKeplerIdx) {
+      _upTmp.copy(rootPos3(systemRootId(body)));
+      moonOffsetThree(body, jd, _tmpMoon2);
+      _upTmp.add(_tmpMoon2);
+      attr.setXYZ(idx, _upTmp.x, _upTmp.y, _upTmp.z);
+    }
     attr.needsUpdate = true;
   }
 }
-const _tmpMoon2 = new THREE.Vector3();
 
 function initResidency() {
   ROOT_OF.clear(); SYSTEM_BODIES.clear();
@@ -504,9 +560,7 @@ function initResidency() {
   }
   SOLAR_ROOT = STAR_ID ? systemRootId(BODY_BY_ID[STAR_ID]) : null;
   if (SOLAR_ROOT) builtSystems.add(SOLAR_ROOT);
-  for (const rootId of SYSTEM_BODIES.keys()) {
-    if (rootId !== SOLAR_ROOT) createUnbuiltPoints(rootId);
-  }
+  buildGlimmerPoints();
 }
 function ensureSystemBuilt(rootId) {
   if (!rootId || builtSystems.has(rootId)) return;
@@ -516,8 +570,7 @@ function ensureSystemBuilt(rootId) {
     buildBodyNode(body);
   }
   builtSystems.add(rootId);
-  const entry = unbuiltPoints.get(rootId);
-  if (entry) entry.points.visible = false;
+  setGlimmerHidden(rootId, true); // glimmer off: full build takes over
   buildMoonOrbitLines();
   applyRadiusScale();
   updatePositions(); // initialize displayPos so fly-to/selection work same-frame
@@ -564,8 +617,7 @@ function evictSystem(rootId) {
     if (ids.has(pickMeshes[i].userData.bodyId)) pickMeshes.splice(i, 1);
   }
   builtSystems.delete(rootId);
-  const entry = unbuiltPoints.get(rootId);
-  if (entry) entry.points.visible = true;
+  setGlimmerHidden(rootId, false); // evicted: back to glimmer point
 }
 let residencyTimer = 0;
 function updateResidency(dt) {
@@ -613,7 +665,10 @@ function updateStarGlows() {
         const len = _glowDir.length();
         if (len > 1e-12) {
           _glowDir.multiplyScalar(1 / len);
-          const tailLen = Math.max((node.displayRadius || 0) * 10, dCam * 0.07 * act);
+          // Physical tail length (~1 AU-class ion/dust tail at perihelion),
+          // NOT camera-scaled — camera-scaled tails become absurd cones
+          // at interstellar zoom.
+          const tailLen = clamp(0.9 * act, 0.02, 2.0);
           node.cometTail.visible = act > 0.03;
           node.cometTail.position.copy(node.displayPos).addScaledVector(_glowDir, tailLen / 2);
           node.cometTail.quaternion.setFromUnitVectors(_glowY, _glowDir.clone().negate());
@@ -641,14 +696,21 @@ function updateStarGlows() {
       // view space so the shader can invert screen->disc coordinates.
       if (node.bhDisc) {
         const disc = node.bhDisc;
-        disc.position.copy(node.displayPos);
+        // Quad sits just in front of the shadow sphere (2.6 Rs) toward
+        // the camera: near-side disc overlays the shadow's lower edge
+        // (no hard silhouette bite), while the shader's shadow term
+        // still keeps the centre pure black and the sphere occludes
+        // glow sprite/dome behind the horizon.
+        disc.position.copy(node.displayPos)
+          .addScaledVector(_glowDir.subVectors(camera.position, node.displayPos).normalize(),
+                           (node.displayRadius || 0) * 2.65);
         disc.quaternion.copy(camera.quaternion);
         disc.scale.setScalar(Math.max(node.displayRadius || 0, 1e-12) * 17.0);
         const nV = _bhNormal.clone().transformDirection(camera.matrixWorldInverse);
         const E1v = _bhE1W.clone().transformDirection(camera.matrixWorldInverse);
         const E2v = _bhE2W.clone().transformDirection(camera.matrixWorldInverse);
         let det = E1v.x * E2v.y - E2v.x * E1v.y;
-        if (Math.abs(det) < 0.22) det = 0.22 * Math.sign(det || 1); // edge-on: floor gives the disc apparent thickness (scale height + lensing spread)
+        if (Math.abs(det) < 1e-4) det = 1e-4 * Math.sign(det || 1); // true inverse (no clamp distortion); shader soft-compresses the minor axis
         const u = disc.material.uniforms;
         u.uM.value.set(E2v.y / det, -E2v.x / det, -E1v.y / det, E1v.x / det);
         u.uE1.value.copy(E1v);
@@ -663,45 +725,249 @@ function updateStarGlows() {
   }
 }
 
-/* Galactic aggregate backdrop: smooth unresolved Milky Way glow (an
-   aggregate representation, no individual fake stars). Fades in only
-   at interstellar zoom; camera-following sky dome. */
-const galacticDome = (() => {
+/* The Milky Way as a particle distribution (stars + gas + dust),
+   replacing the earlier dome/disc shaders entirely. SCIENTIFIC
+   INTEGRITY: this is a PROCEDURAL AGGREGATE POPULATION (PLAN §4
+   aggregate tier), not a star catalogue, not a hydrodynamic gas
+   simulation, and not radiative transfer. 70k star tracers / 16k
+   H II gas tracers / 30k dust grains sample a parametric disc model;
+   individual rendered brightness is statistical, not measured.
+   Model parameters (literature values, accessed 2026-12-16):
+   - Thin-disc exponential scale length 3.6 kpc (11,800 ly); thick
+     disc = 20% of field stars with z-scale 950 ly vs thin 300 ly
+     (Bland-Hawthorn & Gerhard 2016, ARA&A 54:529 review).
+   - Sun-Galactic-centre distance 26,996 ly (8.28 kpc) — the
+     catalogue value for Sagittarius A*; arm phases are set so the
+     Sun (angle 0 in disc-local coords) sits in the Orion Spur
+     between the Sagittarius (-0.38 rad) and Perseus (+0.42 rad)
+     arms at R_sun. Arm log-spiral pitch 12.7° (cot = 4.51; Reid
+     et al. 2014, ApJ 783:130 find ~12-13° for major arms).
+   - Central bar: half-length ~4.3 kpc (14,000 ly truncation,
+     Gaussian sigma 6,500 ly along the bar), angle 25° to the
+     Sun-GC line, width sigma 1,150 ly (Wegg, Gerhard & Portail
+     2019; Bland-Hawthorn & Gerhard 2016).
+   - Bulge: Gaussian sigma ~1,700 ly in-plane (boxy bulge averaged
+     to azimuthally smooth — a simplification).
+   - Dust: lanes offset 450 ly inward of each arm ridge, z-scale
+     95 ly; diffuse component exponential 11,500 ly, z 140 ly.
+     Rendered as dark soft points (extinction by alpha blending),
+     no wavelength-dependent radiative transfer.
+   One world-fixed point cloud serves both views (no camera-
+   following textures): from inside, the plane reads as the
+   dust-rifted band; from outside, as the spiral galaxy. Real
+   catalogued stars (<=20 ly systems, landmarks) render on top. */
+const GAL_NORMAL = (() => {
   // Galactic north pole (RA 12h51m26s, Dec +27°07′) equatorial unit
   // vector, rotated equatorial -> ecliptic -> three coords.
   const ra = (12 + 51 / 60 + 26 / 3600) * 15 * DEG, dec = 27.128 * DEG;
   const eq = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
   const eps = 23.439281 * DEG;
   const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps), eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
-  const mat = new THREE.ShaderMaterial({
-    uniforms: { uOpacity: { value: 0 }, uNormal: { value: new THREE.Vector3(ecl[0], ecl[2], -ecl[1]) } },
-    vertexShader: `varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
-    fragmentShader: `
-      uniform float uOpacity; uniform vec3 uNormal; varying vec3 vDir;
-      void main(){
-        float lat = abs(dot(normalize(vDir), uNormal));
-        float band = exp(-pow(lat / 0.17, 2.0));
-        float vary = 0.75 + 0.25 * sin(vDir.x * 23.0 + vDir.y * 11.0) * sin(vDir.z * 17.0 - vDir.y * 7.0);
-        vec3 col = mix(vec3(0.55,0.62,0.78), vec3(0.85,0.75,0.62), band);
-        gl_FragColor = vec4(col * band * vary * uOpacity, 1.0);
-      }`,
-    side: THREE.BackSide, transparent: true, depthWrite: false, depthTest: false,
-    blending: THREE.AdditiveBlending,
-  });
-  const mesh = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 16), mat);
-  mesh.renderOrder = -10;
-  mesh.frustumCulled = false;
-  scene.add(mesh);
-  return mesh;
+  return new THREE.Vector3(ecl[0], ecl[2], -ecl[1]);
 })();
-function updateGalacticDome() {
-  galacticDome.position.copy(camera.position);
-  galacticDome.scale.setScalar(Math.max(camera.far * 0.45, 1));
-  const len = camera.position.length();
-  const t = clamp((Math.log10(Math.max(len, 1)) - Math.log10(5000)) / (Math.log10(80000) - Math.log10(5000)), 0, 1);
-  galacticDome.material.uniforms.uOpacity.value = t * 0.16;
-  galacticDome.visible = t > 0.001;
+const GAL_R_LY = 85000; // model disc radius (ly)
+const GC_POS3 = (() => {
+  // Sagittarius A* catalogue position (three coords, AU) from its
+  // RA/Dec/distance — same conversion as the landmark importer.
+  const ra = (17 + 45 / 60 + 40.0409 / 3600) * 15 * DEG, dec = -(29 + 28.118 / 3600) * DEG;
+  const eq = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
+  const eps = 23.439281 * DEG;
+  const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps), eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
+  return new THREE.Vector3(ecl[0], ecl[2], -ecl[1]).multiplyScalar(26996 * LY_AU);
+})();
+// Disc-local axes: _galX = GC -> Sun direction projected on the plane,
+// _galY in-plane perpendicular, _galZ = galactic pole.
+const _galX = GC_POS3.clone().multiplyScalar(-1).addScaledVector(GAL_NORMAL, -GC_POS3.dot(GAL_NORMAL) * -1).normalize();
+const _galY = new THREE.Vector3().crossVectors(GAL_NORMAL, _galX).normalize();
+const _galZ = GAL_NORMAL.clone();
+function mulberry32Gal(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 }
+const GAL_POINT_VERT = `
+  attribute vec3 color;
+  varying vec3 vColor; varying float vAlpha; varying float vViewZ;
+  uniform float uWorldSize; uniform float uBrightDist; uniform float uPointScale;
+  void main(){
+    vColor = color;
+    vec4 mv = modelViewMatrix * vec4(position, 1.0);
+    float dist = max(-mv.z, 1.0);
+    vViewZ = dist;
+    gl_PointSize = clamp(uWorldSize * uPointScale / dist, 1.0, 11.0);
+    vAlpha = clamp(uBrightDist / dist, 0.30, 1.0);
+    gl_Position = projectionMatrix * mv;
+  }`;
+const GAL_POINT_FRAG = `
+  varying vec3 vColor; varying float vAlpha; varying float vViewZ;
+  uniform float uOpacity; uniform float uLogFC; uniform float uGain;
+  void main(){
+    // Match the renderer's logarithmic depth (custom shaders do not
+    // get it automatically; standard depth rounds to 1.0 at galactic
+    // distances and fails the depth test against the cleared buffer).
+    gl_FragDepthEXT = log2(1.0 + vViewZ) * uLogFC;
+    vec2 c = gl_PointCoord - 0.5;
+    float d = length(c) * 2.0; // 0 centre -> 1 edge (1.41 corners)
+    // Glowing disc: gaussian core + soft edge. (Reversed-edge smoothstep
+    // is undefined in GLSL and produced square points on some drivers.)
+    float a = exp(-d * d * 3.2) * (1.0 - smoothstep(0.55, 1.0, d)) * vAlpha * uOpacity;
+    if (a < 0.004) discard;
+    gl_FragColor = vec4(vColor * uGain, a);
+  }`;
+function makeGalPoints(positions, colors, worldSizeLy, opacity, blending, brightDistLy, gain = 1.0) {
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
+  geo.setAttribute("color", new THREE.Float32BufferAttribute(colors, 3));
+  const mat = new THREE.ShaderMaterial({
+    uniforms: {
+      uWorldSize: { value: worldSizeLy * LY_AU },
+      uBrightDist: { value: brightDistLy * LY_AU },
+      uPointScale: { value: 600 },
+      uLogFC: { value: 0.06 },
+      uGain: { value: gain },
+      uOpacity: { value: opacity },
+    },
+    vertexShader: GAL_POINT_VERT,
+    fragmentShader: GAL_POINT_FRAG,
+    transparent: true, depthWrite: false, blending,
+  });
+  const pts = new THREE.Points(geo, mat);
+  pts.frustumCulled = false;
+  scene.add(pts);
+  return pts;
+}
+const galPointSystems = [];
+const galacticParticles = (() => {
+  const rng = mulberry32Gal(0x61a1a7);
+  const gauss = () => {
+    let u = 0, v = 0;
+    while (!u) u = rng();
+    while (!v) v = rng();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  };
+  const laplace = (scale) => -Math.sign(rng() - 0.5) * Math.log(1 - Math.abs(rng() - 0.5) * 2 + 1e-9) * scale;
+  const expS = (scale) => -Math.log(1 - rng() * 0.999999) * scale;
+  const COT_PITCH = 4.51; // ln-spiral winding, pitch ~12.7°
+  const R_SUN = 26996; // Sun-GC distance, ly (catalogue value for Sgr A*)
+  const ARMS = [
+    { w: 0.30, thC: 0.42 },              // Perseus
+    { w: 0.30, thC: 0.42 + Math.PI },    // Scutum-Centaurus
+    { w: 0.22, thC: -0.38 },             // Sagittarius
+    { w: 0.18, thC: -0.38 + Math.PI },   // Norma
+  ];
+  const pickArm = () => {
+    let x = rng();
+    for (const a of ARMS) { if ((x -= a.w) <= 0) return a; }
+    return ARMS[0];
+  };
+  const armTheta = (arm, r) => arm.thC - COT_PITCH * Math.log(Math.max(r, 60) / R_SUN);
+  const BAR_ANG = -25 * DEG;
+  const barAx = [Math.cos(BAR_ANG), Math.sin(BAR_ANG)];
+  const barPerp = [-barAx[1], barAx[0]];
+
+  function sampleLocal(kind) {
+    // Returns [x, y, z] in ly, disc-local (x toward Sun azimuth).
+    const roll = rng();
+    if (kind === "arm" || (kind === "star" && roll >= 0.55 && roll < 0.85)) {
+      const arm = pickArm();
+      const r = 2600 + Math.pow(rng(), 1.35) * 44000;
+      const th = armTheta(arm, r) + gauss() * (kind === "gas" ? 650 : 980) / r;
+      return [r * Math.cos(th), r * Math.sin(th), gauss() * (kind === "gas" ? 120 : 170)];
+    }
+    if (kind === "dustArm") {
+      const arm = pickArm();
+      const rA = 2800 + Math.pow(rng(), 1.35) * 43000;
+      const r = Math.max(rA - 450, 2400); // inner-edge lane
+      const th = armTheta(arm, r) + gauss() * 520 / r;
+      return [r * Math.cos(th), r * Math.sin(th), laplace(95)];
+    }
+    if (kind === "star" && roll >= 0.93) { // bulge
+      return [gauss() * 1700, gauss() * 1700, gauss() * 1200];
+    }
+    if (kind === "star" && roll >= 0.85) { // bar
+      let along = gauss() * 6500;
+      if (Math.abs(along) > 14000) along = Math.sign(along) * 14000;
+      const perp = gauss() * 1150;
+      return [barAx[0] * along + barPerp[0] * perp, barAx[1] * along + barPerp[1] * perp, gauss() * 650];
+    }
+    // Field disc (stars + diffuse dust)
+    let r = expS(kind === "dust" ? 11500 : 11800);
+    if (r > 52000) r = 52000 - expS(4000);
+    const th = rng() * Math.PI * 2;
+    const zScale = kind === "dust" ? 140 : (rng() < 0.2 ? 950 : 300);
+    return [r * Math.cos(th), r * Math.sin(th), kind === "dust" ? laplace(zScale) : laplace(zScale)];
+  }
+  const toWorld = (arr, out, i) => {
+    const [x, y, z] = arr;
+    out[i] = 0; out[i + 1] = 0; out[i + 2] = 0;
+    // Accumulate in ly then scale once via components below.
+    out[i] = (GC_POS3.x + (_galX.x * x + _galY.x * y + _galZ.x * z) * LY_AU);
+    out[i + 1] = (GC_POS3.y + (_galX.y * x + _galY.y * y + _galZ.y * z) * LY_AU);
+    out[i + 2] = (GC_POS3.z + (_galX.z * x + _galY.z * y + _galZ.z * z) * LY_AU);
+  };
+
+  // Stars (field + arms + bar + bulge)
+  const N_STAR = 420000;
+  const starPos = new Float32Array(N_STAR * 3);
+  const starCol = new Float32Array(N_STAR * 3);
+  for (let i = 0; i < N_STAR; i++) {
+    toWorld(sampleLocal("star"), starPos, i * 3);
+    const roll = rng();
+    let r, g, b;
+    if (roll < 0.10) { r = 1.0; g = 0.62; b = 0.32; }
+    else if (roll < 0.38) { r = 0.78; g = 0.86; b = 1.05; }
+    else if (roll < 0.55) { r = 0.95; g = 0.95; b = 1.0; }
+    else { r = 1.0; g = 0.86; b = 0.66; }
+    const bright = 0.22 + Math.pow(rng(), 2.2) * 0.78;
+    starCol.set([r * bright, g * bright, b * bright], i * 3);
+  }
+  // H II gas tracers in the arms (pink/white-blue)
+  const N_GAS = 70000;
+  const gasPos = new Float32Array(N_GAS * 3);
+  const gasCol = new Float32Array(N_GAS * 3);
+  for (let i = 0; i < N_GAS; i++) {
+    toWorld(sampleLocal("gas"), gasPos, i * 3);
+    const roll = rng();
+    let r, g, b;
+    if (roll < 0.68) { r = 1.0; g = 0.52; b = 0.62; }
+    else if (roll < 0.88) { r = 0.80; g = 0.90; b = 1.0; }
+    else { r = 1.0; g = 0.72; b = 0.45; }
+    const bright = 0.35 + rng() * 0.6;
+    gasCol.set([r * bright, g * bright, b * bright], i * 3);
+  }
+  // Dust grains: dark, extinguish light behind them
+  const N_DUST = 130000;
+  const dustPos = new Float32Array(N_DUST * 3);
+  const dustCol = new Float32Array(N_DUST * 3);
+  for (let i = 0; i < N_DUST; i++) {
+    toWorld(rng() < 0.65 ? sampleLocal("dustArm") : sampleLocal("dust"), dustPos, i * 3);
+    const v = 0.015 + rng() * 0.02;
+    dustCol.set([v * 1.15, v, v * 0.85], i * 3);
+  }
+  const stars = makeGalPoints(starPos, starCol, 8, 0.9, THREE.AdditiveBlending, 9000, 2.1);
+  const gas = makeGalPoints(gasPos, gasCol, 15, 0.55, THREE.AdditiveBlending, 9000, 1.25);
+  const dust = makeGalPoints(dustPos, dustCol, 22, 0.5, THREE.NormalBlending, 9000, 1.0);
+  stars.renderOrder = 2; gas.renderOrder = 3; dust.renderOrder = 5;
+  galPointSystems.push(stars, gas, dust);
+  return { stars, gas, dust };
+})();
+let GAL_FAR_NEED = 0; // far-plane coverage for the galaxy disc, updated per frame
+function updateGalacticParticles() {
+  // Point scale tracks the drawing buffer height x projection factor.
+  const h = renderer.domElement.height || 600;
+  const ps = h * 0.5 * camera.projectionMatrix.elements[5];
+  const logFC = 2.0 / Math.log2(camera.far + 1.0);
+  for (const p of galPointSystems) {
+    p.material.uniforms.uPointScale.value = ps;
+    p.material.uniforms.uLogFC.value = logFC;
+  }
+  GAL_FAR_NEED = camera.position.distanceTo(GC_POS3) + GAL_R_LY * LY_AU * 1.05;
+}
+
 
 /* Sun corona sprites (world-space, rescaled with Sun blend) */
 const coronaTex = createGlowTexture();
@@ -1987,12 +2253,12 @@ function animate() {
   // from target distance alone clips the Solar System out of existence.
   const targetDist = camera.position.distanceTo(controls.target);
   const near = clamp(targetDist * 1e-4, 1e-13, 0.5);
-  const far = Math.max(9000, targetDist * 30, camera.position.length() * 3 + 9000, RESIDENCY.sceneRadiusAu);
+  const far = Math.max(9000, targetDist * 30, camera.position.length() * 3 + 9000, RESIDENCY.sceneRadiusAu, GAL_FAR_NEED);
   if (Math.abs(camera.near - near) / near > 0.25 || Math.abs(camera.far - far) / far > 0.25) {
     camera.near = near; camera.far = far; camera.updateProjectionMatrix();
   }
 
-  updateGalacticDome();
+  updateGalacticParticles();
   updateLabels();
 
   // Time readouts (Eyes format: "DEC 15, 2026" + "07:19:31 PM")
@@ -2039,7 +2305,12 @@ async function boot() {
     const depth = (x) => { let d = 0, c = x; while (c.parentId && BODY_BY_ID[c.parentId] && d++ < 20) c = BODY_BY_ID[c.parentId]; return d; };
     return depth(a) - depth(b);
   });
-  STAR_ID = (BODIES.find((b) => b.type === "Star" && !b.parentId) || BODIES.find((b) => b.type === "Star") || {}).id || null;
+  // Primary star = the home (Solar System) star. Parentless shell stars
+  // (Gaia catalogue roots) must not hijack this: prefer sun/solar-system.
+  STAR_ID = (BODIES.find((b) => b.id === "sun")
+    || BODIES.find((b) => b.type === "Star" && !b.parentId && b.systemId === "solar-system")
+    || BODIES.find((b) => b.type === "Star" && !b.parentId)
+    || BODIES.find((b) => b.type === "Star") || {}).id || null;
   if (STAR_ID) state.selectedId = STAR_ID;
   initResidency(); // system grouping + unbuilt-system star points (true positions)
   applyStarLighting();

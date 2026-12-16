@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-california-nebula",
+   "source": "wikipedia-california-nebula",
+   "sourceId": "California Nebula",
+   "entityId": "california-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1300 ly, radius ~22 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "california-nebula",
+  "name": "California Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "california-nebula",
+  "aliases": [
+   "NGC 1499"
+  ],
+  "color": "#ff8a7a",
+  "texture": "california-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission nebula in Perseus, ionised by the runaway O-type star ξ Persei. Distance 1300 ly from the Sun (infobox value); radius ~22 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "california-nebula",
+   "quantity": "radius_km",
+   "value": 208136070396778,
+   "unit": "km",
+   "sourceId": "obs-california-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "california-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     32248961.338013142,
+     33579209.066437736,
+     67760492.80448604
+    ]
+   },
+   "fittedFrom": [
+    "obs-california-nebula"
+   ]
+  }
+ ]
+}
