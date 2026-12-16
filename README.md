@@ -173,6 +173,11 @@ returns to the system overview following the Sun.
   cloud layer over Earth.
 - **Sky** — no decorative starfield: the sky points are the real
   catalogued stars (blackbody colours, luminosity-scaled brightness).
+  Real-star coverage: individual fly-to-able catalogue entities to
+  81 ly (2,211 Gaia DR3 stars with measured Teff/radius, plus the
+  named systems to ~20 ly), and a real Gaia point shell from 81–250 ly
+  (35,790 measured stars rendered as glowing points, loaded lazily).
+  Beyond 250 ly the aggregate population below takes over.
 - **Milky Way aggregate model** — a world-fixed particle population
   (70k star tracers, 16k H II gas tracers, 30k dust grains) sampled
   from a parametric disc model: exponential thin disc (scale length

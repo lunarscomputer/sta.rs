@@ -457,7 +457,7 @@ function setGlimmerHidden(rootId, hidden) {
   glimmerHideAttr.needsUpdate = true;
 }
 function buildGlimmerPoints() {
-  const pos = [], col = [], phase = [], hide = [];
+  const pos = [], col = [], phase = [], hide = [], sizes = [];
   const hexRgb = (hex) => {
     const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
     return m ? [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4, 6), 16)] : [255, 255, 255];
@@ -479,9 +479,11 @@ function buildGlimmerPoints() {
         const rgb = blackbodyColor(b.effectiveTempK);
         const bright = clamp(0.45 * Math.pow(Math.max(starLuminosity(b), 1e-4), 0.12), 0.3, 1.6);
         col.push(rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright);
+        sizes.push(bright); // apparent-size proxy from luminosity
       } else {
         const rgb = hexRgb(b.color);
         col.push(rgb[0] / 255, rgb[1] / 255, rgb[2] / 255);
+        sizes.push(1.5);
       }
       phase.push(phaseV);
       hide.push(0);
@@ -495,6 +497,7 @@ function buildGlimmerPoints() {
   geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
   geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
   geo.setAttribute("aPhase", new THREE.Float32BufferAttribute(phase, 1));
+  geo.setAttribute("aSize", new THREE.Float32BufferAttribute(sizes, 1));
   glimmerHideAttr = new THREE.Float32BufferAttribute(hide, 1);
   geo.setAttribute("aHide", glimmerHideAttr);
   const mat = new THREE.ShaderMaterial({
@@ -503,15 +506,21 @@ function buildGlimmerPoints() {
       uPx: { value: Math.min(window.devicePixelRatio || 1, 2) },
     },
     vertexShader: `
-      attribute vec3 color; attribute float aPhase; attribute float aHide;
+      attribute vec3 color; attribute float aPhase; attribute float aHide; attribute float aSize;
       varying vec3 vColor; varying float vAlpha; varying float vViewZ; varying float vHide;
       uniform float uTime; uniform float uPx;
       void main(){
         vColor = color; vHide = aHide;
         vec4 mv = modelViewMatrix * vec4(position, 1.0);
-        vViewZ = max(-mv.z, 0.0);
-        gl_PointSize = (2.7 + 0.5 * sin(uTime * 0.0016 + aPhase)) * uPx;
-        vAlpha = 0.95;
+        float dist = max(-mv.z, 1.0);
+        vViewZ = dist;
+        // Distance cues: nearer stars are bigger/brighter, far shell
+        // stars fade — otherwise the 81 ly neighbourhood reads as a
+        // flat uniform ball of specks. Reference distance 24 ly.
+        float distFade = clamp(1512000.0 / dist, 0.35, 1.0);
+        float sizeFade = clamp(1512000.0 / dist, 0.55, 1.5);
+        gl_PointSize = (2.0 + 2.3 * aSize + 0.4 * sin(uTime * 0.0016 + aPhase)) * uPx * sizeFade;
+        vAlpha = 0.95 * distFade;
         gl_Position = projectionMatrix * mv;
       }`,
     fragmentShader: `
@@ -524,7 +533,7 @@ function buildGlimmerPoints() {
         float d = length(c) * 2.0;
         float a = exp(-d * d * 3.2) * (1.0 - smoothstep(0.55, 1.0, d)) * vAlpha;
         if (a < 0.004) discard;
-        gl_FragColor = vec4(vColor * 1.7, a);
+        gl_FragColor = vec4(vColor * 2.4, a);
       }`,
     transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
   });
@@ -535,7 +544,74 @@ function buildGlimmerPoints() {
 }
 const _upTmp = new THREE.Vector3();
 const _tmpMoon2 = new THREE.Vector3();
+/* Gaia 250 ly point shell: 35,790 REAL Gaia DR3 stars (81-250 ly band,
+   measured Teff/radius) as points. Not entities — fly-to catalogue
+   covers <=81 ly; beyond that these are real measured positions/
+   temperatures rendered as glowing points (see README). Loaded
+   lazily after boot so startup never blocks. */
+let gaia250Points = null;
+async function loadGaia250Points() {
+  try {
+    const resp = await fetch("./gaia250.json");
+    if (!resp.ok) return;
+    const data = await resp.json();
+    const n = data.count;
+    const pos = new Float32Array(data.pos);
+    const col = new Float32Array(n * 3);
+    const sizes = new Float32Array(n);
+    for (let i = 0; i < n; i++) {
+      const rgb = blackbodyColor(data.teff[i]);
+      const lum = Math.pow(data.rad[i], 2) * Math.pow(data.teff[i] / 5778, 4);
+      const bright = clamp(0.45 * Math.pow(Math.max(lum, 1e-4), 0.12), 0.3, 1.6);
+      col.set([rgb[0] / 255 * bright, rgb[1] / 255 * bright, rgb[2] / 255 * bright], i * 3);
+      sizes[i] = bright;
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
+    geo.setAttribute("aSize", new THREE.Float32BufferAttribute(sizes, 1));
+    const mat = new THREE.ShaderMaterial({
+      uniforms: {
+        uLogFC: { value: 0.06 },
+        uPx: { value: Math.min(window.devicePixelRatio || 1, 2) },
+      },
+      vertexShader: `
+        attribute vec3 color; attribute float aSize;
+        varying vec3 vColor; varying float vAlpha; varying float vViewZ;
+        uniform float uPx;
+        void main(){
+          vColor = color;
+          vec4 mv = modelViewMatrix * vec4(position, 1.0);
+          float dist = max(-mv.z, 1.0);
+          vViewZ = dist;
+          float distFade = clamp(3794000.0 / dist, 0.30, 1.0); // 60 ly reference
+          float sizeFade = clamp(3794000.0 / dist, 0.55, 1.5);
+          gl_PointSize = (2.0 + 2.3 * aSize) * uPx * sizeFade;
+          vAlpha = 0.95 * distFade;
+          gl_Position = projectionMatrix * mv;
+        }`,
+      fragmentShader: `
+        varying vec3 vColor; varying float vAlpha; varying float vViewZ;
+        uniform float uLogFC;
+        void main(){
+          gl_FragDepthEXT = log2(1.0 + vViewZ) * uLogFC;
+          vec2 c = gl_PointCoord - 0.5;
+          float d = length(c) * 2.0;
+          float a = exp(-d * d * 3.2) * (1.0 - smoothstep(0.55, 1.0, d)) * vAlpha;
+          if (a < 0.004) discard;
+          gl_FragColor = vec4(vColor * 2.4, a);
+        }`,
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    });
+    gaia250Points = new THREE.Points(geo, mat);
+    gaia250Points.frustumCulled = false;
+    gaia250Points.renderOrder = 1;
+    scene.add(gaia250Points);
+    console.log(`[sta.rs] Gaia 250 ly point shell loaded: ${n} real stars`);
+  } catch (e) { console.warn("[sta.rs] gaia250 shell failed to load", e); }
+}
 function updateUnbuiltPoints(jd, nowMs = 0) {
+  if (gaia250Points) gaia250Points.material.uniforms.uLogFC.value = 2.0 / Math.log2(camera.far + 1.0);
   if (!glimmerPoints) return;
   glimmerPoints.material.uniforms.uTime.value = nowMs;
   glimmerPoints.material.uniforms.uLogFC.value = 2.0 / Math.log2(camera.far + 1.0);
@@ -2342,6 +2418,7 @@ async function boot() {
   if (document.fonts?.ready) document.fonts.ready.then(syncPill);
 
   animate();
+  loadGaia250Points(); // lazy: real Gaia stars 81-250 ly as points, no boot block
 
   let done = 0, starSelected = false;
   // Primary star first: catalog order is alphabetical by system/body, so
