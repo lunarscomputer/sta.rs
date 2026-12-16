@@ -37,11 +37,11 @@ button, input, select { font-family: "Mirage", sans-serif; }
 #scene-container canvas { display: block; touch-action: none; }
 #vignette { position: fixed; inset: 0; pointer-events: none; z-index: 2; }
 #labels { position: fixed; inset: 0; pointer-events: none; z-index: 3; overflow: hidden; }
-/* Body labels, Eyes-style: hollow ring marker + letterspaced caps name
-   to its right. No pill background. */
+/* Body labels, Eyes-style: plain letterspaced caps name offset
+   right of the body point. No pill background, no dot marker —
+   the coloured ring lives on the selected object itself. */
 .body-label {
   position: absolute; left: 0; top: 0; pointer-events: auto; cursor: pointer;
-  display: flex; align-items: center; gap: 8px;
   font-size: 11px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
   white-space: nowrap; color: rgba(255, 255, 255, 0.94);
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.95), 0 0 2px rgba(0, 0, 0, 0.9);
@@ -49,12 +49,9 @@ button, input, select { font-family: "Mirage", sans-serif; }
   user-select: none;
 }
 .body-label:hover { color: #fff; }
-.body-label .dot {
-  width: 9px; height: 9px; flex: none; border-radius: 50%;
-  border: 1.5px solid rgba(255, 255, 255, 0.85); background: transparent;
-}
-.body-label.selected { color: var(--live); }
-.body-label.selected .dot { border-color: var(--live); }
+/* Selected label: name stays white/bold; identity is carried by the
+   object-coloured selector ring on the body (reticle sprite). */
+.body-label.selected { color: #fff; font-weight: 700; }
 
 /* ---------- top bar ---------- */
 #topbar {

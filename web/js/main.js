@@ -167,7 +167,7 @@ function buildBodyNode(body) {
   } else if (body.type === "Black hole") {
     material = new THREE.MeshBasicMaterial({ color: 0x000000, toneMapped: false });
   } else if (body.type === "Star") {
-    material = new THREE.MeshBasicMaterial({ map: createBodyTexture(body), toneMapped: false, side: THREE.DoubleSide });
+    material = new THREE.MeshBasicMaterial({ map: createBodyTexture(body), toneMapped: false });
   } else {
     let map = null;
     try { map = createBodyTexture(body); } catch (e) { console.warn("texture failed", body.id, e); }
@@ -179,7 +179,8 @@ function buildBodyNode(body) {
       bumpScale: bump,
       roughness: matCfg.roughness ?? 0.85,
       metalness: matCfg.metalness ?? 0.02,
-      side: THREE.DoubleSide, // zoom is unlimited now: show the far side from inside, not a void
+      // FrontSide only: camera collision (animate) keeps the camera out
+      // of every mesh, so interior views (inside-out banding) never occur.
     });
     // Optional photo texture (catalogue appearance.realTexture). The
     // procedural map above shows until it loads, then swaps in.
@@ -328,7 +329,7 @@ function buildBodyNode(body) {
   if (body.clouds) {
     cloudMesh = new THREE.Mesh(
       new THREE.SphereGeometry(1.018, 48, 32),
-      new THREE.MeshStandardMaterial({ map: createCloudTexture(), transparent: true, depthWrite: false, opacity: 0.55, roughness: 1, side: THREE.DoubleSide })
+      new THREE.MeshStandardMaterial({ map: createCloudTexture(), transparent: true, depthWrite: false, opacity: 0.55, roughness: 1 })
     );
     cloudMesh.userData.bodyId = body.id;
     spinGroup.add(cloudMesh);
@@ -371,8 +372,7 @@ function buildBodyNode(body) {
   // Label
   const labelEl = document.createElement("div");
   labelEl.className = "body-label";
-  const labelColor = body.type === "Star" ? rgbCss(blackbodyColor(body.effectiveTempK)) : body.color;
-  labelEl.innerHTML = `<span class="dot" style="border-color:${labelColor}"></span>${body.name}`;
+  labelEl.textContent = body.name; // plain name, no dot: the coloured ring is the selector on the object itself
   labelEl.addEventListener("click", (ev) => { ev.stopPropagation(); selectBody(body.id, { fly: true, follow: true }); });
   labelLayer.appendChild(labelEl);
 
@@ -713,6 +713,7 @@ function updateResidency(dt) {
   }
 }
 const _glowDir = new THREE.Vector3();
+const _collDir = new THREE.Vector3();
 const _glowY = new THREE.Vector3(0, 1, 0);
 // Disc plane basis fixed in the world (it does not roll with the
 // camera — appearance changes only by viewpoint). Oriented edge-on
@@ -1070,31 +1071,35 @@ function applyStarLighting() {
   coronaInner.material.needsUpdate = true;
 }
 
-/* Selection reticle: screen-facing sprite with a thin circle + ticks,
-   so its line weight stays constant at every zoom (a world-space ring
-   looked like a thick gold band when close to a planet). */
-function makeReticleTexture() {
+/* Selection ring: screen-facing sprite, a single thin circle in the
+   SELECTED OBJECT's own catalogue colour (NASA Eyes style — no scope
+   ticks, no fixed accent). Line weight stays constant at every zoom
+   (a world-space ring looked like a thick band close to a planet). */
+const reticleTexCache = new Map();
+function makeReticleTexture(cssColor) {
+  const key = cssColor || "#ffffff";
+  if (reticleTexCache.has(key)) return reticleTexCache.get(key);
   const s = 512, c = document.createElement("canvas");
   c.width = s; c.height = s;
   const ctx = c.getContext("2d");
-  ctx.strokeStyle = "rgba(53,242,143,0.95)"; // NASA live-green, selection only
-  ctx.lineWidth = 7;
-  ctx.beginPath(); ctx.arc(s / 2, s / 2, 185, 0, Math.PI * 2); ctx.stroke();
-  ctx.lineWidth = 9;
-  for (let i = 0; i < 4; i++) {
-    const a = (i * Math.PI) / 2 + Math.PI / 4;
-    ctx.beginPath();
-    ctx.moveTo(s / 2 + Math.cos(a) * 205, s / 2 + Math.sin(a) * 205);
-    ctx.lineTo(s / 2 + Math.cos(a) * 240, s / 2 + Math.sin(a) * 240);
-    ctx.stroke();
-  }
+  ctx.strokeStyle = key;
+  ctx.lineWidth = 18; // 2x the original 9 (user-corrected from 4x)
+  ctx.beginPath(); ctx.arc(s / 2, s / 2, 198, 0, Math.PI * 2); ctx.stroke();
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
+  reticleTexCache.set(key, tex);
   return tex;
 }
 const reticle = new THREE.Sprite(new THREE.SpriteMaterial({
-  map: makeReticleTexture(), transparent: true, depthTest: false, toneMapped: false,
+  map: makeReticleTexture("#ffffff"), transparent: true, depthTest: false, toneMapped: false,
 }));
+function setReticleColor(cssColor) {
+  const tex = makeReticleTexture(cssColor);
+  if (reticle.material.map !== tex) {
+    reticle.material.map = tex;
+    reticle.material.needsUpdate = true;
+  }
+}
 reticle.renderOrder = 50;
 scene.add(reticle);
 
@@ -1685,6 +1690,7 @@ function selectBody(id, opts = {}) {
   document.querySelectorAll(".body-label").forEach((el) => el.classList.remove("selected"));
   const node = nodes.get(id);
   if (node) node.labelEl.classList.add("selected");
+  if (body && body.color) setReticleColor(body.color); // selector takes the object's colour
   populateInfo(body);
   if (!opts.quiet) setInfoPanelVisible(true); // boot selection stays clean (Eyes opening view)
   if (opts.follow) { state.follow = true; syncFollowBtn(); }
@@ -2266,7 +2272,10 @@ function updateLabels() {
     accepted.push(c);
     c.el.style.opacity = "1";
     c.el.style.pointerEvents = "auto";
-    c.el.style.transform = `translate(${c.sx.toFixed(1)}px, ${c.sy.toFixed(1)}px) translate(10px, -50%)`;
+    // Plain name offset right of the body point; selected names sit
+    // further right to clear the coloured selector ring on the object.
+    const labelOff = c.el.classList.contains("selected") ? 24 : 10;
+    c.el.style.transform = `translate(${c.sx.toFixed(1)}px, ${c.sy.toFixed(1)}px) translate(${labelOff}px, -50%)`;
   }
 }
 
@@ -2308,15 +2317,29 @@ function animate() {
     lastBeltJD = state.jd; animate._beltT = now;
   }
 
-  // Reticle (sprite: thin at every scale; floor keeps it visible when
-  // the selected body is an unresolved point at system distance)
+  // Camera-body collision: never let the camera enter a body mesh
+  // (inside-out rendering). Push out to just above the surface.
+  for (const node of nodes.values()) {
+    if (!node.initialized || !(node.displayRadius > 0)) continue;
+    const minD = node.displayRadius * 1.03;
+    _collDir.subVectors(camera.position, node.displayPos);
+    const d = _collDir.length();
+    if (d < minD) {
+      if (d < 1e-12) _collDir.set(0, 1, 0); else _collDir.multiplyScalar(1 / d);
+      camera.position.copy(node.displayPos).addScaledVector(_collDir, minD);
+    }
+  }
+
+  // Selector ring: pure UI — constant screen size (~46 CSS px) at
+  // every zoom, never growing/shrinking with distance to the body.
   const selNode = nodes.get(state.selectedId);
   if (selNode && selNode.initialized) {
     reticle.visible = true;
     reticle.position.copy(selNode.displayPos);
-    const dCam = camera.position.distanceTo(selNode.displayPos);
-    const diameter = Math.max((selNode.displayRadius || 0) * 3.1, dCam * 0.04);
-    reticle.scale.set(diameter, diameter, 1);
+    const dCam = Math.max(camera.position.distanceTo(selNode.displayPos), 1e-12);
+    const targetPx = 46 * renderer.getPixelRatio();
+    const s = targetPx * dCam / Math.max(renderer.domElement.height * 0.5 * camera.projectionMatrix.elements[5], 1e-9);
+    reticle.scale.set(s, s, 1);
   } else reticle.visible = false;
 
   updateResidency(dt);
