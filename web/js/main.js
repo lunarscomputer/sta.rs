@@ -948,8 +948,13 @@ const GAL_POINT_VERT = `
     vec4 mv = modelViewMatrix * vec4(position, 1.0);
     float dist = max(-mv.z, 1.0);
     vViewZ = dist;
-    gl_PointSize = clamp(uWorldSize * uPointScale / dist, 1.0, 11.0);
-    vAlpha = clamp(uBrightDist / dist, 0.30, 1.0);
+    gl_PointSize = clamp(uWorldSize * uPointScale / dist, 1.5, 11.0);
+    // Aggregate tracers fade out within ~9,000 ly of the camera: up
+    // close, real catalogued stars replace the statistical population
+    // (prevents giant foreground blobs/streams near the camera path,
+    // and the near rim looming as bands across the frame when skimming
+    // the disc plane from just outside the rim).
+    vAlpha = clamp(uBrightDist / dist, 0.42, 1.0) * smoothstep(63241000.0, 568872000.0, dist);
     gl_Position = projectionMatrix * mv;
   }`;
 const GAL_POINT_FRAG = `
@@ -1022,10 +1027,10 @@ const galacticParticles = (() => {
   function sampleLocal(kind) {
     // Returns [x, y, z] in ly, disc-local (x toward Sun azimuth).
     const roll = rng();
-    if (kind === "arm" || (kind === "star" && roll >= 0.55 && roll < 0.85)) {
+    if (kind === "arm" || kind === "gas" || (kind === "star" && roll >= 0.70 && roll < 0.88)) {
       const arm = pickArm();
       const r = 2600 + Math.pow(rng(), 1.35) * 44000;
-      const th = armTheta(arm, r) + gauss() * (kind === "gas" ? 650 : 980) / r;
+      const th = armTheta(arm, r) + gauss() * (kind === "gas" ? 1200 : 2600) / r;
       return [r * Math.cos(th), r * Math.sin(th), gauss() * (kind === "gas" ? 120 : 170)];
     }
     if (kind === "dustArm") {
@@ -1038,15 +1043,16 @@ const galacticParticles = (() => {
     if (kind === "star" && roll >= 0.93) { // bulge
       return [gauss() * 1700, gauss() * 1700, gauss() * 1200];
     }
-    if (kind === "star" && roll >= 0.85) { // bar
+    if (kind === "star" && roll >= 0.88) { // bar
       let along = gauss() * 6500;
       if (Math.abs(along) > 14000) along = Math.sign(along) * 14000;
       const perp = gauss() * 1150;
       return [barAx[0] * along + barPerp[0] * perp, barAx[1] * along + barPerp[1] * perp, gauss() * 650];
     }
-    // Field disc (stars + diffuse dust)
+    // Field disc (stars + diffuse dust). Soft cap (monotonic compression)
+    // instead of a hard truncation, which piled particles into a rim ring.
     let r = expS(kind === "dust" ? 11500 : 11800);
-    if (r > 52000) r = 52000 - expS(4000);
+    if (r > 52000) r = 52000 * (1 - Math.exp(-r / 52000));
     const th = rng() * Math.PI * 2;
     const zScale = kind === "dust" ? 140 : (rng() < 0.2 ? 950 : 300);
     return [r * Math.cos(th), r * Math.sin(th), kind === "dust" ? laplace(zScale) : laplace(zScale)];
@@ -1099,7 +1105,7 @@ const galacticParticles = (() => {
     dustCol.set([v * 1.15, v, v * 0.85], i * 3);
   }
   const stars = makeGalPoints(starPos, starCol, 8, 0.9, THREE.AdditiveBlending, 9000, 2.1);
-  const gas = makeGalPoints(gasPos, gasCol, 15, 0.55, THREE.AdditiveBlending, 9000, 1.25);
+  const gas = makeGalPoints(gasPos, gasCol, 15, 0.42, THREE.AdditiveBlending, 9000, 1.25);
   const dust = makeGalPoints(dustPos, dustCol, 22, 0.5, THREE.NormalBlending, 9000, 1.0);
   stars.renderOrder = 2; gas.renderOrder = 3; dust.renderOrder = 5;
   galPointSystems.push(stars, gas, dust);
