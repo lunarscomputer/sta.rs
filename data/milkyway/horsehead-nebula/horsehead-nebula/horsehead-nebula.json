@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-horsehead-nebula",
+   "source": "wikipedia-horsehead-nebula",
+   "sourceId": "Horsehead Nebula",
+   "entityId": "horsehead-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1375 ly, radius ~3.5 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "horsehead-nebula",
+  "name": "Horsehead Nebula",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "horsehead-nebula",
+  "aliases": [
+   "Barnard 33",
+   "B33"
+  ],
+  "color": "#3a2a1c",
+  "texture": "horsehead-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Dark nebula silhouetted against the emission of IC 434 in Orion. Distance 1375 ly from the Sun (infobox value); radius ~3.5 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "horsehead-nebula",
+   "quantity": "radius_km",
+   "value": 33112556654033,
+   "unit": "km",
+   "sourceId": "obs-horsehead-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "horsehead-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     7200379.468936004,
+     80916990.69533102,
+     31016523.638697788
+    ]
+   },
+   "fittedFrom": [
+    "obs-horsehead-nebula"
+   ]
+  }
+ ]
+}

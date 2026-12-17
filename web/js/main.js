@@ -894,6 +894,82 @@ const GC_POS3 = (() => {
 })();
 let GAL_FAR_NEED = 0; // far-plane coverage for the 15 kpc Gaia shell, updated per frame
 
+/* Real all-sky survey dome (Planck 353 GHz polarized dust composite,
+   ESA/NASA/JPL-Caltech, public domain via NASA Science): measured
+   dust/gas emission as seen from inside the galaxy. Mollweide
+   unprojection in-shader (galactic lon/lat -> oval image UV; the oval
+   occupies the full width and ~96.3% of the height of the source).
+   Depth-tested so the black-hole shadow occludes it (horizon stays
+   black). Fades IN at interstellar zoom and OUT once the camera is
+   well outside the galaxy (dist to GC > ~25k-70k ly) — from outside,
+   the real Gaia shells + landmarks are the galaxy, no sky overlay. */
+const GAL_NORMAL = (() => {
+  const ra = (12 + 51 / 60 + 26 / 3600) * 15 * DEG, dec = 27.128 * DEG;
+  const eq = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
+  const eps = 23.439281 * DEG;
+  const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps), eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
+  return new THREE.Vector3(ecl[0], ecl[2], -ecl[1]);
+})();
+let skyDomeLoaded = false;
+const skyDomeMat = new THREE.ShaderMaterial({
+  uniforms: {
+    uMap: { value: null },
+    uOpacity: { value: 0 },
+    uNormal: { value: GAL_NORMAL },
+    uGcDir: { value: new THREE.Vector3(0, 1, 0) },
+  },
+  vertexShader: `varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+  fragmentShader: `
+    uniform sampler2D uMap; uniform float uOpacity; uniform vec3 uNormal; uniform vec3 uGcDir;
+    varying vec3 vDir;
+    void main(){
+      vec3 dir = normalize(vDir);
+      float sinb = clamp(dot(dir, uNormal), -1.0, 1.0);
+      vec3 east = normalize(cross(uNormal, uGcDir));
+      float lam = atan(dot(dir, east), dot(dir, uGcDir)); // galactic longitude, 0 at GC
+      float th = asin(sinb);
+      for (int i = 0; i < 4; i++) {
+        th += (3.14159265 * sinb - 2.0 * th - sin(2.0 * th)) / (2.0 + 2.0 * cos(2.0 * th));
+      }
+      float X = (2.0 * 1.41421356 / 3.14159265) * lam * cos(th);
+      float Y = 1.41421356 * sin(th);
+      vec2 uv = vec2(0.5 - X / 5.65685424, Y / 2.82842712 * 0.963 + 0.5); // source image: longitude increases leftward (Magellanic Clouds lower-right)
+      vec3 tex = texture2D(uMap, uv).rgb;
+      gl_FragColor = vec4(tex * uOpacity, 1.0);
+    }`,
+  side: THREE.BackSide, transparent: true, depthWrite: false, depthTest: true,
+  blending: THREE.AdditiveBlending,
+});
+const skyDome = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), skyDomeMat);
+skyDome.renderOrder = -10;
+skyDome.frustumCulled = false;
+skyDome.visible = false;
+scene.add(skyDome);
+new THREE.TextureLoader().load("./textures/planck-allsky.jpg", (tex) => {
+  tex.colorSpace = THREE.SRGBColorSpace;
+  skyDomeMat.uniforms.uMap.value = tex;
+  skyDomeLoaded = true;
+}, undefined, (err) => console.warn("[sta.rs] Planck all-sky texture failed", err));
+const _skyGcTmp = new THREE.Vector3();
+function updateSkyDome() {
+  if (!skyDomeLoaded) { skyDome.visible = false; return; }
+  skyDome.position.copy(camera.position);
+  skyDome.scale.setScalar(Math.max(camera.far * 0.45, 1));
+  _skyGcTmp.subVectors(GC_POS3, camera.position);
+  const distGcAu = _skyGcTmp.length();
+  if (distGcAu > 1e-9) skyDomeMat.uniforms.uGcDir.value.copy(_skyGcTmp.normalize());
+  const distOrigin = camera.position.length();
+  const tIn = clamp((Math.log10(Math.max(distOrigin, 1)) - Math.log10(5000)) / (Math.log10(80000) - Math.log10(5000)), 0, 1);
+  // The survey panorama is the sky from the Solar neighbourhood:
+  // fade it out by distance from the Sun (gone by ~10k ly out, and
+  // therefore also gone at the Galactic centre and outside the disc).
+  const tOut = 1 - _galSmoothish((distOrigin / LY_AU - 2000) / 8000);
+  const op = tIn * tOut * 0.22; // backdrop level: survey false-colour at full strength overwhelms the star points
+  skyDome.visible = op > 0.004;
+  if (skyDome.visible) skyDomeMat.uniforms.uOpacity.value = op;
+}
+function _galSmoothish(x) { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }
+
 /* Sun corona sprites (world-space, rescaled with Sun blend) */
 const coronaTex = createGlowTexture();
 function makeSprite(scaleMul, opacity) {
@@ -2192,6 +2268,7 @@ function animate() {
 
   updateResidency(dt);
   updateUnbuiltPoints(state.jd, now);
+  updateSkyDome();
   updateStarGlows();
 
   // Dynamic clipping across AU <-> planet radii scales. The far plane

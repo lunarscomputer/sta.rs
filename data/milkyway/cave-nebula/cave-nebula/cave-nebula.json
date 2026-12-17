@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-cave-nebula",
+   "source": "wikipedia-cave-nebula",
+   "sourceId": "Cave Nebula",
+   "entityId": "cave-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2400 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "cave-nebula",
+  "name": "Cave Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "cave-nebula",
+  "aliases": [
+   "Sh2-155",
+   "Caldwell 9"
+  ],
+  "color": "#9ab8ff",
+  "texture": "cave-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission/reflection complex in Cepheus, 2,400 ly away. Distance 2400 ly from the Sun (infobox value); radius ~35 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "cave-nebula",
+   "quantity": "radius_km",
+   "value": 331125566540328,
+   "unit": "km",
+   "sourceId": "obs-cave-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "cave-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     67530355.2157577,
+     -70931301.06029372,
+     115953182.44709572
+    ]
+   },
+   "fittedFrom": [
+    "obs-cave-nebula"
+   ]
+  }
+ ]
+}

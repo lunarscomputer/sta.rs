@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-cone-nebula",
+   "source": "wikipedia-cone-nebula",
+   "sourceId": "Cone Nebula",
+   "entityId": "cone-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2700 ly, radius ~4 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "cone-nebula",
+  "name": "Cone Nebula",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "cone-nebula",
+  "aliases": [
+   "NGC 2264 cone"
+  ],
+  "color": "#2e2118",
+  "texture": "cone-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Dark cone of dust in the Christmas Tree Cluster region, Monoceros. Distance 2700 ly from the Sun (infobox value); radius ~4 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "cone-nebula",
+   "quantity": "radius_km",
+   "value": 37842921890323,
+   "unit": "km",
+   "sourceId": "obs-cone-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "cone-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -30161184.21661813,
+     141047735.6252781,
+     91387700.85742015
+    ]
+   },
+   "fittedFrom": [
+    "obs-cone-nebula"
+   ]
+  }
+ ]
+}

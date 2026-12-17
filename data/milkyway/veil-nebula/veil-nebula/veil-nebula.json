@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-veil-nebula",
+   "source": "wikipedia-veil-nebula",
+   "sourceId": "Veil Nebula",
+   "entityId": "veil-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2400 ly, radius ~57 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "veil-nebula",
+  "name": "Veil Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "veil-nebula",
+  "aliases": [
+   "Cygnus Loop",
+   "NGC 6960/6992"
+  ],
+  "color": "#9fd8ff",
+  "texture": "veil-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Supernova remnant (Cygnus Loop), ~20,000 years after explosion; 3° across. Distance 2400 ly from the Sun (infobox value); radius ~57 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "veil-nebula",
+   "quantity": "radius_km",
+   "value": 539261636937106,
+   "unit": "km",
+   "sourceId": "obs-veil-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "veil-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     86312716.07537624,
+     -120628599.53604843,
+     32180660.076279484
+    ]
+   },
+   "fittedFrom": [
+    "obs-veil-nebula"
+   ]
+  }
+ ]
+}

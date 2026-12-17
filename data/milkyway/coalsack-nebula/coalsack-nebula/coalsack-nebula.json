@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-coalsack-nebula",
+   "source": "wikipedia-coalsack-nebula",
+   "sourceId": "Coalsack Nebula",
+   "entityId": "coalsack-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 587 ly, radius ~32 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "coalsack-nebula",
+  "name": "Coalsack Nebula",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "coalsack-nebula",
+  "aliases": [
+   "Caldwell 99"
+  ],
+  "color": "#2e2118",
+  "texture": "coalsack-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Nearest prominent dark nebula, a Southern Cross-shaped hole in the Milky Way star clouds. Distance 587 ly from the Sun (infobox value); radius ~32 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "coalsack-nebula",
+   "quantity": "radius_km",
+   "value": 302743375122586,
+   "unit": "km",
+   "sourceId": "obs-coalsack-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "coalsack-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -16734952.042851903,
+     9694124.740419526,
+     -31686688.708005056
+    ]
+   },
+   "fittedFrom": [
+    "obs-coalsack-nebula"
+   ]
+  }
+ ]
+}

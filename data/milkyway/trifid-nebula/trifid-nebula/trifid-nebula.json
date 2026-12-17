@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-trifid-nebula",
+   "source": "wikipedia-trifid-nebula",
+   "sourceId": "Trifid Nebula",
+   "entityId": "trifid-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 4100 ly, radius ~21 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "trifid-nebula",
+  "name": "Trifid Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "trifid-nebula",
+  "aliases": [
+   "M20",
+   "NGC 6514"
+  ],
+  "color": "#ff8a9a",
+  "texture": "trifid-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission and reflection nebula split by dark dust lanes, in Sagittarius. Distance 4100 ly from the Sun (infobox value); radius ~21 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "trifid-nebula",
+   "quantity": "radius_km",
+   "value": 198675339924197,
+   "unit": "km",
+   "sourceId": "obs-trifid-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "trifid-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     2481458.0562957865,
+     -178571343.17529917,
+     -187980319.33653158
+    ]
+   },
+   "fittedFrom": [
+    "obs-trifid-nebula"
+   ]
+  }
+ ]
+}

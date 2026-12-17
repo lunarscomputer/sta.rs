@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-seagull-nebula",
+   "source": "wikipedia-seagull-nebula",
+   "sourceId": "Seagull Nebula",
+   "entityId": "seagull-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 3650 ly, radius ~45 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "seagull-nebula",
+  "name": "Seagull Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "seagull-nebula",
+  "aliases": [
+   "IC 2177",
+   "Sh2-292"
+  ],
+  "color": "#ff8aa0",
+  "texture": "seagull-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Large faint emission nebula on the Monoceros/Canis Major border. Distance 3650 ly from the Sun (infobox value); radius ~45 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "seagull-nebula",
+   "quantity": "radius_km",
+   "value": 425732871266136,
+   "unit": "km",
+   "sourceId": "obs-seagull-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "seagull-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -62965629.43712443,
+     216755432.46333364,
+     48320484.45288299
+    ]
+   },
+   "fittedFrom": [
+    "obs-seagull-nebula"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-jellyfish-nebula",
+   "source": "wikipedia-jellyfish-nebula",
+   "sourceId": "Jellyfish Nebula",
+   "entityId": "jellyfish-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5000 ly, radius ~30 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "jellyfish-nebula",
+  "name": "Jellyfish Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "jellyfish-nebula",
+  "aliases": [
+   "IC 443",
+   "Sharpless 248"
+  ],
+  "color": "#ffab8a",
+  "texture": "jellyfish-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Supernova remnant interacting with a molecular cloud, in Gemini. Distance 5000 ly from the Sun (infobox value); radius ~30 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "jellyfish-nebula",
+   "quantity": "radius_km",
+   "value": 283821914177424,
+   "unit": "km",
+   "sourceId": "obs-jellyfish-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "jellyfish-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -21922283.476417005,
+     219068196.85291916,
+     226967804.73063356
+    ]
+   },
+   "fittedFrom": [
+    "obs-jellyfish-nebula"
+   ]
+  }
+ ]
+}

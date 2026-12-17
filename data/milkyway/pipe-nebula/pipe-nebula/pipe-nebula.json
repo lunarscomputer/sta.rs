@@ -1,0 +1,63 @@
+{
+ "observations": [
+  {
+   "id": "obs-pipe-nebula",
+   "source": "wikipedia-pipe-nebula",
+   "sourceId": "Pipe Nebula",
+   "entityId": "pipe-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 650 ly, radius ~30 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "pipe-nebula",
+  "name": "Pipe Nebula",
+  "kind": "dust_cloud",
+  "parentId": null,
+  "systemId": "pipe-nebula",
+  "aliases": [
+   "Barnard 59-78",
+   "LDN 1773"
+  ],
+  "color": "#33241a",
+  "texture": "pipe-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "dust"
+  },
+  "description": "Dark nebula complex (Pipe Stem and Bowl) in Ophiuchus, ~650 ly away. Distance 650 ly from the Sun (infobox value); radius ~30 ly.",
+  "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite)."
+ },
+ "properties": [
+  {
+   "entityId": "pipe-nebula",
+   "quantity": "radius_km",
+   "value": 283821914177424,
+   "unit": "km",
+   "sourceId": "obs-pipe-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pipe-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     -5258721.551850776,
+     -25869571.818585865,
+     -31509869.80402933
+    ]
+   },
+   "fittedFrom": [
+    "obs-pipe-nebula"
+   ]
+  }
+ ]
+}

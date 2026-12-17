@@ -271,6 +271,12 @@
       "parentId": null
     },
     {
+      "id": "bubble-nebula",
+      "kind": "nebula",
+      "name": "Bubble Nebula",
+      "parentId": null
+    },
+    {
       "id": "california-nebula",
       "kind": "nebula",
       "name": "California Nebula",
@@ -283,15 +289,39 @@
       "parentId": null
     },
     {
+      "id": "cave-nebula",
+      "kind": "nebula",
+      "name": "Cave Nebula",
+      "parentId": null
+    },
+    {
       "id": "chamaeleon-cloud-complex",
       "kind": "dust_cloud",
       "name": "Chamaeleon Cloud Complex",
       "parentId": null
     },
     {
+      "id": "coalsack-nebula",
+      "kind": "dust_cloud",
+      "name": "Coalsack Nebula",
+      "parentId": null
+    },
+    {
+      "id": "cone-nebula",
+      "kind": "dust_cloud",
+      "name": "Cone Nebula",
+      "parentId": null
+    },
+    {
       "id": "crab-nebula",
       "kind": "nebula",
       "name": "Crab Nebula",
+      "parentId": null
+    },
+    {
+      "id": "crescent-nebula",
+      "kind": "nebula",
+      "name": "Crescent Nebula",
       "parentId": null
     },
     {
@@ -14335,6 +14365,12 @@
       "parentId": null
     },
     {
+      "id": "horsehead-nebula",
+      "kind": "dust_cloud",
+      "name": "Horsehead Nebula",
+      "parentId": null
+    },
+    {
       "id": "hr-7703-barycentre",
       "kind": "barycentre",
       "name": "HR 7703 Barycentre",
@@ -14356,6 +14392,12 @@
       "id": "hyades",
       "kind": "star_cluster",
       "name": "Hyades",
+      "parentId": null
+    },
+    {
+      "id": "jellyfish-nebula",
+      "kind": "nebula",
+      "name": "Jellyfish Nebula",
       "parentId": null
     },
     {
@@ -14545,6 +14587,12 @@
       "parentId": null
     },
     {
+      "id": "monkey-head-nebula",
+      "kind": "nebula",
+      "name": "Monkey Head Nebula",
+      "parentId": null
+    },
+    {
       "id": "ngc-6397",
       "kind": "star_cluster",
       "name": "NGC 6397",
@@ -14560,6 +14608,12 @@
       "id": "omega-centauri",
       "kind": "star_cluster",
       "name": "Omega Centauri",
+      "parentId": null
+    },
+    {
+      "id": "omega-nebula",
+      "kind": "nebula",
+      "name": "Omega Nebula",
       "parentId": null
     },
     {
@@ -14599,9 +14653,27 @@
       "parentId": null
     },
     {
+      "id": "pacman-nebula",
+      "kind": "nebula",
+      "name": "Pacman Nebula",
+      "parentId": null
+    },
+    {
+      "id": "pelican-nebula",
+      "kind": "nebula",
+      "name": "Pelican Nebula",
+      "parentId": null
+    },
+    {
       "id": "perseus-molecular-cloud",
       "kind": "dust_cloud",
       "name": "Perseus Molecular Cloud",
+      "parentId": null
+    },
+    {
+      "id": "pipe-nebula",
+      "kind": "dust_cloud",
+      "name": "Pipe Nebula",
       "parentId": null
     },
     {
@@ -14735,6 +14807,12 @@
       "kind": "star",
       "name": "SCR 1845−6357 B",
       "parentId": "scr-1845-6357-barycentre"
+    },
+    {
+      "id": "seagull-nebula",
+      "kind": "nebula",
+      "name": "Seagull Nebula",
+      "parentId": null
     },
     {
       "id": "simp-j013656-5-093347-barycentre",
@@ -17899,6 +17977,18 @@
       "parentId": null
     },
     {
+      "id": "thors-helmet",
+      "kind": "nebula",
+      "name": "Thor's Helmet",
+      "parentId": null
+    },
+    {
+      "id": "trifid-nebula",
+      "kind": "nebula",
+      "name": "Trifid Nebula",
+      "parentId": null
+    },
+    {
       "id": "tz-arietis",
       "kind": "star",
       "name": "TZ Arietis",
@@ -17938,6 +18028,12 @@
       "id": "van-maanen-s-star-barycentre",
       "kind": "barycentre",
       "name": "Van Maanen's Star Barycentre",
+      "parentId": null
+    },
+    {
+      "id": "veil-nebula",
+      "kind": "nebula",
+      "name": "Veil Nebula",
       "parentId": null
     },
     {
@@ -18754,6 +18850,22 @@
       "timescale": "TT"
     },
     {
+      "entityId": "bubble-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-bubble-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          273187221.40290695,
+          -243893923.9426203,
+          443934242.2620331
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "california-nebula",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -18786,6 +18898,22 @@
       "timescale": "TT"
     },
     {
+      "entityId": "cave-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-cave-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          67530355.2157577,
+          -70931301.06029372,
+          115953182.44709572
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "chamaeleon-cloud-complex",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -18802,6 +18930,38 @@
       "timescale": "TT"
     },
     {
+      "entityId": "coalsack-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-coalsack-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -16734952.042851904,
+          9694124.740419526,
+          -31686688.708005056
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cone-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-cone-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -30161184.21661813,
+          141047735.6252781,
+          91387700.85742016
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "crab-nebula",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -18813,6 +18973,22 @@
           42264607.05528363,
           286184807.2686353,
           292041158.79350233
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "crescent-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-crescent-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          135155779.23657867,
+          -268785302.9581146,
+          97330478.38226454
         ]
       },
       "timescale": "TT"
@@ -55915,6 +56091,22 @@
       "timescale": "TT"
     },
     {
+      "entityId": "horsehead-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-horsehead-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          7200379.468936004,
+          80916990.69533102,
+          31016523.638697788
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "hr-7703-barycentre",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -55962,6 +56154,22 @@
           3627926.050669859,
           6823171.502847569,
           5822819.74289816
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "jellyfish-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-jellyfish-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -21922283.476417005,
+          219068196.85291916,
+          226967804.73063356
         ]
       },
       "timescale": "TT"
@@ -56394,6 +56602,22 @@
       "timescale": "TT"
     },
     {
+      "entityId": "monkey-head-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-monkey-head-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -16040810.155761242,
+          291133972.0822792,
+          280714289.65731835
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "ngc-6397",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -56437,6 +56661,22 @@
           -627474626.2787044,
           63881117.43686384,
           -774992553.3363949
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "omega-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-omega-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          29743936.143389188,
+          -266725422.8666991,
+          -221259396.27576572
         ]
       },
       "timescale": "TT"
@@ -56520,6 +56760,38 @@
       "timescale": "TT"
     },
     {
+      "entityId": "pacman-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pacman-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          321736192.4286084,
+          -130071256.70075986,
+          490424503.7613341
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pelican-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pelican-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          55202679.99617332,
+          -86539017.32156298,
+          49212073.86383327
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "perseus-molecular-cloud",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -56531,6 +56803,22 @@
           31980760.682439823,
           26979467.797126867,
           47421230.41776136
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pipe-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-pipe-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -5258721.551850776,
+          -25869571.818585865,
+          -31509869.80402933
         ]
       },
       "timescale": "TT"
@@ -56826,6 +57114,22 @@
       ],
       "kind": "fixed",
       "params": {},
+      "timescale": "TT"
+    },
+    {
+      "entityId": "seagull-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-seagull-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -62965629.43712443,
+          216755432.46333364,
+          48320484.45288299
+        ]
+      },
       "timescale": "TT"
     },
     {
@@ -65787,6 +66091,38 @@
       "timescale": "TT"
     },
     {
+      "entityId": "thors-helmet",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-thors-helmet"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          -247291861.5692816,
+          705146742.8443629,
+          117047941.05927402
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "trifid-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-trifid-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          2481458.0562957865,
+          -178571343.17529917,
+          -187980319.3365316
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
       "entityId": "tz-arietis",
       "epochJd": 2451545.0,
       "fittedFrom": [
@@ -65876,6 +66212,22 @@
           865674.5245536375,
           139802.3035063177,
           151700.50797650142
+        ]
+      },
+      "timescale": "TT"
+    },
+    {
+      "entityId": "veil-nebula",
+      "epochJd": 2451545.0,
+      "fittedFrom": [
+        "obs-veil-nebula"
+      ],
+      "kind": "fixed_offset",
+      "params": {
+        "positionAu": [
+          86312716.07537624,
+          -120628599.53604844,
+          32180660.076279484
         ]
       },
       "timescale": "TT"
@@ -66792,6 +67144,17 @@
       "timescale": "TT"
     },
     {
+      "entityId": "bubble-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-bubble-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 9100 ly, radius ~4 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-bubble-nebula",
+      "sourceId": "Bubble Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "california-nebula",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -66814,6 +67177,17 @@
       "timescale": "TT"
     },
     {
+      "entityId": "cave-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-cave-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2400 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-cave-nebula",
+      "sourceId": "Cave Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "chamaeleon-cloud-complex",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -66825,6 +67199,28 @@
       "timescale": "TT"
     },
     {
+      "entityId": "coalsack-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-coalsack-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 587 ly, radius ~32 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-coalsack-nebula",
+      "sourceId": "Coalsack Nebula",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "cone-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-cone-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2700 ly, radius ~4 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-cone-nebula",
+      "sourceId": "Cone Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "crab-nebula",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -66833,6 +67229,17 @@
       "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 6500 ly, radius ~5.5 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
       "source": "wikipedia-crab-nebula",
       "sourceId": "Crab Nebula",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "crescent-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-crescent-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5000 ly, radius ~8 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-crescent-nebula",
+      "sourceId": "Crescent Nebula",
       "timescale": "TT"
     },
     {
@@ -92576,6 +92983,17 @@
       "timescale": "TT"
     },
     {
+      "entityId": "horsehead-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-horsehead-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1375 ly, radius ~3.5 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-horsehead-nebula",
+      "sourceId": "Horsehead Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "hr-7703-barycentre",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -92617,6 +93035,17 @@
       "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 153 ly, radius ~10 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
       "source": "wikipedia-hyades",
       "sourceId": "Hyades",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "jellyfish-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-jellyfish-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5000 ly, radius ~30 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-jellyfish-nebula",
+      "sourceId": "Jellyfish Nebula",
       "timescale": "TT"
     },
     {
@@ -92961,6 +93390,17 @@
       "timescale": "TT"
     },
     {
+      "entityId": "monkey-head-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-monkey-head-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 6400 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-monkey-head-nebula",
+      "sourceId": "Monkey Head Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "ngc-6397",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -92991,6 +93431,17 @@
       "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 15800 ly, radius ~86 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
       "source": "wikipedia-omega-centauri",
       "sourceId": "Omega Centauri",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "omega-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-omega-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 5500 ly, radius ~11 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-omega-nebula",
+      "sourceId": "Omega Nebula",
       "timescale": "TT"
     },
     {
@@ -93060,6 +93511,28 @@
       "timescale": "TT"
     },
     {
+      "entityId": "pacman-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-pacman-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 9500 ly, radius ~48 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-pacman-nebula",
+      "sourceId": "Pacman Nebula",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pelican-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-pelican-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1800 ly, radius ~13 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-pelican-nebula",
+      "sourceId": "Pelican Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "perseus-molecular-cloud",
       "epochJd": 2451545.0,
       "epochLabel": "J2000.0",
@@ -93068,6 +93541,17 @@
       "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1000 ly, radius ~35 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
       "source": "wikipedia-perseus-molecular-cloud",
       "sourceId": "Perseus Molecular Cloud",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "pipe-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-pipe-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 650 ly, radius ~30 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-pipe-nebula",
+      "sourceId": "Pipe Nebula",
       "timescale": "TT"
     },
     {
@@ -93310,6 +93794,17 @@
       "note": "System SCR 1845−6357, distance 13.0638 ±0.0070 ly (nearest-stars table). Teff 1200 K estimated from spectral class T6 via standard calibration (estimate, not measurement).",
       "source": "wikipedia-nearest-stars+gaia-dr3",
       "sourceId": "B",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "seagull-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-seagull-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 3650 ly, radius ~45 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-seagull-nebula",
+      "sourceId": "Seagull Nebula",
       "timescale": "TT"
     },
     {
@@ -103301,6 +103796,28 @@
       "timescale": "TT"
     },
     {
+      "entityId": "thors-helmet",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-thors-helmet",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 11960 ly, radius ~12 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-thors-helmet",
+      "sourceId": "Thor's Helmet",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "trifid-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-trifid-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 4100 ly, radius ~21 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-trifid-nebula",
+      "sourceId": "Trifid Nebula",
+      "timescale": "TT"
+    },
+    {
       "entityId": "tz-arietis",
       "epochJd": 2457389.0,
       "epochLabel": "J2016.0 (Gaia DR3)",
@@ -103375,6 +103892,17 @@
       "note": "System barycentre placed at RA/Dec J2000 + distance 14.0718 ly from the List of nearest stars table (accessed 2026-12-15), converted equatorial->ecliptic.",
       "source": "wikipedia-nearest-stars",
       "sourceId": "Van Maanen's Star (Gliese 35, LHS 7)‡",
+      "timescale": "TT"
+    },
+    {
+      "entityId": "veil-nebula",
+      "epochJd": 2451545.0,
+      "epochLabel": "J2000.0",
+      "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+      "id": "obs-veil-nebula",
+      "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 2400 ly, radius ~57 ly. Placed by fixed_offset at that position; distance is to the system's centre.",
+      "source": "wikipedia-veil-nebula",
+      "sourceId": "Veil Nebula",
       "timescale": "TT"
     },
     {
@@ -104319,6 +104847,13 @@
       "value": 1.093675e+33
     },
     {
+      "entityId": "bubble-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-bubble-nebula",
+      "unit": "km",
+      "value": 37842921890323
+    },
+    {
       "entityId": "california-nebula",
       "quantity": "radius_km",
       "sourceId": "obs-california-nebula",
@@ -104333,11 +104868,32 @@
       "value": 2175968008693584
     },
     {
+      "entityId": "cave-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-cave-nebula",
+      "unit": "km",
+      "value": 331125566540328
+    },
+    {
       "entityId": "chamaeleon-cloud-complex",
       "quantity": "radius_km",
       "sourceId": "obs-chamaeleon-cloud-complex",
       "unit": "km",
       "value": 331125566540328
+    },
+    {
+      "entityId": "coalsack-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-coalsack-nebula",
+      "unit": "km",
+      "value": 302743375122586
+    },
+    {
+      "entityId": "cone-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-cone-nebula",
+      "unit": "km",
+      "value": 37842921890323
     },
     {
       "entityId": "crab-nebula",
@@ -104352,6 +104908,13 @@
       "sourceId": "obs-crab-nebula",
       "unit": "kg",
       "value": 9.1471e+30
+    },
+    {
+      "entityId": "crescent-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-crescent-nebula",
+      "unit": "km",
+      "value": 75685843780646
     },
     {
       "entityId": "cygnus-x-1",
@@ -136932,6 +137495,13 @@
       "value": 27152296456307
     },
     {
+      "entityId": "horsehead-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-horsehead-nebula",
+      "unit": "km",
+      "value": 33112556654033
+    },
+    {
       "entityId": "hr-7703-barycentre",
       "quantity": "mass_kg",
       "sourceId": "obs-hr-7703-barycentre",
@@ -136979,6 +137549,13 @@
       "sourceId": "obs-hyades",
       "unit": "kg",
       "value": 7.954e+32
+    },
+    {
+      "entityId": "jellyfish-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-jellyfish-nebula",
+      "unit": "km",
+      "value": 283821914177424
     },
     {
       "entityId": "kapteyn-s-star-barycentre",
@@ -137366,6 +137943,13 @@
       "value": 1.7041445e+36
     },
     {
+      "entityId": "monkey-head-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-monkey-head-nebula",
+      "unit": "km",
+      "value": 331125566540328
+    },
+    {
       "entityId": "ngc-6397",
       "quantity": "radius_km",
       "sourceId": "obs-ngc-6397",
@@ -137399,6 +137983,13 @@
       "sourceId": "obs-omega-centauri",
       "unit": "kg",
       "value": 8.053425e+36
+    },
+    {
+      "entityId": "omega-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-omega-nebula",
+      "unit": "km",
+      "value": 104068035198389
     },
     {
       "entityId": "omicron2-eridani-barycentre",
@@ -137464,11 +138055,32 @@
       "value": 122989496143550
     },
     {
+      "entityId": "pacman-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-pacman-nebula",
+      "unit": "km",
+      "value": 454115062683878
+    },
+    {
+      "entityId": "pelican-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-pelican-nebula",
+      "unit": "km",
+      "value": 122989496143550
+    },
+    {
       "entityId": "perseus-molecular-cloud",
       "quantity": "radius_km",
       "sourceId": "obs-perseus-molecular-cloud",
       "unit": "km",
       "value": 331125566540328
+    },
+    {
+      "entityId": "pipe-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-pipe-nebula",
+      "unit": "km",
+      "value": 283821914177424
     },
     {
       "entityId": "pleiades",
@@ -137742,6 +138354,13 @@
       "sourceId": "obs-scr-1845-6357-b",
       "unit": "K",
       "value": 1200
+    },
+    {
+      "entityId": "seagull-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-seagull-nebula",
+      "unit": "km",
+      "value": 425732871266136
     },
     {
       "entityId": "simp-j013656-5-093347-barycentre",
@@ -156462,6 +157081,20 @@
       "value": 1.5908e+29
     },
     {
+      "entityId": "thors-helmet",
+      "quantity": "radius_km",
+      "sourceId": "obs-thors-helmet",
+      "unit": "km",
+      "value": 113528765670970
+    },
+    {
+      "entityId": "trifid-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-trifid-nebula",
+      "unit": "km",
+      "value": 198675339924197
+    },
+    {
       "entityId": "tz-arietis",
       "quantity": "mass_kg",
       "sourceId": "obs-tz-arietis",
@@ -156523,6 +157156,13 @@
       "sourceId": "obs-van-maanen-s-star-barycentre",
       "unit": "kg",
       "value": 1.3322950000000002e+30
+    },
+    {
+      "entityId": "veil-nebula",
+      "quantity": "radius_km",
+      "sourceId": "obs-veil-nebula",
+      "unit": "km",
+      "value": 539261636937106
     },
     {
       "entityId": "wise-0350-5658",

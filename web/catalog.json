@@ -1802,6 +1802,42 @@
     },
     {
       "aliases": [
+        "NGC 7635",
+        "Sh2-162"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb8c8",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Wind-blown bubble around the hot star BD+60°2522 in Cassiopeia. Distance 9100 ly from the Sun (infobox value); radius ~4 ly.",
+      "gravity": null,
+      "id": "bubble-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Bubble Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        273187221.40290695,
+        -243893923.9426203,
+        443934242.2620331
+      ],
+      "radiusKm": 37842921890323,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "bubble-nebula",
+      "texture": "bubble-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
         "NGC 1499"
       ],
       "appearance": {
@@ -1872,6 +1908,42 @@
       "type": "Nebula"
     },
     {
+      "aliases": [
+        "Sh2-155",
+        "Caldwell 9"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9ab8ff",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Emission/reflection complex in Cepheus, 2,400 ly away. Distance 2400 ly from the Sun (infobox value); radius ~35 ly.",
+      "gravity": null,
+      "id": "cave-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Cave Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        67530355.2157577,
+        -70931301.06029372,
+        115953182.44709572
+      ],
+      "radiusKm": 331125566540328,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "cave-nebula",
+      "texture": "cave-nebula",
+      "type": "Nebula"
+    },
+    {
       "aliases": [],
       "appearance": {
         "kind": "dust"
@@ -1902,6 +1974,76 @@
       "rotationNote": "",
       "systemId": "chamaeleon-cloud-complex",
       "texture": "chamaeleon-cloud-complex",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
+        "Caldwell 99"
+      ],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#2e2118",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Nearest prominent dark nebula, a Southern Cross-shaped hole in the Milky Way star clouds. Distance 587 ly from the Sun (infobox value); radius ~32 ly.",
+      "gravity": null,
+      "id": "coalsack-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Coalsack Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -16734952.042851904,
+        9694124.740419526,
+        -31686688.708005056
+      ],
+      "radiusKm": 302743375122586,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "coalsack-nebula",
+      "texture": "coalsack-nebula",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
+        "NGC 2264 cone"
+      ],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#2e2118",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Dark cone of dust in the Christmas Tree Cluster region, Monoceros. Distance 2700 ly from the Sun (infobox value); radius ~4 ly.",
+      "gravity": null,
+      "id": "cone-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Cone Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -30161184.21661813,
+        141047735.6252781,
+        91387700.85742016
+      ],
+      "radiusKm": 37842921890323,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "cone-nebula",
+      "texture": "cone-nebula",
       "type": "Dust cloud"
     },
     {
@@ -1938,6 +2080,42 @@
       "rotationNote": "",
       "systemId": "crab-nebula",
       "texture": "crab-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
+        "NGC 6888",
+        "Sh2-105"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9ad0ff",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Wolf-Rayet ring nebula: stellar wind colliding with earlier ejecta. Distance 5000 ly from the Sun (infobox value); radius ~8 ly.",
+      "gravity": null,
+      "id": "crescent-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Crescent Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        135155779.23657867,
+        -268785302.9581146,
+        97330478.38226454
+      ],
+      "radiusKm": 75685843780646,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "crescent-nebula",
+      "texture": "crescent-nebula",
       "type": "Nebula"
     },
     {
@@ -81889,6 +82067,42 @@
     },
     {
       "aliases": [
+        "Barnard 33",
+        "B33"
+      ],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#3a2a1c",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Dark nebula silhouetted against the emission of IC 434 in Orion. Distance 1375 ly from the Sun (infobox value); radius ~3.5 ly.",
+      "gravity": null,
+      "id": "horsehead-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Horsehead Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        7200379.468936004,
+        80916990.69533102,
+        31016523.638697788
+      ],
+      "radiusKm": 33112556654033,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "horsehead-nebula",
+      "texture": "horsehead-nebula",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
         "HR 7703 (279 G. Sagittarii, HD 191408, Gliese 783, IRAS 20079-3614) barycentre"
       ],
       "atmosphere": null,
@@ -82012,6 +82226,42 @@
       "systemId": "hyades",
       "texture": "hyades",
       "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "IC 443",
+        "Sharpless 248"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffab8a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Supernova remnant interacting with a molecular cloud, in Gemini. Distance 5000 ly from the Sun (infobox value); radius ~30 ly.",
+      "gravity": null,
+      "id": "jellyfish-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Jellyfish Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -21922283.476417005,
+        219068196.85291916,
+        226967804.73063356
+      ],
+      "radiusKm": 283821914177424,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "jellyfish-nebula",
+      "texture": "jellyfish-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [
@@ -83136,6 +83386,42 @@
       "type": "Star cluster"
     },
     {
+      "aliases": [
+        "NGC 2174",
+        "Sh2-252"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a8a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Emission nebula in Orion, ~6,400 ly away. Distance 6400 ly from the Sun (infobox value); radius ~35 ly.",
+      "gravity": null,
+      "id": "monkey-head-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Monkey Head Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -16040810.155761242,
+        291133972.0822792,
+        280714289.65731835
+      ],
+      "radiusKm": 331125566540328,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "monkey-head-nebula",
+      "texture": "monkey-head-nebula",
+      "type": "Nebula"
+    },
+    {
       "aliases": [],
       "appearance": {
         "kind": "glow"
@@ -83237,6 +83523,42 @@
       "systemId": "omega-centauri",
       "texture": "omega-centauri",
       "type": "Star cluster"
+    },
+    {
+      "aliases": [
+        "M17",
+        "Swan Nebula"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9a8a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Bright H II region in Sagittarius, one of the most luminous star-forming regions near us. Distance 5500 ly from the Sun (infobox value); radius ~11 ly.",
+      "gravity": null,
+      "id": "omega-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Omega Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        29743936.143389188,
+        -266725422.8666991,
+        -221259396.27576572
+      ],
+      "radiusKm": 104068035198389,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "omega-nebula",
+      "texture": "omega-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [
@@ -83431,6 +83753,77 @@
       "type": "Nebula"
     },
     {
+      "aliases": [
+        "NGC 281",
+        "Sh2-184"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff9ab8",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Emission nebula in Cassiopeia with Bok globules at its dark bay. Distance 9500 ly from the Sun (infobox value); radius ~48 ly.",
+      "gravity": null,
+      "id": "pacman-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Pacman Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        321736192.4286084,
+        -130071256.70075986,
+        490424503.7613341
+      ],
+      "radiusKm": 454115062683878,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "pacman-nebula",
+      "texture": "pacman-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
+        "IC 5070"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff8a7a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Emission nebula in Cygnus next to the North America Nebula, ionised by an unseen hot star. Distance 1800 ly from the Sun (infobox value); radius ~13 ly.",
+      "gravity": null,
+      "id": "pelican-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Pelican Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        55202679.99617332,
+        -86539017.32156298,
+        49212073.86383327
+      ],
+      "radiusKm": 122989496143550,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "pelican-nebula",
+      "texture": "pelican-nebula",
+      "type": "Nebula"
+    },
+    {
       "aliases": [],
       "appearance": {
         "kind": "dust"
@@ -83461,6 +83854,42 @@
       "rotationNote": "",
       "systemId": "perseus-molecular-cloud",
       "texture": "perseus-molecular-cloud",
+      "type": "Dust cloud"
+    },
+    {
+      "aliases": [
+        "Barnard 59-78",
+        "LDN 1773"
+      ],
+      "appearance": {
+        "kind": "dust"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#33241a",
+      "composition": "Cold molecular gas and dust silhouetted against background light (dark aggregate sprite).",
+      "density": null,
+      "description": "Dark nebula complex (Pipe Stem and Bowl) in Ophiuchus, ~650 ly away. Distance 650 ly from the Sun (infobox value); radius ~30 ly.",
+      "gravity": null,
+      "id": "pipe-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Pipe Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -5258721.551850776,
+        -25869571.818585865,
+        -31509869.80402933
+      ],
+      "radiusKm": 283821914177424,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "pipe-nebula",
+      "texture": "pipe-nebula",
       "type": "Dust cloud"
     },
     {
@@ -84206,6 +84635,42 @@
       "systemId": "scr-1845-6357",
       "texture": "scr-1845-6357-b",
       "type": "Star"
+    },
+    {
+      "aliases": [
+        "IC 2177",
+        "Sh2-292"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff8aa0",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Large faint emission nebula on the Monoceros/Canis Major border. Distance 3650 ly from the Sun (infobox value); radius ~45 ly.",
+      "gravity": null,
+      "id": "seagull-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Seagull Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -62965629.43712443,
+        216755432.46333364,
+        48320484.45288299
+      ],
+      "radiusKm": 425732871266136,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "seagull-nebula",
+      "texture": "seagull-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [
@@ -123311,6 +123776,77 @@
     },
     {
       "aliases": [
+        "NGC 2359"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ffb37a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Wolf-Rayet bubble nebula in Canis Major, ~12,000 ly away. Distance 11960 ly from the Sun (infobox value); radius ~12 ly.",
+      "gravity": null,
+      "id": "thors-helmet",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Thor's Helmet",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        -247291861.5692816,
+        705146742.8443629,
+        117047941.05927402
+      ],
+      "radiusKm": 113528765670970,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "thors-helmet",
+      "texture": "thors-helmet",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
+        "M20",
+        "NGC 6514"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#ff8a9a",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Emission and reflection nebula split by dark dust lanes, in Sagittarius. Distance 4100 ly from the Sun (infobox value); radius ~21 ly.",
+      "gravity": null,
+      "id": "trifid-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Trifid Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        2481458.0562957865,
+        -178571343.17529917,
+        -187980319.3365316
+      ],
+      "radiusKm": 198675339924197,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "trifid-nebula",
+      "texture": "trifid-nebula",
+      "type": "Nebula"
+    },
+    {
+      "aliases": [
         "TZ Arietis (Gliese 83.1, L 1159–16)"
       ],
       "appearance": {
@@ -123528,6 +124064,42 @@
       "systemId": "van-maanen-s-star",
       "texture": "van-maanen-s-star-barycentre",
       "type": "Barycentre"
+    },
+    {
+      "aliases": [
+        "Cygnus Loop",
+        "NGC 6960/6992"
+      ],
+      "appearance": {
+        "kind": "glow"
+      },
+      "atmosphere": null,
+      "axialTiltDeg": null,
+      "color": "#9fd8ff",
+      "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image).",
+      "density": null,
+      "description": "Supernova remnant (Cygnus Loop), ~20,000 years after explosion; 3° across. Distance 2400 ly from the Sun (infobox value); radius ~57 ly.",
+      "gravity": null,
+      "id": "veil-nebula",
+      "massKg": null,
+      "meanTemp": "",
+      "modelKind": "fixed_offset",
+      "moons": "",
+      "name": "Veil Nebula",
+      "orbitalPeriodDays": null,
+      "parentId": null,
+      "positionAu": [
+        86312716.07537624,
+        -120628599.53604844,
+        32180660.076279484
+      ],
+      "radiusKm": 539261636937106,
+      "rings": null,
+      "rotationHours": null,
+      "rotationNote": "",
+      "systemId": "veil-nebula",
+      "texture": "veil-nebula",
+      "type": "Nebula"
     },
     {
       "aliases": [],

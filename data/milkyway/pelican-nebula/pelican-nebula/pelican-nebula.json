@@ -1,0 +1,62 @@
+{
+ "observations": [
+  {
+   "id": "obs-pelican-nebula",
+   "source": "wikipedia-pelican-nebula",
+   "sourceId": "Pelican Nebula",
+   "entityId": "pelican-nebula",
+   "epochJd": 2451545.0,
+   "epochLabel": "J2000.0",
+   "timescale": "TT",
+   "frame": "barycentric ICRS (approx. ecliptic conversion in compiler)",
+   "note": "Wikipedia infobox values accessed 2026-12-15: RA/Dec J2000 as listed, distance 1800 ly, radius ~13 ly. Placed by fixed_offset at that position; distance is to the system's centre."
+  }
+ ],
+ "entity": {
+  "id": "pelican-nebula",
+  "name": "Pelican Nebula",
+  "kind": "nebula",
+  "parentId": null,
+  "systemId": "pelican-nebula",
+  "aliases": [
+   "IC 5070"
+  ],
+  "color": "#ff8a7a",
+  "texture": "pelican-nebula",
+  "atmosphere": null,
+  "rings": null,
+  "clouds": false,
+  "appearance": {
+   "kind": "glow"
+  },
+  "description": "Emission nebula in Cygnus next to the North America Nebula, ionised by an unseen hot star. Distance 1800 ly from the Sun (infobox value); radius ~13 ly.",
+  "composition": "Ionized gas and dust (aggregate sprite; morphology is a seeded procedural impression, not an image)."
+ },
+ "properties": [
+  {
+   "entityId": "pelican-nebula",
+   "quantity": "radius_km",
+   "value": 122989496143550,
+   "unit": "km",
+   "sourceId": "obs-pelican-nebula"
+  }
+ ],
+ "models": [
+  {
+   "entityId": "pelican-nebula",
+   "kind": "fixed_offset",
+   "epochJd": 2451545.0,
+   "timescale": "TT",
+   "params": {
+    "positionAu": [
+     55202679.99617332,
+     -86539017.32156298,
+     49212073.86383327
+    ]
+   },
+   "fittedFrom": [
+    "obs-pelican-nebula"
+   ]
+  }
+ ]
+}
