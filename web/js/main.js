@@ -624,30 +624,32 @@ async function loadGaiaBin(url, magicExpected) {
     const magic = String.fromCharCode(...new Uint8Array(buf, 0, 8));
     if (magic !== magicExpected) { console.warn("[sta.rs] gaia bin bad magic", url, magic); return; }
     const n = view.getUint32(8, true);
-    const pos = new Float32Array(buf, 12, n * 3);
-    const col = new Float32Array(n * 3);
-    const sizes = new Float32Array(n);
+    // Copy positions out so the 30 MB source buffer can be GC'd; colours
+    // stay uint8 (normalized attribute) to keep resident memory low.
+    const pos = new Float32Array(new Float32Array(buf, 12, n * 3));
+    const col = new Uint8Array(n * 3);
+    const absMags = new Float32Array(n);
     const bytes = new Uint8Array(buf, 12);
     for (let i = 0; i < n; i++) {
       const o = i * 16;
-      col[i * 3] = bytes[o + 12] / 255;
-      col[i * 3 + 1] = bytes[o + 13] / 255;
-      col[i * 3 + 2] = bytes[o + 14] / 255;
-      const absMag = bytes[o + 15] / 10 - 10;
-      const lum = Math.pow(10, -0.4 * (absMag - 4.83));
-      sizes[i] = clamp(0.30 * Math.pow(Math.max(lum, 1e-4), 0.18), 0.5, 2.0);
+      col[i * 3] = bytes[o + 12];
+      col[i * 3 + 1] = bytes[o + 13];
+      col[i * 3 + 2] = bytes[o + 14];
+      absMags[i] = bytes[o + 15] / 10 - 10;
     }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-    geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
-    geo.setAttribute("aSize", new THREE.Float32BufferAttribute(sizes, 1));
+    const colAttr = new THREE.BufferAttribute(col, 3);
+    colAttr.normalized = true;
+    geo.setAttribute("color", colAttr);
+    geo.setAttribute("aAbsMag", new THREE.Float32BufferAttribute(absMags, 1));
     const mat = new THREE.ShaderMaterial({
       uniforms: {
         uLogFC: { value: 0.06 },
         uPx: { value: Math.min(window.devicePixelRatio || 1, 2) },
       },
       vertexShader: `
-        attribute vec3 color; attribute float aSize;
+        attribute vec3 color; attribute float aAbsMag;
         varying vec3 vColor; varying float vAlpha; varying float vViewZ;
         uniform float uPx;
         void main(){
@@ -655,10 +657,13 @@ async function loadGaiaBin(url, magicExpected) {
           vec4 mv = modelViewMatrix * vec4(position, 1.0);
           float dist = max(-mv.z, 1.0);
           vViewZ = dist;
-          float distFade = clamp(18970000.0 / dist, 0.30, 1.0); // 300 ly reference
-          float sizeFade = clamp(18970000.0 / dist, 0.55, 1.5);
-          gl_PointSize = (2.0 + 2.3 * aSize) * uPx * sizeFade;
-          vAlpha = 0.9 * distFade;
+          // Apparent magnitude from camera distance (1 pc = 206265 AU):
+          // real stars fade with distance exactly as they should, so the
+          // shell reads as a sparse star field, not a saturated ball.
+          float distPc = dist / 206265.0;
+          float appMag = aAbsMag + 5.0 * log(max(distPc, 1e-4) / 10.0) / log(10.0);
+          vAlpha = clamp(pow(10.0, -0.4 * (appMag - 7.0)), 0.04, 1.0);
+          gl_PointSize = clamp(7.0 - 0.55 * appMag, 1.0, 6.0) * uPx;
           gl_Position = projectionMatrix * mv;
         }`,
       fragmentShader: `
@@ -670,7 +675,7 @@ async function loadGaiaBin(url, magicExpected) {
           float d = length(c) * 2.0;
           float a = exp(-d * d * 3.2) * (1.0 - smoothstep(0.55, 1.0, d)) * vAlpha;
           if (a < 0.004) discard;
-          gl_FragColor = vec4(vColor * 2.2, a);
+          gl_FragColor = vec4(vColor * 1.6, a);
         }`,
       transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
     });
@@ -948,13 +953,13 @@ const GAL_POINT_VERT = `
     vec4 mv = modelViewMatrix * vec4(position, 1.0);
     float dist = max(-mv.z, 1.0);
     vViewZ = dist;
-    gl_PointSize = clamp(uWorldSize * uPointScale / dist, 1.5, 11.0);
+    gl_PointSize = clamp(uWorldSize * uPointScale / dist, 2.6, 11.0); // far floor 2.6px: disc reads as continuous glow, not dotted lines
     // Aggregate tracers fade out within ~9,000 ly of the camera: up
     // close, real catalogued stars replace the statistical population
     // (prevents giant foreground blobs/streams near the camera path,
     // and the near rim looming as bands across the frame when skimming
     // the disc plane from just outside the rim).
-    vAlpha = clamp(uBrightDist / dist, 0.42, 1.0) * smoothstep(63241000.0, 568872000.0, dist);
+    vAlpha = clamp(uBrightDist / dist, 0.22, 1.0) * smoothstep(126482000.0, 1264820000.0, dist);
     gl_Position = projectionMatrix * mv;
   }`;
 const GAL_POINT_FRAG = `
@@ -1031,14 +1036,14 @@ const galacticParticles = (() => {
       const arm = pickArm();
       const r = 2600 + Math.pow(rng(), 1.35) * 44000;
       const th = armTheta(arm, r) + gauss() * (kind === "gas" ? 1200 : 2600) / r;
-      return [r * Math.cos(th), r * Math.sin(th), gauss() * (kind === "gas" ? 120 : 170)];
+      return [r * Math.cos(th), r * Math.sin(th), gauss() * (kind === "gas" ? 200 : 280)];
     }
     if (kind === "dustArm") {
       const arm = pickArm();
       const rA = 2800 + Math.pow(rng(), 1.35) * 43000;
       const r = Math.max(rA - 450, 2400); // inner-edge lane
       const th = armTheta(arm, r) + gauss() * 520 / r;
-      return [r * Math.cos(th), r * Math.sin(th), laplace(95)];
+      return [r * Math.cos(th), r * Math.sin(th), laplace(160)];
     }
     if (kind === "star" && roll >= 0.93) { // bulge
       return [gauss() * 1700, gauss() * 1700, gauss() * 1200];
@@ -1054,7 +1059,7 @@ const galacticParticles = (() => {
     let r = expS(kind === "dust" ? 11500 : 11800);
     if (r > 52000) r = 52000 * (1 - Math.exp(-r / 52000));
     const th = rng() * Math.PI * 2;
-    const zScale = kind === "dust" ? 140 : (rng() < 0.2 ? 950 : 300);
+    const zScale = kind === "dust" ? 220 : (rng() < 0.2 ? 1800 : 800);
     return [r * Math.cos(th), r * Math.sin(th), kind === "dust" ? laplace(zScale) : laplace(zScale)];
   }
   const toWorld = (arr, out, i) => {

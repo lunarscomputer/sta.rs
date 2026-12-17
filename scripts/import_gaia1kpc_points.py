@@ -43,12 +43,17 @@ def bp_rp_color(bp_rp):
 
 def main():
     rows = 0
+    seen_src = set()
     with open(IN_PATH, newline="") as fin, open(OUT_PATH, "wb") as fout:
         reader = csv.DictReader(fin)
         # First pass count via seeking is avoided: write to temp buffer list of packed records is
         # 1.86M * 16B = 30MB max — hold in memory list then write header+records.
         records = []
         for r in reader:
+            # Dedupe by source_id: resumed band fetches can overlap ranges.
+            if r.get("source_id") in seen_src:
+                continue
+            seen_src.add(r.get("source_id"))
             try:
                 ra24 = float(r["ra"]); dec24 = float(r["dec"])
                 parallax = float(r["parallax"])
