@@ -688,6 +688,7 @@ async function loadGaiaBin(url, magicExpected) {
   } catch (e) { console.warn("[sta.rs] gaia bin shell failed to load", url, e); }
 }
 function updateUnbuiltPoints(jd, nowMs = 0) {
+  GAL_FAR_NEED = camera.position.distanceTo(GC_POS3) + 49000 * LY_AU;
   if (gaia250Points) gaia250Points.material.uniforms.uLogFC.value = 2.0 / Math.log2(camera.far + 1.0);
   for (const gp of gaiaBinPoints) gp.material.uniforms.uLogFC.value = 2.0 / Math.log2(camera.far + 1.0);
   if (!glimmerPoints) return;
@@ -880,255 +881,18 @@ function updateStarGlows() {
   }
 }
 
-/* The Milky Way as a particle distribution (stars + gas + dust),
-   replacing the earlier dome/disc shaders entirely. SCIENTIFIC
-   INTEGRITY: this is a PROCEDURAL AGGREGATE POPULATION (PLAN §4
-   aggregate tier), not a star catalogue, not a hydrodynamic gas
-   simulation, and not radiative transfer. 70k star tracers / 16k
-   H II gas tracers / 30k dust grains sample a parametric disc model;
-   individual rendered brightness is statistical, not measured.
-   Model parameters (literature values, accessed 2026-12-16):
-   - Thin-disc exponential scale length 3.6 kpc (11,800 ly); thick
-     disc = 20% of field stars with z-scale 950 ly vs thin 300 ly
-     (Bland-Hawthorn & Gerhard 2016, ARA&A 54:529 review).
-   - Sun-Galactic-centre distance 26,996 ly (8.28 kpc) — the
-     catalogue value for Sagittarius A*; arm phases are set so the
-     Sun (angle 0 in disc-local coords) sits in the Orion Spur
-     between the Sagittarius (-0.38 rad) and Perseus (+0.42 rad)
-     arms at R_sun. Arm log-spiral pitch 12.7° (cot = 4.51; Reid
-     et al. 2014, ApJ 783:130 find ~12-13° for major arms).
-   - Central bar: half-length ~4.3 kpc (14,000 ly truncation,
-     Gaussian sigma 6,500 ly along the bar), angle 25° to the
-     Sun-GC line, width sigma 1,150 ly (Wegg, Gerhard & Portail
-     2019; Bland-Hawthorn & Gerhard 2016).
-   - Bulge: Gaussian sigma ~1,700 ly in-plane (boxy bulge averaged
-     to azimuthally smooth — a simplification).
-   - Dust: lanes offset 450 ly inward of each arm ridge, z-scale
-     95 ly; diffuse component exponential 11,500 ly, z 140 ly.
-     Rendered as dark soft points (extinction by alpha blending),
-     no wavelength-dependent radiative transfer.
-   One world-fixed point cloud serves both views (no camera-
-   following textures): from inside, the plane reads as the
-   dust-rifted band; from outside, as the spiral galaxy. Real
-   catalogued stars (<=20 ly systems, landmarks) render on top. */
-const GAL_NORMAL = (() => {
-  // Galactic north pole (RA 12h51m26s, Dec +27°07′) equatorial unit
-  // vector, rotated equatorial -> ecliptic -> three coords.
-  const ra = (12 + 51 / 60 + 26 / 3600) * 15 * DEG, dec = 27.128 * DEG;
-  const eq = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
-  const eps = 23.439281 * DEG;
-  const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps), eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
-  return new THREE.Vector3(ecl[0], ecl[2], -ecl[1]);
-})();
-const GAL_R_LY = 85000; // model disc radius (ly)
+/* Procedural Milky Way tracer particles removed (user request): the
+   galaxy now renders only from real Gaia point shells + catalogued
+   landmarks. GC_POS3 retained solely for far-plane coverage maths. */
 const GC_POS3 = (() => {
-  // Sagittarius A* catalogue position (three coords, AU) from its
-  // RA/Dec/distance — same conversion as the landmark importer.
   const ra = (17 + 45 / 60 + 40.0409 / 3600) * 15 * DEG, dec = -(29 + 28.118 / 3600) * DEG;
   const eq = [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
   const eps = 23.439281 * DEG;
-  const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps), eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
+  const ecl = [eq[0], eq[1] * Math.cos(eps) - eq[2] * Math.sin(eps),
+               eq[1] * Math.sin(eps) + eq[2] * Math.cos(eps)];
   return new THREE.Vector3(ecl[0], ecl[2], -ecl[1]).multiplyScalar(26996 * LY_AU);
 })();
-// Disc-local axes: _galX = GC -> Sun direction projected on the plane,
-// _galY in-plane perpendicular, _galZ = galactic pole.
-const _galX = GC_POS3.clone().multiplyScalar(-1).addScaledVector(GAL_NORMAL, -GC_POS3.dot(GAL_NORMAL) * -1).normalize();
-const _galY = new THREE.Vector3().crossVectors(GAL_NORMAL, _galX).normalize();
-const _galZ = GAL_NORMAL.clone();
-function mulberry32Gal(seed) {
-  let a = seed >>> 0;
-  return () => {
-    a |= 0; a = (a + 0x6D2B79F5) | 0;
-    let t = Math.imul(a ^ (a >>> 15), 1 | a);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-const GAL_POINT_VERT = `
-  attribute vec3 color;
-  varying vec3 vColor; varying float vAlpha; varying float vViewZ;
-  uniform float uWorldSize; uniform float uBrightDist; uniform float uPointScale;
-  void main(){
-    vColor = color;
-    vec4 mv = modelViewMatrix * vec4(position, 1.0);
-    float dist = max(-mv.z, 1.0);
-    vViewZ = dist;
-    gl_PointSize = clamp(uWorldSize * uPointScale / dist, 2.6, 11.0); // far floor 2.6px: disc reads as continuous glow, not dotted lines
-    // Aggregate tracers fade out within ~9,000 ly of the camera: up
-    // close, real catalogued stars replace the statistical population
-    // (prevents giant foreground blobs/streams near the camera path,
-    // and the near rim looming as bands across the frame when skimming
-    // the disc plane from just outside the rim).
-    vAlpha = clamp(uBrightDist / dist, 0.22, 1.0) * smoothstep(126482000.0, 1264820000.0, dist);
-    gl_Position = projectionMatrix * mv;
-  }`;
-const GAL_POINT_FRAG = `
-  varying vec3 vColor; varying float vAlpha; varying float vViewZ;
-  uniform float uOpacity; uniform float uLogFC; uniform float uGain;
-  void main(){
-    // Match the renderer's logarithmic depth (custom shaders do not
-    // get it automatically; standard depth rounds to 1.0 at galactic
-    // distances and fails the depth test against the cleared buffer).
-    gl_FragDepthEXT = log2(1.0 + vViewZ) * uLogFC;
-    vec2 c = gl_PointCoord - 0.5;
-    float d = length(c) * 2.0; // 0 centre -> 1 edge (1.41 corners)
-    // Glowing disc: gaussian core + soft edge. (Reversed-edge smoothstep
-    // is undefined in GLSL and produced square points on some drivers.)
-    float a = exp(-d * d * 3.2) * (1.0 - smoothstep(0.55, 1.0, d)) * vAlpha * uOpacity;
-    if (a < 0.004) discard;
-    gl_FragColor = vec4(vColor * uGain, a);
-  }`;
-function makeGalPoints(positions, colors, worldSizeLy, opacity, blending, brightDistLy, gain = 1.0) {
-  const geo = new THREE.BufferGeometry();
-  geo.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
-  geo.setAttribute("color", new THREE.Float32BufferAttribute(colors, 3));
-  const mat = new THREE.ShaderMaterial({
-    uniforms: {
-      uWorldSize: { value: worldSizeLy * LY_AU },
-      uBrightDist: { value: brightDistLy * LY_AU },
-      uPointScale: { value: 600 },
-      uLogFC: { value: 0.06 },
-      uGain: { value: gain },
-      uOpacity: { value: opacity },
-    },
-    vertexShader: GAL_POINT_VERT,
-    fragmentShader: GAL_POINT_FRAG,
-    transparent: true, depthWrite: false, blending,
-  });
-  const pts = new THREE.Points(geo, mat);
-  pts.frustumCulled = false;
-  scene.add(pts);
-  return pts;
-}
-const galPointSystems = [];
-const galacticParticles = (() => {
-  const rng = mulberry32Gal(0x61a1a7);
-  const gauss = () => {
-    let u = 0, v = 0;
-    while (!u) u = rng();
-    while (!v) v = rng();
-    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
-  };
-  const laplace = (scale) => -Math.sign(rng() - 0.5) * Math.log(1 - Math.abs(rng() - 0.5) * 2 + 1e-9) * scale;
-  const expS = (scale) => -Math.log(1 - rng() * 0.999999) * scale;
-  const COT_PITCH = 4.51; // ln-spiral winding, pitch ~12.7°
-  const R_SUN = 26996; // Sun-GC distance, ly (catalogue value for Sgr A*)
-  const ARMS = [
-    { w: 0.30, thC: 0.42 },              // Perseus
-    { w: 0.30, thC: 0.42 + Math.PI },    // Scutum-Centaurus
-    { w: 0.22, thC: -0.38 },             // Sagittarius
-    { w: 0.18, thC: -0.38 + Math.PI },   // Norma
-  ];
-  const pickArm = () => {
-    let x = rng();
-    for (const a of ARMS) { if ((x -= a.w) <= 0) return a; }
-    return ARMS[0];
-  };
-  const armTheta = (arm, r) => arm.thC - COT_PITCH * Math.log(Math.max(r, 60) / R_SUN);
-  const BAR_ANG = -25 * DEG;
-  const barAx = [Math.cos(BAR_ANG), Math.sin(BAR_ANG)];
-  const barPerp = [-barAx[1], barAx[0]];
-
-  function sampleLocal(kind) {
-    // Returns [x, y, z] in ly, disc-local (x toward Sun azimuth).
-    const roll = rng();
-    if (kind === "arm" || kind === "gas" || (kind === "star" && roll >= 0.70 && roll < 0.88)) {
-      const arm = pickArm();
-      const r = 2600 + Math.pow(rng(), 1.35) * 44000;
-      const th = armTheta(arm, r) + gauss() * (kind === "gas" ? 1200 : 2600) / r;
-      return [r * Math.cos(th), r * Math.sin(th), gauss() * (kind === "gas" ? 200 : 280)];
-    }
-    if (kind === "dustArm") {
-      const arm = pickArm();
-      const rA = 2800 + Math.pow(rng(), 1.35) * 43000;
-      const r = Math.max(rA - 450, 2400); // inner-edge lane
-      const th = armTheta(arm, r) + gauss() * 520 / r;
-      return [r * Math.cos(th), r * Math.sin(th), laplace(160)];
-    }
-    if (kind === "star" && roll >= 0.93) { // bulge
-      return [gauss() * 1700, gauss() * 1700, gauss() * 1200];
-    }
-    if (kind === "star" && roll >= 0.88) { // bar
-      let along = gauss() * 6500;
-      if (Math.abs(along) > 14000) along = Math.sign(along) * 14000;
-      const perp = gauss() * 1150;
-      return [barAx[0] * along + barPerp[0] * perp, barAx[1] * along + barPerp[1] * perp, gauss() * 650];
-    }
-    // Field disc (stars + diffuse dust). Soft cap (monotonic compression)
-    // instead of a hard truncation, which piled particles into a rim ring.
-    let r = expS(kind === "dust" ? 11500 : 11800);
-    if (r > 52000) r = 52000 * (1 - Math.exp(-r / 52000));
-    const th = rng() * Math.PI * 2;
-    const zScale = kind === "dust" ? 220 : (rng() < 0.2 ? 1800 : 800);
-    return [r * Math.cos(th), r * Math.sin(th), kind === "dust" ? laplace(zScale) : laplace(zScale)];
-  }
-  const toWorld = (arr, out, i) => {
-    const [x, y, z] = arr;
-    out[i] = 0; out[i + 1] = 0; out[i + 2] = 0;
-    // Accumulate in ly then scale once via components below.
-    out[i] = (GC_POS3.x + (_galX.x * x + _galY.x * y + _galZ.x * z) * LY_AU);
-    out[i + 1] = (GC_POS3.y + (_galX.y * x + _galY.y * y + _galZ.y * z) * LY_AU);
-    out[i + 2] = (GC_POS3.z + (_galX.z * x + _galY.z * y + _galZ.z * z) * LY_AU);
-  };
-
-  // Stars (field + arms + bar + bulge)
-  const N_STAR = 420000;
-  const starPos = new Float32Array(N_STAR * 3);
-  const starCol = new Float32Array(N_STAR * 3);
-  for (let i = 0; i < N_STAR; i++) {
-    toWorld(sampleLocal("star"), starPos, i * 3);
-    const roll = rng();
-    let r, g, b;
-    if (roll < 0.10) { r = 1.0; g = 0.62; b = 0.32; }
-    else if (roll < 0.38) { r = 0.78; g = 0.86; b = 1.05; }
-    else if (roll < 0.55) { r = 0.95; g = 0.95; b = 1.0; }
-    else { r = 1.0; g = 0.86; b = 0.66; }
-    const bright = 0.22 + Math.pow(rng(), 2.2) * 0.78;
-    starCol.set([r * bright, g * bright, b * bright], i * 3);
-  }
-  // H II gas tracers in the arms (pink/white-blue)
-  const N_GAS = 70000;
-  const gasPos = new Float32Array(N_GAS * 3);
-  const gasCol = new Float32Array(N_GAS * 3);
-  for (let i = 0; i < N_GAS; i++) {
-    toWorld(sampleLocal("gas"), gasPos, i * 3);
-    const roll = rng();
-    let r, g, b;
-    if (roll < 0.68) { r = 1.0; g = 0.52; b = 0.62; }
-    else if (roll < 0.88) { r = 0.80; g = 0.90; b = 1.0; }
-    else { r = 1.0; g = 0.72; b = 0.45; }
-    const bright = 0.35 + rng() * 0.6;
-    gasCol.set([r * bright, g * bright, b * bright], i * 3);
-  }
-  // Dust grains: dark, extinguish light behind them
-  const N_DUST = 130000;
-  const dustPos = new Float32Array(N_DUST * 3);
-  const dustCol = new Float32Array(N_DUST * 3);
-  for (let i = 0; i < N_DUST; i++) {
-    toWorld(rng() < 0.65 ? sampleLocal("dustArm") : sampleLocal("dust"), dustPos, i * 3);
-    const v = 0.015 + rng() * 0.02;
-    dustCol.set([v * 1.15, v, v * 0.85], i * 3);
-  }
-  const stars = makeGalPoints(starPos, starCol, 8, 0.9, THREE.AdditiveBlending, 9000, 2.1);
-  const gas = makeGalPoints(gasPos, gasCol, 15, 0.42, THREE.AdditiveBlending, 9000, 1.25);
-  const dust = makeGalPoints(dustPos, dustCol, 22, 0.5, THREE.NormalBlending, 9000, 1.0);
-  stars.renderOrder = 2; gas.renderOrder = 3; dust.renderOrder = 5;
-  galPointSystems.push(stars, gas, dust);
-  return { stars, gas, dust };
-})();
-let GAL_FAR_NEED = 0; // far-plane coverage for the galaxy disc, updated per frame
-function updateGalacticParticles() {
-  // Point scale tracks the drawing buffer height x projection factor.
-  const h = renderer.domElement.height || 600;
-  const ps = h * 0.5 * camera.projectionMatrix.elements[5];
-  const logFC = 2.0 / Math.log2(camera.far + 1.0);
-  for (const p of galPointSystems) {
-    p.material.uniforms.uPointScale.value = ps;
-    p.material.uniforms.uLogFC.value = logFC;
-  }
-  GAL_FAR_NEED = camera.position.distanceTo(GC_POS3) + GAL_R_LY * LY_AU * 1.05;
-}
-
+let GAL_FAR_NEED = 0; // far-plane coverage for the 15 kpc Gaia shell, updated per frame
 
 /* Sun corona sprites (world-space, rescaled with Sun blend) */
 const coronaTex = createGlowTexture();
@@ -2441,7 +2205,6 @@ function animate() {
     camera.near = near; camera.far = far; camera.updateProjectionMatrix();
   }
 
-  updateGalacticParticles();
   updateLabels();
 
   // Time readouts (Eyes format: "DEC 15, 2026" + "07:19:31 PM")

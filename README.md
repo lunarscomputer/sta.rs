@@ -176,24 +176,20 @@ returns to the system overview following the Sun.
   Real-star coverage: individual fly-to-able catalogue entities to
   81 ly (2,211 Gaia DR3 stars with measured Teff/radius, plus the
   named systems to ~20 ly), a real Gaia point shell from 81–250 ly
-  (35,790 measured stars), and a real Gaia point shell from
-  250 ly–1 kpc (~1.9M stars brighter than G=12, measured positions
-  and BP−RP colours; loaded lazily as a compact binary). Beyond
-  1 kpc the aggregate population below takes over, plus named
-  landmarks (black holes, clusters, nebulae) across the galaxy.
-- **Milky Way aggregate model** — a world-fixed particle population
-  (70k star tracers, 16k H II gas tracers, 30k dust grains) sampled
-  from a parametric disc model: exponential thin disc (scale length
-  3.6 kpc) + thick disc, four log-spiral arms (pitch ~12.7°, Sun in
-  the Orion Spur between Sagittarius and Perseus), central bar
-  (half-length ~4.3 kpc, 25° to the Sun–centre line) and bulge, dust
-  lanes on the arms' inner edges. This is an *aggregate statistical
-  model* (PLAN §4), **not** a star catalogue, hydrodynamic gas
-  simulation, or radiative transfer — individual point brightness is
-  statistical. It is one fixed 3D distribution (no camera-following
-  textures): from inside it reads as the dust-rifted galactic band,
-  from outside as the spiral galaxy. Parameters and sources are
-  documented in `web/js/main.js` (`galacticParticles`).
+  (35,790 measured stars), a real Gaia point shell from
+  250 ly–1 kpc (1,861,682 stars brighter than G=12, measured
+  positions and BP−RP colours; loaded lazily as a compact binary),
+  a 1–5 kpc shell (1,128,400 stars, G<12) and a 5–15 kpc bright-giant
+  shell (34,595 stars, G<12). Beyond that: named landmarks (black
+  holes, clusters, nebulae) across the galaxy. No procedural
+  starfield anywhere.
+- **Milky Way structure** — spiral arms, bar, bulge, gas and dust are
+  represented by the real Gaia shells above (their measured positions
+  trace the arms and the dust-thinned plane naturally) plus the named
+  nebulae/dust complexes in the catalogue. A procedural tracer
+  population previously filled the disc statistically; it was removed
+  by user request (2026-12-17) — every rendered star is now either a
+  catalogued entity or a real Gaia measurement.
 
 ## Interface
 
